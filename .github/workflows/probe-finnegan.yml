@@ -1,0 +1,19 @@
+name: probe-finnegan
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch pages
+        run: |
+          for p in 1 2; do
+            echo "=== PAGE $p ==="
+            curl -L --max-time 45 -sS "https://www.finnegan.com/en/professionals/index.html?page=$p" -o "page$p.html" || true
+            wc -c "page$p.html" || true
+            grep -o '[A-Za-z0-9._%+-]*@finnegan.com' "page$p.html" | sort -u | head -30 || true
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finnegan-pages
+          path: page*.html
