@@ -1,0 +1,115 @@
+name: apc-ip-scrape
+
+on:
+  push:
+    paths:
+      - '.github/workflows/apc-scrape.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Scrape Ashurst Perkins Coie IP people
+        run: |
+          python3 - <<'PY'
+          import json, re, time, urllib.parse, urllib.request
+          from concurrent.futures import ThreadPoolExecutor
+
+          BASE = "https://www.ashurstperkinscoie.com"
+          S = "{CE4B037D-7172-4DB3-814A-27675F598948}"
+          ITEMID = "{B7DD46D6-69A2-4DA9-B3E9-7166788ED5AE}"
+          V = "{8B241AB6-7B82-404A-AC02-910FFE3480D3}"
+          SERVICES = [
+              "Intellectual Property",
+              "Patent Litigation",
+              "Patent Prosecution",
+              "Trademark, Copyright, Internet & Advertising",
+          ]
+          HDRS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+                  "Accept": "text/html,application/json,*/*"}
+
+          def get(url, tries=4):
+              for i in range(tries):
+                  try:
+                      req = urllib.request.Request(url, headers=HDRS)
+                      with urllib.request.urlopen(req, timeout=60) as r:
+                          return r.read().decode("utf-8", "replace")
+                  except Exception as e:
+                      print("ERR", url, e, flush=True)
+                      time.sleep(2 + i * 2)
+              return None
+
+          people = {}
+          for svc in SERVICES:
+              offset = 0
+              while True:
+                  q = {"s": S, "itemid": ITEMID, "l": "en", "p": "100", "e": str(offset),
+                       "o": "FirstName,Ascending", "sig": "", "sc_site": "APCCD",
+                       "v": V, "ServicesComputed": svc}
+                  url = BASE + "/en/sxa/search/results/?" + urllib.parse.urlencode(q)
+                  txt = get(url)
+                  if not txt:
+                      break
+                  try:
+                      d = json.loads(txt)
+                  except Exception as e:
+                      print("JSONERR", e, flush=True)
+                      break
+                  cnt = d.get("Count", 0)
+                  res = d.get("Results", [])
+                  print(f"{svc} offset={offset} count={cnt} got={len(res)}", flush=True)
+                  for r in res:
+                      slug = r["Url"].strip("/").split("/")[-1]
+                      html = (r.get("Html") or "").replace("\r", "")
+                      name = html.split("\n")[0].strip()
+                      ent = people.setdefault(slug, {"name": name, "services": set()})
+                      if name and not ent["name"]:
+                          ent["name"] = name
+                      ent["services"].add(svc)
+                  offset += len(res)
+                  if not res or offset >= cnt:
+                      break
+                  time.sleep(0.2)
+
+          print("UNIQUE_SLUGS", len(people), flush=True)
+
+          def fetch(slug):
+              html = get(BASE + "/en/people/" + slug + "/")
+              email = ""
+              if html:
+                  m = re.search(r'mailto:([^"\'<>\s?&]+)', html)
+                  if m:
+                      email = m.group(1).strip()
+              return slug, email
+
+          with ThreadPoolExecutor(max_workers=10) as ex:
+              emails = dict(ex.map(fetch, list(people.keys())))
+
+          rows = []
+          for slug, info in people.items():
+              rows.append((info["name"], emails.get(slug, ""), slug, "|".join(sorted(info["services"]))))
+          rows.sort(key=lambda r: r[0].lower())
+
+          with open("apc_raw.txt", "w") as f:
+              for name, email, slug, svcs in rows:
+                  f.write(f"{name}|{email}|{slug}|{svcs}\n")
+
+          print("WROTE", len(rows), "missing_emails=", sum(1 for r in rows if not r[1]), flush=True)
+          PY
+
+      - name: Commit results
+        run: |
+          git config user.name "apc-bot"
+          git config user.email "apc-bot@users.noreply.github.com"
+          git add apc_raw.txt
+          git commit -m "chore: apc ip raw scrape" || echo "nothing to commit"
+          git push
