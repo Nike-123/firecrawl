@@ -1,85 +1,88 @@
-FACET alltemplates [('672208e0208e4dec895e4088630a47e1', 41051), ('58f9d4733767421a9c2fc9e8684d44eb', 41014), ('2ec7cb8639224ff89d51b9ec1ed4b3fc', 40732), ('c55fa020be5b4d679f90d65e54c2361a', 40427), ('148d4772f6a847b893834f60bb3d56eb', 40217), ('4d2aae51d2014721a51438e1d317a76e', 35573), ('7a1df4a601c749279f77aafef34e5d4f', 35530), ('9384b41a04e248ca87502e4dbcf9340b', 31078), ('9fc73e9a90424fe8a21be734a80d9a39', 311), ('db0bf817ad4a4c0b81f51597ae848fc2', 311), ('7e66951a0b8a4ca3a6624d80d19a470d', 19019), ('4ec5b902acf34951b1f58b0aeab62526', 14567), ('9b8eb72103c247b08fb266d4324b49df', 14567), ('fee9d69e2adf4f58876d1c328fbf73e3', 16511), ('4f18e7d4b5cd44ea87b334b2ce484eb3', 11231)]
-FACET itemtype []
-FACET filetype [('html', 40621), ('sitecoreitem', 1851)]
-FACET objecttype []
-FACET systype []
-PERSON title Kingsley Taft Lawyer / Attorney | Goodwin https://goodwinlaw.admin.onenorth.com/en/people/t/taft-kingsley
-RAW {
- "systitle": "Kingsley Taft Lawyer / Attorney | Goodwin",
- "typeahead": "Kingsley L. Taft",
- "parsedcreatedby": "sitecoremike",
- "sysurihash": "NBuILuRh659EWXfF",
- "z95xname": "Taft Kingsley",
- "urihash": "NBuILuRh659EWXfF",
- "culture": "en",
- "ftitle14602": "Kingsley Taft Lawyer / Attorney | Goodwin",
- "sysuri": "https://goodwinlaw.admin.onenorth.com/en/people/t/taft-kingsley",
- "alphasort": "taft kingsley",
- "sysprintableuri": "https://goodwinlaw.admin.onenorth.com/en/people/t/taft-kingsley",
- "systransactionid": 160789,
- "itemtype": "People",
- "istemplate": "0",
- "createdby": "sitecore\\Mike",
- "updated": 1794572892000,
- "z95xtemplatename": "Professional",
- "associationz95xtitles": [
-  "76009e1353b94ba7b3626e1fe87bdaf5|Goodwin + KPMG 8th Annual Symposium @ JP Morgan Healthcare Conference 2027",
-  "4e4fd40aafd8412e8ee8cb8076835e88|Boston",
-  "fcaee49ed1a0477ab11fc805c2f68e4d|Partner",
-  "b2e9904b505c463998aee4fc956a7875|Buyouts & Acquisitions",
-  "635e4e5f06b94e89bfb99eab7ba246b5|Capital Markets",
-  "c374b6c011af4414a07245317dc153d2|Intellectual Property",
-  "1abd8baa2d9540dfbda9418ff226adc8|Life Sciences",
-  "c60a0729f2ff41cd8da629de72e1eeeb|Mergers & Acquisitions",
-  "52458d041b7b4d4e800fe88243712e30|New Company Formation",
-  "80ce22d713ec4e5899e3335a86c5f608|Public Company Advisory Practice",
-  "1667bedd433f4a16a20a2398fc9b1c49|Strategic Technology Transactions and Licensing",
-  "242f8d90bcde42d98b1d3af5383b3038|Venture Capital",
-  "a6aa57fea676446d93500c031306b1bf|Pharmaceuticals",
-  "9c3a27ce1abf4cab9ce075c3f3f2ea58|Life Sciences IPOs & Capital Markets",
-  "84fa80022f874f91b335b81a512ecb8a|Life Sciences M&A",
-  "af957c9367ed454baac1c434cb58fab0|Life Sciences Collaborations & Licensing",
-  "c15805e2554945c0ae842adde65d06a7|Life Sciences Emerging Companies",
-  "048c7c50012648f0b9ae3597bb729139|Life Sciences Asia",
-  "8df1b3398e8e404ea9d321007bb1d50d|Late Stage Drug Development",
-  "40b9d13bb7ca446da625bd558df75941|Litigation",
-  "d55fbd6138284ce2a1c791070ac4b7cc|Life Sciences Royalty Financing"
- ],
- "haschildren": "1",
- "z95xtemplate": "590b80617a544750bb0732e073fc5258",
- "created": 1794436906000,
- "sysconcepts": "partnership ; strategic collaboration ; therapies ; life sciences ; Executive committees ; Kingsley Taft ; commercialization ; Goodwin ; upfront payment ; Novo Nordisk ; profit share ; Ji Xing Pharmaceuticals ; Generation Bio ; transactions ; Labrys Biologics ; milestones",
- "z95xz95xsmallcreateddate": 1794436906000,
- "concepts": "partnership ; strategic collaboration ; therapies ; life sciences ; Executive committees ; Kingsley Taft ; commercialization ; Goodwin ; upfront payment ; Novo Nordisk ; profit share ; Ji Xing Pharmaceuticals ; Generation Bio ; transactions ; Labrys Biologics ; milestones",
- "printableuri": "https://goodwinlaw.admin.onenorth.com/en/people/t/taft-kingsley",
- "z95xupdated": 1794572892000,
- "sysindexeddate": 1796162489000,
- "officesz95xoffices": "4e4fd40aafd8412e8ee8cb8076835e88",
- "defaulturi": "sitecore://master/{78C6706A-2D5B-4F36-B8D5-ECC97C76AABD}?lang=en&ver=61",
- "permanentid": "78C6706A2D5B4F36B8D5ECC97C76AABD",
- "z95xfullpath": "/sitecore/content/sites/main/home/people/t/taft kingsley",
- "syslanguage": [
-  "English"
- ],
- "transactionid": 160789,
- "title": "Kingsley Taft Lawyer / Attorney | Goodwin",
- "date": 1794572892000,
- "parsedupdatedby": "sitecorecynthia",
- "associations": [
-  "76009e1353b94ba7b3626e1fe87bdaf5",
-  "4e4fd40aafd8412e8ee8cb8076835e88",
-  "fcaee49ed1a0477ab11fc805c2f68e4d",
-  "b2e9904b505c463998aee4fc956a7875",
-  "635e4e5f06b94e89bfb99eab7ba246b5",
-  "c374b6c011af4414a07245317dc153d2",
-  "1abd8baa2d9540dfbda9418ff226adc8",
-  "c60a0729f2ff41cd8da629de72e1eeeb",
-  "52458d041b7b4d4e800fe88243712e30",
-  "80ce22d713ec4e5899e3335a86c5f608",
-  "1667bedd433f4a16a20a2398fc9b1c49",
-  "242f8d90bcde42d98b1d3af5383b3038",
-  "a6aa57fea676446d93500c031306b1bf",
-  "9c3a27ce1abf4cab9ce075c3f3f2ea58",
-  "84fa80022f874f91b335b81a512ecb8a",
-  "af957c9367ed454baac1c434cb58fab0",
- 
+COUNT intellectual property 651 651
+COUNT patent 516 516
+COUNT trademark 315 315
+ALL PEOPLE 4644
+ALL RAW KEYS ['additionalcontent', 'alltemplates', 'alphasort', 'associations', 'associationz95xtitles', 'boostingvalue', 'clickableuri', 'collection', 'concepts', 'created', 'createdby', 'culture', 'date', 'defaulturi', 'email', 'ez120xcludez32xfromz32xsitemap', 'filetype', 'ftitle26051', 'haschildren', 'haslayout', 'identifiableuri', 'imageurl', 'indexeddate', 'isbucketz95xtez120xt', 'istemplate', 'itemtitle', 'itemtype', 'language', 'lastrebuilddate', 'localz95xdatasourcez95xcontent', 'lock', 'officesz95xoffices', 'officesz95xofficestitles', 'orderingid', 'parsedcreatedby', 'parsedlanguage', 'parsedupdatedby', 'peoplez95xlastnameletter', 'peoplez95xlevel', 'peoplez95xtitlename', 'permanentid', 'primaryid', 'primaryz32xphone', 'printableuri', 'rowid', 'section', 'servicesz95xindustries', 'servicesz95xpractices', 'servicesz95xtitles', 'site', 'size', 'source', 'sysclickableuri', 'syscollection', 'sysconcepts', 'sysdate', 'sysfiletype', 'sysindexeddate', 'syslanguage', 'sysprintableuri', 'sysrowid', 'syssite', 'syssize', 'syssource', 'systitle', 'systransactionid', 'sysuri', 'sysurihash', 'title', 'transactionid', 'typeahead', 'updated', 'updatedby', 'uri', 'urihash', 'urllink', 'wordcount', 'z95xcreated', 'z95xcreator', 'z95xdatabase', 'z95xdatasource', 'z95xdisplayname', 'z95xeditor', 'z95xfullpath', 'z95xgroup', 'z95xid', 'z95xisclone', 'z95xlanguage', 'z95xlatestversion', 'z95xname', 'z95xparent', 'z95xpath', 'z95xtemplate', 'z95xtemplatename', 'z95xtemplates', 'z95xuniqueid', 'z95xupdated', 'z95xversion', 'z95xz95xsmallcreateddate', 'z95xz95xsmallupdateddate']
+  F systitle = Kingsley Taft Lawyer / Attorney | Goodwin
+  F typeahead = Kingsley L. Taft
+  F parsedcreatedby = sitecoremike
+  F sysurihash = c2yqyB85g5XFxZld
+  F z95xname = Taft Kingsley
+  F urihash = c2yqyB85g5XFxZld
+  F culture = en
+  F sysuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
+  F alphasort = taft kingsley
+  F sysprintableuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
+  F systransactionid = 143492
+  F itemtype = People
+  F istemplate = 0
+  F createdby = sitecore\Mike
+  F updated = 1794572892000
+  F z95xtemplatename = Professional
+  F haschildren = 1
+  F z95xtemplate = 590b80617a544750bb0732e073fc5258
+  F created = 1794436906000
+  F z95xz95xsmallcreateddate = 1794436906000
+  F printableuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
+  F z95xupdated = 1794572892000
+  F sysindexeddate = 1794572909000
+  F officesz95xoffices = 4e4fd40aafd8412e8ee8cb8076835e88
+  F defaulturi = sitecore://web/{78C6706A-2D5B-4F36-B8D5-ECC97C76AABD}?lang=en&ver=61
+  F permanentid = 78C6706A2D5B4F36B8D5ECC97C76AABD
+  F z95xfullpath = /sitecore/content/sites/main/home/people/t/taft kingsley
+  F transactionid = 143492
+  F title = Kingsley Taft Lawyer / Attorney | Goodwin
+  F date = 1794572892000
+  F parsedupdatedby = sitecorecynthia
+  F primaryz32xphone = +1 617 570 1222
+  F z95xdatasource = Sitecore
+  F z95xgroup = 78c6706a2d5b4f36b8d5ecc97c76aabd
+  F servicesz95xindustries = 1abd8baa2d9540dfbda9418ff226adc8
+  F peoplez95xtitlename = Partner
+  F z95xz95xsmallupdateddate = 1794572892000
+  F lock = 0
+  F z95xcreated = 1794436906000
+  F rowid = 1794572908977756633
+  F lastrebuilddate = 1790008319000
+  F size = 140401
+  F urllink = /en/sites/main/home/people/t/taft-kingsley
+  F clickableuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
+  F z95xversion = 61
+  F syssource = Coveo_web_index - GOODWINPRO_SC102U0_L1
+  F orderingid = 639301696957184490
+  F email = ktaft@goodwinlaw.com
+  F ez120xcludez32xfromz32xsitemap = 0
+  F syssize = 140401
+  F sysdate = 1794572892000
+  F z95xparent = f37b9faa597e4cb5818492a16bf55e00
+  F peoplez95xlastnameletter = t
+  F z95xcreator = sitecore\mike
+  F haslayout = 1
+  F primaryid = MMZHS4LZII4DKZZVLBDHQWTMMQXDGMJSGUXGIZLGMF2WY5A
+  F wordcount = 988
+  F z95xeditor = sitecore\cynthia
+  F itemtitle = Kingsley L. Taft
+  F z95xdatabase = web
+  F source = Coveo_web_index - GOODWINPRO_SC102U0_L1
+  F section = efdda7bb8f9e4cf58c2b74f127cdd9e0
+  F updatedby = sitecore\cynthia
+  F ftitle26051 = Kingsley Taft Lawyer / Attorney | Goodwin
+  F z95xuniqueid = sitecore://web/{78C6706A-2D5B-4F36-B8D5-ECC97C76AABD}?lang=en&ver=61
+  F z95xdisplayname = Taft, Kingsley L.
+  F collection = default
+  F z95xisclone = 0
+  F indexeddate = 1794572909000
+  F additionalcontent = Partner
+  F filetype = html
+  F imageurl = /-/media/1992a99c4d554d3da916b58db675db3e.jpg
+  F sysclickableuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
+  F sysfiletype = html
+  F parsedlanguage = english
+  F z95xid = 78c6706a2d5b4f36b8d5ecc97c76aabd
+  F identifiableuri = sitecore://database/web/ItemId/78C6706A-2D5B-4F36-B8D5-ECC97C76AABD/Language/en/Version/61
+  F z95xlatestversion = 1
+  F sysrowid = 1794572908977756633
+  F uri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
+  F z95xlanguage = en
+  F syscollection = default
+  F isbucketz95xtez120xt = 0
