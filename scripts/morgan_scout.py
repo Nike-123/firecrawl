@@ -10,20 +10,21 @@ try:
  from bs4 import BeautifulSoup
  s=requests.Session(impersonate='chrome',timeout=90);base='https://www.morganlewis.com';r=s.get(base+'/our-people');soup=BeautifulSoup(r.text,'html.parser')
  u=next(base+x.get('src') for x in soup.select('script[src]') if 'BioListing.min.' in x.get('src',''));j=s.get(u).text
- ix=j.find('/api/custom/biolisting/execute?')
- # find start of enclosing function: search backwards for 'function' or 'getService' etc.
- start=max(j.rfind('function',0,ix), j.rfind('getService',0,ix), j.rfind('loadSearchResults',0,ix))
- log('FUNCSTART',start)
- log(re.sub(r'\s+',' ',j[start-200:ix+200])[:6000])
- # Also log autosuggest endpoint usage for filter names
- for term in ['getautosuggestresult','catcompleteGroup','FilterIndexName','param_practices_sm','practices_sm']:
+ for term in ['loadFacets','getJSON','loadSearchResults','getServiceUrl','function get','pagenum','pagesize','PersonFacets']:
   ms=[m.start() for m in re.finditer(re.escape(term),j)]
   log('TERM',term,len(ms))
-  for k in ms[:3]: log(re.sub(r'\s+',' ',j[max(0,k-500):k+1200])[:1700])
- # Try autosuggest for Intellectual Property
+  for ix in ms[:4]: log(re.sub(r'\s+',' ',j[max(0,ix-700):ix+1600])[:2300])
  headers={'Referer':base+'/our-people','X-Requested-With':'XMLHttpRequest','Accept':'application/json, text/javascript, */*; q=0.01'}
- for term in ['Intellectual Property','Intellectual','IP']:
-  q=s.get(base+'/api/custom/biolisting/getautosuggestresult',params={'term':term,'languageCode':'en'},headers=headers)
-  log('AUTO',term,q.status_code,len(q.content),q.text[:2000])
+ # Try variants to get PersonFacets
+ variants=[
+  {'pagenum':'1','pagesize':'10','loadFacets':'true'},
+  {'pagenum':'1','pagesize':'10','loadCategories':'true'},
+  {'pagenum':'1','pagesize':'10','isLoadPagination':'true'},
+ ]
+ for i,params in enumerate(variants):
+  q=s.get(base+'/api/custom/biolisting/execute?',params=params,headers=headers)
+  try:
+   d=q.json();log('VAR',i,q.status_code,'PersonFacets',str(d.get('PersonFacets'))[:2000],'Facets',str(d.get('Facets'))[:500])
+  except Exception as e: log('VAR',i,q.status_code,'err',e,q.text[:300])
 except Exception:log('FATAL',traceback.format_exc()[:2500])
 finally:F.close()
