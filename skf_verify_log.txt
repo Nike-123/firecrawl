@@ -1,0 +1,6 @@
+FATAL Traceback (most recent call last):
+  File "/home/runner/work/firecrawl/firecrawl/scripts/verify_skf.py", line 12, in <module>
+    rows=list(csv.reader(open("skf_ip_people.csv")))[1:]
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'skf_ip_people.csv'
+
