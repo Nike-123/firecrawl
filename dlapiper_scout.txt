@@ -1,0 +1,16 @@
+pip 0 
+FETCH 429 21153 https://www.dlapiper.com/en/people?sort=professional_level_ascending&t=All&f:CountriesID=[United%20States]&f:RelatedCapabilityID=[Intellectual%20Property,Patent%20Litigation,Trademark%20and%20Copyright%20Litigation] text/html; charset=utf-8
+TITLE Vercel Security Checkpoint
+BODYTEXT Vercel Security Checkpoint We're verifying your browser Website owner? Click here to fix Vercel Security Checkpoint | pdx1::1796208522-Z9JbQzL7kCjK4iR3yIWLk0KjN2xQN04K-ff27e77978ea Enable JavaScript to continue Vercel Security Checkpoint | pdx1::1796208522-Z9JbQzL7kCjK4iR3yIWLk0KjN2xQN04K-ff27e77978ea
+SCRIPT_COUNT 0
+HTMLTERM RelatedCapabilityID 0
+HTMLTERM CountriesID 0
+HTMLTERM Intellectual Property 0
+HTMLTERM dlapiper.com/en/people 0
+HTMLTERM Results 0
+HTMLTERM pagination 0
+HTMLTERM __NEXT_DATA__ 0
+HTMLTERM sitecore 0
+HTMLTERM graphql 0
+HTMLTERM search 0
+ENDPOINT_STRINGS []
