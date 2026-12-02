@@ -24,6 +24,15 @@ try:
     hits=[k for k in keys if k.lower() in tx.lower()]
     if hits: log('JS',i,q.status_code,len(tx),src,'hits='+','.join(hits),fn)
   except Exception as e: log('JSERR',src,str(e)[:100])
+ # Probe the observed infinite-scroll JSON endpoint using the firm's own filter encoding.
+ services='Trademark, Copyright & Advertising;Patent Litigation;Patents;Trademark Litigation;Intellectual Property;Adversarial Patent Prosecution℠'
+ for n in [0,12,24]:
+  payload={'searchType':'Bio','currentCount':n,'getCount':12,'searchTerm':'','letter':'','facetStr':'|Services='+services}
+  try:
+   q=s.post('https://ktslaw.com/api/sitecore/Solr/GetSearchResults',json=payload,headers={'Referer':url,'X-Requested-With':'XMLHttpRequest'})
+   log('POST',n,q.status_code,len(q.content),q.headers.get('content-type'),q.text[:300].replace('\\n',' '))
+   open(f'kts_post_{n}.txt','w',encoding='utf-8').write(q.text)
+  except Exception as e: log('POSTERR',n,str(e)[:200])
  # find API-like URLs and markup controls
  for pat in [r'(?i).{0,100}(?:api/|/people/|load.?more|pageSize|page_size|filterBy|searchTerm|services=).{0,180}',r'(?i)<[^>]*(?:filter|service|people|load|search)[^>]*>']:
   found=re.findall(pat,html)
