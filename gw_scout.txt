@@ -1,6 +1,2 @@
-HTTPERR 403 https://www.goodwinlaw.com/_next/static/chunks/main-265d2cdceeb947f7.js
-HTTPERR 403 https://www.goodwinlaw.com/_next/static/chunks/pages/_app-9d26e8a37338bcb3.js
-HTTPERR 403 https://www.goodwinlaw.com/_next/static/chunks/586-b33f9ca980867ee2.js
-HTTPERR 403 https://www.goodwinlaw.com/_next/static/chunks/3654-d9d37f74980378f1.js
-HTTPERR 403 https://www.goodwinlaw.com/_next/static/chunks/3277-dfb7f8c19246dacc.js
-HTTPERR 403 https://www.goodwinlaw.com/_next/static/chunks/pages/%5B%5B...path%5D%5D-e591dc7b43ee3624.js
+ml ok? success _app-9d26e8a37338bcb3.js len 16279
+ml ok? success %5B%5B...path%5D%5D-e591dc7b43ee3624.js len 5745
