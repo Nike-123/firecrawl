@@ -1,0 +1,77 @@
+pip 0 
+PAGE 200 52232
+SCRIPTS 37
+JSHIT 1 130503 https://cdn.cookielaw.org/consent/66ecdc34-1d8c-4ecf-ad50-b6977162b51e/OtAutoBlock.js
+JSHIT 6 24343 /Contents/jQuery/utility.min.v-riybvuziqsp36u551st4ig.js
+JSHIT 11 50913 /Contents/jQuery/SearchResults.min.v-kzhe13ema4sszgftntesbq.js
+JSHIT 12 41461 /Contents/jQuery/BioListingNew.min.v-6p4xaqdb3hvzbt7fg33fa.js
+JSHIT 13 25460 /Contents/jQuery/BioListing.min.v-zzprmqnawfugkubtbcvxug.js
+JSHIT 14 25218 /Contents/jQuery/EventListing.min.v-6jddpgudht0fy7eshxfwq.js
+JSHIT 15 14408 /Contents/jQuery/PublicationSearch.min.v-xf3obkcok8qqhczhe2f7a.js
+JSHIT 16 8163 /Contents/jQuery/NewsListing.min.v-8eijtmorxfpfmt1chpsriq.js
+JSHIT 17 4529 /Contents/jQuery/MegaMenuSearch.min.v-yi1ibij67foibchugvgyq.js
+JSHIT 25 94804 /CareersContents/assets/js/app-videos.min.v-txrz8x9ykci6m2u0srgrrw.js
+JSHIT 33 69141 /Contents/jQuery/redesign-search.min.v-gljnpu0piuubvvqvedsdw.js
+PAT (?i).{0,100}(?:api/|our-people|searchresult|search-result|practice|pageSize|pageSize|pageIndex|filter|facet).{0,160} COUNT 52
+ <link rel="canonical" href="https://www.morganlewis.com/our-people" /> 
+ <link rel="alternate" hreflang="en" href="https://www.morganlewis.com/our-people" /> 
+ <link rel="alternate" hreflang="ja" href="https://www.morganlewis.com/ja/our-people" /> 
+ url="/api/custom/globalsearch/typeahead" 
+ <a href="/our-people" 
+ <a class="ml-link" aria-current=page v-bind:class="{'ml-link--opaque': isDarkMode}" href="/our-people"> 
+ <span data-url="/our-people"> 
+ <!-- Search Main Filters --> 
+ <!-- Search Main Filters --> 
+<div class="c-mobile__filter-container"> 
+ <div class="c-mobile__filter-label">Filter your results</div> 
+ <div id=mobile_nav class="c-filter__mobile-nav c-filter__mobile-nav--closed js-mobile-nav"></div> 
+<div class="c-selected-filter__mobile-container"></div> 
+ <div class="c-srb__right" aria-label="Sort and Filter Options" role="group"> 
+<div class="c-selected-filter__container"> 
+ <div class="c-selected-filter__detach-container"> 
+ <div class="c-selected-filter__section-label">YOUR FILTER(S)</div> 
+ <div class="c-filter__clearAll-btn" role="button">Clear all filters</div> 
+<div class="c-results__filter"> 
+ <div class="c-filter__close-btn"> 
+ <span class="c-filter__mobile-nav--opened"></span> 
+ <div class="c-filter__label" id="labelFilteredBy"> 
+ Filter results by: 
+ <div class="c-filter__container" role="group" aria-labelledby="labelFilteredBy"> 
+<div class="c-filter__type-list single-category" data-sorting="lastname:Last Name|location:Location|title:Title|position:Position"> 
+ <div class="c-filter__type" data-id="bb82d24a9d7a45bd938533994c4e775a" data-sorting="relevance:Relevance|lastname:Last Name|location:Location|position:Position" 
+ <div class="c-filter__checkbox-container" aria-expanded="false" > 
+ <div class="c-filter__checkbox hide"> 
+ <input type="checkbox" class="js-filterType-input" value="bb82d24a9d7a45bd938533994c4e775a" aria-labelledby="bb82d24a9d7a45bd938533994c4e775a-label" id="bb82d24a9d7a45bd938533994c4e775a" checked dat
+ <label class="c-filter__checkbox-label hide" id="bb82d24a9d7a45bd938533994c4e775a-label" aria-hidden="true" tabindex="-1">Our People</label> 
+ <ul class="c-filter__grouped-subtype" aria-label="Our People" role="group"> 
+ <li class="c-filter__grouped-subtype-item" data-id="1640f1aea6ab4732a2813ecce2eb85e3"> 
+ <a role="button" class="c-filter__grouped-subtype-link" href="javascript:void(0);" aria-expanded="false"> 
+ <li class="c-filter__grouped-subtype-item" data-id="fd77516d19f8408dac6a37ff41864f8b"> 
+ <a role="button" class="c-filter__grouped-subtype-link" href="javascript:void(0);" aria-expanded="false"> 
+ <li class="c-filter__grouped-subtype-item" data-id="008304c46b904c0e81176f694ae8b8d2"> 
+ <a role="button" class="c-filter__grouped-subtype-link" href="javascript:void(0);" aria-expanded="false"> 
+ <li class="c-filter__grouped-subtype-item" data-id="65e0fff506d341aea8877113cceb42bc"> 
+ <a role="button" class="c-filter__grouped-subtype-link" href="javascript:void(0);" aria-expanded="false"> 
+ <span>Practice</span> 
+ <div class="c-filter__search-btn"> 
+ <div class="c-filter__resetAll-btn"> 
+<div class="c-results__filter-overlay"></div> 
+mage--hover" onClick="typeof ga !== 'undefined' && ga('send', 'event', 'Go to LinkedIn', 'Share', '/our-people');" alt="" aria-hidden="true" src="/-/media/images/media-icon/icon-linkedin-bot-hover.png?rev=4429d12a6cce47a79f2f90da683c0ed7&amp;hash=96165E4094F47491DB078B4
+ onClick="typeof ga !== 'undefined' && ga('send', 'event', 'Go to X (formerly Twitter)', 'Share', '/our-people');" alt="" aria-hidden="true" src="/-/media/images/media-icon/icon-twitter-bot-hover.png?rev=05ba1e0943924f949f44da1a261aae9e&amp;hash=1E93193F85ED1097D3FC2F24
+age--hover" onClick="typeof ga !== 'undefined' && ga('send', 'event', 'Go to Instagram', 'Share', '/our-people');" alt="" aria-hidden="true" src="/-/media/images/media-icon/icon-instagram-bot-hover.png?rev=d9a6df73bbe04afd83d20cd8b9b8e43b&amp;hash=C820D0B106905B39BCE534
+mage--hover" onClick="typeof ga !== 'undefined' && ga('send', 'event', 'Go to Facebook', 'Share', '/our-people');" alt="" aria-hidden="true" src="/-/media/images/media-icon/icon-facebook-bot-hover.png?rev=26ce33cad9144597b5fc27ef19df48da&amp;hash=B15F821895C16E5597BF4E8
+-image--hover" onClick="typeof ga !== 'undefined' && ga('send', 'event', 'Go to WeChat', 'Share', '/our-people');" alt="" aria-hidden="true" src="/-/media/images/media-icon/icon-wechat-bot-hover.png?rev=f0b7e1cd389c476bb3cb828bef9111ba&amp;hash=1013FD59BF00DD71F30145EC2
+k-image--hover" onClick="typeof ga !== 'undefined' && ga('send', 'event', 'Go to Vimeo', 'Share', '/our-people');" alt="" aria-hidden="true" src="/-/media/images/media-icon/icon-vimeo-bot-hover.png?rev=3db6140eeabf40f1b6fcf5977cd562b4&amp;hash=3DAE483C06CA88C15C1B743688
+ <script data-ot-ignore src="/Contents/jQuery/filter.min.v-vcey8uj8mzysdzen3pa.js"></script> 
+ <script data-ot-ignore src="/Contents/jQuery/SearchResults.min.v-kzhe13ema4sszgftntesbq.js"></script> 
+ $("#owl-carousel-tile-filter").owlCarousel({ 
+PAT (?i)<(?:form|select|option|input|button)[^>]*(?:practice|filter|search|people|result)[^>]*> COUNT 9
+<button class="header-search-form__submit-btn" type="submit" v-on:click.prevent.stop="search(false)" v-bind:tabindex="0">
+<button class="header-close__button icon-menu-close" title="close" type="button" v-on:click="toggleSearch" v-bind:tabindex="0" v-on:keyup.space="toggleSearch" v-on:keyup.enter="toggleSearch">
+<input class="c-es__search-by-input js-keyword-input" placeholder="Search by name" type="text" value="" data-languagecode="en" aria-autocomplete="list" aria-controls="" aria-expanded="true" aria-activedescendant="">
+<select class="js-position-input" id="positionInputPeople">
+<select class="js-location-input" id="locationInputPeople">
+<button type="submit" class="btn btn-default js-button-search">
+<select class="js-numPerPage-input" id=upcomingMobileResultsPP>
+<select class="js-numPerPage-input" id="desktopResultsPP">
+<input type="checkbox" class="js-filterType-input" value="bb82d24a9d7a45bd938533994c4e775a" aria-labelledby="bb82d24a9d7a45bd938533994c4e775a-label" id="bb82d24a9d7a45bd938533994c4e775a" checked data-permanent="true" tabindex="-1" data-title="Our People">
