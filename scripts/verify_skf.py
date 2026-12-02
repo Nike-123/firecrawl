@@ -9,7 +9,8 @@ def get(u, timeout=25):
         return json.loads(r.read().decode())
 
 try:
-    rows=list(csv.reader(open("skf_ip_people.csv")))[1:]
+    rows=[(l.split("|")[0], "", l.split("|")[1]) for l in open("skf_raw.txt",encoding="utf-8") if l.strip()]
+    rows=[(n,"",e.strip().lower()) for n,_,e in rows if e.strip()]
     log("rows", len(rows))
     EMAIL_RE=re.compile(r"^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$")
     bad_syntax=[e for _,_,e in rows if not EMAIL_RE.match(e)]
