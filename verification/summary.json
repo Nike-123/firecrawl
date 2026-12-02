@@ -1,0 +1,9 @@
+{
+  "total": 255,
+  "fetched": 255,
+  "emailVerified": 255,
+  "emailMismatch": 0,
+  "fetchFailed": 0,
+  "mismatchRows": [],
+  "generatedAt": "2026-12-02T12:42:04.891Z"
+}
