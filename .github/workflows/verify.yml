@@ -1,0 +1,27 @@
+name: verify-emails
+on:
+  push:
+    paths:
+      - 'scripts/verify_skf.py'
+      - '.github/workflows/verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Run
+        run: python3 scripts/verify_skf.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "verify-bot"
+          git config user.email "verify-bot@users.noreply.github.com"
+          for f in skf_verify*; do [ -e "$f" ] && git add -f "$f"; done
+          git commit -m "chore: skf email verification" || echo none
+          git push origin HEAD:${{ github.ref_name }}
