@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "Ergo"
           git config user.email "ergo@localhost"
-          git add -f out/jonesday_ip_rows.json out/jonesday_ip.csv
+          git add -f out/jonesday_ip_rows.json out/jonesday_ip.csv out/jonesday_ip_debug.json
           git commit -m "Add extracted Jones Day IP lawyer data" || echo "No changes to commit"
           git push origin HEAD:arena/db4c6ab3-firecrawl
       - uses: actions/upload-artifact@v4

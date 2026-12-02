@@ -55,16 +55,34 @@ const rows = results.map((result, index) => ({
   index: index + 1,
   fullName: result.title ?? "",
   email: normalizeEmail(result.raw?.resultz95xemail),
-  profileUrl: (result.clickUri ?? "").replace(
-    "https://jonesday.admin.onenorth.com",
-    "https://www.jonesday.com"
-  ),
+  profileUrl: (result.clickUri ?? "")
+    .replace("https://jonesday.admin.onenorth.com", "https://www.jonesday.com")
+    .replace("http://localhost:10610", "https://www.jonesday.com"),
+  isRecommendation: Boolean(result.isRecommendation),
+  isTopResult: Boolean(result.isTopResult),
 }));
 
 mkdirSync("out", { recursive: true });
 writeFileSync(
   "out/jonesday_ip_raw.json",
   JSON.stringify({ totalCount, retrievedCount: results.length, results }, null, 2)
+);
+writeFileSync(
+  "out/jonesday_ip_debug.json",
+  JSON.stringify(
+    {
+      totalCount,
+      retrievedCount: results.length,
+      recommendations: results.filter((r) => r.isRecommendation).length,
+      topResults: results.filter((r) => r.isTopResult).length,
+      flagged: results
+        .filter((r) => r.isRecommendation || r.isTopResult)
+        .map((r) => ({ title: r.title, email: r.raw?.resultz95xemail, isRecommendation: r.isRecommendation, isTopResult: r.isTopResult })),
+      rows: rows.map(({ index, fullName, email, isRecommendation, isTopResult }) => ({ index, fullName, email, isRecommendation, isTopResult })),
+    },
+    null,
+    2
+  )
 );
 writeFileSync("out/jonesday_ip_rows.json", JSON.stringify(rows, null, 2));
 
