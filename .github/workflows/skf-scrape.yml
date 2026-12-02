@@ -16,6 +16,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install playwright
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
       - name: Run
         run: |
           if [ -f scripts/skf_scrape.py ]; then python3 scripts/skf_scrape.py; else python3 scripts/skf_scout.py; fi

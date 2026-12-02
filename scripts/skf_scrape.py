@@ -1,35 +1,46 @@
-import json, urllib.request, urllib.parse
-UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+import json, sys
 LOG=[]
 def log(*a):
     s=" ".join(str(x) for x in a); print(s,flush=True); LOG.append(s)
+
 API="https://www.sternekessler.com/wp-json/sternekessler-api/v1/professionals/items"
-e=urllib.parse.quote(API,safe="")
-tests={
- "allorigins_get":f"https://api.allorigins.win/get?url={e}",
- "cors_lol":f"https://api.cors.lol/?url={e}",
- "corsfix":f"https://proxy.corsfix.com/?{e}",
- "corsworkers":f"https://test.cors.workers.dev/?{e}",
- "isomorphic":f"https://cors.isomorphic-git.org/{API}",
- "cors_eu":f"https://cors.eu.org/{API}",
- "yacdn":f"https://yacdn.org/proxy/{API}",
- "thingproxy2":f"https://api.scraperapi.com?url={e}",
- "jina":f"https://r.jina.ai/{API}",
- "translate_goog":API.replace("https://www.sternekessler.com","https://www-sternekessler-com.translate.goog")+"?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=en",
- "12ft":f"https://12ft.io/proxy?q={e}",
- "corsproxy_org":f"https://corsproxy.org/?{e}",
-}
-for name,u in tests.items():
-    try:
-        req=urllib.request.Request(u,headers={"User-Agent":UA,"Accept":"*/*"})
-        with urllib.request.urlopen(req,timeout=60) as r:
-            b=r.read().decode("utf-8","replace")
-            ok = '"items"' in b
-            log(name, r.status, len(b), "HAS_ITEMS", ok, b[:120].replace("\n"," "))
-            if ok:
-                open("skf_proxy_ok.txt","w",encoding="utf-8").write(b)
-                open("skf_proxy_name.txt","w",encoding="utf-8").write(name)
+
+def fetch_via_playwright(url):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(headless=True, args=["--no-sandbox"])
+        ctx = b.new_context(user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+                            locale="en-US")
+        pg = ctx.new_page()
+        pg.goto(url, wait_until="domcontentloaded", timeout=90000)
+        for _ in range(20):
+            txt = pg.inner_text("body")
+            if '"items"' in txt:
                 break
-    except Exception as ex:
-        log(name,"FAIL",type(ex).__name__,str(ex)[:80])
+            pg.wait_for_timeout(1000)
+        txt = pg.inner_text("body")
+        log("PW len", len(txt), "has_items", '"items"' in txt)
+        b.close()
+        return txt
+
+data=None
+try:
+    txt = fetch_via_playwright(API)
+    data = json.loads(txt)
+except Exception as e:
+    log("PW FAIL", type(e).__name__, str(e)[:200])
+
+if data:
+    items = data.get("items") or []
+    log("ITEMS", len(items))
+    with open("skf_raw.json","w",encoding="utf-8") as f: json.dump(data,f)
+    with open("skf_raw.txt","w",encoding="utf-8") as f:
+        for it in items:
+            f.write("%s|%s|%s|%s\n"%(it.get("name",""),it.get("email",""),it.get("position",""),it.get("permalink","")))
+    emails=[i.get("email","").lower() for i in items if i.get("email")]
+    log("with_email", len(emails), "unique", len(set(emails)))
+    from collections import Counter
+    log("positions", Counter(i.get("position","") for i in items).most_common(20))
+    log("no_email", [i.get("name") for i in items if not i.get("email")])
+
 with open("skf_scout.txt","w",encoding="utf-8") as f: f.write("\n".join(LOG)+"\n")
