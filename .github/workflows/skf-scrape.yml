@@ -1,0 +1,29 @@
+name: skf-scrape
+on:
+  push:
+    paths:
+      - 'scripts/skf_scout.py'
+      - 'scripts/skf_scrape.py'
+      - '.github/workflows/skf-scrape.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Run
+        run: |
+          if [ -f scripts/skf_scrape.py ]; then python3 scripts/skf_scrape.py; else python3 scripts/skf_scout.py; fi
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "skf-bot"
+          git config user.email "skf-bot@users.noreply.github.com"
+          for f in skf_*; do [ -e "$f" ] && git add -f "$f"; done
+          git commit -m "chore: skf scrape artifacts" || echo "nothing"
+          git push origin HEAD:${{ github.ref_name }}
