@@ -4,19 +4,26 @@ on:
   push:
     paths:
       - .github/workflows/probe-finnegan.yml
+permissions:
+  contents: read
+  issues: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch pages
+      - name: Fetch pages and report via issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          body=""
           for p in 1 2; do
-            echo "=== PAGE $p ==="
-            curl -L --max-time 45 -sS "https://www.finnegan.com/en/professionals/index.html?page=$p" -o "page$p.html" || true
-            wc -c "page$p.html" || true
-            grep -o '[A-Za-z0-9._%+-]*@finnegan.com' "page$p.html" | sort -u | head -30 || true
+            code=$(curl -L --max-time 45 -sS -o "page$p.html" -w '%{http_code}' "https://www.finnegan.com/en/professionals/index.html?page=$p" || echo ERR)
+            size=$(wc -c < "page$p.html" 2>/dev/null || echo 0)
+            emails=$(grep -o '[A-Za-z0-9._%+-]*@finnegan.com' "page$p.html" 2>/dev/null | sort -u | head -8 | tr '\n' ' ')
+            body="$body
+=== PAGE $p http=$code size=$size ===
+$emails
+"
           done
-      - uses: actions/upload-artifact@v4
-        with:
-          name: finnegan-pages
-          path: page*.html
+          printf '%s' "$body" > report.txt
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Finnegan probe $GITHUB_RUN_ID" --body-file report.txt
