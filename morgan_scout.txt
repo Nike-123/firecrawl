@@ -1,9 +1,23 @@
 pip 0 
 PAGE 200 52232
-FOCUS getFilterValues=function eURIComponent($(this).text())))});var e,i={};for(e in 0<a.length&&(i.subCatInfo=[],i.subCatInfo.push(a)),0<n.length&&(i.subCatText=[],i.subCatText.push(n)),0<t.length&&(i.subServiceInfo=[],i.subServiceInfo.push(t)),0<l.length&&(i.subServiceText=[],i.subServiceText.push(l)),0<o.length&&(i.subSectorInfo=[],i.subSectorInfo.push(o)),0<s.length&&(i.subSectorText=[],i.subSectorText.push(s)),0<r.length&&(i.subRegionInfo=[],i.subRegionInfo.push(r)),0<u.length&&(i.subRegionText=[],i.subRegionText.push(u)),flatendedValues=[],i)flatendedValues.push(e+"="+i[e].join(","));return flatendedValues.join("&")},getFilterValues=function(){let a={};for(var e in $("span.crossBtn").each(function(e){var i;null!=$(this).attr("indexname")&&""!=$(this).attr("indexname")&&(i=$(this).attr("indexname"),a[i]||(a[i]=[]),a[i].push($(this).attr("indexvalue")))}),flatendedValues=[],a)flatendedValues.push(e+"="+a[e].join(","));return flatendedValues.join("&")};plugin_bioNew.init()},$.fn.globalSearch1=function(i){return this.each(function(){var e;null==$(this).data("globalSearch")&&(e=new $.globalSearch1(this,i),$(this).data("globalSearch",e))})},$.globalAutoSuggest1=function(e,i){let a={itemId:""};var n=$(e);plugin_bioNew.settings={},plugin_bioNew.init=function(){plugin_bioNew.settings=$.extend({},a,i),n.catcompleteGlobalSearch1({source:"/api/custom/biosearchnew/getautosuggestsearchresults",minLength:2,select:function(e,i){window.location=decodeURIComponent(i.item.Url)}})},plugin_bioNew.init()},$.fn.globalAutoSuggest1=function(i){return this.each(function(){var e;null==$(this).data("globalAutoSuggest1")&&(e=new $.globalAutoSuggest1(this,i),$(this).data("globalAutoSuggest1",e))})}}(jQuery),$(document).ready(function(){EmailIcon(),$("#txtSiteSearch1").keypress(function(e){if("13"==(e.keyCode||e.which)){e=$.trim($(this).val());if(""==e)return alert("Please enter any string to search"),$("#txtSiteSearch1").attr("class","searcherror"),!1;window.location="/Our-People-Results?SearchString="+encodeURIComponent(e)}})}),$(window).resize(function(){EmailIcon()}),$.urlParam=function(e){e=new RegExp("[\\?&]"+e+"=([^&#]*)").exec(window.location.href);return e&&e[1]||0}; //# sourceMappingURL=BioListingNew.min.js.map 
-FOCUS biosearchnew/execute? &&a.push("pubYear="+plugin_bioNew.publicationYear),plugin_bioNew.loadCategories&&a.push("loadCategories=true"),null!=plugin_bioNew.searchCategory&&""!=plugin_bioNew.searchCategory&&a.push("param_sitecontentcategory="+plugin_bioNew.searchCategory),null!=plugin_bioNew.searchSubCategory&&""!=plugin_bioNew.searchSubCategory&&a.push("param_sitecontentsubcategory="+plugin_bioNew.searchSubCategory),e=$("#oldSelectedPageSize_Global").val();return null!=e&&a.push("pagesize="+e),$(".qsFields").each(function(e){$(this).val()&&""!=$(this).val()&&a.push($(this).attr("id")+"="+$(this).val())}),"/api/custom/biosearchnew/execute?"+a.join("&")+"&"+getFilterValues()},getResultPageUrl=function(e,i){var a=$("#bioNewPageURL").val()+"?";let n=[];e&&n.push("pagenum="+e);e=$("#GlobleSearchSortingValue").val(),console.log(e),e&&n.push("sortingqs="+e),e=$("#oldSelectedPageSize_Global").val();return null!=e&&n.push("pagesize="+e),plugin_bioNew.pagingInfo.isLastClick?n.push("pagingchangeclick=isLastClick"):plugin_bioNew.pagingInfo.isFirstClick?n.push("pagingchangeclick=isFirstClick"):plugin_bioNew.pagingInfo.isNextClick?n.push("pagingchangeclick=isNextClick"):plugin_bioNew.pagingInfo.isPreviousClick&&n.push("pagingchangeclick=isPreviousClick"),plugin_bioNew.pagingInfo.isViewAllClick&&n.push("isViewAllClick=true"),plugin_bioNew.isSectorClicked?n.push("subCategoryTypeClick=isSectorClick"):plugin_bioNew.isServiceClicked?n.push("subCategoryTypeClick=isServiceClick"):plugin_bioNew.isRegionClicked&&n.push("subCategoryTypeClick=isRegionClick"),$(".qsFields1").each(function(e){$(this).val()&&""!=$(this).val()&&n.push($(this).attr("id")+"="+$(this).val())}),null!=plugin_bioNew.currIndexValue&&""!=plugin_bioNew.currIndexValue&&n.push("currentGroup="+plugin_bioNew.currIndexValue),null!=plugin_bioNew.enforcelanguage&&""!=plugin_bioNew.enforcelanguage&&n.push("enforce_language="+plugin_bioNew.enforcelanguage),null!=plugin_bioNew.languagetoenforce&&""!=plugin_bioNew.languagetoenforce&&n.push("language_to_enforce="+plugin_bioNew.languagetoenforce),null!=plugin_bioNew.filterGroup&&""!=plugin_bioNew.filterGroup&&n.push("filtergroup="+plugin_bioNew.filterGroup),plugin_bioNew.loadCategories&&n.push("loadCategories=true"),null!=plugin_bioNew.searchCategory&&""!=plugin_bioNew.searchCategory&&n.push("param_sitecontentcategory="+encodeURIComponent(plugin_bioNew.searchCategory)),null!=plugin_bioNew.searchSubCategory&&""!=plugin_bioNew.searchSubCategory&&n.push("param_sitecontentsubcategory="+encodeURIComponent(plugin_bioNew.searchSubCategory)),$(".qsFields").each(function(e){$(this).val()&&""!=$(this).val()&&n.push($(this).attr("id")+"="+$(this).val())}),a+n.join("&")+"&"+getFilterValuesInQS()},getFilterValuesInQS=function(){let a=[],n=[],t=($(".grpsubcategory ul li").each(function(e){var i;$(this).attr("class")&&(i=$(this).attr("class")+","+$(this).find("span").attr("indexvalue"),a.push(i),n.push(encodeURIComponent($(this).text())))}),[]),l=[],o=($(".grpsubservice ul li").each(function(e){var i;$(this).attr("class")&&(i=$(this).find("span").attr("indexvalue")+","+$(this).find("span").attr("parentid"),t.push(i),l.push(encodeURIComponent($(this).text())))}),[]),s=[],r=($(".grpsubsector ul li").each(function(e){var i;$(this).attr("class")&&(i=$(this).find("span").attr("indexvalue")+","+$(this).find("span").attr("parentid"),o.push(i),s.push(encodeURIComponent($(this).text())))}),[]),u=[];$(".grpsubregion ul li").each(function(e){var i;$(this).attr("class")&&(i=$(this).find("span").attr("ind
-FOCUS filterValues missing
-FOCUS filter-indexname missing
+FIELD select id=positionInputPeople class=js-position-input type=None value=None name=None
+OPTIONS positionInputPeople [('', 'Position', False), ('85c1888b1b9c415ba398900fbf404b24', 'Partner', False), ('acd65493d0bc4cfaa4b22d5ee83606e1', 'Of Counsel/Senior Counsel', False), ('e7d9b00ecc084e29a4649707c235bb18', 'Associate', False), ('5b56228e74a74668a8ee68e41fcdc91d', 'Other Professionals', False)]
+FIELD select id=locationInputPeople class=js-location-input type=None value=None name=None
+OPTIONS locationInputPeople [('', 'Location', False), ('080528497a644f1493d9c4e16bd37ea8', 'Abu Dhabi', False), ('8d7e9a709dce4274836626785a9b4b64', 'Almaty', False), ('cc974fa131564a6281be76275eccb2ff', 'Astana', False), ('f4bc9bf34545488ab3f4d0eeeb0b3fdc', 'Beijing', False), ('41c65bcd29c647db97f52cf2ac64e670', 'Boston', False), ('fd5788aefdb94d6aad8fb651305e277d', 'Brussels', False), ('b681771ff03141d29250e7ef741049a9', 'Century City', False), ('3f3d24719aaf412782b8e17b9bca8ec5', 'Chicago', False), ('bfdb7ba029714e6a9ba32078ed3ad0ea', 'Dallas', False), ('3222e8dbce484aadae3799e06b6d2807', 'Dubai', False), ('e072491d4ddf4c67abab130cc6ef9ead', 'Frankfurt', False), ('b68a1d5f930941deb27577df87051116', 'Hartford', False), ('3a38b1876b9f43f19e1f7558d1bc0f8a', 'Hong Kong', False), ('0cd59cdd4f104494bebc1f760a80c99e', 'Houston', False), ('d5413c4970f04006832e2dedc733c778', 'London', False), ('9a8e77e016d641409f3b3d6bbbb4522d', 'Los Angeles', False), ('c291773c7c66453eac4af916b134baf2', 'Miami', False), ('609c4c6aa6544b488f80523d741b3cce', 'Munich', False), ('c13929c6777148208ec3ce1949d5e463', 'New York', False)]
+FIELD select id=upcomingMobileSortBy class=js-sortBy-input type=None value=None name=None
+OPTIONS upcomingMobileSortBy [('lastname', 'Last Name', False), ('location', 'Location', False), ('title', 'Title', False), ('position', 'Position', False)]
+FIELD select id=upcomingMobileResultsPP class=js-numPerPage-input type=None value=None name=None
+OPTIONS upcomingMobileResultsPP [('10', '10', False), ('25', '25', False), ('50', '50', False)]
+FIELD select id=desktopSortBy class=js-sortBy-input type=None value=None name=None
+OPTIONS desktopSortBy [('lastname', 'Last Name', False), ('location', 'Location', False), ('title', 'Title', False), ('position', 'Position', False)]
+FIELD select id=desktopResultsPP class=js-numPerPage-input type=None value=None name=None
+OPTIONS desktopResultsPP [('50', '50', False), ('100', '100', False), ('250', '250', False), ('500', '500', False)]
+FIELD input id=bb82d24a9d7a45bd938533994c4e775a class=js-filterType-input type=checkbox value=bb82d24a9d7a45bd938533994c4e775a name=None
+SCRIPT /Contents/jQuery/SearchResults.min.v-kzhe13ema4sszgftntesbq.js
+SCRIPT /Contents/jQuery/BioListingNew.min.v-6p4xaqdb3hvzbt7fg33fa.js
+SCRIPT /Contents/jQuery/BioListing.min.v-zzprmqnawfugkubtbcvxug.js
+GETSERVICE var getServiceUrl=function(e,i){let a=[];e&&a.push("pagenum="+e),a.push("isInternalBioRequest=false");e=$("#GlobleSearchSortingValue").val(),e&&a.push("SortingField="+e),plugin_bioNew.pagingInfo.isLastClick?a.push("isLastClick=true"):plugin_bioNew.pagingInfo.isFirstClick?a.push("isFirstClick=true"):plugin_bioNew.pagingInfo.isNextClick?(a.push("isNextClick=true"),a.push("pagingNextCount="+plugin_bioNew.pagingInfo.pagingNextCount)):plugin_bioNew.pagingInfo.isPreviousClick&&(a.push("isPreviousClick=true"),a.push("pagingPreviousCount="+plugin_bioNew.pagingInfo.pagingPreviousCount)),plugin_bioNew.pagingInfo.isViewAllClick&&a.push("isViewAllClick=true"),plugin_bioNew.isSectorClicked?a.push("isSectorClick=true"):plugin_bioNew.isServiceClicked?a.push("isServiceClick=true"):plugin_bioNew.isRegionClicked&&a.push("isRegionClick=true"),null!=plugin_bioNew.currIndexValue&&""!=plugin_bioNew.currIndexValue&&a.push("currentGroup="+plugin_bioNew.currIndexValue),null!=plugin_bioNew.enforcelanguage&&""!=plugin_bioNew.enforcelanguage&&(a.push("enforce_language="+plugin_bioNew.enforcelanguage),a.push("language_to_enforce="+plugin_bioNew.languagetoenforce)),null!=plugin_bioNew.publicationType&&""!=plugin_bioNew.publicationType&&a.push("pubType="+plugin_bioNew.publicationType),null!=plugin_bioNew.publicationYear&&""!=plugin_bioNew.publicationYear&&a.push("pubYear="+plugin_bioNew.publicationYear),plugin_bioNew.loadCategories&&a.push("loadCategories=true"),null!=plugin_bioNew.searchCategory&&""!=plugin_bioNew.searchCategory&&a.push("param_sitecontentcategory="+plugin_bioNew.searchCategory),null!=plugin_bioNew.searchSubCategory&&""!=plugin_bioNew.searchSubCategory&&a.push("param_sitecontentsubcategory="+plugin_bioNew.searchSubCategory),e=$("#oldSelectedPageSize_Global").val();return null!=e&&a.push("pagesize="+e),$(".qsFields").each(function(e){$(this).val()&&""!=$(this).val()&&a.push($(this).attr("id")+"="+$(this).val())}),"/api/custom/biosearchnew/execute?"+a.join("&")+"&"+getFilterValues()},getResultPageUrl=function(e,i){var a=$("#bioNewPageURL").val()+"?";let n=[];e&&n.push("pagenum="+e);e=$("#GlobleSearchSortingValue").val(),console.log(e),e&&n.push("sortingqs="+e),e=$("#oldSelectedPageSize_Global").val();return null!=e&&n.push("pagesize="+e),plugin_bioNew.pagingInfo.isLastClick?n.push("pagingchangeclick=isLastClick"):plugin_bioNew.pagingInfo.isFirstClick?n.push("pagingchangeclick=isFirstClick"):plugin_bioNew.pagingInfo.isNextClick?n.push("pagingchangeclick=isNextClick"):plugin_bioNew.pagingInfo.isPreviousClick&&n.push("pagingchangeclick=isPreviousClick"),plugin_bioNew.pagingInfo.isViewAllClick&&n.push("isViewAllClick=true"),plugin_bioNew.isSectorClicked?n.push("subCategoryTypeClick=isSectorClick"):plugin_bioNew.isServiceClicked?n.push("subCategoryTypeClick=isServiceClick"):plugin_bioNew.isRegionClicked&&n.push("subCategoryTypeClick=isRegionClick"),$(".qsFields1").each(function(e){$(this).val()&&""!=$(this).val()&&n.push($(this).attr("id")+"="+$(this).val())}),null!=plugin_bioNew.currIndexValue&&""!=plugin_bioNew.currIndexValue&&n.push("currentGroup="+plugin_bioNew.currIndexValue),null!=plugin_bioNew.enforcelanguage&&""!=plugin_bioNew.enforcelanguage&&n.push("enforce_language="+plugin_bioNew.enforcelanguage),null!=plugin_bioNew.languagetoenforce&&""!=plugin_bioNew.languagetoenforce&&n.push("language_to_enforce="+plugin_bioNew.languagetoenforce),null!=plugin_bioNew.filterGroup&&""!=plugin_bioNew.filterGroup&&n.push("filtergroup="+plugin_bioNew.filterGroup),p
+PARAMS {'pagenum': '1', 'isInternalBioRequest': 'false'}
 INITIAL 500 36050 
 
 
@@ -86,7 +100,7 @@ INITIAL 500 36050
 
     
     
-<meta name="VIcurrentDateTime" content="639318037994267421" />
+<meta name="VIcurrentDateTime" content="639318038461916886" />
 <meta name="VirtualFolder" content="/" />
 <script type="text/javascript" src="/layouts/system/VisitorIdentification.js"></script>
 
@@ -265,4 +279,61 @@ INITIAL 500 36050
                    title="Go to LinkedIn"
                    target=""
                    aria-label="Go to LinkedIn"
-    
+                   id="sideNavSocial-6087bc3d-29df-46fb-903c-7e4e60e3b42d"
+                   v-bind:tabindex="isSideNavOpen ? 11 : -1">
+                    <span class="icon-social-linkedin"></span>
+                </a>
+                <a href="https://x.com/morganlewislaw"
+                   title="Go to X (formerly Twitter)"
+                   target=""
+                   aria-label="Go to X (formerly Twitter)"
+                   id="sideNavSocial-cf7aa445-857a-4221-b50e-a0375f93516b"
+                   v-bind:tabindex="isSideNavOpen ? 11 : -1">
+                    <span class="icon-social-twitter"></span>
+                </a>
+                <a href="https://www.instagram.com/morganlewis_law/"
+                   title="Go to Instagram"
+                   target=""
+                   aria-label="Go to Instagram"
+                   id="sideNavSocial-9036b58d-bb33-4c5c-b469-6593c7feaf29"
+                   v-bind:tabindex="isSideNavOpen ? 11 : -1">
+                    <span class="icon-social-instagram"></span>
+                </a>
+                <a href="https://www.facebook.com/morganlewislaw"
+                   title="Go to Facebook"
+                   target=""
+                   aria-label="Go to Facebook"
+                   id="sideNavSocial-c5a4dcf0-4aa8-4339-bf5b-5bc5ed45eab7"
+                   v-bind:tabindex="isSideNavOpen ? 11 : -1">
+                    <span class="icon-social-facebook"></span>
+                </a>
+                <a href="/our-firm/follow-us-on-wechat"
+                   title="Go to WeChat"
+                   target=""
+                   aria-label="Go to WeChat"
+                   id="sideNavSocial-241594cb-a71c-4fea-b461-ea4ad95c3f19"
+                   v-bind:tabindex="isSideNavOpen ? 11 : -1">
+                    <span class="icon-social-wechat"></span>
+                </a>
+                <a href="https://vimeo.com/morganlewis"
+                   title="Go to Vimeo"
+                   target=""
+                   aria-label="Go to Vimeo"
+                   id="sideNavSocial-7016ac01-b372-4293-94ae-67c56af03e49"
+                   v-bind:tabindex="isSideNavOpen ? 11 : -1">
+                    <span class="icon-social-vimeo"></span>
+                </a>
+        </div>
+    </div>
+</div>
+
+                    <div class="navigation__container">
+                        <div class="navigation__container-margins">
+                            <div class="navigation__container-main">
+                                <div class="navigation__icon-container">
+                                    <div class="navigation__search">
+                                        <a class="navigation__search-btn icon-hamburger-white"
+                                           tabindex="10"
+                                           role="button"
+                                           ref="navigationHamburger"
+                                           v-bind:aria-pressed="isSideN
