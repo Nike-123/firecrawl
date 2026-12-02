@@ -9,6 +9,7 @@ on:
       - .github/workflows/finnegan-extract.yml
       - .github/scripts/finnegan_extract.py
       - .github/scripts/finnegan_probe.py
+      - .github/scripts/finnegan_jina_probe.py
 
 permissions:
   contents: write
@@ -23,13 +24,11 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: |
-          pip install requests beautifulsoup4 playwright
-          playwright install --with-deps chromium
+        run: pip install requests beautifulsoup4
       - name: Probe Finnegan pages
         run: |
           set +e
-          python .github/scripts/finnegan_probe.py > probe_run.log 2>&1
+          python .github/scripts/finnegan_jina_probe.py > probe_run.log 2>&1
           code=$?
           echo $code > probe_exit.txt
           exit $code
