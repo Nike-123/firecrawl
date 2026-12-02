@@ -1,8 +1,5 @@
 TITLE Just a moment...
-BODY_HEAD www.sternekessler.com Performing security verification  This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.  Ra
-FETCH len 14018 head 200::{"items":[{"id":672,"permalink":"https:\/\/www.sternekessler.com\/professionals\/paul-ainsworth\/","name":"Paul A. 
-STATUS 200
-ITEMS 16
-with_email 16 unique 16
-positions [('Director', 16)]
-no_email []
+REQS 1
+  R https://challenges.cloudflare.com/turnstile/v0/b/ea9f21c91213/api.js?onload=_8d5de47616fe7a0c7eb8620c&render=explicit
+BODY len 269
+BODY head www.sternekessler.com | Performing security verification |  | This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. |  | Ray ID: a63942313b68d164 | Performance and Security by Cloudflare | Privacy
