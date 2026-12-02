@@ -5,12 +5,17 @@ def log(*a):
     s = " ".join(str(x) for x in a); print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
 
 log("python", sys.version.split()[0])
+TARGET = "/tmp/pylibs"
 def pipinstall(pkgs):
     log("pip install", pkgs)
+    os.makedirs(TARGET, exist_ok=True)
+    if TARGET not in sys.path:
+        sys.path.insert(0, TARGET)
     try:
-        r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--no-input"] + pkgs,
-                           capture_output=True, text=True, timeout=420)
-        log("pip rc", r.returncode, (r.stdout or "")[-400:], (r.stderr or "")[-600:])
+        r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--no-input",
+                            "--target", TARGET, "--break-system-packages"] + pkgs,
+                           capture_output=True, text=True, timeout=600)
+        log("pip rc", r.returncode, (r.stdout or "")[-400:], (r.stderr or "")[-800:])
     except Exception as e:
         log("pip EXC", traceback.format_exc()[-500:])
 
