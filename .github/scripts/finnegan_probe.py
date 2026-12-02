@@ -31,8 +31,8 @@ def main():
         page.on("response", on_response)
 
         for i, url in enumerate(URLS, start=1):
-            page.goto(url, wait_until="networkidle", timeout=120000)
-            page.wait_for_timeout(5000)
+            page.goto(url, wait_until="domcontentloaded", timeout=90000)
+            page.wait_for_timeout(12000)
             html = page.content()
             with open(f"probe_page_{i}.html", "w", encoding="utf-8") as f:
                 f.write(html)
