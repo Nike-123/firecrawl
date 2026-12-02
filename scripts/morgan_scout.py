@@ -10,19 +10,19 @@ try:
  from bs4 import BeautifulSoup
  s=requests.Session(impersonate='chrome',timeout=90);base='https://www.morganlewis.com';r=s.get(base+'/our-people');t=r.text;soup=BeautifulSoup(t,'html.parser')
  u=next(base+x.get('src') for x in soup.select('script[src]') if 'BioListingNew.min.' in x.get('src',''));j=s.get(u).text
- for term in ['plugin_bioNew.init=function','plugin_bioNew.settings','loadSearchResults1(','pagingInfo.pageSize','GlobleSearchSortingValue','oldSelectedPageSize_Global','bioNewPageURL','searchString','SearchString','SortingField','pagesize','loadCategories']:
-  ms=[m.start() for m in re.finditer(re.escape(term),j)]
-  log('TERM',term,len(ms))
-  for ix in ms[:5]: log(re.sub(r'\s+',' ',j[max(0,ix-700):ix+1800])[:2500])
- # Try a few minimal API variants and log status + first bytes.
- variants=[
-  {'pagenum':'1','isInternalBioRequest':'false','SortingField':'lastname','pagesize':'10'},
-  {'pagenum':'1','isInternalBioRequest':'false','SortingField':'lastname','pagesize':'10','searchString':'*'},
-  {'pagenum':'1','isInternalBioRequest':'false','SortingField':'lastname','pagesize':'10','SearchString':'*'},
-  {'pagenum':'1','isInternalBioRequest':'false','SortingField':'lastname','pagesize':'10','param_sitecontentcategory':'Our People'},
-  {'pagenum':'1','isInternalBioRequest':'false','SortingField':'lastname','pagesize':'10','loadCategories':'true'},
- ]
- for i,params in enumerate(variants):
-  q=s.get(base+'/api/custom/biosearchnew/execute?',params=params);log('VAR',i,q.status_code,len(q.content),q.text[:1200])
+ # find function S definition and nearby helpers
+ for pat in [r'function S\(',r'function y\(',r'function x\(',r'function P\(',r'function I\(',r'function getFilterValuesInQS',r'function getFilterValues']:
+  ms=[m.start() for m in re.finditer(pat,j)]
+  log('PAT',pat,len(ms))
+  for ix in ms[:3]: log(re.sub(r'\s+',' ',j[max(0,ix-300):ix+2200])[:2500])
+ # log all element IDs present in page that match S targets
+ targets=['designation_s','SearchString','sectorServiceSearchString','personschool_sm','schoolsearchstring','courtsearchstring','judgesearchstring','personclerkshipcourts_sm','personclerkshipjudges_sm','groupName','GlobleSearchSortingValue','oldSelectedPageSize_Global','bioNewPageURL','ddlPageSize_Global','generalOptions']
+ for tid in targets:
+  el=soup.find(id=tid); log('EL',tid, bool(el), el.get('value') if el else None, el.name if el else None)
+ # Try API with browser-like headers and POST as well as GET.
+ headers={'Referer':base+'/our-people','X-Requested-With':'XMLHttpRequest','Accept':'application/json, text/javascript, */*; q=0.01'}
+ params={'pagenum':'1','isInternalBioRequest':'false','SortingField':'lastname','pagesize':'10'}
+ q=s.get(base+'/api/custom/biosearchnew/execute?',params=params,headers=headers);log('GETHDR',q.status_code,len(q.content),q.text[:800])
+ q=s.post(base+'/api/custom/biosearchnew/execute',params=params,headers=headers);log('POSTHDR',q.status_code,len(q.content),q.text[:800])
 except Exception:log('FATAL',traceback.format_exc()[:2500])
 finally:F.close()
