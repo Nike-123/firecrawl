@@ -1,9 +1,11 @@
 {
-  "total": 255,
-  "fetched": 255,
-  "emailVerified": 255,
+  "total": 254,
+  "fetched": 254,
+  "vcardFetched": 254,
+  "emailVerified": 254,
   "emailMismatch": 0,
   "fetchFailed": 0,
+  "missingVcardNames": 0,
   "mismatchRows": [],
-  "generatedAt": "2026-12-02T12:45:00.263Z"
+  "generatedAt": "2026-12-02T12:48:34.413Z"
 }
