@@ -60,6 +60,10 @@ def main():
     for page in range(1, 68):
         url = BASE if page == 1 else f"{BASE}?page={page}"
         resp = session.get(url, headers=HEADERS, timeout=60)
+        print(f"page {page}: HTTP {resp.status_code}, {len(resp.text)} bytes", flush=True)
+        if page in (1, 2, 67):
+            with open(f"finnegan_page_{page}.html", "w", encoding="utf-8") as f:
+                f.write(resp.text)
         resp.raise_for_status()
         if page in (1, 2, 67):
             with open(f"finnegan_page_{page}.html", "w", encoding="utf-8") as f:
@@ -106,4 +110,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception:
+        import traceback
+
+        with open("finnegan_error.log", "w", encoding="utf-8") as f:
+            f.write(traceback.format_exc())
+        raise
