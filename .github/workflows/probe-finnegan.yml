@@ -1,6 +1,9 @@
 name: probe-finnegan
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/probe-finnegan.yml
 jobs:
   probe:
     runs-on: ubuntu-latest
