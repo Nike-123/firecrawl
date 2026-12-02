@@ -1,14 +1,3 @@
-rows 247
-syntax_bad 0 []
-PROBE_FAIL https://api.eva.pingutil.com/email?email= URLError <urlopen error [Errno -2] Name or service not known>
-PROBE_FAIL https://api.mailcheck.co/v1/verify?email= HTTPError HTTP Error 404: Not Found
-PROBE_OK https://open.kickbox.com/v1/disposable/ {"disposable": false}
-USING https://open.kickbox.com/v1/disposable/
-checked 0 ok 0 bad 0 unk 1
-checked 40 ok 0 bad 0 unk 41
-checked 80 ok 0 bad 0 unk 81
-checked 120 ok 0 bad 0 unk 121
-checked 160 ok 0 bad 0 unk 161
-checked 200 ok 0 bad 0 unk 201
-checked 240 ok 0 bad 0 unk 241
-FINAL ok 0 bad 0 unknown 247
+MX ['us-smtp-inbound-1.mimecast.com', 'us-smtp-inbound-2.mimecast.com']
+SMTP_OK us-smtp-inbound-1.mimecast.com 25 220 us-smtp-inbound-1.mimecast.com ESMTP; Wed, 2 Dec 2026 09:39:09 +0000
+SMTP_OK us-smtp-inbound-2.mimecast.com 25 220 us-smtp-inbound-1.mimecast.com ESMTP; Wed, 2 Dec 2026 09:39:10 +0000
