@@ -1,0 +1,27 @@
+name: morgan-scrape
+on:
+  push:
+    paths:
+      - 'scripts/morgan_scout.py'
+      - '.github/workflows/morgan-scrape.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Scout Morgan Lewis directory
+        run: python3 scripts/morgan_scout.py
+      - name: Save scout log
+        if: always()
+        run: |
+          git config user.name "morgan-bot"
+          git config user.email "morgan-bot@users.noreply.github.com"
+          git add -f morgan_scout.txt
+          git commit -m "chore: morgan directory scout" || echo none
+          git push origin HEAD:${{ github.ref_name }}
