@@ -23,6 +23,8 @@ jobs:
       - name: Run
         run: |
           set -x
+          echo "marker $(date -u) cwd=$(pwd)" > gw_marker.txt
+          python3 --version >> gw_marker.txt
           if [ -f scripts/gw_scrape.py ]; then python3 scripts/gw_scrape.py; else python3 scripts/gw_scout.py; fi
           ls -la gw_* || true
 
@@ -40,6 +42,6 @@ jobs:
           set -x
           git config user.name "gw-bot"
           git config user.email "gw-bot@users.noreply.github.com"
-          git add -f gw_scout.txt gw_people.html gw_raw.txt gw_scrape_log.txt 2>/dev/null || true
+          git add -f gw_marker.txt gw_scout.txt gw_people.html gw_raw.txt gw_scrape_log.txt 2>/dev/null || true
           git commit -m "chore: goodwin scrape artifacts" || echo "nothing to commit"
           git push origin HEAD:${{ github.ref_name }}
