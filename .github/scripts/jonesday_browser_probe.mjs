@@ -14,6 +14,17 @@ await page.setViewport({ width: 1440, height: 1200 });
 await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36');
 let seq = 0;
 const summaries = [];
+const requests = [];
+page.on('request', request => {
+  try {
+    const url = request.url();
+    if (!url.includes('/coveo/') || !url.includes('search')) return;
+    requests.push({ id: String(requests.length + 1).padStart(3, '0'), url, method: request.method(), headers: request.headers(), postData: request.postData() });
+    fs.writeFileSync(`${outDir}/requests.json`, JSON.stringify(requests, null, 2));
+  } catch (e) {
+    fs.appendFileSync(`${outDir}/errors.log`, `request ${request.url()}: ${e.message}\n`);
+  }
+});
 page.on('response', async (response) => {
   try {
     const url = response.url();
@@ -26,7 +37,6 @@ page.on('response', async (response) => {
       const j = JSON.parse(text);
       summary = { ...summary, totalCount: j.totalCount, totalCountFiltered: j.totalCountFiltered,
         results: (j.results || []).map(r => ({ title: r.title, raw: { email: r.raw?.resultz95xemail, name: r.raw?.z95xname, permanentid: r.raw?.permanentid, language: r.raw?.syslanguage, latest: r.raw?.z95xlatestversion, uri: r.raw?.sysuri }, isRecommendation: r.isRecommendation, isTopResult: r.isTopResult })),
-        basicExpression: j.basicExpression, advancedExpression: j.advancedExpression, constantExpression: j.constantExpression, disjunctionExpression: j.disjunctionExpression,
         facets: j.facets?.map(f => ({ field: f.field, values: f.values?.filter(v => v.state === 'selected' || /Intellectual Property/.test(v.value)).map(v => ({ value: v.value, state: v.state, numberOfResults: v.numberOfResults })) })) };
     } catch { summary.parseError = true; }
     summaries.push(summary);
