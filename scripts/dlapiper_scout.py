@@ -23,14 +23,16 @@ try:
   try:
    from playwright.sync_api import sync_playwright
   except Exception:
-   p=subprocess.run([sys.executable,'-m','pip','install','-q','--no-input','--break-system-packages','playwright'],capture_output=True,text=True,timeout=600)
-   log('PLAYWRIGHT_PIP',p.returncode,(p.stderr or '')[-500:])
+   p=subprocess.run([sys.executable,'-m','pip','install','-q','--no-input','--target',TARGET,'--break-system-packages','playwright'],capture_output=True,text=True,timeout=600)
+   log('PLAYWRIGHT_PIP',p.returncode,(p.stderr or '')[-500:]);sys.path.insert(0,TARGET)
    try: from playwright.sync_api import sync_playwright
    except Exception: log('PLAYWRIGHT_IMPORT_FAILED',traceback.format_exc()[-1000:]); raise
-  p=subprocess.run([sys.executable,'-m','playwright','install','--with-deps','chromium'],capture_output=True,text=True,timeout=900)
-  log('CHROMIUM_INSTALL',p.returncode,(p.stdout or '')[-500:],(p.stderr or '')[-700:])
+  env=os.environ.copy();env['PYTHONPATH']=TARGET+os.pathsep+env.get('PYTHONPATH','')
+  p=subprocess.run([sys.executable,'-m','playwright','install','--with-deps','chromium'],capture_output=True,text=True,timeout=900,env=env)
+  log('CHROMIUM_INSTALL',p.returncode,(p.stdout or '')[-700:],(p.stderr or '')[-900:])
   with sync_playwright() as pw:
-   browser=pw.chromium.launch(headless=True,args=['--disable-dev-shm-usage'])
+   try: browser=pw.chromium.launch(channel='chrome',headless=True,args=['--disable-dev-shm-usage'])
+   except Exception: browser=pw.chromium.launch(headless=True,args=['--disable-dev-shm-usage'])
    page=browser.new_page(locale='en-US',viewport={'width':1440,'height':1000})
    response=page.goto(url,wait_until='domcontentloaded',timeout=120000)
    log('BROWSER_GOTO',response.status if response else None,'url',page.url,'title',page.title())
