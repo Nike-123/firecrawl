@@ -41,7 +41,7 @@ for q in ["intellectual property","patent","trademark"]:
             if not key: continue
             if key not in rows:
                 rows[key]={"name":name,"email":email,"q":set(),"title":raw.get("peoplez95xtitlename",""),
-                           "uri":raw.get("clickableuri","")}
+                           "uri":raw.get("clickableuri",""),"display":raw.get("z95xdisplayname","")}
             rows[key]["q"].add(q)
             if not rows[key]["name"] and name: rows[key]["name"]=name
             if not rows[key]["email"] and email: rows[key]["email"]=email
@@ -51,7 +51,7 @@ for q in ["intellectual property","patent","trademark"]:
 
 with open("gw_raw.txt","w",encoding="utf-8") as f:
     for k,v in rows.items():
-        f.write("%s|%s|%s|%s|%s\n"%(v["name"],v["email"],",".join(sorted(v["q"])),v["title"],v["uri"]))
+        f.write("%s|%s|%s|%s|%s|%s\n"%(v["name"],v["email"],",".join(sorted(v["q"])),v["title"],v["uri"],v["display"]))
 log("UNIQUE",len(rows),"with_email",sum(1 for v in rows.values() if v["email"]))
 from collections import Counter
 log("BY_Q",Counter(tuple(sorted(v["q"])) for v in rows.values()))
