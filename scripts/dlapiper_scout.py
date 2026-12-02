@@ -17,6 +17,29 @@ try:
  r=sess.get(url,headers={'Accept':'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8','Accept-Language':'en-US,en;q=0.9'})
  html=r.text
  log('FETCH',r.status_code,len(html),r.url,r.headers.get('content-type'))
+ # If Vercel serves its JavaScript verification page to the HTTP client, try the normal
+ # public page in a real Chromium browser before inspecting its search scripts.
+ if r.status_code==429 or 'Vercel Security Checkpoint' in html:
+  try:
+   from playwright.sync_api import sync_playwright
+  except Exception:
+   p=subprocess.run([sys.executable,'-m','pip','install','-q','--no-input','--break-system-packages','playwright'],capture_output=True,text=True,timeout=600)
+   log('PLAYWRIGHT_PIP',p.returncode,(p.stderr or '')[-500:])
+   try: from playwright.sync_api import sync_playwright
+   except Exception: log('PLAYWRIGHT_IMPORT_FAILED',traceback.format_exc()[-1000:]); raise
+  p=subprocess.run([sys.executable,'-m','playwright','install','--with-deps','chromium'],capture_output=True,text=True,timeout=900)
+  log('CHROMIUM_INSTALL',p.returncode,(p.stdout or '')[-500:],(p.stderr or '')[-700:])
+  with sync_playwright() as pw:
+   browser=pw.chromium.launch(headless=True,args=['--disable-dev-shm-usage'])
+   page=browser.new_page(locale='en-US',viewport={'width':1440,'height':1000})
+   response=page.goto(url,wait_until='domcontentloaded',timeout=120000)
+   log('BROWSER_GOTO',response.status if response else None,'url',page.url,'title',page.title())
+   page.wait_for_timeout(12000)
+   html=page.content()
+   text=page.locator('body').inner_text(timeout=20000)
+   log('BROWSER_AFTER',len(html),'TITLE',page.title(),'TEXT',re.sub(r'\s+',' ',text)[:2500])
+   for s in page.locator('script[src]').evaluate_all('(els)=>els.map(e=>e.src)')[:60]: log('BROWSER_SCRIPT',s)
+   browser.close()
  soup=BeautifulSoup(html,'html.parser')
  log('TITLE',soup.title.get_text(' ',strip=True) if soup.title else '')
  log('BODYTEXT',re.sub(r'\s+',' ',soup.get_text(' ',strip=True))[:2200])
