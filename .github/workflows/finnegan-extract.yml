@@ -8,6 +8,7 @@ on:
     paths:
       - .github/workflows/finnegan-extract.yml
       - .github/scripts/finnegan_extract.py
+      - .github/scripts/finnegan_probe.py
 
 permissions:
   contents: write
