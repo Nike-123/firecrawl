@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: read
+  issues: write
 
 jobs:
   extract:
@@ -28,3 +29,17 @@ jobs:
           path: out/
           if-no-files-found: error
           retention-days: 7
+      - name: Publish compact result for this session
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const rows = JSON.parse(fs.readFileSync("out/jonesday_ip_rows.json", "utf8"));
+            const body = JSON.stringify(rows.map(({ fullName, email }) => [fullName, email]));
+            const { data: issue } = await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `Jones Day IP extract ${context.runId}`,
+              body,
+            });
+            core.setOutput("issue_number", issue.number);
