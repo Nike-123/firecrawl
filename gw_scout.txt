@@ -1,3 +1,9 @@
-HTTPERR 403 https://www.goodwinlaw.com/en/people b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-direct blocked, trying jina html
-HTTPERR 403 https://r.jina.ai/https://www.goodwinlaw.com/en/people b'<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title'
+OK 200 76903 https://api.microlink.io/?url=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople&data.html.selector=body&data.html.attr=oute
+microlink_html len 76903 cf_challenge False coveo True organizationId False
+HTTPERR 522 https://api.codetabs.com/v1/proxy/?quest=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'<!DOCTYPE html>\n<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->\n<!--[if I'
+HTTPERR 522 https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'<!DOCTYPE html>\n<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->\n<!--[if I'
+HTTPERR 403 https://corsproxy.io/?https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'{"success":false,"status":403,"error":"keyless_legacy_url","message":"Anonymous legacy proxy URLs ar'
+HTTPERR 401 https://corsproxy.io/?url=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'{"error":"A valid API key is required. Get one at https://console.corsproxy.io/"}'
+ERR URLError <urlopen error [Errno -2] Name or service not known> https://thingproxy.freeboard.io/fetch/https://www.goodwinlaw.com/en/people
+HTTPERR 400 https://api.scrape.do/?url=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'{"URL":"https://www.goodwinlaw.com/en/people","StatusCode":400,"Message":["\'Token\' is required!","Yo'
+BEST None
