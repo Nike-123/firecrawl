@@ -1,0 +1,33 @@
+{
+  "sourceUi": "https://www.jonesday.com/en/lawyers#sort=%40fieldz95xlevelsort%20ascending&f:@facetz95xpractice=[Intellectual%20Property]",
+  "sourceApi": "https://www.jonesday.com/coveo/rest/search/v2",
+  "sourceTotalCount": 254,
+  "retrievedRows": 254,
+  "uniqueEmails": 254,
+  "uniqueFirstLastNames": 254,
+  "verifiedProfilePages": 254,
+  "verifiedVcards": 254,
+  "emailMismatches": 0,
+  "fetchFailures": 0,
+  "excludedFromOldCandidateSet": "Anthony M. Insogna (aminsogna@jonesday.com) was the one extra person in the superseded 255-person broad query. He is not in the exact rendered organic query because he is its separate practice-leader recommendation. The other 254 emails and profile URLs match one-for-one between the old and exact sets.",
+  "nameSource": "Official profile vCard N and FN fields; vCards fetched from each public profile URL with ?format=vcard. Two malformed vCard given-name fields corrected from official titles: R. Dalton Earich -> Dalton Earich; E. Justin Taylor -> Justin Taylor.",
+  "header": [
+    "first_name",
+    "last_name",
+    "email"
+  ],
+  "generatedAt": "2026-12-02T12:49:29.873Z",
+  "googleSheet": {
+    "title": "Jones Day",
+    "spreadsheetId": "1xzoWTR77DEOmL0lR8qdO9YApUp7mWzmIQU7kkMmpIwU",
+    "url": "https://docs.google.com/spreadsheets/d/1xzoWTR77DEOmL0lR8qdO9YApUp7mWzmIQU7kkMmpIwU/edit",
+    "tab": "People",
+    "range": "People!A1:C255",
+    "header": [
+      "first_name",
+      "last_name",
+      "email"
+    ],
+    "rows": 254
+  }
+}
