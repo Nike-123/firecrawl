@@ -86,7 +86,8 @@ try:
   f.write('- Directory total for the filter: 252.\n')
   f.write(f'- CSV records with an email: {sum(1 for r in rows if r["email"])}; missing email: {len(missing)}.\n')
   f.write('- Email addresses are taken from Morgan Lewis directory result cards (mailto links); deliverability was not tested.\n')
-  f.write('- File: `morgan_ip_people.csv` (first_name, last_name, email). Full detail: `morgan_ip_people_full.csv`.\n')
+  f.write('- Google Sheet: [Morgan Lewis Intellectual Property Professionals](https://docs.google.com/spreadsheets/d/1lFLWqVbH7sJcsD0vOmL7iUBhfSbIrrPLqvitLzOZwhs/edit), tab `Attorneys`.\n')
+  f.write('- Files: `morgan_ip_people.csv` (first_name, last_name, email) and `morgan_ip_people_full.csv` (includes title, office, profile URL).\n')
   if missing:
    f.write('- Missing-email profiles:\n')
    for r in missing: f.write(f'  - {r["full_name"]} ({r["profile_url"]})\n')
