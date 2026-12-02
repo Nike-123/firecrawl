@@ -6,7 +6,7 @@ const PAGE_SIZE = 100;
 const baseParams = {
   q: "",
   numberOfResults: String(PAGE_SIZE),
-  fieldsToInclude: JSON.stringify(["title", "resultz95xemail"]),
+  fieldsToInclude: JSON.stringify(["title", "resultz95xemail", "z95xname"]),
   excerptLength: "0",
   firstSentencesLength: "0",
   summaryLength: "0",
@@ -54,6 +54,7 @@ for (let firstResult = PAGE_SIZE; firstResult < totalCount; firstResult += PAGE_
 const rows = results.map((result, index) => ({
   index: index + 1,
   fullName: result.title ?? "",
+  displayName: result.raw?.z95xname ?? "",
   email: normalizeEmail(result.raw?.resultz95xemail),
   profileUrl: (result.clickUri ?? "")
     .replace("https://jonesday.admin.onenorth.com", "https://www.jonesday.com")
@@ -78,7 +79,7 @@ writeFileSync(
       flagged: results
         .filter((r) => r.isRecommendation || r.isTopResult)
         .map((r) => ({ title: r.title, email: r.raw?.resultz95xemail, isRecommendation: r.isRecommendation, isTopResult: r.isTopResult })),
-      rows: rows.map(({ index, fullName, email, isRecommendation, isTopResult }) => ({ index, fullName, email, isRecommendation, isTopResult })),
+      rows: rows.map(({ index, fullName, displayName, email, isRecommendation, isTopResult }) => ({ index, fullName, displayName, email, isRecommendation, isTopResult })),
     },
     null,
     2
