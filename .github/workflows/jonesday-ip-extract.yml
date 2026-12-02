@@ -1,0 +1,30 @@
+name: Jones Day IP extract
+
+on:
+  push:
+    branches:
+      - arena/db4c6ab3-firecrawl
+    paths:
+      - .github/scripts/jonesday_ip_extract.mjs
+      - .github/workflows/jonesday-ip-extract.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Extract Jones Day Intellectual Property lawyers
+        run: node .github/scripts/jonesday_ip_extract.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jonesday-ip-extract
+          path: out/
+          if-no-files-found: error
+          retention-days: 7
