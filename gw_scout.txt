@@ -1,1 +1,3 @@
-HTTPERR 403 https://www.goodwinlaw.com/en/people b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scal'
+HTTPERR 403 https://www.goodwinlaw.com/en/people b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+direct blocked, trying jina html
+HTTPERR 403 https://r.jina.ai/https://www.goodwinlaw.com/en/people b'<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title'
