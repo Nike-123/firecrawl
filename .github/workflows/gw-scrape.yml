@@ -1,0 +1,34 @@
+name: gw-scrape
+
+on:
+  push:
+    paths:
+      - 'scripts/gw_scout.py'
+      - 'scripts/gw_scrape.py'
+      - '.github/workflows/gw-scrape.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Run
+        run: |
+          if [ -f scripts/gw_scrape.py ]; then python3 scripts/gw_scrape.py; else python3 scripts/gw_scout.py; fi
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "gw-bot"
+          git config user.email "gw-bot@users.noreply.github.com"
+          git add -A gw_*.txt gw_*.json gw_*.html || true
+          git commit -m "chore: goodwin scrape artifacts" || echo "nothing"
+          git push || echo "push failed"
