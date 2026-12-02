@@ -27,6 +27,6 @@ jobs:
         run: |
           git config user.name "orrick-bot"
           git config user.email "orrick-bot@users.noreply.github.com"
-          git add -A orrick_raw.txt orrick_debug.txt orrick_page1.html || true
+          git add -A orrick_raw.txt orrick_debug.txt || true
           git commit -m "chore: orrick ip+tm raw scrape" || echo "nothing to commit"
           git push || echo "push failed"
