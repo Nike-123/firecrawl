@@ -1,4 +1,14 @@
  M ci_ls.txt
  M ci_status.txt
-?? probe_exit.txt
-?? probe_run.log
+ M probe_exit.txt
+ M probe_run.log
+?? probe_network.json
+?? probe_page_1.html
+?? probe_page_1.txt
+?? probe_page_1_scripts.json
+?? probe_page_2.html
+?? probe_page_2.txt
+?? probe_page_2_scripts.json
+?? probe_page_3.html
+?? probe_page_3.txt
+?? probe_page_3_scripts.json

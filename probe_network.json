@@ -1,0 +1,260 @@
+[
+  {
+    "url": "https://www.finnegan.com/en/site-search.html",
+    "status": 307,
+    "resource_type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.finnegan.com/en/site-search.html",
+    "status": 403,
+    "resource_type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.finnegan.com/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=a637f777ef12317e",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/turnstile/v0/b/ea9f21c91213/api.js?onload=_567fe195bb396cf11472a1ee&render=explicit",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.finnegan.com/cdn-cgi/challenge-platform/h/b/fo/1893901515:1796185910:zEbPDi54JoElwB7fE8_2pQ96zMWi5N0ftfWUZ4xOJeo/a637f777ef12317e/wBQc8LiPfPmFjsMu_g0aD9lMihL4xDvp_BBbf5i45Ms-1796189710-1.2.1.1-03tJrjbD54.4j4PFuifdHpJ6byfwZyzYsG6MyxTVNIj9db8AiTFLE3xnHWkys0kj",
+    "status": 200,
+    "resource_type": "xhr",
+    "method": "POST"
+  },
+  {
+    "url": "blob:https://www.finnegan.com/eddd39a9-1bf0-452d-a5a8-81b199cf2fd0",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/l0uhv/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+    "status": 200,
+    "resource_type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/3528922155:1796185912:cYBOwD1crbDdGj8QGCMm8Ozs7MhneGe83yk2feBw_oE/a637f779dc2ce047/Cg16e_gAP1vwIOksHU7AVXUOaiRTw_l4CZDdcBB65qcHzFAkH2xhmGE0f72cxvTnv_OjPU60TTy4wEXgD6vkRrxei1qrySOByJyH-X9myrcdoE42rzoT4TEwDEL5AxhYIA",
+    "status": 200,
+    "resource_type": "xhr",
+    "method": "POST"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/d72cc77c-7c7a-4b29-877f-1d4e8afa7991",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/pat/a637f779dc2ce047/1796189710537/bff855e52ed20bf1ee3e3f7fd6cc826b844c5ec872672123ca769f49b933e355/CkfNjiLWln5Ez2ruz83phyvTpCX-NAU3Ro_ChpYS99avD9gn8hEq1JhECe69weXNf73NBEj3H8tP966d-Nxrx1eb0gROppEIhbnrBG1RfbM6ZyqgrHKZi8QizNMGORoP2_NAeZpFVWfDaE-NR4AlmYzFnoCeCXeAdtBi94qgrxU8g9S15hKimgXancxMSezlJm7IyV3DWWgrSESKoMAtyIPRJIuZ2yPRTjnFuRS0RzO-QNKDSTLe1bcicZHD_a9Ob61AV4pmazwCfo1k69NeBHuA3BOGzC7Nn1z1629EX1UOVlMwsj-0l_-wTBiZsbLL5EmNe1zxCQj8MMJsNhCBFe7W7e_HvJns3LM5cgo_2E9OVbBT9o3fFsoIFNh0IhmxnTXx09hR7TLGPW5Oo6UXIZIK4BfHvzoQ1Xtq5dsTiOcPTEZZO0y-ORQfDgcun-71FUoIrmC6_JoOPPgtjo4C-l1mA43xIpfT-KFWxFiRhe1bO9u2gaWCInXS79A4nPupoWDKZi_oz33YtTR7Vyey9V3b7N3zHdphKY71cz8-B11I3NMIXASxcDEGQ_u_HdnkrOEMyckaiqkrx3In7ZkAvXxrUQ-neQ3rsPYCeErOGlTFD0X05aV2cgCGoKVJoBTCooYCWJWPT-E3hRaIkn8F",
+    "status": 401,
+    "resource_type": "fetch",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/ci/a637f779dc2ce047/1796189710538/CtOAHng1XTDS1j5FmHKh0X8_zFLEcCSOsZS9hb6eq6WeOlXGCLmoAGRjnAI_s6CUn1PhUVEK-7HGbzmDqddDwp4AZZhl7jaVv7p7i7jCTs3ve7952e5FkE3oKNVigMFKCMMAYNibqlo3JA7F5iOPgYopXIx75OcgD6cvcOHX0FJfx-WyI3GxNkVLlTwF3PmrP_TzO9h06TLtn0_1keEByPn1bbl3u-RFxSVfLiEXDz9k6mtFY34ZHuwZq-RldtYpl5MwWEWJy4d9NLSmNjH8O4xIGdC2exaUGrarjSVT5tTYbS9m2a3dez9ScAhi2E8IFpNphL9--4265icLsph5RSoVWv9vDm-6gP3toL02pggos4Ej3EivzB9yoYRtMsRpjCjEX-lKwZ7v5vLuwGYGF0Aa3_H7wY0wzeIxhfC7D0mtd1lBsg5WwHobT35EbergOlMoxnt8ddUcbYrGQcEgJSeSydo4A4Raa1h5fFQ3ifCyDW5WalHHDJ862U1rTt3yVrVaE1otg0Ksdv9knDoDW8KpJWZgUDG4m12QSMvb0_ISRJs9EIXW29N3vmhAJAiqvycXmmiqkY9ZLLKT",
+    "status": 200,
+    "resource_type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/d72cc77c-7c7a-4b29-877f-1d4e8afa7991",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/d72cc77c-7c7a-4b29-877f-1d4e8afa7991",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/3528922155:1796185912:cYBOwD1crbDdGj8QGCMm8Ozs7MhneGe83yk2feBw_oE/a637f779dc2ce047/Cg16e_gAP1vwIOksHU7AVXUOaiRTw_l4CZDdcBB65qcHzFAkH2xhmGE0f72cxvTnv_OjPU60TTy4wEXgD6vkRrxei1qrySOByJyH-X9myrcdoE42rzoT4TEwDEL5AxhYIA",
+    "status": 200,
+    "resource_type": "xhr",
+    "method": "POST"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/aef28d2b-2c00-4b2c-bbc9-747cbcb44aba",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.finnegan.com/en/site-search.html?page=2",
+    "status": 403,
+    "resource_type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.finnegan.com/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=a637f7c388ca317e",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/turnstile/v0/b/ea9f21c91213/api.js?onload=_8176ba29515f089c4dcb5455&render=explicit",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.finnegan.com/cdn-cgi/challenge-platform/h/b/fo/1893901515:1796185910:zEbPDi54JoElwB7fE8_2pQ96zMWi5N0ftfWUZ4xOJeo/a637f7c388ca317e/j55aPRGv9pFmggQBt1E6yglQImSX1mfxQ8RWCQ3TpkE-1796189722-1.2.1.1-lj.n4XgjRJxpwSJbDDM2XP3zqlob_n7rHubsIP8yV0rSZTt5tDDlE3GhX9agxej9",
+    "status": 200,
+    "resource_type": "xhr",
+    "method": "POST"
+  },
+  {
+    "url": "blob:https://www.finnegan.com/40d00c22-1e37-405d-9c57-182cfcbfa0d3",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/d129v/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+    "status": 200,
+    "resource_type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/3528922155:1796185912:cYBOwD1crbDdGj8QGCMm8Ozs7MhneGe83yk2feBw_oE/a637f7c52fb3e047/CtUy8zy5jdjwsLoyB0Pm6SMh-amTc4F9cfFBEGNs_UzP7LUSykQkPshHy8_lPyZ3iKkf1R6AlRmLU8HbxMSoa8PiB4zMQnr51-4fSnsWnk2K-6kVC0q8O-WkqmQdXEKw6g",
+    "status": 200,
+    "resource_type": "xhr",
+    "method": "POST"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/df386166-3ffc-48d5-bb71-519f333df597",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/pat/a637f7c52fb3e047/1796189722761/645e49584da7e7726f363ac167190f0321f892810e9496c6abe3b800f0a79567/CjoDC0G7e1rooIxiIIuUqm7w6_KFNERcF6ivOpld0kQrVfdqd1eqIlprCO9SsGbZrSxkyhT_zQn-M4lORdFeWtevcoIKUVAMosJwI1T2-xJXWXokfp8qLeI9UMOI6VD_nB_F_RrfXbFXFF8p2hsSi7JhV7BwPCS3xCCRGBqSwl0KyaYXoI5G8Z9HDVnJWRFvYQuWa7AxsIGmqXuCR1kRmfocBhT_XhV8Fc18cwT92jviL86Zqeoshu5-kPPRoW4kgepy_5Y9mKpCr-wr_GGT_wiL6AQ1Hai-wq2eGroo7G6qUt9HOc3ZOObBTIKl0IBME5hOwUfxH2wckZuq6K29cWSLMXFBrYs3TaviM9fZHkEZYyDkb6Z9MVbQOWqpeF73lnRRlCb703LExe5OvOswJlQzj5XLNdFxGoMdQxVW9UdevxBrQXv-swHllr2rzxNnEEWTatIV-ns7MvM6OVrn3_3a55F7fVRhQsB3vKo4yFl0MdcGG6Q0zOALKsY98cbaOxoq-oXgW7nh2GvINzXS3OjOnBXw9Dukk0r6zt2g_R47eEI9mHrZE9u4ONv1I-pViV9etZ3rAeRZAh_SE2R_o-CjopZ1NWYYBb61gOujgj4_8WlpnxYY8dv2tGa4Mjd2v7mocDE0L6Fn4rmn",
+    "status": 401,
+    "resource_type": "fetch",
+    "method": "GET"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/df386166-3ffc-48d5-bb71-519f333df597",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/ci/a637f7c52fb3e047/1796189722763/Cn31ttOfu07aNzlC0AmkfD9GoGpA5xN9bX8iam98ImRkTu2Z-k3pxiPEzg8RE6Oqw2Fb75bgX3-cgLwDXuw9c_wdqBCytfw_wUU-vx-oRowLIUbcHrNs21_OVeKhlN6LEPfVLdwSPUGNKcCySg_tXuzw8zFGaNy60KcMFrBt98nUwQ-gMAJXAXZiw6QNj1RaHLzv3R_cyQXBOgP5nLBhekq-IwZmjrYAUvH-Hvvyf9NfTs45Rwjp8l0LPKL5ydb_n9f3KlQq1POwKuKJHUazcrGlCVVa2L3rc2OZJ7rrE_8bdlg4DXQNh0hXukPTopof6hWQXrxjcVa8o2AUaTVxC92l19oH42q-3hr-l9CBn6jbUefAvvAboxAOrHepywYjXhYFyJws7tJoaX7bpFxOVdPFpNx_3PqzZoKpY-e9_JNMjfGN3Ggsp-mcNYdEwA3KG7JmNEz3TrQWi2WgUU6tsKNRXOfog-glItKqA2YaNO-nNvPzYD1x9Gj9ijNrRCfKuEsd3j7KuS7ATfxE1b60FSBm0WnRGCThKHvPEaNcY-hzoKu0kPbyB1b80zkB9gtw3T7fd2KASP-a4UQi8Q",
+    "status": 200,
+    "resource_type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/df386166-3ffc-48d5-bb71-519f333df597",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/3528922155:1796185912:cYBOwD1crbDdGj8QGCMm8Ozs7MhneGe83yk2feBw_oE/a637f7c52fb3e047/CtUy8zy5jdjwsLoyB0Pm6SMh-amTc4F9cfFBEGNs_UzP7LUSykQkPshHy8_lPyZ3iKkf1R6AlRmLU8HbxMSoa8PiB4zMQnr51-4fSnsWnk2K-6kVC0q8O-WkqmQdXEKw6g",
+    "status": 200,
+    "resource_type": "xhr",
+    "method": "POST"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/55bb25dd-40cd-44da-8fce-5c52ac529b7c",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.finnegan.com/en/professionals/index.html",
+    "status": 403,
+    "resource_type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.finnegan.com/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=a637f80eecba317e",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/turnstile/v0/b/ea9f21c91213/api.js?onload=_23d8ae7281b896e6a70477a0&render=explicit",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.finnegan.com/cdn-cgi/challenge-platform/h/b/fo/1893901515:1796185910:zEbPDi54JoElwB7fE8_2pQ96zMWi5N0ftfWUZ4xOJeo/a637f80eecba317e/9DvLeKx9q61uO_QbAcTkb3QFyz1i1qhre5oG2hLAHXo-1796189734-1.2.1.1-cHYJeborMNoG3g1OeMpgJmcQ9zIMmOKRKhvWmWmOa0W6mP_ea.e8hqFmHuzZpCY7",
+    "status": 200,
+    "resource_type": "xhr",
+    "method": "POST"
+  },
+  {
+    "url": "blob:https://www.finnegan.com/53365165-f9c8-4bc9-8209-7a0994c937fc",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/p5nb7/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
+    "status": 200,
+    "resource_type": "document",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/3528922155:1796185912:cYBOwD1crbDdGj8QGCMm8Ozs7MhneGe83yk2feBw_oE/a637f810ba3ce047/Cp3H1dJ-VVjKLD1v9Rlk2dXzfZkVpb3_k6h13xddlMrGOEST8niT5hGNtUFWr5Vc8uPAlq1dMmzyeT6eYNPTU1Dp8NUWlqSfVqCd64cQkG6HnfBR0xzHDFtB-DTQcACzjg",
+    "status": 200,
+    "resource_type": "xhr",
+    "method": "POST"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/9dcfedf7-78cb-4a03-9c04-d31e1885f2ad",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/pat/a637f810ba3ce047/1796189734677/381901aadcef3ce8e8cc923961cfd383fe383d282c17040410411354fd44a38d/CldKeIxKxPPuk8Rl6F2hEqlpVqDG6ErwX6J423-kWUXmkAoVRrJAMgBU6rAxA3SLC4BfmIdrE0OpEL656QysTpQqpB1tSeX4kgVmSMa5wFJ0gdFCzSkGfdSX2wbCpJjT_Xh3II7ZpRRu_pMtmWNXTHs0Q78akYenMeBb7AiAUV77ZX6Rh47ffkba7a8Mz-55zRWVdy3QRgj9QvJ-mPjDaT3kI4HVpaOrLWCmX2Tk9wSA7lYiqSnQPKN-u733gK7EIZNzUXKJk35dgKWFjWqvoUyafhsl_gFGqB3EGqYA_dmougPTLaezjXsDVA_tQ0WgBZNv_3bKFq-q1NvlD6EDLGdfJgH9HpxtnXURbp61B-P_cdmmYQOXgGjTIk1E7ibJ8YDByPDAbB5lmu2nYUIOk6hUtqWNdqkdTr3LyoYYy7BLLrVOQ_7sUYZMdUOS7e0yh0pZpO4t5Aika2rW4HA45BXqFpquqh9oTuNTgwy4P4oFOA0Zz8AzN2YTu2zIwBOH5ID5HJup9jPPmx7s11tWQq0OXbrjdElG4QFPMYyxoguEvqZEz8W8i-1vFiFazNLQlwmQ0slXKM5bH8jT3tZetoQeuhV11KJcIcfdTjLVJvC8p8bW2fTiCrFs3zIOjapToufmCkYnaTFKR6RQ",
+    "status": 401,
+    "resource_type": "fetch",
+    "method": "GET"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/9dcfedf7-78cb-4a03-9c04-d31e1885f2ad",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/9dcfedf7-78cb-4a03-9c04-d31e1885f2ad",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/ci/a637f810ba3ce047/1796189734681/Csdp26SgSrKO25QKIXEBt6pQXujluTa3vCNORFIvVB89ieQ7BlI2u52Mbp6xUnB7ATqlhF-wC59Wu3jIliaT0kEsaTGYduNOp1CW1pxSMLfuhoulVeVYN90c_4MeV94CFJy5gyomHo9aavn_mWUg8LoIrlIZf56aBKBrYa66r9lCYwxjIkr8v3tSnwb-219PAk6qcTs3qOjOqVutD_eap2MlK6YT1fL-5CS1SB_isdPAkBkpk_25ZJX_ZI4vVhX9yRvuJlM_bJ8hHhepkOFgElU6Ws8twoQRFwFJWroblYi3Mc1fmvFwCMxnuAnlEAKKIQRN_8OMHqDo8an130v0RDzRYSvT-KjBCDKRjawrifUTUL0o-CktKBc9l68VNEYkFHNCRXptXO8PYA3OU_4Mk-iFwEVinoo1n8_yu4yrDsfmfRSggla1OqC1KugPpOFl7SAaCPXEsxL-c1MhTuD3EBvgCMlNqJmRfq_aYgFvt4AYy7mdGjsN1lHvnTGV_XmFKX841elnr34WlOj_DalLKIFQqGOk0-slikGbwfiiNZiuqqWkzx64rJmrjdE7nVxyAorUunf3epp8tiG0",
+    "status": 200,
+    "resource_type": "image",
+    "method": "GET"
+  },
+  {
+    "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/3528922155:1796185912:cYBOwD1crbDdGj8QGCMm8Ozs7MhneGe83yk2feBw_oE/a637f810ba3ce047/Cp3H1dJ-VVjKLD1v9Rlk2dXzfZkVpb3_k6h13xddlMrGOEST8niT5hGNtUFWr5Vc8uPAlq1dMmzyeT6eYNPTU1Dp8NUWlqSfVqCd64cQkG6HnfBR0xzHDFtB-DTQcACzjg",
+    "status": 200,
+    "resource_type": "xhr",
+    "method": "POST"
+  },
+  {
+    "url": "blob:https://challenges.cloudflare.com/ea4acf68-3cfc-4c62-8ad8-6064a1ea4eb6",
+    "status": 200,
+    "resource_type": "script",
+    "method": "GET"
+  }
+]
