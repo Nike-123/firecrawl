@@ -24,7 +24,12 @@ jobs:
       - name: Install dependencies
         run: pip install requests beautifulsoup4
       - name: Extract Finnegan professionals
-        run: python .github/scripts/finnegan_extract.py
+        run: |
+          set +e
+          python .github/scripts/finnegan_extract.py > finnegan_run.log 2>&1
+          code=$?
+          echo $code > finnegan_exit.txt
+          exit $code
       - name: Show sample
         run: python -c "import json; d=json.load(open('finnegan_professionals.json')); print(json.dumps(d['records'][:5], indent=2)); print('unique', d['total_unique'])"
       - uses: actions/upload-artifact@v4
@@ -44,6 +49,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f finnegan_professionals.json finnegan_error.log finnegan_page_1.html finnegan_page_2.html finnegan_page_67.html 2>/dev/null || true
+          ls -la > ci_ls.txt
+          git status --short > ci_status.txt
+          git add -f finnegan_professionals.json finnegan_error.log finnegan_run.log finnegan_exit.txt ci_ls.txt ci_status.txt finnegan_page_1.html finnegan_page_2.html finnegan_page_67.html 2>/dev/null || true
           git commit -m "Add Finnegan extraction output [skip ci]" || echo "nothing to commit"
           git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git HEAD:${{ github.ref_name }}
