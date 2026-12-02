@@ -57,3 +57,27 @@ from collections import Counter
 log("BY_Q",Counter(tuple(sorted(v["q"])) for v in rows.values()))
 log("NOTITLE_SAMPLE",[v["name"] for v in list(rows.values())[:3]])
 with open("gw_scout.txt","w",encoding="utf-8") as f: f.write("\n".join(LOG)+"\n")
+
+# ---- stage 2: fill missing display names via per-email lookups ----
+missing=[]
+for line in open("gw_raw.txt",encoding="utf-8"):
+    p=line.rstrip("\n").split("|")
+    if len(p)>=6 and p[1] and not p[5].strip():
+        missing.append(p[1])
+log("MISSING_DISPLAY",len(missing))
+found={}
+for i,e in enumerate(missing):
+    r=search({"q":"","numberOfResults":5,"searchHub":"GoodwinMainSearch",
+              "aq":'@itemtype=="People" AND @email=="%s"'%e,
+              "fieldsToInclude":["email","z95xdisplayname","itemtitle"]})
+    if not r: continue
+    for it in r.get("results",[]):
+        raw=it.get("raw") or {}
+        if (raw.get("z95xdisplayname") or "").strip():
+            found[e]=raw["z95xdisplayname"].strip(); break
+    if i%20==0: log("lookup",i,len(found))
+    time.sleep(0.05)
+with open("gw_display.txt","w",encoding="utf-8") as f:
+    for e,d in found.items(): f.write("%s|%s\n"%(e,d))
+log("DISPLAY_FOUND",len(found))
+with open("gw_scout.txt","w",encoding="utf-8") as f: f.write("\n".join(LOG)+"\n")
