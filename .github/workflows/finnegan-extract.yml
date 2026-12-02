@@ -1,0 +1,29 @@
+name: Finnegan Extract
+
+on:
+  workflow_dispatch:
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+      - name: Extract Finnegan professionals
+        run: python .github/scripts/finnegan_extract.py
+      - name: Show sample
+        run: python -c "import json; d=json.load(open('finnegan_professionals.json')); print(json.dumps(d['records'][:5], indent=2)); print('unique', d['total_unique'])"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finnegan-data
+          path: |
+            finnegan_professionals.json
+            finnegan_page_1.html
+            finnegan_page_2.html
+            finnegan_page_67.html
+          retention-days: 7
