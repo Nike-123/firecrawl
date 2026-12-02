@@ -1,6 +1,14 @@
-FATAL Traceback (most recent call last):
-  File "/home/runner/work/firecrawl/firecrawl/scripts/verify_skf.py", line 12, in <module>
-    rows=list(csv.reader(open("skf_ip_people.csv")))[1:]
-                         ~~~~^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: 'skf_ip_people.csv'
-
+rows 247
+syntax_bad 0 []
+PROBE_FAIL https://api.eva.pingutil.com/email?email= URLError <urlopen error [Errno -2] Name or service not known>
+PROBE_FAIL https://api.mailcheck.co/v1/verify?email= HTTPError HTTP Error 404: Not Found
+PROBE_OK https://open.kickbox.com/v1/disposable/ {"disposable": false}
+USING https://open.kickbox.com/v1/disposable/
+checked 0 ok 0 bad 0 unk 1
+checked 40 ok 0 bad 0 unk 41
+checked 80 ok 0 bad 0 unk 81
+checked 120 ok 0 bad 0 unk 121
+checked 160 ok 0 bad 0 unk 161
+checked 200 ok 0 bad 0 unk 201
+checked 240 ok 0 bad 0 unk 241
+FINAL ok 0 bad 0 unknown 247
