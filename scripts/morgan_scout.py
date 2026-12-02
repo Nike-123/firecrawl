@@ -15,7 +15,7 @@ try:
   if 'SearchResults.min.' not in base:continue
   full=src if src.startswith('http') else 'https://www.morganlewis.com'+(src if src.startswith('/') else '/'+src)
   q=s.get(full);j=q.text;log('FILE',base,q.status_code,len(j))
-  for term in ['loadSearchResults=function','loadSearchResults1=function','loadSearchResults =','api/custom','ajax({','endpoint','practiceOptions']:
+  for term in ['loadSearchResults=function','loadSearchResults1=function','loadSearchResults =','getServiceUrl','getResultPageUrl','api/custom','ajax({','endpoint','practiceOptions']:
    ix=j.lower().find(term.lower())
    if ix>=0:log('FOCUS',term,re.sub(r'\s+',' ',j[max(0,ix-900):ix+6500])[:7400])
   urls=sorted(set(re.findall(r'["\']([^"\']*(?:/api/|api/)[^"\']*)["\']',j,re.I)))
