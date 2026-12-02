@@ -7,6 +7,8 @@ on:
       - arena/db4c6ab3-firecrawl
     paths:
       - .github/workflows/jonesday-probe.yml
+      - .github/scripts/jonesday_browser_probe.mjs
+      - .github/scripts/jonesday_profile_verify.mjs
 
 permissions:
   contents: write
