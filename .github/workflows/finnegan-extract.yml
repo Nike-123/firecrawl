@@ -22,13 +22,15 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install requests beautifulsoup4
-      - name: Extract Finnegan professionals
+        run: |
+          pip install requests beautifulsoup4 playwright
+          playwright install --with-deps chromium
+      - name: Probe Finnegan pages
         run: |
           set +e
-          python .github/scripts/finnegan_extract.py > finnegan_run.log 2>&1
+          python .github/scripts/finnegan_probe.py > probe_run.log 2>&1
           code=$?
-          echo $code > finnegan_exit.txt
+          echo $code > probe_exit.txt
           exit $code
       - name: Show sample
         run: python -c "import json; d=json.load(open('finnegan_professionals.json')); print(json.dumps(d['records'][:5], indent=2)); print('unique', d['total_unique'])"
@@ -51,7 +53,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           ls -la > ci_ls.txt
           git status --short > ci_status.txt
-          git add -f finnegan_* ci_* 2>/dev/null || true
+          git add -f finnegan_* ci_* probe_* 2>/dev/null || true
           git status --short
           git commit -m "Add Finnegan extraction output [skip ci]" || echo "nothing to commit"
           git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git HEAD:${{ github.ref_name }}
