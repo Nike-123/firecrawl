@@ -1,88 +1,23 @@
-COUNT intellectual property 651 651
-COUNT patent 516 516
-COUNT trademark 315 315
-ALL PEOPLE 4644
-ALL RAW KEYS ['additionalcontent', 'alltemplates', 'alphasort', 'associations', 'associationz95xtitles', 'boostingvalue', 'clickableuri', 'collection', 'concepts', 'created', 'createdby', 'culture', 'date', 'defaulturi', 'email', 'ez120xcludez32xfromz32xsitemap', 'filetype', 'ftitle26051', 'haschildren', 'haslayout', 'identifiableuri', 'imageurl', 'indexeddate', 'isbucketz95xtez120xt', 'istemplate', 'itemtitle', 'itemtype', 'language', 'lastrebuilddate', 'localz95xdatasourcez95xcontent', 'lock', 'officesz95xoffices', 'officesz95xofficestitles', 'orderingid', 'parsedcreatedby', 'parsedlanguage', 'parsedupdatedby', 'peoplez95xlastnameletter', 'peoplez95xlevel', 'peoplez95xtitlename', 'permanentid', 'primaryid', 'primaryz32xphone', 'printableuri', 'rowid', 'section', 'servicesz95xindustries', 'servicesz95xpractices', 'servicesz95xtitles', 'site', 'size', 'source', 'sysclickableuri', 'syscollection', 'sysconcepts', 'sysdate', 'sysfiletype', 'sysindexeddate', 'syslanguage', 'sysprintableuri', 'sysrowid', 'syssite', 'syssize', 'syssource', 'systitle', 'systransactionid', 'sysuri', 'sysurihash', 'title', 'transactionid', 'typeahead', 'updated', 'updatedby', 'uri', 'urihash', 'urllink', 'wordcount', 'z95xcreated', 'z95xcreator', 'z95xdatabase', 'z95xdatasource', 'z95xdisplayname', 'z95xeditor', 'z95xfullpath', 'z95xgroup', 'z95xid', 'z95xisclone', 'z95xlanguage', 'z95xlatestversion', 'z95xname', 'z95xparent', 'z95xpath', 'z95xtemplate', 'z95xtemplatename', 'z95xtemplates', 'z95xuniqueid', 'z95xupdated', 'z95xversion', 'z95xz95xsmallcreateddate', 'z95xz95xsmallupdateddate']
-  F systitle = Kingsley Taft Lawyer / Attorney | Goodwin
-  F typeahead = Kingsley L. Taft
-  F parsedcreatedby = sitecoremike
-  F sysurihash = c2yqyB85g5XFxZld
-  F z95xname = Taft Kingsley
-  F urihash = c2yqyB85g5XFxZld
-  F culture = en
-  F sysuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
-  F alphasort = taft kingsley
-  F sysprintableuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
-  F systransactionid = 143492
-  F itemtype = People
-  F istemplate = 0
-  F createdby = sitecore\Mike
-  F updated = 1794572892000
-  F z95xtemplatename = Professional
-  F haschildren = 1
-  F z95xtemplate = 590b80617a544750bb0732e073fc5258
-  F created = 1794436906000
-  F z95xz95xsmallcreateddate = 1794436906000
-  F printableuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
-  F z95xupdated = 1794572892000
-  F sysindexeddate = 1794572909000
-  F officesz95xoffices = 4e4fd40aafd8412e8ee8cb8076835e88
-  F defaulturi = sitecore://web/{78C6706A-2D5B-4F36-B8D5-ECC97C76AABD}?lang=en&ver=61
-  F permanentid = 78C6706A2D5B4F36B8D5ECC97C76AABD
-  F z95xfullpath = /sitecore/content/sites/main/home/people/t/taft kingsley
-  F transactionid = 143492
-  F title = Kingsley Taft Lawyer / Attorney | Goodwin
-  F date = 1794572892000
-  F parsedupdatedby = sitecorecynthia
-  F primaryz32xphone = +1 617 570 1222
-  F z95xdatasource = Sitecore
-  F z95xgroup = 78c6706a2d5b4f36b8d5ecc97c76aabd
-  F servicesz95xindustries = 1abd8baa2d9540dfbda9418ff226adc8
-  F peoplez95xtitlename = Partner
-  F z95xz95xsmallupdateddate = 1794572892000
-  F lock = 0
-  F z95xcreated = 1794436906000
-  F rowid = 1794572908977756633
-  F lastrebuilddate = 1790008319000
-  F size = 140401
-  F urllink = /en/sites/main/home/people/t/taft-kingsley
-  F clickableuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
-  F z95xversion = 61
-  F syssource = Coveo_web_index - GOODWINPRO_SC102U0_L1
-  F orderingid = 639301696957184490
-  F email = ktaft@goodwinlaw.com
-  F ez120xcludez32xfromz32xsitemap = 0
-  F syssize = 140401
-  F sysdate = 1794572892000
-  F z95xparent = f37b9faa597e4cb5818492a16bf55e00
-  F peoplez95xlastnameletter = t
-  F z95xcreator = sitecore\mike
-  F haslayout = 1
-  F primaryid = MMZHS4LZII4DKZZVLBDHQWTMMQXDGMJSGUXGIZLGMF2WY5A
-  F wordcount = 988
-  F z95xeditor = sitecore\cynthia
-  F itemtitle = Kingsley L. Taft
-  F z95xdatabase = web
-  F source = Coveo_web_index - GOODWINPRO_SC102U0_L1
-  F section = efdda7bb8f9e4cf58c2b74f127cdd9e0
-  F updatedby = sitecore\cynthia
-  F ftitle26051 = Kingsley Taft Lawyer / Attorney | Goodwin
-  F z95xuniqueid = sitecore://web/{78C6706A-2D5B-4F36-B8D5-ECC97C76AABD}?lang=en&ver=61
-  F z95xdisplayname = Taft, Kingsley L.
-  F collection = default
-  F z95xisclone = 0
-  F indexeddate = 1794572909000
-  F additionalcontent = Partner
-  F filetype = html
-  F imageurl = /-/media/1992a99c4d554d3da916b58db675db3e.jpg
-  F sysclickableuri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
-  F sysfiletype = html
-  F parsedlanguage = english
-  F z95xid = 78c6706a2d5b4f36b8d5ecc97c76aabd
-  F identifiableuri = sitecore://database/web/ItemId/78C6706A-2D5B-4F36-B8D5-ECC97C76AABD/Language/en/Version/61
-  F z95xlatestversion = 1
-  F sysrowid = 1794572908977756633
-  F uri = https://www.goodwinlaw.com/en/people/t/taft-kingsley
-  F z95xlanguage = en
-  F syscollection = default
-  F isbucketz95xtez120xt = 0
+TOTAL intellectual property 651
+PAGE intellectual property first 0 got 100
+PAGE intellectual property first 100 got 100
+PAGE intellectual property first 200 got 100
+PAGE intellectual property first 300 got 100
+PAGE intellectual property first 400 got 100
+PAGE intellectual property first 500 got 100
+PAGE intellectual property first 600 got 51
+TOTAL patent 516
+PAGE patent first 0 got 100
+PAGE patent first 100 got 100
+PAGE patent first 200 got 100
+PAGE patent first 300 got 100
+PAGE patent first 400 got 100
+PAGE patent first 500 got 16
+TOTAL trademark 315
+PAGE trademark first 0 got 100
+PAGE trademark first 100 got 100
+PAGE trademark first 200 got 100
+PAGE trademark first 300 got 15
+UNIQUE 371 with_email 365
+BY_Q Counter({('intellectual property', 'patent', 'trademark'): 125, ('intellectual property',): 95, ('intellectual property', 'patent'): 88, ('patent',): 32, ('intellectual property', 'trademark'): 14, ('patent', 'trademark'): 10, ('trademark',): 7})
+NOTITLE_SAMPLE ['Michael Shuster', 'Catherine Amaya', 'Elaine Herrmann Blais']
