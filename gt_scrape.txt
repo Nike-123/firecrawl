@@ -1,0 +1,10 @@
+page 0 got 50 total 335
+page 1 got 50 total 335
+page 2 got 50 total 335
+page 3 got 50 total 335
+page 4 got 50 total 335
+page 5 got 50 total 335
+page 6 got 35 total 335
+collected 335 expected 335
+with_email 335 no_email 0
+wrote gt_raw.txt
