@@ -1,2 +1,11 @@
-ml ok? success _app-9d26e8a37338bcb3.js len 16279
-ml ok? success %5B%5B...path%5D%5D-e591dc7b43ee3624.js len 5745
+PROBE 0 total 4256 4256
+  title Patent Prosecution & Counseling Lawyers | Goodwin
+  uri https://www.goodwinlaw.com/en/expertise/practices/patent-prosecution-and-counseling
+  rawkeys ['alltemplates', 'alphasort', 'associations', 'associationz95xtitles', 'boostingvalue', 'clickableuri', 'collection', 'concepts', 'created', 'createdby', 'culture', 'date', 'defaulturi', 'ez120xcludez32xfromz32xsitemap', 'filetype', 'ftitle26051', 'haschildren', 'haslayout', 'identifiableuri', 'indexeddate', 'isbucketz95xtez120xt', 'istemplate', 'itemtitle', 'itemtype', 'language', 'lastrebuilddate', 'localz95xdatasourcez95xcontent', 'lock', 'orderingid', 'parsedcreatedby', 'parsedlanguage', 'parsedupdatedby', 'permanentid', 'primaryid', 'printableuri', 'rowid', 'section', 'servicesz95xindustries', 'servicesz95xpractices', 'servicesz95xtitles', 'servicez95xletter', 'site', 'size', 'source', 'sysclickableuri', 'syscollection', 'sysconcepts', 'sysdate', 'sysfiletype', 'sysindexeddate', 'syslanguage', 'sysprintableuri', 'sysrowid', 'syssite', 'syssize', 'syssource', 'systitle', 'systransactionid', 'sysuri', 'sysurihash']
+    title = Patent Prosecution & Counseling Lawyers | Goodwin
+  title Patent Prosecution & Counseling Lawyers | Goodwin
+  uri https://goodwinlaw.admin.onenorth.com/en/expertise/practices/patent-prosecution-and-counseling
+  rawkeys ['alltemplates', 'alphasort', 'associations', 'boostingvalue', 'clickableuri', 'collection', 'concepts', 'created', 'createdby', 'culture', 'date', 'defaulturi', 'ez120xcludez32xfromz32xsitemap', 'filetype', 'ftitle14602', 'haschildren', 'haslayout', 'indexeddate', 'isbucketz95xtez120xt', 'istemplate', 'itemtitle', 'itemtype', 'language', 'lastrebuilddate', 'localz95xdatasourcez95xcontent', 'lock', 'orderingid', 'parsedcreatedby', 'parsedlanguage', 'parsedupdatedby', 'permanentid', 'primaryid', 'printableuri', 'rowid', 'section', 'servicesz95xindustries', 'servicesz95xpractices', 'servicesz95xtitles', 'servicez95xletter', 'site', 'size', 'source', 'sysclickableuri', 'syscollection', 'sysconcepts', 'sysdate', 'sysfiletype', 'sysindexeddate', 'syslanguage', 'sysprintableuri', 'sysrowid', 'syssite', 'syssize', 'syssource', 'systitle', 'systransactionid', 'sysuri', 'sysurihash', 'title', 'transactionid']
+    title = Patent Prosecution & Counseling Lawyers | Goodwin
+PROBE 1 total 0 0
+PROBE 2 total 0 0
