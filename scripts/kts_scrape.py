@@ -53,7 +53,7 @@ try:
 
  # Split display names into first and last names; preserve particles and known multiword surnames.
  particles={'de','del','della','di','du','van','von','der','den','la','le','da','dos','ter','ten','st.','st','al','el','bin','ben'}
- suffixes={'jr','jr.','sr','sr.','ii','iii','iv','ph.d.','ph.d','phd','j.d.','jd','m.d.','md','m.b.a.','mba','esq.','esq','ll.m.','llm','p.e.','pe','cpa'}
+ suffixes={'jr','jr.','sr','sr.','ii','iii','iv','ph.d.','ph.d','phd','j.d.','jd','m.d.','md','m.b.a.','mba','m.sc.','msc','msc.','esq.','esq','ll.m.','llm','p.e.','pe','cpa'}
  overrides={
   'Mehrnaz Boroumand Smith':('Mehrnaz','Boroumand Smith'),
   'Briana W. Bell-Willis':('Briana','Bell-Willis'),
@@ -73,6 +73,8 @@ try:
   if not toks:return '',''
   if len(toks)==1:return toks[0],''
   # Initials between given and family names are omitted from first/last fields.
+  if len(toks)>2 and re.fullmatch(r'[A-Z]\.?',toks[0]):
+   return ' '.join(toks[:-1]),toks[-1]
   core=[t for i,t in enumerate(toks) if i==0 or i==len(toks)-1 or not re.fullmatch(r'[A-Z]\.?',t)]
   if len(core)<2:core=toks
   last=[core[-1]]
