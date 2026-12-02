@@ -11,6 +11,7 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - name: Fetch pages and report via issue
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
