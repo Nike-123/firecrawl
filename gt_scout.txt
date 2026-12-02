@@ -1,45 +1,16 @@
-python 3.14.4
-curl_cffi import fail:
-Traceback (most recent call last):
-  File "/home/runner/work/firecrawl/firecrawl/scripts/gt_scout.py", line 24, in <module>
-    from curl_cffi import requests as creq
-ModuleNotFoundError: No module named 'curl_cffi'
+pip ['curl_cffi'] 0 
+pip ['curl_cffi'] 0 ry /tmp/pylibs/certifi-2026.11.20.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /tmp/pylibs/certifi already exists. Specify --upgrade to force replacement.
+WARNING: Target directory /tmp/pylibs/bin already exists. Specify --upgrade to force replacement.
 
-pip install ['curl_cffi']
-pip rc 0  
-FETCHER curl_cffi
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-emails 0 0
-results_label ?
-cards 0
-inline_len 312905
-srcs 5
-GET 200 4033 https://cdn.cookielaw.org/consent/6c184864-bc96-4b09-ab95-50eb0455389b/OtAutoBlock.js
-GET 200 27863 https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
-GET 200 95786 https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js
-GET 200 237065 https://www.gtlaw.com/assets/main/site/js/site.v-z21mctqijsjog4fdjg.js
-GET 200 162740 https://www.gtlaw.com/assets/main/site/js/app.v-m7a2c5thxucpcj8kzpnxyw.js
-JS_HIT https://www.gtlaw.com/assets/main/site/js/app.v-m7a2c5thxucpcj8kzpnxyw.js 162740
-JSCTX eBySection(P),a.removeBySection(k),r.Selected=!0,u.addFilter(n.QueryStringParameterName,r.Title,r.Title,function(){e.flatFilters=u.getActiveFilters()}),Z(1),l=!1,L=1,q=0,J())},e.ClearFilter=function(t,n,r,i){u.removeFilter(e.filters,n,r,i,function(){e.flatFilters=u.getActiveFilters()}),q=0,l=!1,J()},e.ClearFilters=function(t){u.removeAllFilters(e.filters,function(){e.flatFilters=u.getActiveFilters()}),q=0,l=!1,J()},e.SetSort=function(t,n){L!==n.Value&&(Z(n.Value),q=0,e.currentResultCount=0,l=!1,J())},e.HyperlinkClick=function(e,t,n){n&&"_blank"==n||(Y(window.pageYOffset),window.location=t)},e.ViewMore=function(e){ee(!0)},e.AutoViewMore=function(e){ee()};var ee=function(t){e.isLoading||(H=0,void 0!==t&&(l=t),U=!0,q++,J())};e.AutofillOtherDate=function(e,t){for(var n=0;n<e.Options.length;n++)e.Options[n].Value||(e.Options[n].Value=t.Value)},function(){if(t.attr("data-page-size")&&(Q=s.tryParseInt(t.attr("data-page-size"),Q)),t.attr("data-sanitized-fields")&&(c=t.attr("data-sanitized-fields").split(",")),t.attr("data-language")&&(V=t.attr("data-language")),t.attr("data-searchType")&&(R=t.attr("data-searchType")),t.attr("data-enable-featured")&&(e.enableFeatured="1"===t.attr("data-enable-featured")),t.attr("data-featured-page-size")&&(z=s.tryParseInt(t.attr("data-featured-page-size"),z)),null!=document.getElementById("json-filters")&&(e.filters=JSON.parse(document.getElementById("j
-API_CANDIDATES ['!=t.Title&&e.selectedfilters.push(t)}),s(),e.performSearch(!0,!1)},e.setKeyword=function(t){e.keyword=t,e.performSearch(!0,!1)},e.clearInput=function(){e.keyword=', '#headerSearch', '&&(a=n),a&&this.$$parse(a),!!a},this.$$compose=function(){var n=se(this.$$search),r=this.$$hash?', ')&&(e.hasSearched=!1)};var a=function(t){var n=JSON.parse(t);e.hasSearched=', ')),console.log(r),r};e.PerformTextSearch=function(t){s.isNullOrEmpty(e.searchText)||(a.removeBySection(B),a.removeBySection(F),', ')),console.log(t),t};e.PerformTextSearch=function(t){s.isNullOrEmpty(e.searchText)||(a.removeBySection(T),a.removeBySection(k),a.removeBySection(P),', '));if(i.exec(t))return e;return(r=i.exec(e))?r[1]:e}(this.$$path,a,e),this.$$compose()},this.$$compose=function(){var n=se(this.$$search),r=this.$$hash?', '),a)),e.keyword||(e.hasSearched=!1,t=!1),t?a=i.addQueryString(', '),e.searchType=', '),this.$$compose()},this.$$compose=function(){var e=se(this.$$search),t=this.$$hash?', '),url:function(e){if(A(e))return this.$$url;var t=It.exec(e);return t[1]&&this.path(decodeURIComponent(t[1])),(t[2]||t[1])&&this.search(t[3]||', ').exec(location.search);return null==t?', ').text)),0===e.list.length&&u(),e.performSearch=function(){r.location.href=e.alumniSelect},a.length&&($body=$(', '):t=location.search.replace(', '+e}),search:function(e,t){switch(arguments.length){case 0:return this.$$search;case 1:if(M(e)||I(e))e=e.toString(),this.$$search=oe(e);else{if(!F(e))throw Qt(', '+o[1]),r}return r},hasQueryString:function(){return location.search.length>0}}}]),app.factory(', ',!1,a),e.hasSearched=!1),history.pushState(null,document.title,a.replace(', ',e.data.bot.pageSize=upcomingPageSize,e.data.bot.resultsLabel=L,e.data.bot.limit=upcomingMax):(e.data.top.searchType=', ',e.data.bot.searchType=', ',e.data.top.pageSize=topPageSize,e.data.top.resultsLabel=L,e.data.bot.searchType=', ',e.data={top:{currentResultCount:0,totalResultCount:0,hasSearchRun:!1,isLoading:!1,resultsLabel:', ',e.enableFeatured=!1,e.hasSearchRun=!1,e.resultsLabel=', ',e.hasSearched,a):(a=i.addQueryString(', ',e.isInitialSearch,t),t=i.removeQueryString(', ',e.performSearch(!1,!1)}}]),app.controller(', ',e.searchBy=', ',function(e){return{search:function(t,n,r,i){e.get(', ',function(e,t,n){queryString=t.location.search,e.init=function(){},e.SendEmail=function(){var t=n.getParameterByName(', ',host:kn.host,search:kn.search?kn.search.replace(/^\\?/,', ',list:[],limit:-1},bot:{currentResultCount:0,totalResultCount:0,hasSearchRun:!1,isLoading:!1,resultsLabel:', ',searchType:', '/api/sitecore/sitesearch/search', '/api/sitecore/sitesearch/typeahead', '/sitecore/api/ssc/webapi/alumnisearch/1/GetAlumniSchools/', '/sitecore/api/ssc/webapi/forms/1/ContactUs', '/sitecore/api/ssc/webapi/search/1/', '/sitecore/api/ssc/webapi/search/1/GetFilters/?searchType=', '===e.searchBy?u.addFilter(F,e.searchText,e.searchText,function(){e.flatFilters=u.getActiveFilters()}):u.addFilter(B,e.searchText,e.searchText,function(){e.flatFilters=u.getActiveFilters()}),e.searchText=', '===e.selectedSearchBy.Id?u.addFilter(P,e.searchText,e.searchText,function(){e.flatFilters=u.getActiveFilters()}):u.addFilter(k,e.searchText,e.searchText,function(){e.flatFilters=u.getActiveFilters()}),e.searchText=', '===i.pathname.charAt(0)?i.pathname.substring(1):i.pathname),t.$$search=oe(i.search),t.$$hash=decodeURIComponent(i.hash),t.$$path&&', '==n||(n=e.location.search),t=t.replace(/[\\[]/,', '==r||(r=decodeURI(e.location.search)),r.replace(', '==r||(r=decodeURI(e.location.search)),void 0!==n&&null!==n){if(r.indexOf(t+', '==r||(r=decodeURI(e.location.search)),void 0!=i)var a=new RegExp(', 'Looking up elements via selectors is not supported by jqLite! See: http://docs.angularjs.org/api/angular.element', 'Professionals', 'SiteSearch', 'The first argument of the `$location#search()` call must be a string or an object.', 'data-searchType', 'hassearched', 'json-searchbys', 'professionals', 'search-filters', 'searchService', 'searchType', '})}),Q=!1,_=!1},K=function(t){0===e.flatFilters.length&&Q&&(t.currentResultCount=0,t.totalResultCount=0),e.isLoading=!0,t.isLoading=!0,i.search(X(t,0),']
-base_first None
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &page=2 353541 first None n 0
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &p=2 353541 first None n 0
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &pageIndex=2 353541 first None n 0
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &pageNumber=2 353541 first None n 0
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &currentPage=2 353541 first None n 0
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &start=10 353541 first None n 0
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &offset=10 353541 first None n 0
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &skip=10 353541 first None n 0
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &pagenumber=2 353541 first None n 0
-GET 200 353541 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395
-cand &ps=2 353541 first None n 0
+GET 200 108 https://www.gtlaw.com/sitecore/api/ssc/webapi/search/1/GetFilters/?searchType=Professionals&language=en
+filters_keys ['Success', 'Message', 'Filters', 'SearchBys', 'SortBys']
+has_guid []
+GET 200 13071 https://www.gtlaw.com/sitecore/api/ssc/webapi/search/1/Professionals/?pageNum=0&pageSize=10
+count 3197 list 10
+KEYS ['EntityId', 'EntityTitle', 'Url', 'Target', 'Image', 'Level', 'Phone', 'Email', 'EmailDisclaimer', 'EmailLink', 'Type', 'Locations', 'Services', 'Date', 'Abstract', 'ReadTime', 'Source', 'ButtonLabel', 'Title', 'StartDate', 'IkDate', 'SortDate', 'EventPresentationName']
+EMAILS ['Cyrus.Abbassi@gtlaw.com', 'Caroline.Abbott@gtlaw.com', 'Jake.Abdo@gtlaw.com', 'abernethyd@gtlaw.com', 'abramsc@gtlaw.com', 'Danielle.Abramson@gtlaw.com', 'achie@gtlaw.com', 'acostad@gtlaw.com', 'Fernanda.Acuna@gtlaw.com', 'Ashia.Adams@gtlaw.com']
+GET 200 13470 https://www.gtlaw.com/sitecore/api/ssc/webapi/search/1/Professionals/?pageNum=1&pageSize=10&services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a
+count 335 list 10
+KEYS ['EntityId', 'EntityTitle', 'Url', 'Target', 'Image', 'Level', 'Phone', 'Email', 'EmailDisclaimer', 'EmailLink', 'Type', 'Locations', 'Services', 'Date', 'Abstract', 'ReadTime', 'Source', 'ButtonLabel', 'Title', 'StartDate', 'IkDate', 'SortDate', 'EventPresentationName']
+EMAILS ['Tyler.Andrews@gtlaw.com', 'Sagar.Antala@gtlaw.com', 'Elana.Araj@gtlaw.com', 'Mike.Attisha@gtlaw.com', 'Phillip.Aurentz@gtlaw.com', 'Jakub.Baczuk@gtlaw.com', 'bairds@gtlaw.com', 'Reena.Bajowala@gtlaw.com', 'ballj@gtlaw.com', 'Ballon@gtlaw.com']

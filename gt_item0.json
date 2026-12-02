@@ -1,0 +1,35 @@
+{
+ "EntityId": "886c515f-12a0-48ef-8e65-1b9feeb770cd",
+ "EntityTitle": "Tyler R. Andrews",
+ "Url": "/en/professionals/a/andrews-tyler-r",
+ "Target": "_self",
+ "Image": "/-/media/images/team/a/andrews_tyler/andrews_tyler_small.png?rev=0080846eb19f459684f7860d700cca2a&sc_lang=en&hash=17A29643D47305039F28FCC7939E453F",
+ "Level": "Shareholder, Sr. Director, Gen. Counsel, Asst. Gen. Counsel, Partner",
+ "Phone": "1 949.732.6578",
+ "Email": "Tyler.Andrews@gtlaw.com",
+ "EmailDisclaimer": "javascript:window.open('/EmailDisclaimer?emailprefix=Tyler.Andrews&emaildomain=gtlaw.com','disclaimer','height=540,width=640,location=no,menubar=no,resizable=no,scrollbars=no,toolbar=no,status=no,left=100,top=100');void(0);",
+ "EmailLink": "<a href=\"javascript:window.open('/EmailDisclaimer?emailprefix=Tyler.Andrews&emaildomain=gtlaw.com','disclaimer','height=540,width=640,location=no,menubar=no,resizable=no,scrollbars=no,toolbar=no,status=no,left=100,top=100');void(0);\" class='email'>Tyler.Andrews@gtlaw.com</a>",
+ "Type": null,
+ "Locations": [
+  {
+   "Title": "Orange County",
+   "Url": "/en/locations/orange-county"
+  }
+ ],
+ "Services": [
+  {
+   "Title": "Litigation",
+   "Url": "/en/capabilities/litigation"
+  }
+ ],
+ "Date": "",
+ "Abstract": null,
+ "ReadTime": null,
+ "Source": null,
+ "ButtonLabel": null,
+ "Title": "Shareholder",
+ "StartDate": null,
+ "IkDate": null,
+ "SortDate": "0001-01-01T00:00:00",
+ "EventPresentationName": null
+}
