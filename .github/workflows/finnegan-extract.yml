@@ -2,6 +2,12 @@ name: Finnegan Extract
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - arena/93837e65-firecrawl
+    paths:
+      - .github/workflows/finnegan-extract.yml
+      - .github/scripts/finnegan_extract.py
 
 jobs:
   extract:
