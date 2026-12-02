@@ -2,26 +2,26 @@ name: kts-scrape
 on:
   push:
     paths:
-      - 'scripts/kts_scout.py'
+      - 'scripts/kts_scrape.py'
       - '.github/workflows/kts-scrape.yml'
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
-  scout:
+  scrape:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
-      - name: Run KTS scout
-        run: python3 scripts/kts_scout.py
+      - name: Scrape KTS people directory
+        run: python3 scripts/kts_scrape.py
       - name: Save artifacts
         if: always()
         run: |
           git config user.name "kts-bot"
           git config user.email "kts-bot@users.noreply.github.com"
-          for f in kts_*; do [ -e "$f" ] && git add -f "$f"; done
-          git commit -m "chore: kts scrape scout artifacts" || echo none
+          git add -f kts_people.csv kts_people_raw.txt kts_scrape_log.txt kts_STATUS.md 2>/dev/null || true
+          git commit -m "chore: save KTS directory scrape" || echo none
           git push origin HEAD:${{ github.ref_name }}
