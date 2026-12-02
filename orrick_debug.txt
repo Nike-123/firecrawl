@@ -1,4 +1,18 @@
-OK 200 213138 https://www.orrick.com/en/People?p=Intellectual+Property&t=personnel&pg=1
-mailto_count 0
-h3_count 36
-items_matching 128
+Intellectual Property pg 1 total 128 cards 12
+Intellectual Property pg 2 total 128 cards 12
+Intellectual Property pg 3 total 128 cards 12
+Intellectual Property pg 4 total 128 cards 12
+Intellectual Property pg 5 total 128 cards 12
+Intellectual Property pg 6 total 128 cards 12
+Intellectual Property pg 7 total 128 cards 12
+Intellectual Property pg 8 total 128 cards 12
+Intellectual Property pg 9 total 128 cards 12
+Intellectual Property pg 10 total 128 cards 12
+Intellectual Property pg 11 total 128 cards 8
+Intellectual Property pg 12 total 128 cards 0
+Trademark, Copyright & Media pg 1 total 43 cards 12
+Trademark, Copyright & Media pg 2 total 43 cards 12
+Trademark, Copyright & Media pg 3 total 43 cards 12
+Trademark, Copyright & Media pg 4 total 43 cards 7
+Trademark, Copyright & Media pg 5 total 43 cards 0
+TOTAL 171 with_email 171 unique_emails 130 no_email 0
