@@ -1,9 +1,21 @@
-OK 200 76903 https://api.microlink.io/?url=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople&data.html.selector=body&data.html.attr=oute
-microlink_html len 76903 cf_challenge False coveo True organizationId False
-HTTPERR 522 https://api.codetabs.com/v1/proxy/?quest=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'<!DOCTYPE html>\n<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->\n<!--[if I'
-HTTPERR 522 https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'<!DOCTYPE html>\n<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->\n<!--[if I'
-HTTPERR 403 https://corsproxy.io/?https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'{"success":false,"status":403,"error":"keyless_legacy_url","message":"Anonymous legacy proxy URLs ar'
-HTTPERR 401 https://corsproxy.io/?url=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'{"error":"A valid API key is required. Get one at https://console.corsproxy.io/"}'
-ERR URLError <urlopen error [Errno -2] Name or service not known> https://thingproxy.freeboard.io/fetch/https://www.goodwinlaw.com/en/people
-HTTPERR 400 https://api.scrape.do/?url=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople b'{"URL":"https://www.goodwinlaw.com/en/people","StatusCode":400,"Message":["\'Token\' is required!","Yo'
-BEST None
+OK 200 149779 https://api.microlink.io/?url=https%3A%2F%2Fwww.goodwinlaw.com%2Fen%2Fpeople&data.head.selector=head&data.head.attr=outerHTML&data.body.sele
+HEAD len 71211
+SCRIPTS 18
+  S https://siteimproveanalytics.com/js/siteanalyze_61282325.js
+  S https://www.clarity.ms/tag/erkf8fyqpy
+  S https://www.googletagmanager.com/gtm.js?id=GTM-K96BH8J
+  S https://www.goodwinlaw.com/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js
+  S https://cdn.cookielaw.org/consent/f7d99e4b-32a1-4876-9e73-e0f0fec8d4ef/OtAutoBlock.js
+  S https://www.goodwinlaw.com/_next/static/chunks/webpack-9c47d03355de9a37.js
+  S https://www.goodwinlaw.com/_next/static/chunks/framework-d6604b5f6a9c7a93.js
+  S https://www.goodwinlaw.com/_next/static/chunks/main-265d2cdceeb947f7.js
+  S https://www.goodwinlaw.com/_next/static/chunks/pages/_app-9d26e8a37338bcb3.js
+  S https://www.goodwinlaw.com/_next/static/chunks/29107295-ed09cf89fb40174f.js
+  S https://www.goodwinlaw.com/_next/static/chunks/94726e6d-a126eb2ade992858.js
+  S https://www.goodwinlaw.com/_next/static/chunks/586-b33f9ca980867ee2.js
+  S https://www.goodwinlaw.com/_next/static/chunks/3654-d9d37f74980378f1.js
+  S https://www.goodwinlaw.com/_next/static/chunks/3277-dfb7f8c19246dacc.js
+  S https://www.goodwinlaw.com/_next/static/chunks/pages/%5B%5B...path%5D%5D-e591dc7b43ee3624.js
+  S https://www.goodwinlaw.com/_next/static/cfWBLa5jH7AkTMOWs2Z7s/_buildManifest.js
+  S https://www.goodwinlaw.com/_next/static/cfWBLa5jH7AkTMOWs2Z7s/_ssgManifest.js
+  S https://cdn.cookielaw.org/scripttemplates/202510.2.0/otBannerSdk.js

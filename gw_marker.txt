@@ -1,2 +1,2 @@
-marker Wed Dec  2 08:40:20 UTC 2026 cwd=/home/runner/work/firecrawl/firecrawl
+marker Wed Dec  2 08:42:01 UTC 2026 cwd=/home/runner/work/firecrawl/firecrawl
 Python 3.14.4
