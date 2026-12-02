@@ -1,2 +1,8 @@
-PW len 269 has_items False
-PW FAIL JSONDecodeError Expecting value: line 1 column 1 (char 0)
+TITLE Just a moment...
+BODY_HEAD www.sternekessler.com Performing security verification  This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.  Ra
+FETCH len 14018 head 200::{"items":[{"id":672,"permalink":"https:\/\/www.sternekessler.com\/professionals\/paul-ainsworth\/","name":"Paul A. 
+STATUS 200
+ITEMS 16
+with_email 16 unique 16
+positions [('Director', 16)]
+no_email []
