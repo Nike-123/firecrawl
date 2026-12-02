@@ -1,5 +1,45 @@
-HTTPERR 403 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395 b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta htt'
-HTTPERR 403 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395 b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta htt'
-HTTPERR 403 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395 b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta htt'
-HTTPERR 403 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395 b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta htt'
-HTTPERR 403 https://www.gtlaw.com/en/professionals?services=e9daf62b-974d-49e8-bca3-27df9df74c97%7C736f7526-b67e-46e9-a395 b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta htt'
+python 3.14.4
+curl_cffi import fail:
+Traceback (most recent call last):
+  File "/home/runner/work/firecrawl/firecrawl/scripts/gt_scout.py", line 19, in <module>
+    from curl_cffi import requests as creq
+ModuleNotFoundError: No module named 'curl_cffi'
+
+pip install ['curl_cffi']
+pip rc 0  
+curl_cffi still fail:
+Traceback (most recent call last):
+  File "/home/runner/work/firecrawl/firecrawl/scripts/gt_scout.py", line 19, in <module>
+    from curl_cffi import requests as creq
+ModuleNotFoundError: No module named 'curl_cffi'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/firecrawl/firecrawl/scripts/gt_scout.py", line 26, in <module>
+    from curl_cffi import requests as creq
+ModuleNotFoundError: No module named 'curl_cffi'
+
+cloudscraper fail, installing
+pip install ['cloudscraper']
+pip rc 0  
+cloudscraper still fail:
+ts as creq
+ModuleNotFoundError: No module named 'curl_cffi'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/firecrawl/firecrawl/scripts/gt_scout.py", line 32, in <module>
+    import cloudscraper
+ModuleNotFoundError: No module named 'cloudscraper'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/firecrawl/firecrawl/scripts/gt_scout.py", line 39, in <module>
+    import cloudscraper
+ModuleNotFoundError: No module named 'cloudscraper'
+
+FETCHER None
+no fetcher
