@@ -1,0 +1,29 @@
+pip 0 
+listing 200 182642
+page 0 cards 12 new 12 collected 12
+page 12 cards 12 new 12 collected 24
+page 24 cards 12 new 12 collected 36
+page 36 cards 12 new 12 collected 48
+page 48 cards 12 new 12 collected 60
+page 60 cards 12 new 12 collected 72
+page 72 cards 12 new 12 collected 84
+page 84 cards 12 new 12 collected 96
+page 96 cards 12 new 12 collected 108
+page 108 cards 12 new 12 collected 120
+page 120 cards 12 new 12 collected 132
+page 132 cards 12 new 12 collected 144
+page 144 cards 12 new 12 collected 156
+page 156 cards 12 new 12 collected 168
+page 168 cards 12 new 12 collected 180
+page 180 cards 12 new 12 collected 192
+page 192 cards 12 new 12 collected 204
+page 204 cards 12 new 12 collected 216
+page 216 cards 12 new 12 collected 228
+page 228 cards 12 new 12 collected 240
+page 240 cards 12 new 12 collected 252
+page 252 cards 12 new 12 collected 264
+page 264 cards 12 new 12 collected 276
+page 276 cards 12 new 12 collected 288
+page 288 cards 2 new 2 collected 290
+TOTAL 290 end 290
+CSV_ROWS 290 UNIQUE_EMAILS 290 FILTERED_RECORDS 290 NO_EMAIL_COUNT 0
