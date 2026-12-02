@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/orrick-scrape.yml'
+      - 'scripts/orrick_scrape.py'
   workflow_dispatch:
 
 permissions:
@@ -19,67 +20,13 @@ jobs:
           ref: ${{ github.ref_name }}
 
       - name: Scrape Orrick people
-        run: |
-          python3 - <<'PY'
-          import re, time, html, urllib.request
-
-          HDRS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
-                  "Accept": "text/html,application/xhtml+xml"}
-
-          def get(url, tries=3):
-              for i in range(tries):
-                  try:
-                      req = urllib.request.Request(url, headers=HDRS)
-                      with urllib.request.urlopen(req, timeout=60) as r:
-                          return r.read().decode("utf-8", "replace")
-                  except Exception as e:
-                      print("ERR", url, e, flush=True)
-                      time.sleep(2 + 2 * i)
-              return None
-
-          BASE = "https://www.orrick.com/en/People?t=personnel"
-          FILTERS = {
-              "Intellectual Property": "https://www.orrick.com/en/People?p=Intellectual+Property&t=personnel",
-              "Trademark, Copyright & Media": "https://www.orrick.com/People?p=Trademark%252c%2BCopyright%2B%2526%2BMedia&t=personnel",
-          }
-
-          def strip_tags(s):
-              s = re.sub(r"<br\s*/?>", " ", s)
-              s = re.sub(r"<[^>]+>", " ", s)
-              s = html.unescape(s)
-              return re.sub(r"\s+", " ", s).strip()
-
-          rows = []
-          for label, base in FILTERS.items():
-              pg = 1
-              while pg <= 25:
-                  url = base + "&pg=%d" % pg
-                  page = get(url)
-                  if not page:
-                      break
-                  m = re.search(r"([\d,]+)\s+items matching", page)
-                  total = m.group(1) if m else "?"
-                  # each card: <h3>...</h3> ... mailto:email
-                  cards = re.findall(r"<h3[^>]*>(.*?)</h3>(.*?)mailto:([^\"'?>]+)", page, re.S)
-                  print(f"{label} pg={pg} total={total} cards={len(cards)}", flush=True)
-                  if not cards:
-                      break
-                  for head, mid, email in cards:
-                      txt = strip_tags(head)
-                      rows.append((txt, email.strip(), label))
-                  pg += 1
-                  time.sleep(0.3)
-
-          with open("orrick_raw.txt", "w", encoding="utf-8") as f:
-              for name, email, label in rows:
-                  f.write(f"{name}|{email}|{label}\n")
-          print("TOTAL", len(rows), "unique_emails", len({r[1].lower() for r in rows}), flush=True)
-          PY
+        run: python3 scripts/orrick_scrape.py
 
       - name: Commit results
+        if: always()
         run: |
           git config user.name "orrick-bot"
           git config user.email "orrick-bot@users.noreply.github.com"
-          git add orrick_raw.txt
+          git add -A orrick_raw.txt orrick_debug.txt orrick_page1.html || true
           git commit -m "chore: orrick ip+tm raw scrape" || echo "nothing to commit"
-          git push
+          git push || echo "push failed"
