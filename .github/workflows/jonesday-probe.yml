@@ -2,6 +2,11 @@ name: Jones Day connectivity probe
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - arena/db4c6ab3-firecrawl
+    paths:
+      - .github/workflows/jonesday-probe.yml
 
 permissions:
   contents: write
@@ -16,6 +21,7 @@ jobs:
           mkdir -p probe
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
           curl -sS -L --compressed --max-time 60 -A "$UA" 'https://www.jonesday.com/en/lawyers?sort=%40fieldz95xlevelsort%20ascending&f:@facetz95xpractice=%5BIntellectual%20Property%5D' -o probe/lawyers.html -w 'lawyers status=%{http_code} bytes=%{size_download}\n' || true
+          echo "probe run $(date -u)" > probe/run.txt
           for slug in m/meng-katherine a/arnett-charles h/hertzberg-otto l/lin-jennifer j/nicole-newman l/greg-lanier y/wenhua-yu d/marta-delgado-echevarria l/h-albert-liou p/s-christian-platt w/dorothee-weberbruls v/cordtmagnus-van-geunsrosch; do
             name=$(echo "$slug" | tr '/' '_')
             curl -sS -L --compressed --max-time 60 -A "$UA" "https://www.jonesday.com/en/lawyers/$slug" -o "probe/$name.html" -w "$slug status=%{http_code} bytes=%{size_download}\n" || true
