@@ -1,50 +1,41 @@
-import re, json, urllib.request, urllib.error, urllib.parse
+import re, json, urllib.request, urllib.error
 
 LOG = []
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 
-
 def log(*a):
     line = " ".join(str(x) for x in a)
-    print(line, flush=True)
-    LOG.append(line)
+    print(line, flush=True); LOG.append(line)
 
-
-def fetch(url, headers=None, timeout=120):
-    h = {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8"}
-    if headers:
-        h.update(headers)
-    req = urllib.request.Request(url, headers=h)
+def fetch(url, timeout=120):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            body = r.read().decode("utf-8", "replace")
-            log("OK", r.status, len(body), url[:140])
-            return body
+            return r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
-        log("HTTPERR", e.code, url[:140], e.read()[:100])
+        log("HTTPERR", e.code, url[:120]); 
     except Exception as e:
-        log("ERR", type(e).__name__, str(e)[:120], url[:140])
+        log("ERR", type(e).__name__, str(e)[:100], url[:120])
     return None
 
+chunks = [
+ "https://www.goodwinlaw.com/_next/static/chunks/main-265d2cdceeb947f7.js",
+ "https://www.goodwinlaw.com/_next/static/chunks/pages/_app-9d26e8a37338bcb3.js",
+ "https://www.goodwinlaw.com/_next/static/chunks/586-b33f9ca980867ee2.js",
+ "https://www.goodwinlaw.com/_next/static/chunks/3654-d9d37f74980378f1.js",
+ "https://www.goodwinlaw.com/_next/static/chunks/3277-dfb7f8c19246dacc.js",
+ "https://www.goodwinlaw.com/_next/static/chunks/pages/%5B%5B...path%5D%5D-e591dc7b43ee3624.js",
+]
+for c in chunks:
+    b = fetch(c)
+    if not b:
+        continue
+    low = b.lower()
+    log("chunk", c.split('/')[-1], len(b), "coveo", low.count("coveo"), "orgid", low.count("organizationid"), "searchtoken", low.count("searchtoken"))
+    for pat in ["organizationid", "searchtoken", "platform.cloud.coveo", "coveoapi", "apikey"]:
+        i = low.find(pat)
+        if i > 0:
+            log("   CTX", pat, b[max(0,i-200):i+260].replace("\n"," "))
 
-T = urllib.parse.quote("https://www.goodwinlaw.com/en/people", safe="")
-ml = fetch(f"https://api.microlink.io/?url={T}&data.head.selector=head&data.head.attr=outerHTML&data.body.selector=body&data.body.attr=outerHTML")
-if ml:
-    open("gw_probe_head.json", "w", encoding="utf-8").write(ml)
-    try:
-        d = json.loads(ml)
-        head = (d.get("data") or {}).get("head") or ""
-        log("HEAD len", len(head))
-        srcs = re.findall(r'<script[^>]+src="([^"]+)"', head)
-        log("SCRIPTS", len(srcs))
-        for s in srcs:
-            log("  S", s)
-        for pat in ["organizationId", "coveo", "COVEO", "searchToken", "apiKey"]:
-            if pat.lower() in head.lower():
-                i = head.lower().find(pat.lower())
-                log("HIT", pat, head[max(0, i - 200):i + 300].replace("\n", " "))
-    except Exception as e:
-        log("PARSE ERR", e)
-
-with open("gw_scout.txt", "w", encoding="utf-8") as f:
-    f.write("\n".join(LOG) + "\n")
+with open("gw_scout.txt","w",encoding="utf-8") as f:
+    f.write("\n".join(LOG)+"\n")
