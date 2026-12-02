@@ -1,0 +1,30 @@
+name: Jones Day connectivity probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public pages
+        run: |
+          mkdir -p probe
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+          curl -sS -L --compressed --max-time 60 -A "$UA" 'https://www.jonesday.com/en/lawyers?sort=%40fieldz95xlevelsort%20ascending&f:@facetz95xpractice=%5BIntellectual%20Property%5D' -o probe/lawyers.html -w 'lawyers status=%{http_code} bytes=%{size_download}\n' || true
+          for slug in m/meng-katherine a/arnett-charles h/hertzberg-otto l/lin-jennifer j/nicole-newman l/greg-lanier y/wenhua-yu d/marta-delgado-echevarria l/h-albert-liou p/s-christian-platt w/dorothee-weberbruls v/cordtmagnus-van-geunsrosch; do
+            name=$(echo "$slug" | tr '/' '_')
+            curl -sS -L --compressed --max-time 60 -A "$UA" "https://www.jonesday.com/en/lawyers/$slug" -o "probe/$name.html" -w "$slug status=%{http_code} bytes=%{size_download}\n" || true
+          done
+          curl -sS -L --compressed --max-time 60 -A "$UA" 'https://www.jonesday.com/coveo/rest/search/v2?q=&numberOfResults=1&aq=%40facetz95xpractice%3D%3D%22Intellectual%20Property%22%20AND%20%40z95xtemplatename%3D%3D%22Lawyer%22&cq=%40z95xdatabase%3D%3D%22web%22' -o probe/coveo.json -w 'coveo status=%{http_code} bytes=%{size_download}\n' || true
+      - name: Commit probe files
+        run: |
+          git config user.name "Ergo"
+          git config user.email "ergo@localhost"
+          git add -f probe
+          git commit -m "Add Jones Day probe evidence" || echo "No changes to commit"
+          git push origin HEAD:arena/db4c6ab3-firecrawl
