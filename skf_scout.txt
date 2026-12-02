@@ -1,5 +1,22 @@
-HTTPERR 403 https://www.sternekessler.com/wp-json/ b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Typ'
-HTTPERR 403 https://www.sternekessler.com/wp-json/wp/v2/professionals?per_page=5 b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Typ'
-HTTPERR 403 https://www.sternekessler.com/wp-json/skf/v1/professionals b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Typ'
-HTTPERR 403 https://www.sternekessler.com/wp-json/skf/v1/professionals?page=1 b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Typ'
-HTTPERR 403 https://www.sternekessler.com/professionals/ b'<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Typ'
+ML success https://www.sternekessler.com/professionals/
+PAGE len 258319
+PAT wp-json 0
+PAT admin-ajax 0
+PAT graphql 0
+PAT /api/ 0
+PAT skf 0
+PAT professionals 73
+   ctx ">  	<!-- This site is optimized with the Yoast SEO Premium plugin v28.7 (Yoast SEO v28.7) - https://yoast.com/product/yoast-seo-premium-wordpress/ --> 	<title>Professionals | Sterne Kessler</title> 	<meta name="description" content="Sterne Kessler’s IP professionals bring extensive experience in litigation, patent and trademark prosecuti
+   ctx ttps://yoast.com/product/yoast-seo-premium-wordpress/ --> 	<title>Professionals | Sterne Kessler</title> 	<meta name="description" content="Sterne Kessler’s IP professionals bring extensive experience in litigation, patent and trademark prosecution, PTAB, and comprehensive IP strategy."> 	<link rel="canonical" href="https://www.sternekess
+SCRIPTS 11
+  S https://www.sternekessler.com/wp/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+  S https://cdn.cookielaw.org/consent/01944c35-d660-7238-a32a-fc66dbc302cf/OtAutoBlock.js
+  S https://cdn.cookielaw.org/scripttemplates/otSDKStub.js
+  S https://www.googletagmanager.com/gtag/js?id=G-T44T0PJKTB
+  S https://cdn.cookielaw.org/scripttemplates/202610.1.0/otBannerSdk.js
+  S https://www.sternekessler.com/app/themes/sternekessler/dist/main.js?ver=80a4d579834850f707cd8e57d898036fdbf50cc29a780a911df72ab8e82cbe4e
+  S https://www.sternekessler.com/app/themes/sternekessler/dist/vendor/bootstrap.bundle.min.js?ver=5.2.3
+  S https://www.sternekessler.com/app/themes/sternekessler/dist/vendor/slick.min.js?ver=1.8.1
+  S https://www.sternekessler.com/app/themes/sternekessler/dist/vendor/select2.min.js?ver=4.0.13
+  S https://www.sternekessler.com/app/themes/sternekessler/dist/vendor/wow.min.js?ver=7.1.3
+  S https://js.hs-scripts.com/22237244.js?integration=WordPress&amp;ver=11.3.75
