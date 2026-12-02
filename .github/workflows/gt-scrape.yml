@@ -2,7 +2,7 @@ name: gt-scrape
 on:
   push:
     paths:
-      - 'scripts/gt_scout.py'
+      - 'scripts/gt_api.py'
       - 'scripts/gt_scrape.py'
       - '.github/workflows/gt-scrape.yml'
   workflow_dispatch:
@@ -18,7 +18,7 @@ jobs:
           ref: ${{ github.ref_name }}
       - name: Run
         run: |
-          if [ -f scripts/gt_scrape.py ]; then python3 scripts/gt_scrape.py; else python3 scripts/gt_scout.py; fi
+          if [ -f scripts/gt_scrape.py ]; then python3 scripts/gt_scrape.py; else python3 scripts/gt_api.py; fi
       - name: Commit
         if: always()
         run: |
