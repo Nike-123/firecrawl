@@ -27,6 +27,15 @@ jobs:
             curl -sS -L --compressed --max-time 60 -A "$UA" "https://www.jonesday.com/en/lawyers/$slug" -o "probe/$name.html" -w "$slug status=%{http_code} bytes=%{size_download}\n" || true
           done
           curl -sS -L --compressed --max-time 60 -A "$UA" 'https://www.jonesday.com/coveo/rest/search/v2?q=&numberOfResults=1&aq=%40facetz95xpractice%3D%3D%22Intellectual%20Property%22%20AND%20%40z95xtemplatename%3D%3D%22Lawyer%22&cq=%40z95xdatabase%3D%3D%22web%22' -o probe/coveo.json -w 'coveo status=%{http_code} bytes=%{size_download}\n' || true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install browser driver
+        run: npm install --prefix /tmp/browser puppeteer-core@24
+      - name: Render lawyer page and capture query
+        env:
+          NODE_PATH: /tmp/browser/node_modules
+        run: node .github/scripts/jonesday_browser_probe.mjs
       - name: Commit probe files
         run: |
           git config user.name "Ergo"
