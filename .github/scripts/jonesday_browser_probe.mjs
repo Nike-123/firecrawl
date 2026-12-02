@@ -1,11 +1,11 @@
 import fs from 'node:fs';
-import puppeteer from 'puppeteer-core';
+import { createRequire } from 'node:module';
 
 const outDir = 'probe/browser';
 fs.mkdirSync(outDir, { recursive: true });
-const executablePath = process.env.CHROME_PATH || '/usr/bin/google-chrome';
+const require = createRequire(import.meta.url);
+const puppeteer = require(process.env.PUPPETEER_PATH || '/tmp/browser/node_modules/puppeteer');
 const browser = await puppeteer.launch({
-  executablePath,
   headless: true,
   args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
 });

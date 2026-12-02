@@ -31,15 +31,25 @@ jobs:
         with:
           node-version: "22"
       - name: Install browser driver
-        run: npm install --prefix /tmp/browser puppeteer-core@24
-      - name: Render lawyer page and capture query
         env:
-          NODE_PATH: /tmp/browser/node_modules
-        run: node .github/scripts/jonesday_browser_probe.mjs
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+        run: npm install --prefix /tmp/browser puppeteer@24
+      - name: Render lawyer page and capture query
+        continue-on-error: true
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+          PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
+        run: |
+          mkdir -p probe/browser
+          node .github/scripts/jonesday_browser_probe.mjs 2>&1 | tee probe/browser/run.log
+      - name: Verify profile names and emails
+        continue-on-error: true
+        run: node .github/scripts/jonesday_profile_verify.mjs 2>&1 | tee verification-run.log
       - name: Commit probe files
+        if: always()
         run: |
           git config user.name "Ergo"
           git config user.email "ergo@localhost"
-          git add -f probe
+          git add -f probe verification verification-run.log
           git commit -m "Add Jones Day probe evidence" || echo "No changes to commit"
           git push origin HEAD:arena/db4c6ab3-firecrawl
