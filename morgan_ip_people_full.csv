@@ -1,12 +1,15 @@
 first_name,last_name,email,full_name,title,office,profile_url
 Michael,Abernathy,mike.abernathy@morganlewis.com,Michael J. Abernathy,Partner,Chicago,https://www.morganlewis.com/bios/mikeabernathy
+Hye,Ahn,hyehyun.ahn@morganlewis.com,"Hye Hyun Ahn, Ph.D.",Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/hyehyunahn
 Jonathan,Albano,jonathan.albano@morganlewis.com,Jonathan M. Albano,Partner,Boston,https://www.morganlewis.com/bios/jonathanalbano
 Lindsay,Allen,lindsay.allen@morganlewis.com,Lindsay Allen,Partner,"Washington, DC",https://www.morganlewis.com/bios/lindsayallen
 Yousef,Almesad,yousef.almesad@morganlewis.com,Yousef Almesad,Associate,"Washington, DC",https://www.morganlewis.com/bios/yousefalmesad
+Stephen,Altieri,stephen.altieri@morganlewis.com,"Stephen L. Altieri, Ph.D.",Partner,Boston,https://www.morganlewis.com/bios/stephenaltieri
 Kristin,Altoff,kristin.altoff@morganlewis.com,Kristin H. Altoff,Partner,"Washington, DC",https://www.morganlewis.com/bios/kaltoff
 Jeremy,Anapol,jeremy.anapol@morganlewis.com,Jeremy A. Anapol,Partner,Orange County,https://www.morganlewis.com/bios/jeremyanapol
 Ksenia,Andreeva,ksenia.andreeva@morganlewis.com,Ksenia Andreeva,Partner,Dubai,https://www.morganlewis.com/bios/kandreeva
 Benjamin,Anger,ben.anger@morganlewis.com,Benjamin B. Anger,Partner,Orange County,https://www.morganlewis.com/bios/benanger
+Andrew,Antczak,andrew.antczak@morganlewis.com,"Andrew J. Antczak, Ph.D.",Partner,Philadelphia,https://www.morganlewis.com/bios/aantczak
 Motonori,Araki,moto.araki@morganlewis.com,Motonori Araki,Partner,Tokyo,https://www.morganlewis.com/bios/motoaraki
 Christopher,Archer,christopher.archer@morganlewis.com,Christopher C. Archer,Partner,Philadelphia,https://www.morganlewis.com/bios/carcher
 Saksham,Badyal,saksham.badyal@morganlewis.com,Saksham Badyal,Associate,Silicon Valley,https://www.morganlewis.com/bios/sakshambadyal
@@ -14,16 +17,23 @@ Asem,Bakenova,asem.bakenova@morganlewis.com,Asem B. Bakenova,Partner,Astana,http
 Conor,Ball,conor.ball@morganlewis.com,Conor S. Ball,Associate,San Francisco,https://www.morganlewis.com/bios/conorball
 Michael,Barboun,michael.barboun@morganlewis.com,Michael Barboun,Associate,Philadelphia,https://www.morganlewis.com/bios/michaelbarboun
 Griffin,Barnett,griffin.barnett@morganlewis.com,Griffin M. Barnett,Of Counsel,"Washington, DC",https://www.morganlewis.com/bios/griffinbarnett
-Louis,"Beardell,",louis.beardell@morganlewis.com,"Louis W. Beardell, Jr.",Partner,Philadelphia,https://www.morganlewis.com/bios/lbeardell
+Louis,Beardell,louis.beardell@morganlewis.com,"Louis W. Beardell, Jr.",Partner,Philadelphia,https://www.morganlewis.com/bios/lbeardell
+Drew,Bennett,drew.bennett@morganlewis.com,"Drew Bennett, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/drewbennett
 Natalie,Bennett,natalie.bennett@morganlewis.com,Natalie A. Bennett,Partner,"Washington, DC",https://www.morganlewis.com/bios/nataliebennett
+David,Bernstein,david.p.bernstein@morganlewis.com,"David Bernstein, Ph.D.",Associate,Seattle,https://www.morganlewis.com/bios/dpbernstein
+Christopher,Betti,christopher.betti@morganlewis.com,"Christopher J. Betti, Ph.D.",Partner,Chicago,https://www.morganlewis.com/bios/christopherbetti
+Kulraj,Bhangra,kulraj.bhangra@morganlewis.com,"Kulraj Singh Bhangra, Ph.D.",Associate,London,https://www.morganlewis.com/bios/kulrajbhangra
 Claire,Bispo,claire.bispo@morganlewis.com,Claire Bispo,Associate,San Francisco,https://www.morganlewis.com/bios/clairebispo
+Kristjan,Bloudoff,kristjan.bloudoff@morganlewis.com,"Kristjan Bloudoff, Ph.D.",Associate,London,https://www.morganlewis.com/bios/kristjanbloudoff
 Christian,Boettcher,christian.boettcher@morganlewis.com,Christian Boettcher,Associate,Orange County,https://www.morganlewis.com/bios/christianboettcher
 Nick,Bolter,nick.bolter@morganlewis.com,Nick Bolter,Partner,London,https://www.morganlewis.com/bios/nickbolter
 Dion,Bregman,dion.bregman@morganlewis.com,Dion M. Bregman,Partner,Silicon Valley,https://www.morganlewis.com/bios/dbregman
 Calvin,Brien,calvin.brien@morganlewis.com,Calvin M. Brien,Associate,"Washington, DC",https://www.morganlewis.com/bios/calvinbrien
 Mathilde,Carle,mathilde.carle@morganlewis.com,Mathilde Carle,Partner,Paris,https://www.morganlewis.com/bios/mathildecarle
 Kathryn,Chesnick,kathryn.chesnick@morganlewis.com,Kathryn Chesnick,Patent Agent,Chicago,https://www.morganlewis.com/bios/kathrynchesnick
+Min,Choi,min.choi@morganlewis.com,"Min Choi, Ph.D.",Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/minchoi
 Catherine,Chou,catherine.chou@morganlewis.com,Catherine S. Chou,Of Counsel,Silicon Valley,https://www.morganlewis.com/bios/catherinechou
+Evelyn,Chou,evelyn.chou@morganlewis.com,"Evelyn S. Chou, Ph.D.",Patent Agent,San Francisco,https://www.morganlewis.com/bios/evelynchou
 Emily,Coury,emily.coury@morganlewis.com,Emily Coury,Associate,Boston,https://www.morganlewis.com/bios/emilycoury
 Isabella,Couture,isabella.couture@morganlewis.com,Isabella Couture,Patent Agent,Boston,https://www.morganlewis.com/bios/isabellacouture
 Douglas,Crisman,douglas.crisman@morganlewis.com,Douglas J. Crisman,Partner,Silicon Valley,https://www.morganlewis.com/bios/dcrisman
@@ -39,18 +49,23 @@ Maria,Doukas,maria.doukas@morganlewis.com,Maria E. Doukas,Partner,Chicago,https:
 Kyle,Downes,kyle.downes@morganlewis.com,Kyle Downes,Associate,Silicon Valley,https://www.morganlewis.com/bios/kyledownes
 Rachelle,Dubow,rachelle.dubow@morganlewis.com,Rachelle A. Dubow,Partner,Boston,https://www.morganlewis.com/bios/rachelledubow
 Amy,Dudash,amy.dudash@morganlewis.com,Amy M. Dudash,Of Counsel,Wilmington,https://www.morganlewis.com/bios/adudash
+Chantal,Edde,chantal.edde@morganlewis.com,"Chantal Francis Edde, Ph.D.",Senior Patent Agent,Philadelphia,https://www.morganlewis.com/bios/chantaledde
 Daniel,Emam,daniel.emam@morganlewis.com,Daniel J. Emam,Associate,Seattle,https://www.morganlewis.com/bios/danielemam
 Benjamin,Everton,benjamin.everton@morganlewis.com,Benjamin Everton,Partner,Orange County,https://www.morganlewis.com/bios/benjamineverton
 Ramyar,Farid,ramyar.farid@morganlewis.com,Ramyar M. Farid,Of Counsel,"Washington, DC",https://www.morganlewis.com/bios/ramyarfarid
 Jacqueline,Feigl,jacqueline.feigl@morganlewis.com,Jacqueline Feigl,Associate,Munich,https://www.morganlewis.com/bios/jacquelinefeigl
 Karon,Fowler,karon.fowler@morganlewis.com,Karon N. Fowler,Partner,Chicago,https://www.morganlewis.com/bios/karonfowler
+Alicia,Fraind,alicia.fraind@morganlewis.com,"Alicia M. Fraind, Ph.D.",Patent Agent,Philadelphia,https://www.morganlewis.com/bios/aliciafraind
 Esther,Galan,esther.galan@morganlewis.com,Esther D. Galan,Associate,Los Angeles,https://www.morganlewis.com/bios/esthergalan
+Alyssa,Galvin,alyssa.galvin@morganlewis.com,"Alyssa Galvin, Ph.D.",Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/alyssagalvin
 Colleen,Ganin,colleen.ganin@morganlewis.com,Colleen Ganin,Partner,New York,https://www.morganlewis.com/bios/colleenganin
 Elise,Gao,elise.gao@morganlewis.com,Elise Gao,Associate,Philadelphia,https://www.morganlewis.com/bios/elisegao
+Samuel,Garza,samuel.garza@morganlewis.com,"Samuel Garza, Ph.D.",Patent Agent,San Francisco,https://www.morganlewis.com/bios/samuelgarza
 John,Gaustad,john.gaustad@morganlewis.com,John Gaustad,Of Counsel,San Francisco,https://www.morganlewis.com/bios/johngaustad
 Moushmi,Gazula,moushmi.gazula@morganlewis.com,Moushmi D. Gazula,Associate,Silicon Valley,https://www.morganlewis.com/bios/moushmigazula
 Seth,Gerber,seth.gerber@morganlewis.com,Seth M. Gerber,Partner,Century City,https://www.morganlewis.com/bios/sethgerber
 Jason,Gettleman,jason.gettleman@morganlewis.com,Jason E. Gettleman,Partner,Silicon Valley,https://www.morganlewis.com/bios/jgettleman
+Victor,Ghidu,victor.ghidu@morganlewis.com,"Victor P. Ghidu, Ph.D.",Partner,Philadelphia,https://www.morganlewis.com/bios/victorghidu
 Kandis,Gibson,kandis.gibson@morganlewis.com,Kandis C. Gibson,Associate,"Washington, DC",https://www.morganlewis.com/bios/kandisgibson
 David,Glazer,david.glazer@morganlewis.com,David G. Glazer,Partner,Princeton,https://www.morganlewis.com/bios/dglazer
 Bryan,Goff,bryan.goff@morganlewis.com,Bryan P. Goff,Of Counsel,New York,https://www.morganlewis.com/bios/bryangoff
@@ -58,6 +73,7 @@ Jacob,Gold,jacob.gold@morganlewis.com,Jacob Gold,Associate,Silicon Valley,https:
 Julie,Goldemberg,julie.goldemberg@morganlewis.com,Julie S. Goldemberg,Partner,Philadelphia,https://www.morganlewis.com/bios/jgoldemberg
 Julie,Gonard,julie.gonard@morganlewis.com,Julie Gonard,Of Counsel,Paris,https://www.morganlewis.com/bios/juliegonard
 Alexandra,Good,alexandra.good@morganlewis.com,Alexandra M. Good,Partner,Pittsburgh,https://www.morganlewis.com/bios/alexandragood
+Robert,Goodell,robert.goodell@morganlewis.com,"Robert J. Goodell, Ph.D.",Senior Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/rgoodell
 John,Gorman,john.gorman@morganlewis.com,John V. Gorman,Partner,Wilmington,https://www.morganlewis.com/bios/jgorman
 Amber,Grant,amber.grant@morganlewis.com,Amber Grant,Associate,"Washington, DC",https://www.morganlewis.com/bios/ambergrant
 Andrew,Gray,andrew.gray@morganlewis.com,Andrew J. Gray Iv,Partner,Silicon Valley,https://www.morganlewis.com/bios/agray
@@ -70,8 +86,9 @@ Margaret,Harney,margaret.harney@morganlewis.com,Margaret C. Harney,Patent Agent,
 Gregory,Hartker,greg.hartker@morganlewis.com,Gregory Hartker,Partner,San Francisco,https://www.morganlewis.com/bios/greghartker
 Stacie,Hartman,stacie.hartman@morganlewis.com,Stacie Hartman,Partner,Chicago,https://www.morganlewis.com/bios/staciehartman
 Alexander,Hastings,alex.hastings@morganlewis.com,Alexander B. Hastings,Partner,"Washington, DC",https://www.morganlewis.com/bios/alexhastings
-C.,Hawes,erik.hawes@morganlewis.com,C. Erik  Hawes,Partner,Dallas,https://www.morganlewis.com/bios/ehawes
+Erik,Hawes,erik.hawes@morganlewis.com,C. Erik  Hawes,Partner,Dallas,https://www.morganlewis.com/bios/ehawes
 Brent,Hawkins,brent.hawkins@morganlewis.com,Brent A. Hawkins,Partner,San Francisco,https://www.morganlewis.com/bios/brenthawkins
+Mark,Hayman,mark.hayman@morganlewis.com,"Mark L. Hayman, Ph.D.",Partner,Boston,https://www.morganlewis.com/bios/markhayman
 Hanna,Hedayati,hanna.hedayati@morganlewis.com,Hanna Hedayati,Associate,London,https://www.morganlewis.com/bios/hannahedayati
 Colin,Heideman,colin.heideman@morganlewis.com,Colin B. Heideman,Partner,Seattle,https://www.morganlewis.com/bios/colinheideman
 John,Hemmer,john.hemmer@morganlewis.com,John L. Hemmer,Partner,Philadelphia,https://www.morganlewis.com/bios/jhemmer
@@ -80,38 +97,55 @@ Tawni,Henderson,tawni.henderson@morganlewis.com,Tawni Henderson,Associate,San Fr
 Martin,Henshall,martin.henshall@morganlewis.com,Martin Henshall,Partner,London,https://www.morganlewis.com/bios/martinhenshall
 Mary,Henshaw,mary.henshaw@morganlewis.com,Mary G. Henshaw,Patent Agent,Philadelphia,https://www.morganlewis.com/bios/maryhenshaw
 Joaquin,Hernandez,joaquin.hernandez@morganlewis.com,Joaquin Hernandez,Associate,Miami,https://www.morganlewis.com/bios/joaquinhernandez
+Keli,Holzapfel,keli.holzapfel@morganlewis.com,"Keli Holzapfel, Ph.D.",Associate,Seattle,https://www.morganlewis.com/bios/keliholzapfel
 Mika,Hori,mika.hori@morganlewis.com,Mika Hori,Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/mikahori
 Corey,Houmand,corey.houmand@morganlewis.com,Corey R. Houmand,Partner,Silicon Valley,https://www.morganlewis.com/bios/choumand
 Ahren,Hsu-Hoffman,ahren.hsu-hoffman@morganlewis.com,Ahren C. Hsu-Hoffman,Partner,Silicon Valley,https://www.morganlewis.com/bios/ahsuhoffman
+Hunter,Imlay,hunter.imlay@morganlewis.com,"Hunter D. Imlay, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/hunterimlay
 Ari,Indik,ari.indik@morganlewis.com,Ari S. Indik,Associate,Philadelphia,https://www.morganlewis.com/bios/ariindik
 Katerina,Jacobson,katerina.horajacobson@morganlewis.com,Katerina Hora Jacobson,Associate,Silicon Valley,https://www.morganlewis.com/bios/katerinahorajacobson
 Kiran,Jassal,kiran.jassal@morganlewis.com,Kiran Jassal,Associate,"Washington, DC",https://www.morganlewis.com/bios/kiranjassal
 Eunjean,Je,eunjean.je@morganlewis.com,Eunjean Je,Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/eunjeanje
 Anna,Johnson,anna.johnson@morganlewis.com,Anna Johnson,Associate,Philadelphia,https://www.morganlewis.com/bios/annajohnson
+Jianke,Kang,jianke.kang@morganlewis.com,"Jianke Kang, Ph.D.",Senior Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/jiankekang
 Rahul,Kapoor,rahul.kapoor@morganlewis.com,Rahul Kapoor,Partner,Silicon Valley,https://www.morganlewis.com/bios/rkapoor
 Aliza,Karetnick,aliza.karetnick@morganlewis.com,Aliza R. Karetnick,Partner,Philadelphia,https://www.morganlewis.com/bios/alizakaretnick
+Irene,Kasumba,irene.kasumba@morganlewis.com,"Irene Kasumba, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/irenekasumba
 Michael,Kenneally,michael.kenneally@morganlewis.com,Michael E. Kenneally,Partner,"Washington, DC",https://www.morganlewis.com/bios/michaelkenneally
+Samantha,Kik,samantha.keyportkik@morganlewis.com,"Samantha Keyport Kik, Ph.D.",Patent Agent,Chicago,https://www.morganlewis.com/bios/samanthakeyportkik
+Anne,Kil,anne.kil@morganlewis.com,"Anne Kil, Ph.D.",Patent Agent,Silicon Valley,https://www.morganlewis.com/bios/annekil
+Jeffrey,Killian,jeffrey.killian@morganlewis.com,"Jeffrey G. Killian, Ph.D.",Partner,"Washington, DC",https://www.morganlewis.com/bios/jkillian
 Juliana,Kirby,juliana.kirby@morganlewis.com,Juliana H. Kirby,Associate,"Washington, DC",https://www.morganlewis.com/bios/julianakirby
-A.,Klaber,ben.klaber@morganlewis.com,A. Benjamin Klaber,Partner,Pittsburgh,https://www.morganlewis.com/bios/bklaber
-Dr.,Klett,alex.klett@morganlewis.com,Dr. Alexander R. Klett,Partner,Munich,https://www.morganlewis.com/bios/alexklett
+Benjamin,Klaber,ben.klaber@morganlewis.com,A. Benjamin Klaber,Partner,Pittsburgh,https://www.morganlewis.com/bios/bklaber
+Alexander,Klett,alex.klett@morganlewis.com,Dr. Alexander R. Klett,Partner,Munich,https://www.morganlewis.com/bios/alexklett
 Sadie,Knight,sadie.knight@morganlewis.com,Sadie E. Knight,Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/sadieknight
+Ai,Koh,aileen.koh@morganlewis.com,"Ai Leen Koh, Ph.D.",Associate,Silicon Valley,https://www.morganlewis.com/bios/aileenkoh
+Tae-Woong,Koo,tae-woong.koo@morganlewis.com,"Tae-Woong Koo, Ph.D.",Partner,Silicon Valley,https://www.morganlewis.com/bios/tkoo
+Byungcheol,Kwak,byungcheol.kwak@morganlewis.com,"Byungcheol Kwak, Ph.D.",Associate,Boston,https://www.morganlewis.com/bios/bkwak
 Kristen,Landers,kristen.landers@morganlewis.com,Kristen Landers,Associate,"Washington, DC",https://www.morganlewis.com/bios/kristenlanders
 Soyeon,Laub,karen.laub@morganlewis.com,"Soyeon Pak ""Karen"" Laub",Partner,Orange County,https://www.morganlewis.com/bios/karenlaub
 An,Le,an.le@morganlewis.com,An Le,Associate,Silicon Valley,https://www.morganlewis.com/bios/anle
 Hosang,Lee,hosang.lee@morganlewis.com,Hosang Lee,Partner,"Washington, DC",https://www.morganlewis.com/bios/hosanglee
+Shawn,Lee,shawn.lee@morganlewis.com,"Shawn Lee, Ph.D.",Patent Agent,Philadelphia,https://www.morganlewis.com/bios/shawnlee
 Timmy,Lee,timmy.lee@morganlewis.com,Timmy Lee,Associate,Silicon Valley,https://www.morganlewis.com/bios/timmylee
 Alan,Leeds,alan.leeds@morganlewis.com,Alan B. Leeds,Partner,Princeton,https://www.morganlewis.com/bios/aleeds
 Richard,Leung,richard.leung@morganlewis.com,Richard L. Leung,Senior Patent Agent,Philadelphia,https://www.morganlewis.com/bios/rleung
 Liya,Levin,liya.levin@morganlewis.com,Liya Levin,Associate,Chicago,https://www.morganlewis.com/bios/liyalevin
+Xiaoqian,Li,charlotte.li@morganlewis.com,"Xiaoqian (Charlotte) Li, Ph.D.",Patent Agent,Silicon Valley,https://www.morganlewis.com/bios/charlotteli
+Yuqi,Li,yuqi.li@morganlewis.com,"Yuqi Li, Ph.D.",Associate,Philadelphia,https://www.morganlewis.com/bios/yuqili
 Qian,Liang,qian.liang@morganlewis.com,Qian (Cora) Liang,Managing Associate,Shanghai,https://www.morganlewis.com/bios/qianliang
 Todd,Liao,todd.liao@morganlewis.com,Todd Liao,Partner,Shanghai,https://www.morganlewis.com/bios/toddliao
 Henry,Lo,henry.lo@morganlewis.com,Henry Lo,Senior Technical Specialist,Tokyo,https://www.morganlewis.com/bios/henrylo
 Nicholas,Lo,nicholas.lo@morganlewis.com,Nicholas Lo,Associate,Silicon Valley,https://www.morganlewis.com/bios/nicholaslo
 Wan-Shon,Lo,shon.lo@morganlewis.com,Wan-Shon Lo,Partner,Chicago,https://www.morganlewis.com/bios/shonlo
+Janice,Logan,janice.logan@morganlewis.com,"Janice H. Logan, Ph.D.",Partner,"Washington, DC",https://www.morganlewis.com/bios/janicelogan
 Emily,Lowe,emily.lowe@morganlewis.com,Emily R. Lowe,Of Counsel,Pittsburgh,https://www.morganlewis.com/bios/elowe
 Michael,Lyons,michael.lyons@morganlewis.com,Michael J. Lyons,Partner,Silicon Valley,https://www.morganlewis.com/bios/mlyons
+Christina,Macdougall,christina.macdougall@morganlewis.com,"Christina A. Macdougall, Ph.D.",Partner,San Francisco,https://www.morganlewis.com/bios/cmacdougall
 Calum,Mackenzie,calum.mackenzie@morganlewis.com,Calum Mackenzie,Associate,London,https://www.morganlewis.com/bios/calummackenzie
+Jeffry,Mann,jeffry.mann@morganlewis.com,"Jeffry S. Mann, Ph.D.",Partner,Boston,https://www.morganlewis.com/bios/jmann
 Andrew,Martin,andrew.martin@morganlewis.com,Andrew Martin,Associate,Philadelphia,https://www.morganlewis.com/bios/andrewmartin
+Corine,Martineau,corine.martineau@morganlewis.com,"Corine Martineau, Ph.D.",Patent Agent,Philadelphia,https://www.morganlewis.com/bios/corinemartineau
 Kristina,Martinez,kristina.martinez@morganlewis.com,Kristina Martinez,Associate,Orange County,https://www.morganlewis.com/bios/kristinamartinez
 Christie,Matthaei,christie.matthaei@morganlewis.com,Christie Matthaei,Partner,Seattle,https://www.morganlewis.com/bios/christiematthaei
 Erin,Mcbride,erin.mcbride@morganlewis.com,Erin Mcbride,Associate,Seattle,https://www.morganlewis.com/bios/erinmcbride
@@ -120,10 +154,12 @@ Margaret,Mcgreal,margaret.mcgreal@morganlewis.com,Margaret A. Mcgreal,Senior Att
 Erin,Mcguine,erin.connors@morganlewis.com,Erin Mcguine,Associate,Boston,https://www.morganlewis.com/bios/erinmcguine
 Barbara,Melby,barbara.melby@morganlewis.com,Barbara Murphy Melby,Partner,Philadelphia,https://www.morganlewis.com/bios/bmelby
 Zachary,Messick,zachary.messick@morganlewis.com,Zachary Messick,Associate,Orange County,https://www.morganlewis.com/bios/zacharymessick
-Dr.,Mikyska,christoph.mikyska@morganlewis.com,Dr. Christoph Mikyska,Partner,Munich,https://www.morganlewis.com/bios/christophmikyska
+Christoph,Mikyska,christoph.mikyska@morganlewis.com,Dr. Christoph Mikyska,Partner,Munich,https://www.morganlewis.com/bios/christophmikyska
 Zachary,Miller,zachary.miller@morganlewis.com,Zachary D. Miller,Partner,Chicago,https://www.morganlewis.com/bios/zacharymiller
 Daniel,Mittelstein,daniel.mittelstein@morganlewis.com,Daniel Mittelstein,Associate,Orange County,https://www.morganlewis.com/bios/danielmittelstein
+Corey,Moore,corey.moore@morganlewis.com,"Corey Moore, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/coreymoore
 Cory,Morris,cory.morris@morganlewis.com,Cory Christian Morris,Associate,"Washington, DC",https://www.morganlewis.com/bios/corymorris
+Tanner,Myers,tanner.myers@morganlewis.com,"Tanner Myers, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/tannermyers
 Armen,Nercessian,armen.nercessian@morganlewis.com,Armen Nercessian,Of Counsel,San Francisco,https://www.morganlewis.com/bios/armennercessian
 Alena,Neskoromyuk,alena.neskoromyuk@morganlewis.com,Alena Neskoromyuk,Associate,Dubai,https://www.morganlewis.com/bios/alenaneskoromyuk
 Louis,Nguyen,louis.nguyen@morganlewis.com,Louis T. Nguyen,Of Counsel,San Francisco,https://www.morganlewis.com/bios/louisnguyen
@@ -132,10 +168,12 @@ Brian,O'Donnell,brian.odonnell@morganlewis.com,Brian P. O'Donnell,Partner,Chicag
 Katherine,O'Keefe,katherine.okeefe@morganlewis.com,Katherine B. O'Keefe,Of Counsel,Philadelphia,https://www.morganlewis.com/bios/katherineokeefe
 Toyomi,Ohara,toyomi.ohara@morganlewis.com,Toyomi Ohara,Associate,"Washington, DC",https://www.morganlewis.com/bios/tohara
 Sandhal,Olds,sandhal.olds@morganlewis.com,Sandhal Olds,Patent Agent,Philadelphia,https://www.morganlewis.com/bios/sandhalolds
+Alia,Orbin,alia.orbin@morganlewis.com,"Alia M. Orbin, Ph.D.",Partner,Philadelphia,https://www.morganlewis.com/bios/aliaorbin
 Collin,Park,collin.park@morganlewis.com,Collin W. Park,Partner,"Washington, DC",https://www.morganlewis.com/bios/cpark
 Emmeline,Park,emmeline.park@morganlewis.com,Emmeline Park,Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/emmelinepark
 Gene,Park,gene.park@morganlewis.com,Gene K. Park,Partner,San Francisco,https://www.morganlewis.com/bios/genepark
 Annaliese,Parker,annaliese.parker@morganlewis.com,Annaliese Parker,Associate,Silicon Valley,https://www.morganlewis.com/bios/annalieseparker
+Alison,Patitucci,alison.patitucci@morganlewis.com,"Alison P. Patitucci, Ph.D.",Associate,Philadelphia,https://www.morganlewis.com/bios/alisonpatitucci
 Amelia,Pennington,amelia.pennington@morganlewis.com,Amelia Pennington,Associate,Boston,https://www.morganlewis.com/bios/ameliapennington
 Benjamin,Pensak,benjamin.pensak@morganlewis.com,Benjamin H. Pensak,Partner,Chicago,https://www.morganlewis.com/bios/bpensak
 Alyssa,Pequignot,alyssa.pequignot@morganlewis.com,Alyssa Pequignot,Associate,Chicago,https://www.morganlewis.com/bios/alyssapequignot
@@ -143,58 +181,10 @@ Jacob,Peterson,jacob.peterson@morganlewis.com,Jacob L. Peterson,Partner,Orange C
 Vito,Petretti,vito.petretti@morganlewis.com,Vito Petretti,Partner,Houston,https://www.morganlewis.com/bios/vpetretti
 Benjamin,Pezzner,benjamin.pezzner@morganlewis.com,Benjamin H. Pezzner,Associate,Orange County,https://www.morganlewis.com/bios/benjaminpezzner
 Michael,Pfeuffer,michael.pfeuffer@morganlewis.com,Michael R. Pfeuffer,Senior Attorney,Pittsburgh,https://www.morganlewis.com/bios/michaelpfeuffer
-Ai,Ph.D.,aileen.koh@morganlewis.com,"Ai Leen Koh, Ph.D.",Associate,Silicon Valley,https://www.morganlewis.com/bios/aileenkoh
-Alia,Ph.D.,alia.orbin@morganlewis.com,"Alia M. Orbin, Ph.D.",Partner,Philadelphia,https://www.morganlewis.com/bios/aliaorbin
-Alicia,Ph.D.,alicia.fraind@morganlewis.com,"Alicia M. Fraind, Ph.D.",Patent Agent,Philadelphia,https://www.morganlewis.com/bios/aliciafraind
-Alison,Ph.D.,alison.patitucci@morganlewis.com,"Alison P. Patitucci, Ph.D.",Associate,Philadelphia,https://www.morganlewis.com/bios/alisonpatitucci
-Alyssa,Ph.D.,alyssa.galvin@morganlewis.com,"Alyssa Galvin, Ph.D.",Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/alyssagalvin
-Andrew,Ph.D.,andrew.antczak@morganlewis.com,"Andrew J. Antczak, Ph.D.",Partner,Philadelphia,https://www.morganlewis.com/bios/aantczak
-Anne,Ph.D.,anne.kil@morganlewis.com,"Anne Kil, Ph.D.",Patent Agent,Silicon Valley,https://www.morganlewis.com/bios/annekil
-Byungcheol,Ph.D.,byungcheol.kwak@morganlewis.com,"Byungcheol Kwak, Ph.D.",Associate,Boston,https://www.morganlewis.com/bios/bkwak
-Chantal,Ph.D.,chantal.edde@morganlewis.com,"Chantal Francis Edde, Ph.D.",Senior Patent Agent,Philadelphia,https://www.morganlewis.com/bios/chantaledde
-Christina,Ph.D.,christina.macdougall@morganlewis.com,"Christina A. Macdougall, Ph.D.",Partner,San Francisco,https://www.morganlewis.com/bios/cmacdougall
-Christopher,Ph.D.,christopher.betti@morganlewis.com,"Christopher J. Betti, Ph.D.",Partner,Chicago,https://www.morganlewis.com/bios/christopherbetti
-Corey,Ph.D.,corey.moore@morganlewis.com,"Corey Moore, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/coreymoore
-Corine,Ph.D.,corine.martineau@morganlewis.com,"Corine Martineau, Ph.D.",Patent Agent,Philadelphia,https://www.morganlewis.com/bios/corinemartineau
-David,Ph.D.,david.p.bernstein@morganlewis.com,"David Bernstein, Ph.D.",Associate,Seattle,https://www.morganlewis.com/bios/dpbernstein
-Drew,Ph.D.,drew.bennett@morganlewis.com,"Drew Bennett, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/drewbennett
-Evelyn,Ph.D.,evelyn.chou@morganlewis.com,"Evelyn S. Chou, Ph.D.",Patent Agent,San Francisco,https://www.morganlewis.com/bios/evelynchou
-Hayley,Ph.D.,hayley.reed@morganlewis.com,"Hayley Reed, Ph.D.",Associate,Philadelphia,https://www.morganlewis.com/bios/hayleyreed
-Hunter,Ph.D.,hunter.imlay@morganlewis.com,"Hunter D. Imlay, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/hunterimlay
-Hye,Ph.D.,hyehyun.ahn@morganlewis.com,"Hye Hyun Ahn, Ph.D.",Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/hyehyunahn
-Irene,Ph.D.,irene.kasumba@morganlewis.com,"Irene Kasumba, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/irenekasumba
-Janice,Ph.D.,janice.logan@morganlewis.com,"Janice H. Logan, Ph.D.",Partner,"Washington, DC",https://www.morganlewis.com/bios/janicelogan
-Jeffrey,Ph.D.,jeffrey.killian@morganlewis.com,"Jeffrey G. Killian, Ph.D.",Partner,"Washington, DC",https://www.morganlewis.com/bios/jkillian
-Jeffry,Ph.D.,jeffry.mann@morganlewis.com,"Jeffry S. Mann, Ph.D.",Partner,Boston,https://www.morganlewis.com/bios/jmann
-Jianbai,Ph.D.,jenn.wang@morganlewis.com,"Jianbai ""Jenn"" Wang, Ph.D.",Partner,Silicon Valley,https://www.morganlewis.com/bios/jennwang
-Jianke,Ph.D.,jianke.kang@morganlewis.com,"Jianke Kang, Ph.D.",Senior Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/jiankekang
-Jihang,Ph.D.,jihang.wang@morganlewis.com,"Jihang Wang, Ph.D.",Associate,San Francisco,https://www.morganlewis.com/bios/jihangwang
-Keli,Ph.D.,keli.holzapfel@morganlewis.com,"Keli Holzapfel, Ph.D.",Associate,Seattle,https://www.morganlewis.com/bios/keliholzapfel
-Kelly,Ph.D.,kelly.plummer@morganlewis.com,"Kelly A. Plummer, Ph.D.",Partner,Chicago,https://www.morganlewis.com/bios/kellyplummer
-Krista,Ph.D.,krista.venegas@morganlewis.com,"Krista Vink Venegas, Ph.D.",Partner,Chicago,https://www.morganlewis.com/bios/kristavenegas
-Kristjan,Ph.D.,kristjan.bloudoff@morganlewis.com,"Kristjan Bloudoff, Ph.D.",Associate,London,https://www.morganlewis.com/bios/kristjanbloudoff
-Kulraj,Ph.D.,kulraj.bhangra@morganlewis.com,"Kulraj Singh Bhangra, Ph.D.",Associate,London,https://www.morganlewis.com/bios/kulrajbhangra
-Liying,Ph.D.,liying.sun@morganlewis.com,"Liying Sun, Ph.D.",Partner,Silicon Valley,https://www.morganlewis.com/bios/lsun
-Mark,Ph.D.,mark.hayman@morganlewis.com,"Mark L. Hayman, Ph.D.",Partner,Boston,https://www.morganlewis.com/bios/markhayman
-Min,Ph.D.,min.choi@morganlewis.com,"Min Choi, Ph.D.",Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/minchoi
-Moreshwar,Ph.D.,moreshwar.vaze@morganlewis.com,"Moreshwar B. Vaze, Ph.D.",Associate,Boston,https://www.morganlewis.com/bios/moreshwarvaze
-Robert,Ph.D.,robert.goodell@morganlewis.com,"Robert J. Goodell, Ph.D.",Senior Patent Agent,"Washington, DC",https://www.morganlewis.com/bios/rgoodell
-Robert,Ph.D.,robert.smyth@morganlewis.com,"Robert Smyth, Ph.D.",Partner,"Washington, DC",https://www.morganlewis.com/bios/rsmyth
-Samantha,Ph.D.,samantha.keyportkik@morganlewis.com,"Samantha Keyport Kik, Ph.D.",Patent Agent,Chicago,https://www.morganlewis.com/bios/samanthakeyportkik
-Samuel,Ph.D.,samuel.garza@morganlewis.com,"Samuel Garza, Ph.D.",Patent Agent,San Francisco,https://www.morganlewis.com/bios/samuelgarza
-Sara,Ph.D.,sara.sims@morganlewis.com,"Sara Sims, Ph.D.",Senior Patent Agent,Philadelphia,https://www.morganlewis.com/bios/sarasims
-Shawn,Ph.D.,shawn.lee@morganlewis.com,"Shawn Lee, Ph.D.",Patent Agent,Philadelphia,https://www.morganlewis.com/bios/shawnlee
-Stephen,Ph.D.,stephen.altieri@morganlewis.com,"Stephen L. Altieri, Ph.D.",Partner,Boston,https://www.morganlewis.com/bios/stephenaltieri
-Tae-Woong,Ph.D.,tae-woong.koo@morganlewis.com,"Tae-Woong Koo, Ph.D.",Partner,Silicon Valley,https://www.morganlewis.com/bios/tkoo
-Tanner,Ph.D.,tanner.myers@morganlewis.com,"Tanner Myers, Ph.D.",Patent Agent,Boston,https://www.morganlewis.com/bios/tannermyers
-Victor,Ph.D.,victor.ghidu@morganlewis.com,"Victor P. Ghidu, Ph.D.",Partner,Philadelphia,https://www.morganlewis.com/bios/victorghidu
-Xiaoqian,Ph.D.,charlotte.li@morganlewis.com,"Xiaoqian (Charlotte) Li, Ph.D.",Patent Agent,Silicon Valley,https://www.morganlewis.com/bios/charlotteli
-Xinming,Ph.D.,xinming.zhang@morganlewis.com,"Xinming Zhang, Ph.D.",Associate,San Francisco,https://www.morganlewis.com/bios/xinmingzhang
-Xuedong,Ph.D.,zander.zhu@morganlewis.com,"Xuedong (Zander) Zhu, Ph.D.",Associate,Boston,https://www.morganlewis.com/bios/zanderzhu
-Yuqi,Ph.D.,yuqi.li@morganlewis.com,"Yuqi Li, Ph.D.",Associate,Philadelphia,https://www.morganlewis.com/bios/yuqili
 Fredrick,Philantrope,fredrick.philantrope@morganlewis.com,Fredrick T. Philantrope,Associate,Boston,https://www.morganlewis.com/bios/fredrickphilantrope
 Alexandra,Pierce,alexandra.pierce@morganlewis.com,Alexandra Pierce,Associate,Boston,https://www.morganlewis.com/bios/alexandrapierce
 Garrett,Pierson,garrett.pierson@morganlewis.com,Garrett F. Pierson,Associate,Silicon Valley,https://www.morganlewis.com/bios/garrettpierson
+Kelly,Plummer,kelly.plummer@morganlewis.com,"Kelly A. Plummer, Ph.D.",Partner,Chicago,https://www.morganlewis.com/bios/kellyplummer
 Anita,Polott,anita.polott@morganlewis.com,Anita B. Polott,Partner,"Washington, DC",https://www.morganlewis.com/bios/apolott
 Brandon,Pongracz,brandon.pongracz@morganlewis.com,Brandon Pongracz,Associate,San Francisco,https://www.morganlewis.com/bios/brandonpongracz
 Tim,Powell,tim.powell@morganlewis.com,Tim Powell,Partner,London,https://www.morganlewis.com/bios/timpowell
@@ -206,6 +196,7 @@ Manita,Rawat,manita.rawat@morganlewis.com,Manita Rawat,Partner,Silicon Valley,ht
 Michelle,Raynes,michelle.raynes@morganlewis.com,Michelle S. Raynes,Senior Attorney,"Washington, DC",https://www.morganlewis.com/bios/michelleraynes
 Ali,Razai,ali.razai@morganlewis.com,Ali Razai,Partner,Orange County,https://www.morganlewis.com/bios/alirazai
 Laëtitia,Rebouh,laetitia.rebouh@morganlewis.com,Laëtitia Rebouh,Associate,Paris,https://www.morganlewis.com/bios/laetitiarebouh
+Hayley,Reed,hayley.reed@morganlewis.com,"Hayley Reed, Ph.D.",Associate,Philadelphia,https://www.morganlewis.com/bios/hayleyreed
 Nathan,Reeves,nathan.reeves@morganlewis.com,Nathan Reeves,Of Counsel,Seattle,https://www.morganlewis.com/bios/nathanreeves
 Nicholas,Restauri,nicholas.restauri@morganlewis.com,Nicholas A. Restauri,Partner,Chicago,https://www.morganlewis.com/bios/nicholasrestauri
 Ben,Rho,ben.rho@morganlewis.com,Ben (Byunghwi) Rho,Partner,San Francisco,https://www.morganlewis.com/bios/benrho
@@ -228,21 +219,28 @@ Scott,Sherwin,scott.sherwin@morganlewis.com,Scott D. Sherwin,Partner,Chicago,htt
 Lindsey,Shinn,lindsey.shinn@morganlewis.com,Lindsey M. Shinn,Of Counsel,San Francisco,https://www.morganlewis.com/bios/lshinn
 Shamma,Sied,shamma.biny-sied@morganlewis.com,Shamma Biny Sied,Associate,Abu Dhabi,https://www.morganlewis.com/bios/shammabinysied
 Michael,Sikora,michael.sikora@morganlewis.com,Michael T. Sikora,Associate,Chicago,https://www.morganlewis.com/bios/michaelsikora
+Sara,Sims,sara.sims@morganlewis.com,"Sara Sims, Ph.D.",Senior Patent Agent,Philadelphia,https://www.morganlewis.com/bios/sarasims
 Katrina,Slack,katrina.slack@morganlewis.com,Katrina Slack,Associate,Orange County,https://www.morganlewis.com/bios/katrinaslack
 Brandon,Smith,brandon.g.smith@morganlewis.com,Brandon G. Smith,Partner,Orange County,https://www.morganlewis.com/bios/brandongsmith
+Robert,Smyth,robert.smyth@morganlewis.com,"Robert Smyth, Ph.D.",Partner,"Washington, DC",https://www.morganlewis.com/bios/rsmyth
 Katherine,Soule,katherine.soule@morganlewis.com,Katherine Soule,Associate,Boston,https://www.morganlewis.com/bios/katherinesoule
 Constance,Stefanou,connie.boutsikaris@morganlewis.com,Constance B. Stefanou,Associate,"Washington, DC",https://www.morganlewis.com/bios/conniestefanou
 Alexander,Stein,alexander.stein@morganlewis.com,Alexander B. Stein,Partner,Seattle,https://www.morganlewis.com/bios/astein
 Melissa,Story,melissa.story@morganlewis.com,Melissa Story,Associate,Houston,https://www.morganlewis.com/bios/melissastory
+Liying,Sun,liying.sun@morganlewis.com,"Liying Sun, Ph.D.",Partner,Silicon Valley,https://www.morganlewis.com/bios/lsun
 Meredith,Sunray,meredith.sunray@morganlewis.com,Meredith Sunray,Associate,"Washington, DC",https://www.morganlewis.com/bios/meredithsunray
-Dr.,Sutterer,moritz.sutterer@morganlewis.com,Dr. Moritz Sutterer,Associate,Munich,https://www.morganlewis.com/bios/moritzsutterer
+Moritz,Sutterer,moritz.sutterer@morganlewis.com,Dr. Moritz Sutterer,Associate,Munich,https://www.morganlewis.com/bios/moritzsutterer
 Molly,Terwilliger,molly.terwilliger@morganlewis.com,Molly A. Terwilliger,Partner,Seattle,https://www.morganlewis.com/bios/mollyterwilliger
 Reilly,Townsend,reilly.townsend@morganlewis.com,Reilly Caitlin Townsend,Associate,Los Angeles,https://www.morganlewis.com/bios/reillytownsend
 Kevin,Tsao,kevin.tsao@morganlewis.com,Kevin Tsao,Associate,Silicon Valley,https://www.morganlewis.com/bios/kevintsao
 Malcolm,Tyler,max.tyler@morganlewis.com,"Malcolm (""Max"") Tyler",Associate,"Washington, DC",https://www.morganlewis.com/bios/maxtyler
 Fabricio,Vayra,fabricio.vayra@morganlewis.com,Fabricio Vayra,Partner,"Washington, DC",https://www.morganlewis.com/bios/fabriciovayra
+Moreshwar,Vaze,moreshwar.vaze@morganlewis.com,"Moreshwar B. Vaze, Ph.D.",Associate,Boston,https://www.morganlewis.com/bios/moreshwarvaze
+Krista,Venegas,krista.venegas@morganlewis.com,"Krista Vink Venegas, Ph.D.",Partner,Chicago,https://www.morganlewis.com/bios/kristavenegas
 Katya,Wagstaff,katya.wagstaff@morganlewis.com,Katya Wagstaff,Associate,"Washington, DC",https://www.morganlewis.com/bios/katyawagstaff
 Matthew,Walker,matthew.walker@morganlewis.com,Matthew M. Walker,Of Counsel,Seattle,https://www.morganlewis.com/bios/matthewwalker
+Jianbai,Wang,jenn.wang@morganlewis.com,"Jianbai ""Jenn"" Wang, Ph.D.",Partner,Silicon Valley,https://www.morganlewis.com/bios/jennwang
+Jihang,Wang,jihang.wang@morganlewis.com,"Jihang Wang, Ph.D.",Associate,San Francisco,https://www.morganlewis.com/bios/jihangwang
 Joseph,Washington,joseph.washington@morganlewis.com,Joseph E. Washington,Senior Attorney,"Washington, DC",https://www.morganlewis.com/bios/jwashington
 Jonas,Weimert,jonas.weimert@morganlewis.com,Jonas Weimert,Associate,Munich,https://www.morganlewis.com/bios/jonasweimert
 Avery,Welker,avery.welker@morganlewis.com,Avery Joseph Welker,Associate,Houston,https://www.morganlewis.com/bios/averywelker
@@ -251,3 +249,5 @@ Amanda,Williamson,amanda.williamson@morganlewis.com,Amanda S. Williamson,Partner
 Phillip,Wolfe,phillip.wolfe@morganlewis.com,Phillip D. Wolfe,Associate,Philadelphia,https://www.morganlewis.com/bios/phillipwolfe
 Logan,Young,logan.young@morganlewis.com,Logan P. Young,Associate,Seattle,https://www.morganlewis.com/bios/loganyoung
 Michelle,Zaurov,michelle.zaurov@morganlewis.com,Michelle Zaurov,Associate,"Washington, DC",https://www.morganlewis.com/bios/michellezaurov
+Xinming,Zhang,xinming.zhang@morganlewis.com,"Xinming Zhang, Ph.D.",Associate,San Francisco,https://www.morganlewis.com/bios/xinmingzhang
+Xuedong,Zhu,zander.zhu@morganlewis.com,"Xuedong (Zander) Zhu, Ph.D.",Associate,Boston,https://www.morganlewis.com/bios/zanderzhu

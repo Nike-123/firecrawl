@@ -26,15 +26,20 @@ try:
  total=252; per=100
  pages=(total+per-1)//per
  rows=[]; seen=set()
- SUFFIX={'JR','SR','II','III','IV','V','MD','JD','ESQ'}
+ SUFFIX={'JR','SR','II','III','IV','V','MD','JD','ESQ','PHD'}
+ PREFIX={'DR','PROF','MR','MRS','MS'}
  def split_name(full):
-  full=re.sub(r'\s+',' ',full.strip())
-  parts=full.split(' ')
-  # drop trailing suffixes/credentials
-  while len(parts)>1 and parts[-1].upper().strip('.') in SUFFIX: parts.pop()
-  if len(parts)==1: return parts[0].title(),''
-  if len(parts)==2: return parts[0].title(),parts[1].title()
-  return parts[0].title(),parts[-1].title()
+  full=re.sub(r'\([^)]*\)',' ',full.strip())
+  full=re.sub(r'\s+',' ',full.replace(',',' '))
+  parts=full.split()
+  normalize=lambda part:re.sub(r'[^A-Za-z0-9]','',part).upper()
+  while parts and normalize(parts[-1]) in SUFFIX: parts.pop()
+  while parts and normalize(parts[0]) in PREFIX: parts.pop(0)
+  # Directory display names sometimes put a middle initial before the given name.
+  if len(parts)>2 and len(normalize(parts[0]))==1: parts.pop(0)
+  if not parts: return '',''
+  if len(parts)==1: return parts[0].strip('.').title(),''
+  return parts[0].strip('.').title(),parts[-1].strip('.').title()
  for pg in range(1,pages+1):
   q=fetch(pg,per)
   soup=BeautifulSoup(q.text,'html.parser')
@@ -60,7 +65,11 @@ try:
    seen.add(key)
    rows.append({'first_name':fn,'last_name':ln,'email':email,'full_name':full.title(),'title':title,'office':city,'profile_url':bio})
   time.sleep(1)
- log('ROWS',len(rows),'unique_emails',len(set(r['email'].lower() for r in rows if r['email'])),'missing_email',sum(1 for r in rows if not r['email']))
+ unique_emails=len(set(r['email'].lower() for r in rows if r['email']))
+ missing_email=sum(1 for r in rows if not r['email'])
+ log('ROWS',len(rows),'unique_emails',unique_emails,'missing_email',missing_email)
+ if len(rows)!=total or unique_emails!=len(rows) or missing_email:
+  raise RuntimeError(f'Incomplete/duplicate directory result: expected {total}, got {len(rows)}, unique emails {unique_emails}, missing emails {missing_email}')
  rows.sort(key=lambda r:(r['last_name'].lower(),r['first_name'].lower()))
  with open('morgan_ip_people.csv','w',newline='',encoding='utf-8') as f:
   w=csv.DictWriter(f,fieldnames=['first_name','last_name','email'])
