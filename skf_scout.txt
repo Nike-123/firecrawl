@@ -1,12 +1,2 @@
-allorigins_get 200 6139 HAS_ITEMS False {"contents":"<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" 
-cors_lol FAIL HTTPError HTTP Error 429: Too Many Requests
-corsfix FAIL HTTPError HTTP Error 400: Bad Request
-corsworkers FAIL HTTPError HTTP Error 429: Too Many Requests
-isomorphic FAIL HTTPError HTTP Error 403: Forbidden
-cors_eu FAIL HTTPError HTTP Error 429: Too Many Requests
-yacdn FAIL URLError <urlopen error [Errno -3] Temporary failure in name resolution>
-thingproxy2 FAIL HTTPError HTTP Error 404: Not Found
-jina FAIL HTTPError HTTP Error 403: Forbidden
-translate_goog FAIL HTTPError HTTP Error 403: Forbidden
-12ft FAIL URLError <urlopen error timed out>
-corsproxy_org 200 89538 HAS_ITEMS False <!DOCTYPE html><html lang="en"><head> <meta charset="utf-8"><link rel="preconnect" href="https://cdn.jivosite.com"/><lin
+PW len 269 has_items False
+PW FAIL JSONDecodeError Expecting value: line 1 column 1 (char 0)
