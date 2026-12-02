@@ -10,23 +10,19 @@ try:
  s=requests.Session(impersonate='chrome',timeout=90)
  u='https://www.morganlewis.com/our-people';r=s.get(u);log('PAGE',r.status_code,len(r.content));t=r.text
  scripts=re.findall(r'<script[^>]+src=["\']([^"\']+)',t,re.I);log('SCRIPTS',len(scripts))
- for i,src in enumerate(scripts):
+ for src in scripts:
   base=src.split('/')[-1]
-  if not any(x in base.lower() for x in ['searchresult','biolisting','filter','utility']):continue
+  if 'SearchResults.min.' not in base:continue
   full=src if src.startswith('http') else 'https://www.morganlewis.com'+(src if src.startswith('/') else '/'+src)
-  try:
-   q=s.get(full);j=q.text;log('FILE',base,q.status_code,len(j))
-   terms=['$.ajax','ajax({','url:','fetch(','searchresults','currentpage','numpperpage','numperpage','practice','pageindex','page-size']
-   for term in terms:
-    starts=[m.start() for m in re.finditer(re.escape(term),j,re.I)]
-    if starts:
-     log('TERM',base,term,len(starts))
-     for ix in starts[:8]:log(re.sub(r'\s+',' ',j[max(0,ix-300):ix+650])[:950])
-  except Exception as e:log('JSERR',src,str(e)[:100])
- # Identify the practice facet HTML, nearby values and all filter ids.
- for term in ['Intellectual Property','c-filter__type-list','js-filterType-input','data-id=']:
-  starts=[m.start() for m in re.finditer(re.escape(term),t,re.I)]
-  log('HTMLTERM',term,len(starts))
-  for ix in starts[:15]:log(re.sub(r'\s+',' ',t[max(0,ix-280):ix+650])[:950])
+  q=s.get(full);j=q.text;log('FILE',base,q.status_code,len(j))
+  for term in ['loadSearchResults=function','loadSearchResults1=function','loadSearchResults =','api/custom','ajax({','endpoint','practiceOptions']:
+   ix=j.lower().find(term.lower())
+   if ix>=0:log('FOCUS',term,re.sub(r'\s+',' ',j[max(0,ix-900):ix+6500])[:7400])
+  urls=sorted(set(re.findall(r'["\']([^"\']*(?:/api/|api/)[^"\']*)["\']',j,re.I)))
+  log('URLSTRINGS',urls[:100])
+ # print practice category markup and initial result setup details
+ for term in ['Practice','c-filter__type-list','Your search results','js-numPerPage-input','siteSearchResults']:
+  ix=t.find(term)
+  if ix>=0:log('HTML',term,re.sub(r'\s+',' ',t[max(0,ix-800):ix+2000])[:2800])
 except Exception:log('FATAL',traceback.format_exc()[:2500])
 finally:F.close()
