@@ -51,6 +51,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           ls -la > ci_ls.txt
           git status --short > ci_status.txt
-          git add -f finnegan_professionals.json finnegan_error.log finnegan_run.log finnegan_exit.txt ci_ls.txt ci_status.txt finnegan_page_1.html finnegan_page_2.html finnegan_page_67.html 2>/dev/null || true
+          git add -f finnegan_* ci_* 2>/dev/null || true
+          git status --short
           git commit -m "Add Finnegan extraction output [skip ci]" || echo "nothing to commit"
           git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git HEAD:${{ github.ref_name }}
