@@ -20,10 +20,7 @@ jobs:
             code=$(curl -L --max-time 45 -sS -o "page$p.html" -w '%{http_code}' "https://www.finnegan.com/en/professionals/index.html?page=$p" || echo ERR)
             size=$(wc -c < "page$p.html" 2>/dev/null || echo 0)
             emails=$(grep -o '[A-Za-z0-9._%+-]*@finnegan.com' "page$p.html" 2>/dev/null | sort -u | head -8 | tr '\n' ' ')
-            body="$body
-=== PAGE $p http=$code size=$size ===
-$emails
-"
+            body="${body}=== PAGE $p http=$code size=$size ===\n${emails}\n"
           done
           printf '%s' "$body" > report.txt
           cp report.txt probe-report.txt
