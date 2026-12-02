@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/runner/work/firecrawl/firecrawl/.github/scripts/finnegan_extract.py", line 114, in <module>
+    main()
+  File "/home/runner/work/firecrawl/firecrawl/.github/scripts/finnegan_extract.py", line 67, in main
+    resp.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://www.finnegan.com/en/site-search.html?page=6

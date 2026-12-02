@@ -1,0 +1,7 @@
+?? ci_ls.txt
+?? ci_status.txt
+?? finnegan_error.log
+?? finnegan_exit.txt
+?? finnegan_page_1.html
+?? finnegan_page_2.html
+?? finnegan_run.log
