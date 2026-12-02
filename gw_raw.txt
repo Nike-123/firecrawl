@@ -7,7 +7,7 @@ Douglas J. Kline|dkline@goodwinlaw.com|intellectual property,patent,trademark|Pa
 Shefali Tandon Lumb|stlumb@goodwinlaw.com|intellectual property|Partner|https://goodwinlaw.admin.onenorth.com/en/people/t/tandon-lumb-shefali|
 Catherine McCarty|cmccarty@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/m/mccarty-catherine|McCarty, Catherine
 James Breen|jamesbreen@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/b/breen-james|Breen, James
-Morag Peberdy|mpeberdy@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/p/peberdy-morag|Peberdy, Morag
+Morag Peberdy|mpeberdy@goodwinlaw.com|intellectual property,patent|Partner|https://goodwinlaw.admin.onenorth.com/en/people/p/peberdy-morag|Peberdy, Morag
 James D. Riley Jr.|jdriley@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/r/riley-james|Riley, James D.
 Matthew Bresnahan|mbresnahan@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/b/bresnahan-matthew|
 Daryl L. Wiesen|dwiesen@goodwinlaw.com|intellectual property,patent|Partner|https://goodwinlaw.admin.onenorth.com/en/people/w/wiesen-daryl|Wiesen, Daryl L.
@@ -22,15 +22,15 @@ Ana Callif|acallif@goodwinlaw.com|intellectual property,patent|Associate|https:/
 Martin Gomez|mgomez@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/g/gomez-martin|Gomez, Martin
 Fred Feyzi|ffeyzi@goodwinlaw.com|intellectual property,patent|Associate|https://www.goodwinlaw.com/en/people/f/feyzi-fred|
 Rhodri Jones|rjones@goodwinlaw.com|intellectual property,patent|Patent Attorney|https://www.goodwinlaw.com/en/people/j/jones-rhodri|
-Michael Witten Ph.D.|mwitten@goodwinlaw.com|intellectual property,patent,trademark|Science Advisor|https://goodwinlaw.admin.onenorth.com/en/people/w/witten-michael|
 Megan Bettles|mbettles@goodwinlaw.com|intellectual property,patent|Associate|https://www.goodwinlaw.com/en/people/b/bettles-megan|Bettles, Megan
+Michael Witten Ph.D.|mwitten@goodwinlaw.com|intellectual property,patent,trademark|Science Advisor|https://goodwinlaw.admin.onenorth.com/en/people/w/witten-michael|
 Marie Fillon|mfillon@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/f/fillon-marie|Fillon, Marie
 Mina Matsumoto|mmatsumoto@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/m/matsumoto-mina|
 Bethany P. Withers|bwithers@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/w/withers-bethany|Withers, Bethany P.
 Lana S. Shiferman|lshiferman@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/s/shiferman-lana|Shiferman, Lana S.
 Michaela Ogden|mogden@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/o/ogden-michaela|
-Ishika Desai|idesai@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/d/desai-ishika|Desai, Ishika
 Dr. Bill Christiansen|billc@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/c/christiansen-bill|
+Ishika Desai|idesai@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/d/desai-ishika|Desai, Ishika
 Lauren Kuehn Pelletier|lpelletier@goodwinlaw.com|intellectual property,patent|Associate|https://goodwinlaw.admin.onenorth.com/en/people/p/pelletier-lauren|
 Jay Kim|jaykim@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/k/kim-jay|
 David Anthony Serati|dserati@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/s/serati-david|
@@ -49,18 +49,18 @@ Annaka Nava|anava@goodwinlaw.com|intellectual property,patent|Partner|https://ww
 Jia Jia Huang|jiajiahuang@goodwinlaw.com|intellectual property|Partner|https://www.goodwinlaw.com/en/people/h/huang-jia-jia|Huang, Jia Jia
 Tiffany Mahmood|tmahmood@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://goodwinlaw.admin.onenorth.com/en/people/m/mahmood-tiffany|Mahmood, Tiffany
 Anna Zhou|azhou@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/z/zhou-anna|
-Yoko J. Bian, Ph.D.|ybian@goodwinlaw.com|intellectual property,patent|Science Law Clerk|https://www.goodwinlaw.com/en/people/b/bian-yoko|Bian, Yoko J.
 John Padro|jpadro@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/p/padro-john|
-Jennifer L. Ford|jford@goodwinlaw.com|intellectual property,patent|Counsel|https://goodwinlaw.admin.onenorth.com/en/people/f/ford-jennifer|Ford, Jennifer L.
+Yoko J. Bian, Ph.D.|ybian@goodwinlaw.com|intellectual property,patent|Science Law Clerk|https://www.goodwinlaw.com/en/people/b/bian-yoko|Bian, Yoko J.
 Jacqueline Klosek|jklosek@goodwinlaw.com|intellectual property|Partner|https://www.goodwinlaw.com/en/people/k/klosek-jacqueline|Klosek, Jacqueline
-Jenevieve N. Nutovits|jnutovits@goodwinlaw.com|intellectual property,patent|Associate|https://www.goodwinlaw.com/en/people/n/nutovits-jenevieve|Nutovits, Jenevieve N.
+Jennifer L. Ford|jford@goodwinlaw.com|intellectual property,patent|Counsel|https://goodwinlaw.admin.onenorth.com/en/people/f/ford-jennifer|Ford, Jennifer L.
 Riley Wyberg|rwyberg@goodwinlaw.com|intellectual property,patent|Associate|https://www.goodwinlaw.com/en/people/w/wyberg-riley|
+Jenevieve N. Nutovits|jnutovits@goodwinlaw.com|intellectual property,patent|Associate|https://www.goodwinlaw.com/en/people/n/nutovits-jenevieve|Nutovits, Jenevieve N.
+Megan A. Gustafson, Ph.D.|mgustafson@goodwinlaw.com|intellectual property,patent,trademark|Counsel|https://www.goodwinlaw.com/en/people/g/gustafson-megan|Gustafson, Megan
 Lihui Bai|lbai@goodwinlaw.com|intellectual property,patent,trademark|Science Advisor|https://goodwinlaw.admin.onenorth.com/en/people/b/bai-lihui|Bai, Lihui
 Shannyn Henke|shenke@goodwinlaw.com|intellectual property,patent|Partner|https://goodwinlaw.admin.onenorth.com/en/people/h/henke-shannyn|Henke, Shannyn
 Kelly Grosshuesch|kgrosshuesch@goodwinlaw.com|intellectual property,patent|Associate|https://goodwinlaw.admin.onenorth.com/en/people/g/grosshuesch-kelly|Grosshuesch, Kelly
 Timothy J. Beavers|tbeavers@goodwinlaw.com|intellectual property,patent|Associate|https://www.goodwinlaw.com/en/people/b/beavers-timothy|
 Paul Sigar|psigar@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/s/sigar-paul|
-Megan A. Gustafson, Ph.D.|mgustafson@goodwinlaw.com|intellectual property,patent,trademark|Counsel|https://goodwinlaw.admin.onenorth.com/en/people/g/gustafson-megan|Gustafson, Megan
 Christie Larochelle|clarochelle@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://goodwinlaw.admin.onenorth.com/en/people/l/larochelle-christie|Larochelle, Christie
 Amanda Alameddine|amanda.alameddine@goodwinlaw.com|intellectual property,trademark|Associate|https://www.goodwinlaw.com/en/people/a/alameddine-amanda|
 Henry C. Dinger P.C.|hdinger@goodwinlaw.com|intellectual property,patent,trademark|Retired Partner|https://www.goodwinlaw.com/en/people/d/dinger-pc-henry|Dinger, Henry C.
@@ -111,18 +111,18 @@ Lily Xu Ph.D.|lxu@goodwinlaw.com|intellectual property,patent,trademark|Partner|
 Emily L. Rapalino|erapalino@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/r/rapalino-emily|Rapalino, Emily L.
 Rachel M. Walsh|rwalsh@goodwinlaw.com|intellectual property,patent|Partner|https://goodwinlaw.admin.onenorth.com/en/people/w/walsh-rachel|Walsh, Rachel M.
 Georgia Powell|gpowell@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/p/powell-georgia|Powell, Georgia
-Timothy C. Atkins|tatkins@goodwinlaw.com|intellectual property,patent|Partner|https://goodwinlaw.admin.onenorth.com/en/people/a/atkins-timothy|
 Frank Ruofan Qin|fqin@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/q/qin-frank|Qin, Frank Ruofan
+Timothy C. Atkins|tatkins@goodwinlaw.com|intellectual property,patent|Partner|https://goodwinlaw.admin.onenorth.com/en/people/a/atkins-timothy|
 Matthew Wisnieff|mwisnieff@goodwinlaw.com|intellectual property,patent,trademark|Counsel|https://goodwinlaw.admin.onenorth.com/en/people/w/wisnieff-matthew|
-Alison Liou|aliou@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/l/liou-alison|
 Martin Miller|martinmiller@goodwinlaw.com|intellectual property,patent|Senior Attorney|https://goodwinlaw.admin.onenorth.com/en/people/m/miller-martin|Miller, Martin
+Alison Liou|aliou@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/l/liou-alison|
 James Taylor|jamestaylor@goodwinlaw.com|intellectual property,trademark|Counsel|https://goodwinlaw.admin.onenorth.com/en/people/t/taylor-james|Taylor, James
 Danit Maor|dmaor@goodwinlaw.com|intellectual property,trademark|Associate|https://www.goodwinlaw.com/en/people/m/maor-danit|
 Frederick H. Rein|frein@goodwinlaw.com|intellectual property,patent,trademark|Retired Partner|https://goodwinlaw.admin.onenorth.com/en/people/r/rein-frederick|Rein, Frederick H.
 Askhari Little|alittle@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/l/little-askhari|
 Katerina Stavrianidis|kstavrianidis@goodwinlaw.com|intellectual property,patent|Associate|https://goodwinlaw.admin.onenorth.com/en/people/s/stavrianidis-katerina|Stavrianidis, Katerina
-Benjamin Rodrigues|brodrigues@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/r/rodrigues-benjamin|
 Albana Taipi|ataipi@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/t/taipi-albana|
+Benjamin Rodrigues|brodrigues@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/r/rodrigues-benjamin|
 Andrew Ong|aong@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://goodwinlaw.admin.onenorth.com/en/people/o/ong-andrew|Ong, Andrew
 Malcolm Bates, Ph.D.|mbates@goodwinlaw.com|intellectual property,patent|Retired Partner|https://goodwinlaw.admin.onenorth.com/en/people/b/bates-malcolm|Bates, Ph.D., Malcolm
 Adam Bellack|abellack@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/b/bellack-adam|Bellack, Adam
@@ -133,10 +133,10 @@ Yingying Cai|ycai@goodwinlaw.com|intellectual property,patent,trademark|Associat
 Jeanne Boyd|jeanneboyd@goodwinlaw.com|intellectual property|Associate|https://goodwinlaw.admin.onenorth.com/en/people/b/boyd-jeanne|
 Svetlana S. Klein|sklein@goodwinlaw.com|intellectual property|Paralegal|https://www.goodwinlaw.com/en/people/k/klein-svetlana|Guevara, Svetlana S.
 Gretchen Scott|gscott@goodwinlaw.com|intellectual property,trademark|Partner|https://goodwinlaw.admin.onenorth.com/en/people/s/scott-gretchen|Scott, Gretchen
-Gina Jane Kim|ginakim@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/k/kim-gina|Kim, Gina Jane
 Michael Harden Ph.D.|mharden@goodwinlaw.com|intellectual property,patent,trademark|Science Law Clerk|https://goodwinlaw.admin.onenorth.com/en/people/h/harden-michael|Harden, Michael
+Gina Jane Kim|ginakim@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/k/kim-gina|Kim, Gina Jane
 Rachel Thurbon|rthurbon@goodwinlaw.com|intellectual property,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/t/thurbon-rachel|Thurbon, Rachel
-Dr. Mariah Meyer|mmeyer@goodwinlaw.com|intellectual property,patent,trademark|Patent Agent|https://www.goodwinlaw.com/en/people/m/meyer-mariah|Meyer, Dr. Mariah
+Dr. Mariah Meyer|mmeyer@goodwinlaw.com|intellectual property,patent,trademark|Patent Agent|https://goodwinlaw.admin.onenorth.com/en/people/m/meyer-mariah|Meyer, Dr. Mariah
 Ioana Davies|idavies@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/d/davies-ioana|Davies, Ioana
 Lijin (Richard) Xia|rxia@goodwinlaw.com|intellectual property,patent,trademark|Science Advisor|https://goodwinlaw.admin.onenorth.com/en/people/x/xia-lijin|Xia, Lijin (Richard)
 Kuwabo O’Brien|kobrien@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/o/obrien-kuwabo|Mubyana, Kuwabo
@@ -161,7 +161,7 @@ Stephen P. Waters|swaters@goodwinlaw.com|intellectual property,patent|Science Ad
 Meg Avery|mavery@goodwinlaw.com|intellectual property|Associate*|https://goodwinlaw.admin.onenorth.com/en/people/a/avery-meg|
 Lucy Charlton|lcharlton@goodwinlaw.com|intellectual property|Counsel|https://www.goodwinlaw.com/en/people/c/charlton-lucy|Charlton, Lucy
 Glenn A. Williams|glenn.williams@goodwinlaw.com|intellectual property,patent,trademark|Professional Staff|https://www.goodwinlaw.com/en/people/w/williams-glenn|Williams, Glenn A.
-Molly R. Grammel|mgrammel@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/g/grammel-molly|Grammel, Molly R.
+Molly R. Grammel|mgrammel@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://goodwinlaw.admin.onenorth.com/en/people/g/grammel-molly|Grammel, Molly R.
 Naomi Birbach|nbirbach@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/b/birbach-naomi|Birbach, Naomi
 Jacqueline Genovese Bova|jbova@goodwinlaw.com|intellectual property,patent|Partner|https://goodwinlaw.admin.onenorth.com/en/people/b/bova-jacqueline|Genovese Bova, Jacqueline
 David M. Hashmall|dhashmall@goodwinlaw.com|intellectual property,patent|Retired Partner|https://goodwinlaw.admin.onenorth.com/en/people/h/hashmall-david|Hashmall, David M.
@@ -169,9 +169,9 @@ John C. Englander|jenglander@goodwinlaw.com|intellectual property,patent,tradema
 Darryl M. Woo|dwoo@goodwinlaw.com|intellectual property,patent,trademark|Retired Partner|https://www.goodwinlaw.com/en/people/w/woo-darryl|Woo, Darryl M.
 Emma Murray|emurray@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/m/murray-emma|
 Kristin M. Beale, PhD|kbeale@goodwinlaw.com|intellectual property,patent|Associate|https://goodwinlaw.admin.onenorth.com/en/people/b/beale-kristin|
-Jeanette A. Forgey|jforgey@goodwinlaw.com|intellectual property|Professional Staff|https://www.goodwinlaw.com/en/people/f/forgey-jeanette|
 John J. Egan III|jegan@goodwinlaw.com|intellectual property|Partner|https://www.goodwinlaw.com/en/people/e/egan-iii-john|Egan, John J.
 Steve Cuss|scuss@goodwinlaw.com|intellectual property,patent|Patent Attorney|https://www.goodwinlaw.com/en/people/c/cuss-steve|
+Jeanette A. Forgey|jforgey@goodwinlaw.com|intellectual property|Professional Staff|https://goodwinlaw.admin.onenorth.com/en/people/f/forgey-jeanette|
 Hayes Hyde|hhyde@goodwinlaw.com|intellectual property|Partner|https://goodwinlaw.admin.onenorth.com/en/people/h/hyde-hayes|Hyde, Hayes
 Marcia H. Sundeen||intellectual property,patent,trademark|Retired Partner|https://www.goodwinlaw.com/en/people/s/sundeen-marcia|Sundeen, Marcia H.
 Jeremy Jones|jeremyjones@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/j/jones-jeremy|
@@ -185,9 +185,9 @@ Linnea P. Cipriano|lcipriano@goodwinlaw.com|intellectual property,patent,tradema
 Harrison Gunn|hgunn@goodwinlaw.com|intellectual property,patent|Associate|https://goodwinlaw.admin.onenorth.com/en/people/g/gunn-harrison|Gunn, Harrison
 Hannah Claughton|hclaughton@goodwinlaw.com|intellectual property,patent|Patent Attorney|https://www.goodwinlaw.com/en/people/c/claughton-hannah|
 Candi Alfred|calfred@goodwinlaw.com|intellectual property|Counsel|https://www.goodwinlaw.com/en/people/a/alfred-candi|
-August Renshaw|arenshaw@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/r/renshaw-august|
 Jacob Osborn|josborn@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/o/osborn-jacob|Osborn, Jacob R.
 Daniel M. Scolnick|dscolnick@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://goodwinlaw.admin.onenorth.com/en/people/s/scolnick-daniel|
+August Renshaw|arenshaw@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/r/renshaw-august|
 Jie Lu|jielu@goodwinlaw.com|intellectual property,patent,trademark|Science Law Clerk|https://goodwinlaw.admin.onenorth.com/en/people/l/lu-jie|Lu, Jie
 Brad Hu|bhu@goodwinlaw.com|intellectual property|Science Advisor|https://www.goodwinlaw.com/en/people/h/hu-brad|
 Gavin Meaney|gmeaney@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/m/meaney-gavin|
@@ -200,7 +200,7 @@ Stephen C. Mavroghenis|smavroghenis@goodwinlaw.com|intellectual property,patent|
 Robert M. Crawford Jr.|rcrawford@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/c/crawford-jr-robert-milton|Crawford, Robert M.
 Kevin Liu|kliu@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/l/liu-kevin|Liu, Kevin
 Javier O. González-Rivera|jgonzalezrivera@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/g/gonzalez-rivera-javier|
-Brian Burgess|bburgess@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/b/burgess-brian|Burgess, Brian
+Brian Burgess|bburgess@goodwinlaw.com|intellectual property,patent|Partner|https://goodwinlaw.admin.onenorth.com/en/people/b/burgess-brian|Burgess, Brian
 Jeffrey R. Rummler|jrummler@goodwinlaw.com|intellectual property,patent,trademark|Counsel|https://www.goodwinlaw.com/en/people/r/rummler-jeffrey|Rummler, Jeffrey R.
 Christopher Zhong|czhong@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/z/zhong-christopher|Zhong, Christopher
 Jessica Barbaria|jbarbaria@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/b/barbaria-jessica|
@@ -260,9 +260,9 @@ Tim Worden|tworden@goodwinlaw.com|intellectual property,patent|Partner|https://w
 Danny H. Kaplan|dannykaplan@goodwinlaw.com|intellectual property|Discovery Attorney|https://www.goodwinlaw.com/en/people/k/kaplan-danny|Kaplan, Danny H.
 Pearlynn Wang|pwang@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/w/wang-pearlynn|
 Christopher Haley|christopherhaley@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/h/haley-christopher|Haley, Christopher
-Samantha Jandl|sjandl@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/j/jandl-samantha|
 Joseph F. Savage Jr.|jsavage@goodwinlaw.com|intellectual property,trademark|Of Counsel|https://www.goodwinlaw.com/en/people/s/savage-jr-joseph|Savage, Joseph F.
-Arman Oruc|aoruc@goodwinlaw.com|intellectual property|Partner|https://goodwinlaw.admin.onenorth.com/en/people/o/oruc-arman|Oruc, Arman
+Samantha Jandl|sjandl@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/j/jandl-samantha|
+Arman Oruc|aoruc@goodwinlaw.com|intellectual property|Partner|https://www.goodwinlaw.com/en/people/o/oruc-arman|Oruc, Arman
 Keith Levenberg|klevenberg@goodwinlaw.com|intellectual property|Partner|https://goodwinlaw.admin.onenorth.com/en/people/l/levenberg-keith|Levenberg, Keith
 Jordan Bock|jbock@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/b/bock-jordan|Bock, Jordan
 Nancy L. Urizar|nurizar@goodwinlaw.com|intellectual property,patent|Counsel|https://www.goodwinlaw.com/en/people/u/urizar-nancy|Urizar, Nancy L.
@@ -273,14 +273,14 @@ Rachael M. Bushey|rbushey@goodwinlaw.com|intellectual property|Partner|https://g
 Bu Yin|byin@goodwinlaw.com|intellectual property,patent,trademark|Counsel|https://goodwinlaw.admin.onenorth.com/en/people/y/yin-bu|
 Kizzy Jarashow|kjarashow@goodwinlaw.com|intellectual property|Partner|https://www.goodwinlaw.com/en/people/j/jarashow-kizzy|Jarashow, Kizzy
 Mayim Wiens|mwiens@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/w/wiens-mayim|Wiens, Mayim
-David R. Chen|davidchen@goodwinlaw.com|intellectual property|Partner|https://www.goodwinlaw.com/en/people/c/chen-david|
+David R. Chen|davidchen@goodwinlaw.com|intellectual property|Partner|https://goodwinlaw.admin.onenorth.com/en/people/c/chen-david|
 Richard M. Wyner|rwyner@goodwinlaw.com|intellectual property|Deputy General Counsel|https://goodwinlaw.admin.onenorth.com/en/people/w/wyner-richard|Wyner, Richard M.
 Maggie L. Wong|mwong@goodwinlaw.com|intellectual property|Partner|https://www.goodwinlaw.com/en/people/w/wong-maggie|Wong, Maggie L.
 Susan Lee|susanlee@goodwinlaw.com|intellectual property|Partner|https://www.goodwinlaw.com/en/people/l/lee-susan|Lee, Susan
-Wenseng “Wendy” Pan, J.D. & Ph.D.|wpan@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://goodwinlaw.admin.onenorth.com/en/people/p/pan-wenseng|Pan, J.D. & Ph.D., Wenseng “Wendy”
+Wenseng “Wendy” Pan, J.D. & Ph.D.|wpan@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/p/pan-wenseng|Pan, J.D. & Ph.D., Wenseng “Wendy”
 Jiachen Liu|jiachenliu@goodwinlaw.com|intellectual property|Associate|https://goodwinlaw.admin.onenorth.com/en/people/l/liu-jiachen|Liu, Jiachen
-Christopher James McKenna|cmckenna@goodwinlaw.com|intellectual property,patent,trademark|Science Advisor|https://goodwinlaw.admin.onenorth.com/en/people/m/mckenna-christopher|
 Maria C. Smith, PhD|mariasmith@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://goodwinlaw.admin.onenorth.com/en/people/s/smith-maria|Smith, Ph.D., Maria C.
+Christopher James McKenna|cmckenna@goodwinlaw.com|intellectual property,patent,trademark|Science Advisor|https://goodwinlaw.admin.onenorth.com/en/people/m/mckenna-christopher|
 Emily Lockhart|elockhart@goodwinlaw.com|intellectual property|Counsel|https://goodwinlaw.admin.onenorth.com/en/people/l/lockhart-emily|Lockhart, Emily
 Nicole Fontes|nfontes@goodwinlaw.com|intellectual property|Associate|https://goodwinlaw.admin.onenorth.com/en/people/f/fontes-nicole|Fontes, Nicole
 Colin Johnson|colinjohnson@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/j/johnson-colin|Johnson, Colin
@@ -290,7 +290,7 @@ Sophie C. McGrath|smcgrath@goodwinlaw.com|intellectual property|Partner|https://
 Artem Skorostensky|askorostensky@goodwinlaw.com|intellectual property|Associate|https://www.goodwinlaw.com/en/people/s/skorostensky-artem|Skorostensky, Artem
 Lawrence M. Chu|lawchu@goodwinlaw.com|intellectual property|Senior Advisor|https://www.goodwinlaw.com/en/people/c/chu-lawrence|Chu, Lawrence M.
 Ogechika Oselukwue|ooselukwue@goodwinlaw.com|intellectual property,patent,trademark|Associate|https://www.goodwinlaw.com/en/people/o/oselukwue-ogechika|
-Kingsley L. Taft|ktaft@goodwinlaw.com|intellectual property,patent|Partner|https://www.goodwinlaw.com/en/people/t/taft-kingsley|Taft, Kingsley L.
+Kingsley L. Taft|ktaft@goodwinlaw.com|intellectual property,patent|Partner|https://goodwinlaw.admin.onenorth.com/en/people/t/taft-kingsley|Taft, Kingsley L.
 Andrew N. Goldman|andygoldman@goodwinlaw.com|intellectual property|Partner|https://www.goodwinlaw.com/en/people/g/goldman-andrew|
 Erini R. Svokos|esvokos@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/s/svokos-erini|Svokos, Erini R.
 Olivia D. Uitto|ouitto@goodwinlaw.com|intellectual property,patent,trademark|Partner|https://www.goodwinlaw.com/en/people/u/uitto-olivia|Uitto, Olivia D.

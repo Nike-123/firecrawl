@@ -21,3 +21,12 @@ PAGE trademark first 300 got 15
 UNIQUE 371 with_email 365
 BY_Q Counter({('intellectual property', 'patent', 'trademark'): 125, ('intellectual property',): 95, ('intellectual property', 'patent'): 88, ('patent',): 32, ('intellectual property', 'trademark'): 14, ('patent', 'trademark'): 10, ('trademark',): 7})
 NOTITLE_SAMPLE ['Michael Shuster', 'Catherine Amaya', 'Elaine Herrmann Blais']
+MISSING_DISPLAY 138
+lookup 0 0
+lookup 20 1
+lookup 40 1
+lookup 60 1
+lookup 80 1
+lookup 100 1
+lookup 120 1
+DISPLAY_FOUND 1
