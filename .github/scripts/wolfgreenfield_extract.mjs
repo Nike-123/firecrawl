@@ -41,33 +41,46 @@ const pagerCandidates = await page.evaluate(() => [...document.querySelectorAll(
 })).filter(x => /next|previous|load|more|page/i.test(`${x.text} ${x.href} ${x.rel} ${x.aria} ${x.cls}`)).slice(0, 200));
 console.log('PAGER_CANDIDATES', JSON.stringify(pagerCandidates));
 
-const seenPages = new Set();
-for (let i = 0; i < 40; i++) {
-  const before = await page.evaluate(() => document.querySelectorAll('a[href*="/professionals/"]').length);
-  const clicked = await page.evaluate(() => {
-    const candidates = [...document.querySelectorAll('a,button')].filter(el => {
-      const text = (el.textContent || '').replace(/\s+/g, ' ').trim();
-      const aria = el.getAttribute('aria-label') || '';
-      const rel = el.getAttribute('rel') || '';
-      const disabled = el.disabled || el.getAttribute('aria-disabled') === 'true' || /disabled/i.test(el.className || '');
-      return !disabled && (/^(next|next page|load more|show more|more)$/i.test(text) || /next/i.test(aria) || /(^|\s)next(\s|$)/i.test(rel));
-    });
-    const el = candidates[0];
-    if (!el) return null;
-    const label = (el.textContent || '').replace(/\s+/g, ' ').trim();
-    el.click();
-    return label || el.getAttribute('aria-label') || 'next';
+const allListings = [];
+const seenUrls = new Set();
+for (let offset = 0; offset <= 240; offset += 24) {
+  const url = `https://wolfgreenfield.com/professionals?q=&type=SITE_PAGE&pathPrefix=professionals&practice_groups=&location=&schools=&title=&offset=${offset}`;
+  await page.goto(url, { waitUntil: 'networkidle2', timeout: 120000 });
+  await sleep(900);
+  const batch = await page.evaluate(() => {
+    const out = [];
+    const clean = s => (s || '').replace(/\s+/g, ' ').trim();
+    for (const card of document.querySelectorAll('.team-member')) {
+      const a = card.querySelector('a[href*="/professionals/"]');
+      if (!a) continue;
+      let url;
+      try { url = new URL(a.href); } catch { continue; }
+      const m = url.pathname.match(/^\/professionals\/([^/]+)\/?$/);
+      if (!m) continue;
+      const heading = card.querySelector('h1,h2,h3,h4,h5,h6');
+      const name = clean(heading?.textContent || a.getAttribute('aria-label') || a.getAttribute('title') || a.textContent);
+      if (!name || name === 'Professionals') continue;
+      const href = url.origin + url.pathname;
+      const email = [...card.querySelectorAll('a[href^="mailto:"]')].map(x => {
+        let v = x.href.replace(/^mailto:/i, '').split('?')[0];
+        try { v = decodeURIComponent(v); } catch {}
+        return v.trim().toLowerCase();
+      }).find(x => x && !/filinginstructions@/i.test(x)) || '';
+      const phone = card.querySelector('a[href^="tel:"]')?.textContent?.replace(/\s+/g, ' ').trim() || '';
+      out.push({ name, profileUrl: href, slug: m[1], listingEmail: email, listingPosition: clean(card.querySelector('.team-member__position')?.textContent), listingPractice: clean(card.querySelector('.team-member__practice')?.textContent), phone });
+    }
+    return out;
   });
-  if (!clicked) break;
-  console.log('PAGER_CLICK', i + 1, clicked);
-  await sleep(2500);
-  await autoScroll();
-  const after = await page.evaluate(() => document.querySelectorAll('a[href*="/professionals/"]').length);
-  const key = `${after}:${await page.evaluate(() => document.body.innerText.length)}`;
-  if (after === before && seenPages.has(key)) break;
-  seenPages.add(key);
+  console.log('OFFSET', offset, 'CARDS', batch.length);
+  for (const item of batch) {
+    if (seenUrls.has(item.profileUrl)) continue;
+    seenUrls.add(item.profileUrl);
+    allListings.push(item);
+  }
+  if (batch.length === 0) break;
 }
-
+console.log('TOTAL_UNIQUE', allListings.length);
+const listing = allListings;
 const html = await page.content();
 fs.writeFileSync('wolfgreenfield/listing.html', html);
 const listing = await page.evaluate(() => {
@@ -115,13 +128,17 @@ for (let i = 0; i < listing.length; i++) {
       try { value = decodeURIComponent(value); } catch {}
       return value.trim().toLowerCase();
     });
-    const services = [...document.querySelectorAll('a[href*="practice"],a[href*="service"],a[href*="technolog"],a[href*="industry"]')].map(a => clean(a.textContent)).filter(Boolean);
+    const services = [...document.querySelectorAll('#practice-groups a[href*="/services/"]')].map(a => clean(a.textContent)).filter(Boolean);
+    const technologies = [...document.querySelectorAll('#key-technologies li')].map(a => clean(a.textContent)).filter(Boolean);
+    const overview = clean(document.querySelector('#overview')?.innerText || '');
     const vcard = [...document.querySelectorAll('a')].filter(a => /vcard|\.vcf/i.test(a.href)).map(a => a.href);
     return {
       title: document.title,
       h1: [...document.querySelectorAll('h1')].map(x => clean(x.textContent)).filter(Boolean),
       mail,
       services,
+      technologies,
+      overview,
       vcard,
       text: document.body?.innerText || '',
     };
@@ -135,6 +152,8 @@ for (let i = 0; i < listing.length; i++) {
     h1: data.h1,
     emails: [...new Set(data.mail)],
     services: [...new Set(data.services)],
+    technologies: [...new Set(data.technologies || [])],
+    overview: data.overview || '',
     vcardLinks: data.vcard,
     profileText: data.text.slice(0, 24000),
   });
