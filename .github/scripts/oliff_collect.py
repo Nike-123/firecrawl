@@ -21,10 +21,13 @@ def fetch(url,filename):
    if attempt==4:return None
    time.sleep(2**attempt)
 html=fetch(base,'directory.html'); assert html
-soup=bs4.BeautifulSoup(html,'html.parser'); links=[]
-for a in soup.select('a[href*="/professional/"]'):
- u=urljoin(base,a.get('href','')).split('#')[0].split('?')[0];name=a.get_text(' ',strip=True)
- if name and urlparse(u).path.startswith('/professional/') and u not in [x['url'] for x in links]:links.append({'name':name,'url':u})
+import re
+m=re.search(r'window\.professional_search_data\s*=\s*(\[.*?\]);',html,re.S)
+assert m, 'Missing directory data'
+data=json.loads(m.group(1)); data.sort(key=lambda x:x['sort_name'].lower())
+(out/'directory_all.json').write_text(json.dumps(data,indent=2))
+links=[{'name':x['name'],'url':x['permalink'],'id':x['ID'],'sort_name':x['sort_name'],'position':x['position'],'listing_email':x['email']} for x in data if not ({238,334} & set(x['position_ids']))]
+assert len(links)>0
 (out/'directory.json').write_text(json.dumps(links,indent=2)); print('links',len(links),flush=True)
 def work(x):
  slug=urlparse(x['url']).path.strip('/').split('/')[-1];filename=slug+'.html';html=fetch(x['url'],filename)
