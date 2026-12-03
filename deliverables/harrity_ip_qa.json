@@ -1521,10 +1521,11 @@
     "verifiedAt": "2026-12-03T09:26:02.976005+00:00"
   },
   "finalEmailVerification": {
-    "file": "harrity/final-email-verification.json",
+    "file": "harrity/final-email-verification-125.json",
     "checkedAt": "2026-12-03T09:21:59.752Z",
     "verified": 125,
     "total": 125,
-    "unverified": 0
+    "unverified": 0,
+    "note": "125/125 final addresses accepted with SMTP 250; three nonexistent control addresses rejected with 550."
   }
 }
