@@ -1,0 +1,1929 @@
+{
+  "source": "https://www.troutman.com/our-people/?_bio_practice=intellectual-property",
+  "totalPeople": 170,
+  "uniqueEmails": 170,
+  "uniqueProfileUrls": 170,
+  "pagination": {
+    "initialVisible": 24,
+    "reportedRemaining": 146,
+    "loadMoreClicks": 7,
+    "batchSizes": [
+      24,
+      48,
+      72,
+      96,
+      120,
+      144,
+      168,
+      170
+    ]
+  },
+  "deliverableFields": [
+    "first_name",
+    "last_name",
+    "email"
+  ],
+  "nameRule": "First and last name only; middle names, middle initials, credentials, and suffixes omitted. Compound surnames preserved.",
+  "titleCounts": {
+    "Associate": 40,
+    "Attorney": 3,
+    "Counsel": 22,
+    "Director of Business Development": 1,
+    "Paralegal": 29,
+    "Partner": 57,
+    "Patent Agent": 7,
+    "Practice Director": 1,
+    "Senior Patent Agent": 3,
+    "Technical Specialist": 5,
+    "Technical Specialist (with limited recognition)": 1,
+    "eMerge Managing Partner": 1
+  },
+  "records": [
+    {
+      "displayName": "Amin Al-Sarraf",
+      "first_name": "Amin",
+      "last_name": "Al-Sarraf",
+      "email": "amin.alsarraf@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Los Angeles"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/amin-al-sarraf/"
+    },
+    {
+      "displayName": "Jacob Alstadt",
+      "first_name": "Jacob",
+      "last_name": "Alstadt",
+      "email": "jacob.alstadt@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jacob-alstadt/"
+    },
+    {
+      "displayName": "Lauren G. Alvarez",
+      "first_name": "Lauren",
+      "last_name": "Alvarez",
+      "email": "lauren.alvarez@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/lauren-g-alvarez/"
+    },
+    {
+      "displayName": "Akiko Angelov",
+      "first_name": "Akiko",
+      "last_name": "Angelov",
+      "email": "akiko.angelov@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/akiko-o-angelov/"
+    },
+    {
+      "displayName": "Robert A. Angle",
+      "first_name": "Robert",
+      "last_name": "Angle",
+      "email": "robert.angle@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Richmond"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/robert-a-angle/"
+    },
+    {
+      "displayName": "Daniel N. Anziska",
+      "first_name": "Daniel",
+      "last_name": "Anziska",
+      "email": "daniel.anziska@troutman.com",
+      "title": "Partner",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/daniel-n-anziska/"
+    },
+    {
+      "displayName": "James E. Armstrong, IV",
+      "first_name": "James",
+      "last_name": "Armstrong",
+      "email": "jamie.armstrong@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/james-e-armstrong-iv/"
+    },
+    {
+      "displayName": "Mark Backofen",
+      "first_name": "Mark",
+      "last_name": "Backofen",
+      "email": "mark.backofen@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Dallas"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/mark-backofen/"
+    },
+    {
+      "displayName": "Charles S. Baker",
+      "first_name": "Charles",
+      "last_name": "Baker",
+      "email": "charles.baker@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Houston",
+        "Austin"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/charles-s-baker/"
+    },
+    {
+      "displayName": "Nina Barile",
+      "first_name": "Nina",
+      "last_name": "Barile",
+      "email": "nina.barile@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/nina-barile/"
+    },
+    {
+      "displayName": "William D. Belanger",
+      "first_name": "William",
+      "last_name": "Belanger",
+      "email": "william.belanger@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/william-d-belanger/"
+    },
+    {
+      "displayName": "Mark R. Bell, Ph.D.",
+      "first_name": "Mark",
+      "last_name": "Bell",
+      "email": "mark.bell@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Philadelphia West (Berwyn)",
+        "Philadelphia"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/mark-r-bell/"
+    },
+    {
+      "displayName": "Emma Bennett",
+      "first_name": "Emma",
+      "last_name": "Bennett",
+      "email": "emma.bennett@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Houston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/emma-bennett/"
+    },
+    {
+      "displayName": "Michael P. Bennett",
+      "first_name": "Michael",
+      "last_name": "Bennett",
+      "email": "michael.bennett@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Chicago"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/michael-p-bennett/"
+    },
+    {
+      "displayName": "Scott Bergeson",
+      "first_name": "Scott",
+      "last_name": "Bergeson",
+      "email": "scott.bergeson@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Richmond"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/scott-bergeson/"
+    },
+    {
+      "displayName": "Wasim K. Bleibel",
+      "first_name": "Wasim",
+      "last_name": "Bleibel",
+      "email": "wasim.bleibel@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Chicago"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/wasim-k-bleibel/"
+    },
+    {
+      "displayName": "Olivia K.T. Block",
+      "first_name": "Olivia",
+      "last_name": "Block",
+      "email": "olivia.block@troutman.com",
+      "title": "Senior Patent Agent",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/olivia-kt-block/"
+    },
+    {
+      "displayName": "Korbin Blunck",
+      "first_name": "Korbin",
+      "last_name": "Blunck",
+      "email": "korbin.blunck@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/korbin-blunck/"
+    },
+    {
+      "displayName": "Jared M. Brown",
+      "first_name": "Jared",
+      "last_name": "Brown",
+      "email": "jared.brown@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jared-m-brown/"
+    },
+    {
+      "displayName": "Kayla Bruce",
+      "first_name": "Kayla",
+      "last_name": "Bruce",
+      "email": "kayla.bruce@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/kayla-bruce/"
+    },
+    {
+      "displayName": "Patricia Buckley",
+      "first_name": "Patricia",
+      "last_name": "Buckley",
+      "email": "patricia.buckley@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/patricia-buckley/"
+    },
+    {
+      "displayName": "Jacob M. Burr",
+      "first_name": "Jacob",
+      "last_name": "Burr",
+      "email": "jacob.burr@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jacob-m-burr/"
+    },
+    {
+      "displayName": "Hilary S. Cairnie",
+      "first_name": "Hilary",
+      "last_name": "Cairnie",
+      "email": "hilary.cairnie@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/hilary-s-cairnie/"
+    },
+    {
+      "displayName": "Christopher J. Capelli",
+      "first_name": "Christopher",
+      "last_name": "Capelli",
+      "email": "christopher.capelli@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Stamford"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/christopher-j-capelli/"
+    },
+    {
+      "displayName": "Brennan M. Carmody",
+      "first_name": "Brennan",
+      "last_name": "Carmody",
+      "email": "brennan.carmody@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/brennan-m-carmody/"
+    },
+    {
+      "displayName": "Eliza Cen",
+      "first_name": "Eliza",
+      "last_name": "Cen",
+      "email": "eliza.cen@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/eliza-cen/"
+    },
+    {
+      "displayName": "Errol Chapman",
+      "first_name": "Errol",
+      "last_name": "Chapman",
+      "email": "errol.chapman@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/errol-chapman/"
+    },
+    {
+      "displayName": "Beichen Chen",
+      "first_name": "Beichen",
+      "last_name": "Chen",
+      "email": "beichen.chen@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/beichen-chen/"
+    },
+    {
+      "displayName": "Cathy Chen, Ph.D.",
+      "first_name": "Cathy",
+      "last_name": "Chen",
+      "email": "cathy.chen@troutman.com",
+      "title": "Technical Specialist (with limited recognition)",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/cathy-chen/"
+    },
+    {
+      "displayName": "Alan B. Clement",
+      "first_name": "Alan",
+      "last_name": "Clement",
+      "email": "alan.clement@troutman.com",
+      "title": "Partner",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/alan-b-clement/"
+    },
+    {
+      "displayName": "Megan Clifford",
+      "first_name": "Megan",
+      "last_name": "Clifford",
+      "email": "megan.clifford@troutman.com",
+      "title": "Associate",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/megan-clifford/"
+    },
+    {
+      "displayName": "Christopher C. \"Rusty\" Close, Jr.",
+      "first_name": "Christopher",
+      "last_name": "Close",
+      "email": "rusty.close@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/christopher-c-rusty-close-jr/"
+    },
+    {
+      "displayName": "Kimberly E. Coghill",
+      "first_name": "Kimberly",
+      "last_name": "Coghill",
+      "email": "kimberly.coghill@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/kimberly-e-coghill/"
+    },
+    {
+      "displayName": "Erika Csatary, Ph.D.",
+      "first_name": "Erika",
+      "last_name": "Csatary",
+      "email": "erika.csatary@troutman.com",
+      "title": "Technical Specialist",
+      "office": [],
+      "profileUrl": "https://www.troutman.com/professionals/erika-csatary/"
+    },
+    {
+      "displayName": "Chris Nicole Davis, Ph.D.",
+      "first_name": "Chris",
+      "last_name": "Davis",
+      "email": "chris.davis@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/chris-nicole-davis-ph-d/"
+    },
+    {
+      "displayName": "A. Tucker Davison",
+      "first_name": "Tucker",
+      "last_name": "Davison",
+      "email": "tucker.davison@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Dallas"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/a-tucker-davison/"
+    },
+    {
+      "displayName": "Ryan C. Deck",
+      "first_name": "Ryan",
+      "last_name": "Deck",
+      "email": "ryan.deck@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Princeton"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/ryan-c-deck/"
+    },
+    {
+      "displayName": "Sara Delaney",
+      "first_name": "Sara",
+      "last_name": "Delaney",
+      "email": "sara.delaney@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Philadelphia"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/sara-delaney/"
+    },
+    {
+      "displayName": "Louis J. DelJuidice",
+      "first_name": "Louis",
+      "last_name": "DelJuidice",
+      "email": "louis.deljuidice@troutman.com",
+      "title": "Partner",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/louis-j-deljuidice/"
+    },
+    {
+      "displayName": "Nina Dhillon",
+      "first_name": "Nina",
+      "last_name": "Dhillon",
+      "email": "nina.dhillon@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/nina-dhillon/"
+    },
+    {
+      "displayName": "Heather Dodge",
+      "first_name": "Heather",
+      "last_name": "Dodge",
+      "email": "heather.dodge@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/heather-dodge/"
+    },
+    {
+      "displayName": "Andrew C. Doherty",
+      "first_name": "Andrew",
+      "last_name": "Doherty",
+      "email": "andrew.doherty@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/andrew-c-doherty/"
+    },
+    {
+      "displayName": "Ryan E. Dornberger",
+      "first_name": "Ryan",
+      "last_name": "Dornberger",
+      "email": "ryan.dornberger@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Houston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/ryan-e-dornberger/"
+    },
+    {
+      "displayName": "Nicholas Doss",
+      "first_name": "Nicholas",
+      "last_name": "Doss",
+      "email": "nicholas.doss@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/nicholas-doss/"
+    },
+    {
+      "displayName": "Fei Phil Du",
+      "first_name": "Fei",
+      "last_name": "Du",
+      "email": "phil.du@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/fei-phil-du/"
+    },
+    {
+      "displayName": "Miriam Enos, Ph.D.",
+      "first_name": "Miriam",
+      "last_name": "Enos",
+      "email": "miriam.enos@troutman.com",
+      "title": "Technical Specialist",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/miriam-enos-ph-d/"
+    },
+    {
+      "displayName": "Heather Morehouse Ettinger, Ph.D.",
+      "first_name": "Heather",
+      "last_name": "Morehouse Ettinger",
+      "email": "heather.ettinger@troutman.com",
+      "title": "Partner",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/heather-morehouse-ettinger-ph-d/"
+    },
+    {
+      "displayName": "Shannon Falloon",
+      "first_name": "Shannon",
+      "last_name": "Falloon",
+      "email": "shannon.falloon@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Stamford"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/shannon-falloon/"
+    },
+    {
+      "displayName": "Dustin N. Ferzacca",
+      "first_name": "Dustin",
+      "last_name": "Ferzacca",
+      "email": "dustin.ferzacca@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/dustin-n-ferzacca/"
+    },
+    {
+      "displayName": "Sean C. Fifield",
+      "first_name": "Sean",
+      "last_name": "Fifield",
+      "email": "sean.fifield@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Los Angeles",
+        "Chicago"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/sean-c-fifield/"
+    },
+    {
+      "displayName": "Carla Ford",
+      "first_name": "Carla",
+      "last_name": "Ford",
+      "email": "carla.ford@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/carla-ford/"
+    },
+    {
+      "displayName": "Christopher J. Forstner",
+      "first_name": "Christopher",
+      "last_name": "Forstner",
+      "email": "chris.forstner@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Richmond"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/christopher-j-forstner/"
+    },
+    {
+      "displayName": "Matthew T. Furton",
+      "first_name": "Matthew",
+      "last_name": "Furton",
+      "email": "matthew.furton@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Chicago"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/matthew-t-furton/"
+    },
+    {
+      "displayName": "Nicholas J. Gallo",
+      "first_name": "Nicholas",
+      "last_name": "Gallo",
+      "email": "nicholas.gallo@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/nicholas-j-gallo/"
+    },
+    {
+      "displayName": "Tianhao Gao",
+      "first_name": "Tianhao",
+      "last_name": "Gao",
+      "email": "tianhao.gao@troutman.com",
+      "title": "Attorney",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/tianhao-gao/"
+    },
+    {
+      "displayName": "Gabrielle Gelozin",
+      "first_name": "Gabrielle",
+      "last_name": "Gelozin",
+      "email": "gabrielle.gelozin@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Stamford"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/gabrielle-gelozin/"
+    },
+    {
+      "displayName": "Iris Alejandra Gomez",
+      "first_name": "Iris",
+      "last_name": "Gomez",
+      "email": "iris.gomez@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Chicago"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/iris-alejandra-gomez/"
+    },
+    {
+      "displayName": "Connor L. Grant",
+      "first_name": "Connor",
+      "last_name": "Grant",
+      "email": "connor.grant@troutman.com",
+      "title": "Technical Specialist",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/connor-l-grant/"
+    },
+    {
+      "displayName": "Anna V. Gromova, Ph.D.",
+      "first_name": "Anna",
+      "last_name": "Gromova",
+      "email": "anna.gromova@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/anna-v-gromova/"
+    },
+    {
+      "displayName": "Alison A. Grounds",
+      "first_name": "Alison",
+      "last_name": "Grounds",
+      "email": "alison.grounds@troutman.com",
+      "title": "eMerge Managing Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/alison-a-grounds/"
+    },
+    {
+      "displayName": "Jasmine A. Habbas",
+      "first_name": "Jasmine",
+      "last_name": "Habbas",
+      "email": "jasmine.habbas@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jasmine-a-habbas/"
+    },
+    {
+      "displayName": "Mark Hannemann",
+      "first_name": "Mark",
+      "last_name": "Hannemann",
+      "email": "mark.hannemann@troutman.com",
+      "title": "Partner",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/mark-hannemann/"
+    },
+    {
+      "displayName": "Junko Harada",
+      "first_name": "Junko",
+      "last_name": "Harada",
+      "email": "junko.harada@troutman.com",
+      "title": "Technical Specialist",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/junko-harada/"
+    },
+    {
+      "displayName": "Jill M. Harris",
+      "first_name": "Jill",
+      "last_name": "Harris",
+      "email": "jill.harris@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jill-m-harris/"
+    },
+    {
+      "displayName": "Maia H. Harris",
+      "first_name": "Maia",
+      "last_name": "Harris",
+      "email": "maia.harris@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/maia-h-harris/"
+    },
+    {
+      "displayName": "Bryan G. Harrison",
+      "first_name": "Bryan",
+      "last_name": "Harrison",
+      "email": "bryan.harrison@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/bryan-g-harrison/"
+    },
+    {
+      "displayName": "Vince Hess",
+      "first_name": "Vince",
+      "last_name": "Hess",
+      "email": "vince.hess@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Dallas"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/vince-hess/"
+    },
+    {
+      "displayName": "Michael D. Hobbs, Jr.",
+      "first_name": "Michael",
+      "last_name": "Hobbs",
+      "email": "michael.hobbs@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/michael-d-hobbs-jr/"
+    },
+    {
+      "displayName": "Stephen J. Humeniuk",
+      "first_name": "Stephen",
+      "last_name": "Humeniuk",
+      "email": "stephen.humeniuk@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Austin"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/stephen-j-humeniuk/"
+    },
+    {
+      "displayName": "Edmund Hwee",
+      "first_name": "Edmund",
+      "last_name": "Hwee",
+      "email": "edmund.hwee@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/edmund-hwee/"
+    },
+    {
+      "displayName": "Sarah Introna",
+      "first_name": "Sarah",
+      "last_name": "Introna",
+      "email": "sarah.introna@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/sarah-introna/"
+    },
+    {
+      "displayName": "Regina Jin, Ph.D.",
+      "first_name": "Regina",
+      "last_name": "Jin",
+      "email": "regina.jin@troutman.com",
+      "title": "Associate",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/regina-jin-phd/"
+    },
+    {
+      "displayName": "Aaron E. Johnston",
+      "first_name": "Aaron",
+      "last_name": "Johnston",
+      "email": "aaron.johnston@troutman.com",
+      "title": "Attorney",
+      "office": [
+        "Richmond"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/aaron-e-johnston/"
+    },
+    {
+      "displayName": "Joshua L. Jones",
+      "first_name": "Joshua",
+      "last_name": "Jones",
+      "email": "joshua.l.jones@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Stamford"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/joshua-l-jones/"
+    },
+    {
+      "displayName": "Mark Lehi Jones, Ph.D.",
+      "first_name": "Mark",
+      "last_name": "Jones",
+      "email": "marklehi.jones@troutman.com",
+      "title": "Senior Patent Agent",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/mark-lehi-jones-ph-d/"
+    },
+    {
+      "displayName": "Michael K. Jones",
+      "first_name": "Michael",
+      "last_name": "Jones",
+      "email": "michael.jones@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Philadelphia"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/michael-k-jones/"
+    },
+    {
+      "displayName": "Amanda L. Keys",
+      "first_name": "Amanda",
+      "last_name": "Keys",
+      "email": "amanda.keys@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/amanda-l-keys/"
+    },
+    {
+      "displayName": "Alina K. Khankin, Ph.D.",
+      "first_name": "Alina",
+      "last_name": "Khankin",
+      "email": "alina.khankin@troutman.com",
+      "title": "Senior Patent Agent",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/alina-k-khankin-ph-d/"
+    },
+    {
+      "displayName": "Jennifer Kuban",
+      "first_name": "Jennifer",
+      "last_name": "Kuban",
+      "email": "jennifer.kuban@troutman.com",
+      "title": "Director of Business Development",
+      "office": [
+        "Pittsburgh"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jennifer-kuban/"
+    },
+    {
+      "displayName": "Kevin X. Kuhn",
+      "first_name": "Kevin",
+      "last_name": "Kuhn",
+      "email": "kevin.kuhn@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/kevin-x-kuhn/"
+    },
+    {
+      "displayName": "James A. Lamberth",
+      "first_name": "James",
+      "last_name": "Lamberth",
+      "email": "james.lamberth@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/james-a-lamberth/"
+    },
+    {
+      "displayName": "Puja Patel Lea",
+      "first_name": "Puja",
+      "last_name": "Patel Lea",
+      "email": "puja.lea@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/puja-patel-lea/"
+    },
+    {
+      "displayName": "Tanya Leavy, Ph.D.",
+      "first_name": "Tanya",
+      "last_name": "Leavy",
+      "email": "tanya.leavy@troutman.com",
+      "title": "Associate",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/tanya-leavy-ph-d/"
+    },
+    {
+      "displayName": "Rosalee Leeds",
+      "first_name": "Rosalee",
+      "last_name": "Leeds",
+      "email": "rosalee.leeds@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/rosalee-leeds/"
+    },
+    {
+      "displayName": "Gunnar G. Leinberg",
+      "first_name": "Gunnar",
+      "last_name": "Leinberg",
+      "email": "gunnar.leinberg@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/gunnar-g-leinberg/"
+    },
+    {
+      "displayName": "Meghan M. LeMay, Ph.D.",
+      "first_name": "Meghan",
+      "last_name": "LeMay",
+      "email": "meghan.lemay@troutman.com",
+      "title": "Technical Specialist",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/meghan-m-lemay/"
+    },
+    {
+      "displayName": "Gregory D. Len",
+      "first_name": "Gregory",
+      "last_name": "Len",
+      "email": "gregory.len@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/gregory-d-len/"
+    },
+    {
+      "displayName": "Tina Lin",
+      "first_name": "Tina",
+      "last_name": "Lin",
+      "email": "tina.lin@troutman.com",
+      "title": "Associate",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/tina-lin/"
+    },
+    {
+      "displayName": "Frank D. Liu",
+      "first_name": "Frank",
+      "last_name": "Liu",
+      "email": "frank.liu@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/frank-d-liu/"
+    },
+    {
+      "displayName": "Christina M. London",
+      "first_name": "Christina",
+      "last_name": "London",
+      "email": "christina.london@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Stamford"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/christina-m-london/"
+    },
+    {
+      "displayName": "Emma C. Mann",
+      "first_name": "Emma",
+      "last_name": "Mann",
+      "email": "emma.mann@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/emma-c-mann/"
+    },
+    {
+      "displayName": "Nathan R. Marigoni",
+      "first_name": "Nathan",
+      "last_name": "Marigoni",
+      "email": "nathan.marigoni@troutman.com",
+      "title": "Counsel",
+      "office": [],
+      "profileUrl": "https://www.troutman.com/professionals/nathan-r-marigoni/"
+    },
+    {
+      "displayName": "Karla P. Marquez",
+      "first_name": "Karla",
+      "last_name": "Marquez",
+      "email": "karla.marquez@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Houston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/karla-p-marquez/"
+    },
+    {
+      "displayName": "Haden Marrs",
+      "first_name": "Haden",
+      "last_name": "Marrs",
+      "email": "haden.marrs@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/haden-marrs/"
+    },
+    {
+      "displayName": "Grant Marshall",
+      "first_name": "Grant",
+      "last_name": "Marshall",
+      "email": "grant.marshall@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/grant-marshall/"
+    },
+    {
+      "displayName": "Andrea L. Martin",
+      "first_name": "Andrea",
+      "last_name": "Martin",
+      "email": "andrea.martin@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/andrea-l-martin/"
+    },
+    {
+      "displayName": "Alison L. McCarthy",
+      "first_name": "Alison",
+      "last_name": "McCarthy",
+      "email": "alison.mccarthy@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/alison-l-mccarthy/"
+    },
+    {
+      "displayName": "Sean P. McConnell",
+      "first_name": "Sean",
+      "last_name": "McConnell",
+      "email": "sean.mcconnell@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Philadelphia West (Berwyn)",
+        "Philadelphia"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/sean-p-mcconnell/"
+    },
+    {
+      "displayName": "Edwin V. Merkel",
+      "first_name": "Edwin",
+      "last_name": "Merkel",
+      "email": "edwin.merkel@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/edwin-v-merkel/"
+    },
+    {
+      "displayName": "Griffin Mesmer",
+      "first_name": "Griffin",
+      "last_name": "Mesmer",
+      "email": "griffin.mesmer@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/griffin-mesmer/"
+    },
+    {
+      "displayName": "Brooke M. Milisits",
+      "first_name": "Brooke",
+      "last_name": "Milisits",
+      "email": "brooke.milisits@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Philadelphia West (Berwyn)",
+        "Philadelphia"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/brooke-m-milisits/"
+    },
+    {
+      "displayName": "Andy J. Miller",
+      "first_name": "Andy",
+      "last_name": "Miller",
+      "email": "andy.miller@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Chicago"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/andy-j-miller/"
+    },
+    {
+      "displayName": "Jeffrey C. Mirich",
+      "first_name": "Jeffrey",
+      "last_name": "Mirich",
+      "email": "jeffrey.mirich@troutman.com",
+      "title": "Patent Agent",
+      "office": [
+        "San Diego"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jeffrey-c-mirich/"
+    },
+    {
+      "displayName": "Jay R. Mitchell",
+      "first_name": "Jay",
+      "last_name": "Mitchell",
+      "email": "jay.mitchell@troutman.com",
+      "title": "Attorney",
+      "office": [
+        "Philadelphia"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jay-r-mitchell/"
+    },
+    {
+      "displayName": "Wogai Mohmand",
+      "first_name": "Wogai",
+      "last_name": "Mohmand",
+      "email": "wogai.mohmand@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Los Angeles"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/wogai-mohmand/"
+    },
+    {
+      "displayName": "Denise Monteleone",
+      "first_name": "Denise",
+      "last_name": "Monteleone",
+      "email": "denise.monteleone@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Stamford"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/denise-m-monteleone/"
+    },
+    {
+      "displayName": "John A. Morrissett",
+      "first_name": "John",
+      "last_name": "Morrissett",
+      "email": "john.morrissett@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Richmond"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/john-a-morrissett/"
+    },
+    {
+      "displayName": "Jeremy Murphy",
+      "first_name": "Jeremy",
+      "last_name": "Murphy",
+      "email": "jeremy.murphy@troutman.com",
+      "title": "Associate",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jeremy-murphy/"
+    },
+    {
+      "displayName": "Robert E. Nail",
+      "first_name": "Robert",
+      "last_name": "Nail",
+      "email": "robert.nail@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Dallas"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/robert-e-nail/"
+    },
+    {
+      "displayName": "Srinath Natarajan, Ph.D.",
+      "first_name": "Srinath",
+      "last_name": "Natarajan",
+      "email": "srinath.natarajan@troutman.com",
+      "title": "Patent Agent",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/srinath-natarajan-phd/"
+    },
+    {
+      "displayName": "Wesley Neal",
+      "first_name": "Wesley",
+      "last_name": "Neal",
+      "email": "wesley.neal@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Richmond"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/wesley-neal/"
+    },
+    {
+      "displayName": "Emily Newcomer",
+      "first_name": "Emily",
+      "last_name": "Newcomer",
+      "email": "emily.newcomer@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Philadelphia West (Berwyn)",
+        "Philadelphia"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/emily-harmon-newcomer/"
+    },
+    {
+      "displayName": "Daniel G. Nguyen",
+      "first_name": "Daniel",
+      "last_name": "Nguyen",
+      "email": "daniel.nguyen@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Houston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/daniel-g-nguyen/"
+    },
+    {
+      "displayName": "Danielle Lee Olive",
+      "first_name": "Danielle",
+      "last_name": "Lee Olive",
+      "email": "danielle.olive@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/danielle-lee-olive/"
+    },
+    {
+      "displayName": "Breanne M. Osborne",
+      "first_name": "Breanne",
+      "last_name": "Osborne",
+      "email": "breanne.osborne@troutman.com",
+      "title": "Practice Director",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/breanne-m-osborne/"
+    },
+    {
+      "displayName": "Austin Padgett",
+      "first_name": "Austin",
+      "last_name": "Padgett",
+      "email": "austin.padgett@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/austin-padgett/"
+    },
+    {
+      "displayName": "Ernesto Rafael Palomo",
+      "first_name": "Ernesto",
+      "last_name": "Palomo",
+      "email": "ernesto.palomo@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Chicago"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/ernesto-rafael-palomo/"
+    },
+    {
+      "displayName": "Antonio J. Petrucci",
+      "first_name": "Antonio",
+      "last_name": "Petrucci",
+      "email": "antonio.petrucci@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/antonio-j-petrucci/"
+    },
+    {
+      "displayName": "Charles E. Phipps",
+      "first_name": "Charles",
+      "last_name": "Phipps",
+      "email": "charles.phipps@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Dallas"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/charles-e-phipps/"
+    },
+    {
+      "displayName": "Michael Pollack",
+      "first_name": "Michael",
+      "last_name": "Pollack",
+      "email": "michael.pollack@troutman.com",
+      "title": "Patent Agent",
+      "office": [
+        "Stamford"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/michael-pollack/"
+    },
+    {
+      "displayName": "Glenn G. Pudelka",
+      "first_name": "Glenn",
+      "last_name": "Pudelka",
+      "email": "glenn.pudelka@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/glenn-g-pudelka/"
+    },
+    {
+      "displayName": "Brandon Reed",
+      "first_name": "Brandon",
+      "last_name": "Reed",
+      "email": "brandon.reed@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/brandon-reed/"
+    },
+    {
+      "displayName": "Brittany Reeves",
+      "first_name": "Brittany",
+      "last_name": "Reeves",
+      "email": "brittany.reeves@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/brittany-reeves/"
+    },
+    {
+      "displayName": "Stephanie J. Remy",
+      "first_name": "Stephanie",
+      "last_name": "Remy",
+      "email": "stephanie.remy@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/stephanie-remy/"
+    },
+    {
+      "displayName": "Taylor A. Rice",
+      "first_name": "Taylor",
+      "last_name": "Rice",
+      "email": "taylor.rice@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/taylor-a-rice/"
+    },
+    {
+      "displayName": "Peter J. Rozewicz",
+      "first_name": "Peter",
+      "last_name": "Rozewicz",
+      "email": "peter.rozewicz@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/peter-j-rozewicz/"
+    },
+    {
+      "displayName": "Ryan A. Schneider",
+      "first_name": "Ryan",
+      "last_name": "Schneider",
+      "email": "ryan.schneider@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/ryan-a-schneider/"
+    },
+    {
+      "displayName": "Gillian R. Schutt",
+      "first_name": "Gillian",
+      "last_name": "Schutt",
+      "email": "gillian.schutt@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/gillian-r-schutt/"
+    },
+    {
+      "displayName": "James E. Schutz",
+      "first_name": "James",
+      "last_name": "Schutz",
+      "email": "james.schutz@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/james-e-schutz/"
+    },
+    {
+      "displayName": "Sydney A. Sheriff",
+      "first_name": "Sydney",
+      "last_name": "Sheriff",
+      "email": "sydney.sheriff@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Pittsburgh"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/sydney-a-sheriff/"
+    },
+    {
+      "displayName": "Ann Slade, Ph.D.",
+      "first_name": "Ann",
+      "last_name": "Slade",
+      "email": "ann.slade@troutman.com",
+      "title": "Patent Agent",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/ann-slade/"
+    },
+    {
+      "displayName": "Bryan C. Smith",
+      "first_name": "Bryan",
+      "last_name": "Smith",
+      "email": "bryan.smith@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/bryan-c-smith/"
+    },
+    {
+      "displayName": "Daniel Solitro",
+      "first_name": "Daniel",
+      "last_name": "Solitro",
+      "email": "daniel.solitro@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Los Angeles"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/daniel-solitro/"
+    },
+    {
+      "displayName": "Ana E. Spone Callif",
+      "first_name": "Ana",
+      "last_name": "Spone Callif",
+      "email": "ana.sponecallif@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/ana-spone-callif/"
+    },
+    {
+      "displayName": "Jana Stone",
+      "first_name": "Jana",
+      "last_name": "Stone",
+      "email": "jana.stone@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Richmond"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jana-stone/"
+    },
+    {
+      "displayName": "Nicole R. Sullivan, Ph.D.",
+      "first_name": "Nicole",
+      "last_name": "Sullivan",
+      "email": "nicole.sullivan@troutman.com",
+      "title": "Partner",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/nicole-r-sullivan-ph-d/"
+    },
+    {
+      "displayName": "Victoria D. Summerfield",
+      "first_name": "Victoria",
+      "last_name": "Summerfield",
+      "email": "victoria.summerfield@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Pittsburgh"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/victoria-d-summerfield/"
+    },
+    {
+      "displayName": "Katherine E. Swider",
+      "first_name": "Katherine",
+      "last_name": "Swider",
+      "email": "katherine.swider@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Detroit"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/katherine-e-swider/"
+    },
+    {
+      "displayName": "Pantelis Takos",
+      "first_name": "Pantelis",
+      "last_name": "Takos",
+      "email": "pantelis.takos@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/pantelis-takos/"
+    },
+    {
+      "displayName": "Emily Tarsis, Ph.D.",
+      "first_name": "Emily",
+      "last_name": "Tarsis",
+      "email": "emily.tarsis@troutman.com",
+      "title": "Patent Agent",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/emily-tarsis/"
+    },
+    {
+      "displayName": "Gwendolyn Tawresey",
+      "first_name": "Gwendolyn",
+      "last_name": "Tawresey",
+      "email": "gwendolyn.tawresey@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/gwendolyn-tawresey/"
+    },
+    {
+      "displayName": "Eric R. Thanski",
+      "first_name": "Eric",
+      "last_name": "Thanski",
+      "email": "eric.thanski@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/eric-r-thanski/"
+    },
+    {
+      "displayName": "Tate L. Tischner",
+      "first_name": "Tate",
+      "last_name": "Tischner",
+      "email": "tate.tischner@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/tate-l-tischner/"
+    },
+    {
+      "displayName": "Steven R. Trybus",
+      "first_name": "Steven",
+      "last_name": "Trybus",
+      "email": "steven.trybus@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Chicago"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/steven-r-trybus/"
+    },
+    {
+      "displayName": "L. Andrew Tseng",
+      "first_name": "Andrew",
+      "last_name": "Tseng",
+      "email": "andrew.tseng@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/l-andrew-tseng/"
+    },
+    {
+      "displayName": "Irina Vainberg, Ph.D.",
+      "first_name": "Irina",
+      "last_name": "Vainberg",
+      "email": "irina.vainberg@troutman.com",
+      "title": "Partner",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/irina-vainberg-ph-d/"
+    },
+    {
+      "displayName": "Nathalie Vega Orlandini",
+      "first_name": "Nathalie",
+      "last_name": "Vega Orlandini",
+      "email": "nathalie.orlandini@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Providence",
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/nathalie-vega-orlandini/"
+    },
+    {
+      "displayName": "Michael Vertullo",
+      "first_name": "Michael",
+      "last_name": "Vertullo",
+      "email": "michael.vertullo@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Pittsburgh"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/michael-vertullo/"
+    },
+    {
+      "displayName": "Giovanni Visintini",
+      "first_name": "Giovanni",
+      "last_name": "Visintini",
+      "email": "giovanni.visintini@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "London"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/giovanni-visintini/"
+    },
+    {
+      "displayName": "Ben L. Wagner",
+      "first_name": "Ben",
+      "last_name": "Wagner",
+      "email": "ben.wagner@troutman.com",
+      "title": "Partner",
+      "office": [
+        "San Diego"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/ben-wagner/"
+    },
+    {
+      "displayName": "Amanda M. Wahl, Ph.D.",
+      "first_name": "Amanda",
+      "last_name": "Wahl",
+      "email": "amanda.wahl@troutman.com",
+      "title": "Patent Agent",
+      "office": [
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/amanda-m-wahl-phd/"
+    },
+    {
+      "displayName": "Celeste K. Walker",
+      "first_name": "Celeste",
+      "last_name": "Walker",
+      "email": "celeste.walker@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Richmond"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/celeste-walker/"
+    },
+    {
+      "displayName": "Christian Chad Warpula",
+      "first_name": "Christian",
+      "last_name": "Warpula",
+      "email": "chad.warpula@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Charlotte"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/christian-chad-warpula/"
+    },
+    {
+      "displayName": "Brooke R. Watson",
+      "first_name": "Brooke",
+      "last_name": "Watson",
+      "email": "brooke.watson@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Charlotte"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/brooke-r-watson/"
+    },
+    {
+      "displayName": "Dustin B. Weeks",
+      "first_name": "Dustin",
+      "last_name": "Weeks",
+      "email": "dustin.weeks@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/dustin-b-weeks/"
+    },
+    {
+      "displayName": "EA Weeks, Ph.D.",
+      "first_name": "EA",
+      "last_name": "Weeks",
+      "email": "ea.weeks@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/elizabeth-ann-e-a-weeks-ph-d/"
+    },
+    {
+      "displayName": "Scott D. Wofsy",
+      "first_name": "Scott",
+      "last_name": "Wofsy",
+      "email": "scott.wofsy@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Stamford"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/scott-d-wofsy/"
+    },
+    {
+      "displayName": "Michael Wolak, III",
+      "first_name": "Michael",
+      "last_name": "Wolak",
+      "email": "michael.wolak@troutman.com",
+      "title": "Counsel",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/michael-wolak-iii/"
+    },
+    {
+      "displayName": "Lisa A. Woodbury",
+      "first_name": "Lisa",
+      "last_name": "Woodbury",
+      "email": "lisa.woodbury@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Boston"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/lisa-a-woodbury/"
+    },
+    {
+      "displayName": "Kristina Woodruff",
+      "first_name": "Kristina",
+      "last_name": "Woodruff",
+      "email": "kristina.woodruff@troutman.com",
+      "title": "Paralegal",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/kristina-woodruff/"
+    },
+    {
+      "displayName": "Brandon Woods",
+      "first_name": "Brandon",
+      "last_name": "Woods",
+      "email": "brandon.woods@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Charlotte"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/brandon-woods/"
+    },
+    {
+      "displayName": "Tim Tingkang Xia, Ph.D.",
+      "first_name": "Tim",
+      "last_name": "Xia",
+      "email": "tim.xia@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/tim-tingkang-xia-phd/"
+    },
+    {
+      "displayName": "Lou Lou Yan",
+      "first_name": "Lou",
+      "last_name": "Yan",
+      "email": "lou.yan@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/lou-lou-yan/"
+    },
+    {
+      "displayName": "Elsie Yang",
+      "first_name": "Elsie",
+      "last_name": "Yang",
+      "email": "elsie.yang@troutman.com",
+      "title": "Associate",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/elsie-yang/"
+    },
+    {
+      "displayName": "Jason L. Zanetti",
+      "first_name": "Jason",
+      "last_name": "Zanetti",
+      "email": "jason.zanetti@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/jason-l-zanetti/"
+    },
+    {
+      "displayName": "Andrew P. Zappia",
+      "first_name": "Andrew",
+      "last_name": "Zappia",
+      "email": "andrew.zappia@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Washington, D.C.",
+        "Rochester"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/andrew-p-zappia/"
+    },
+    {
+      "displayName": "Peter Peng Zhou, Ph.D.",
+      "first_name": "Peter",
+      "last_name": "Zhou",
+      "email": "peter.zhou@troutman.com",
+      "title": "Patent Agent",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/peter-peng-zhou-phd/"
+    },
+    {
+      "displayName": "Ziwen Zhu",
+      "first_name": "Ziwen",
+      "last_name": "Zhu",
+      "email": "ziwen.zhu@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Atlanta"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/ziwen-zhu/"
+    },
+    {
+      "displayName": "Karl M. Zielaznicki",
+      "first_name": "Karl",
+      "last_name": "Zielaznicki",
+      "email": "karl.zielaznicki@troutman.com",
+      "title": "Partner",
+      "office": [
+        "New York"
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/karl-m-zielaznicki/"
+    },
+    {
+      "displayName": "Mary C. Zinsner",
+      "first_name": "Mary",
+      "last_name": "Zinsner",
+      "email": "mary.zinsner@troutman.com",
+      "title": "Partner",
+      "office": [
+        "Washington, D.C."
+      ],
+      "profileUrl": "https://www.troutman.com/professionals/mary-c-zinsner/"
+    }
+  ],
+  "validation": "TROUTMAN_FINAL_VALIDATION_OK",
+  "googleSheet": {
+    "spreadsheetId": "1pMUYq9siyZXZ7e5NATZpL9bDJAEV2-Q4Y7F3kL2SOz4",
+    "url": "https://docs.google.com/spreadsheets/d/1pMUYq9siyZXZ7e5NATZpL9bDJAEV2-Q4Y7F3kL2SOz4/edit",
+    "tab": "Sheet1",
+    "range": "Sheet1!A1:C171",
+    "rows": 171,
+    "columns": 3,
+    "cells": 513,
+    "readBackRows": 171,
+    "basicFilter": true
+  }
+}
