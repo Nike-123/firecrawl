@@ -1,0 +1,26 @@
+MX mx1-us1.ppe-hosted.com
+CONNECTED
+S: 220-mx1-us1.ppe-hosted.com - Please wait...
+S: 220 mx1-us1.ppe-hosted.com - Welcome to PPE Hosted ESMTP Server
+C: EHLO verify.example.com
+S: 250-mx1-us1.ppe-hosted.com
+S: 250-PIPELINING
+S: 250-SIZE 157286400
+S: 250-ETRN
+S: 250-STARTTLS
+S: 250-ENHANCEDSTATUSCODES
+S: 250-8BITMIME
+S: 250 DSN
+C: MAIL FROM:<verify@gmail.com>
+S: 250 2.1.0 Ok
+C: RCPT TO:<jharrity@harrityllp.com>
+S: 250 2.1.5 Ok
+C: RCPT TO:<pgurzo@harrityllp.com>
+S: 250 2.1.5 Ok
+C: RCPT TO:<zzzzz-not-a-user-91827@harrityllp.com>
+S: 550 5.1.1 <zzzzz-not-a-user-91827@harrityllp.com>: Recipient address rejected: User unknown
+C: RCPT TO:<info@harrityllp.com>
+S: 250 2.1.5 Ok
+C: QUIT
+S: 221 2.0.0 Bye
+RESULT {"jharrity@harrityllp.com":{"code":250,"line":"250 2.1.5 Ok"},"pgurzo@harrityllp.com":{"code":250,"line":"250 2.1.5 Ok"},"zzzzz-not-a-user-91827@harrityllp.com":{"code":550,"line":"550 5.1.1 <zzzzz-not-a-user-91827@harrityllp.com>: Recipient address rejected: User unknown"},"info@harrityllp.com":{"code":250,"line":"250 2.1.5 Ok"}}
