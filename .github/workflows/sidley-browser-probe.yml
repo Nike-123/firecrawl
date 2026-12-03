@@ -1,0 +1,42 @@
+name: sidley-browser-probe
+
+on:
+  push:
+    branches:
+      - arena/db4c6ab3-firecrawl
+    paths:
+      - '.github/scripts/sidley_browser_probe.mjs'
+      - '.github/workflows/sidley-browser-probe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser driver
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+        run: npm install --prefix /tmp/browser puppeteer@24
+      - name: Render Sidley people search and capture query
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+          PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
+        run: |
+          mkdir -p sidley/browser
+          node .github/scripts/sidley_browser_probe.mjs 2>&1 | tee sidley/browser-run.log
+      - name: Commit Sidley browser evidence
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sidley/browser sidley/browser-run.log
+          git commit -m "Add Sidley browser search evidence" || echo "No changes"
+          git pull --rebase origin arena/db4c6ab3-firecrawl
+          git push origin HEAD:arena/db4c6ab3-firecrawl
