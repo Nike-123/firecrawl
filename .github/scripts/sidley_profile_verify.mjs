@@ -26,16 +26,19 @@ function vcardField(text, field) {
   const m = clean.match(new RegExp(`^${field}(?:;[^:]*)?:(.*)$`, 'im'));
   return m ? m[1].trim() : '';
 }
-async function fetchText(url, attempts = 3) {
+async function fetchText(url, attempts = 7) {
   let lastError;
   for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
-      const res = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*' }, redirect: 'follow', signal: AbortSignal.timeout(60000) });
+      const res = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*', 'accept-language': 'en-US,en;q=0.9' }, redirect: 'follow', signal: AbortSignal.timeout(60000) });
       const body = await res.text();
       if (res.ok) return { ok: true, status: res.status, finalUrl: res.url, body };
       lastError = `HTTP ${res.status}`;
+      if (res.status !== 429 && res.status !== 403 && res.status < 500) break;
     } catch (e) { lastError = `${e.name}: ${e.message}`; }
-    await new Promise(r => setTimeout(r, 1000 * attempt));
+    const delay = Math.min(30000, 1500 * 2 ** (attempt - 1));
+    console.log(`retry ${attempt}/${attempts} in ${delay}ms: ${lastError}`);
+    await new Promise(r => setTimeout(r, delay));
   }
   return { ok: false, error: lastError };
 }
@@ -76,7 +79,7 @@ async function worker() {
     if (i % 10 === 0) save();
   }
 }
-await Promise.all(Array.from({ length: 4 }, worker));
+await Promise.all(Array.from({ length: 2 }, worker));
 save();
 const done = results.filter(Boolean);
 const summary = {
