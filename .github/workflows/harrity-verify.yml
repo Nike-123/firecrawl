@@ -1,0 +1,31 @@
+name: Harrity email verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/db4c6ab3-firecrawl]
+    paths:
+      - .github/workflows/harrity-verify.yml
+      - .github/scripts/harrity_verify_emails.mjs
+      - harrity/published-emails.json
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify addresses against mail server
+        run: |
+          set -o pipefail
+          node .github/scripts/harrity_verify_emails.mjs 2>&1 | tee harrity/smtp-verification.log
+      - name: Commit evidence
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f harrity
+          git commit -m 'Verify Harrity email addresses' || echo 'No changes'
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin arena/db4c6ab3-firecrawl && git push origin HEAD:arena/db4c6ab3-firecrawl && break; sleep 5; done
