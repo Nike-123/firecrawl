@@ -1,0 +1,380 @@
+[
+  {
+    "first_name": "Jamie",
+    "last_name": "Bame",
+    "email": "jbame@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "W.",
+    "last_name": "Brad Barger",
+    "email": "bbarger@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Matthew",
+    "last_name": "Barlow",
+    "email": "mbarlow@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Lisa",
+    "last_name": "Bateman",
+    "email": "lbateman@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Thomas",
+    "last_name": "Bonacci",
+    "email": "tbonacci@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Ethan",
+    "last_name": "Boyce",
+    "email": "eboyce@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Levi",
+    "last_name": "Brown",
+    "email": "lbrown@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Justin",
+    "last_name": "Cassell",
+    "email": "jcassell@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Mansi",
+    "last_name": "Chauhan",
+    "email": "mchauhan@wnlaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "George",
+    "last_name": "Chen",
+    "email": "gchen@wnlaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Logan",
+    "last_name": "Christenson",
+    "email": "lchristenson@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Kirk",
+    "last_name": "Coombs",
+    "email": "kcoombs@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "David",
+    "last_name": "Dellenbach",
+    "email": "ddellenbach@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Rachel",
+    "last_name": "Dodge",
+    "email": "rdodge@wnlaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Kenneth",
+    "last_name": "Dyer",
+    "email": "kdyer@wnlaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Tyler",
+    "last_name": "Eller",
+    "email": "teller@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Spencer",
+    "last_name": "Fennemore",
+    "email": "sfennemore@wnlaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Sterling",
+    "last_name": "Fillmore",
+    "email": "sfillmore@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Brittany",
+    "last_name": "Frandsen",
+    "email": "bfrandsen@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "Frodsham",
+    "email": "mfrodsham@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Lindsey",
+    "last_name": "Gifford",
+    "email": "lgifford@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "John",
+    "last_name": "Guynn",
+    "email": "jguynn@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Collin",
+    "last_name": "Hansen",
+    "email": "chansen@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Matthew",
+    "last_name": "Healey",
+    "email": "mhealey@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Dacia",
+    "last_name": "Holt",
+    "email": "dholt@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "J.",
+    "last_name": "Dustin Howell",
+    "email": "dhowell@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Jennifer",
+    "last_name": "Hunter",
+    "email": "jhunter@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Jens",
+    "last_name": "Jenkins",
+    "email": "jjenkins@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Shane",
+    "last_name": "Jensen",
+    "email": "sjensen@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "David",
+    "last_name": "Johnson",
+    "email": "djohnson@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Chul-Woo",
+    "last_name": "Lee",
+    "email": "clee@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Adrian",
+    "last_name": "Lee",
+    "email": "alee@wnlaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Andrew",
+    "last_name": "Macdonald",
+    "email": "amacdonald@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Peter",
+    "last_name": "Malen",
+    "email": "pmalen@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Charles",
+    "last_name": "(Chuck) Meeker",
+    "email": "cmeeker@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Alysha",
+    "last_name": "Miller",
+    "email": "amiller@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Ryan",
+    "last_name": "Morris",
+    "email": "rmorris@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Jinhee",
+    "last_name": "Nelson",
+    "email": "jnelson@wnlaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Timothy",
+    "last_name": "Nichols",
+    "email": "tnichols@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Rick",
+    "last_name": "Nydegger",
+    "email": "rnydegger@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Chad",
+    "last_name": "Nydegger",
+    "email": "cnydegger@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "J.",
+    "last_name": "LaVar Oldham",
+    "email": "loldham@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Brian",
+    "last_name": "Platt",
+    "email": "bplatt@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Lloyd",
+    "last_name": "Pollard",
+    "email": "lpollard@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Lindsey",
+    "last_name": "Potter",
+    "email": "lpotter@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Jeremy",
+    "last_name": "Pratt",
+    "email": "jpratt@wnlaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Carl",
+    "last_name": "Reed",
+    "email": "creed@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Jonathan",
+    "last_name": "Richards",
+    "email": "jrichards@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Callie",
+    "last_name": "Rogers",
+    "email": "crogers@wnlaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Fraser",
+    "last_name": "Roy",
+    "email": "froy@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Shelise",
+    "last_name": "Rupp",
+    "email": "srupp@wnlaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Angela",
+    "last_name": "Silvers",
+    "email": "asilvers@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Emily",
+    "last_name": "Smith",
+    "email": "esmith@wnlaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "John",
+    "last_name": "Stringham",
+    "email": "jstringham@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Dana",
+    "last_name": "Tangren",
+    "email": "dtangren@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Sarah",
+    "last_name": "Terry",
+    "email": "sterry@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Morgan",
+    "last_name": "Tew",
+    "email": "mtew@wnlaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Matthew",
+    "last_name": "Todd",
+    "email": "mtodd@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "David",
+    "last_name": "Todd",
+    "email": "dtodd@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Rachelle",
+    "last_name": "Turner",
+    "email": "rlturner@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Thomas",
+    "last_name": "Vuksinick",
+    "email": "tvuksinick@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Elliott",
+    "last_name": "Williams",
+    "email": "ewilliams@wnlaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Gerrit",
+    "last_name": "Winkel",
+    "email": "gwinkel@wnlaw.com",
+    "practice": "Both"
+  }
+]

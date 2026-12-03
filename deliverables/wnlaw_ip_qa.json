@@ -1,0 +1,2295 @@
+{
+  "source": "https://www.wnlaw.com/professionals/",
+  "scope": "All IP practitioners: attorneys/counsel, registered patent agents/patent agents, and paralegals with patent/trademark practice evidence. Administrative staff excluded.",
+  "listingCount": 67,
+  "includedPeople": 63,
+  "excludedPeople": 4,
+  "excluded": [
+    {
+      "index": 25,
+      "name": "Sarah Hill",
+      "position": "Human Resources Manager",
+      "profileUrl": "https://www.wnlaw.com/professional/sarah-hill/",
+      "reason": "Administrative staff; not an attorney, patent agent, or paralegal practicing patent/trademark work."
+    },
+    {
+      "index": 29,
+      "name": "Shauna Huston",
+      "position": "Executive Director",
+      "profileUrl": "https://www.wnlaw.com/professional/shauna-huston/",
+      "reason": "Administrative staff; not an attorney, patent agent, or paralegal practicing patent/trademark work."
+    },
+    {
+      "index": 38,
+      "name": "Dan Miles",
+      "position": "Controller",
+      "profileUrl": "https://www.wnlaw.com/professional/dan-miles/",
+      "reason": "Administrative staff; not an attorney, patent agent, or paralegal practicing patent/trademark work."
+    },
+    {
+      "index": 46,
+      "name": "Reggie Pack",
+      "position": "IT Director",
+      "profileUrl": "https://www.wnlaw.com/professional/reggie-pack/",
+      "reason": "Administrative staff; not an attorney, patent agent, or paralegal practicing patent/trademark work."
+    }
+  ],
+  "profilesHttp200": 63,
+  "profileNamesMatched": 63,
+  "primaryProfileEmailLinks": 63,
+  "vCardsFound": 63,
+  "uniqueNames": 63,
+  "uniqueEmails": 63,
+  "practiceCounts": {
+    "Both": 51,
+    "Patent": 8,
+    "Trademark": 4
+  },
+  "classificationMethod": "Profile-specific services plus biography/experience evidence. USPTO admissions references are excluded. Biography can add Patent or Trademark absent from service tags.",
+  "classificationOverridesFromServiceTags": [
+    {
+      "name": "Jamie Bame",
+      "serviceTagClassification": "Trademark",
+      "finalClassification": "Both",
+      "reason": "Profile biography/experience describes both patent and trademark work."
+    },
+    {
+      "name": "Matthew Barlow",
+      "serviceTagClassification": "Trademark",
+      "finalClassification": "Both",
+      "reason": "Profile biography/experience describes both patent and trademark work."
+    },
+    {
+      "name": "Tyler Eller",
+      "serviceTagClassification": "Patent",
+      "finalClassification": "Both",
+      "reason": "Profile biography/experience describes both patent and trademark work."
+    },
+    {
+      "name": "Jennifer Hunter",
+      "serviceTagClassification": null,
+      "finalClassification": "Both",
+      "reason": "Profile biography/experience describes both patent and trademark work."
+    },
+    {
+      "name": "Jonathan Richards",
+      "serviceTagClassification": null,
+      "finalClassification": "Both",
+      "reason": "Profile biography/experience describes both patent and trademark work."
+    },
+    {
+      "name": "Shelise Rupp",
+      "serviceTagClassification": null,
+      "finalClassification": "Trademark",
+      "reason": "Profile biography describes trademark work even though service tags are absent."
+    },
+    {
+      "name": "Rachelle Turner",
+      "serviceTagClassification": null,
+      "finalClassification": "Both",
+      "reason": "Profile biography/experience describes both patent and trademark work."
+    },
+    {
+      "name": "Thomas Vuksinick",
+      "serviceTagClassification": null,
+      "finalClassification": "Both",
+      "reason": "Profile biography/experience describes both patent and trademark work."
+    }
+  ],
+  "emailMethod": "Each person's own primary profile .utility-links a.email link was selected. Secondary assistant/paralegal addresses appearing elsewhere on a profile were not assigned to the profile owner.",
+  "profileEmailLinksTotal": 88,
+  "peopleWithSecondaryEmailLinks": [
+    "Matthew Barlow",
+    "Levi Brown",
+    "Justin Cassell",
+    "David Dellenbach",
+    "Kenneth Dyer",
+    "Brittany Frandsen",
+    "John Guynn",
+    "Collin Hansen",
+    "David Johnson",
+    "Adrian Lee",
+    "Peter Malen",
+    "Charles (Chuck) Meeker",
+    "Ryan Morris",
+    "Chad Nydegger",
+    "Brian Platt",
+    "Lloyd Pollard",
+    "Carl Reed",
+    "Callie Rogers",
+    "Fraser Roy",
+    "John Stringham",
+    "Dana Tangren",
+    "Sarah Terry",
+    "David Todd",
+    "Thomas Vuksinick"
+  ],
+  "nameSource": "Directory bio-link title/.bio-name; first token is first_name and remaining tokens are last_name.",
+  "missingFields": 0,
+  "duplicateEmails": [],
+  "duplicateNames": [],
+  "googleSheet": {
+    "title": "Workman Nydegger IP People",
+    "spreadsheetId": "1fDvQzSoej1nkDifgQ2fi32K9WqtIUI-cRVNfYl2GlwY",
+    "url": "https://docs.google.com/spreadsheets/d/1fDvQzSoej1nkDifgQ2fi32K9WqtIUI-cRVNfYl2GlwY/edit",
+    "tab": "People",
+    "range": "People!A1:D64",
+    "header": [
+      "first_name",
+      "last_name",
+      "email",
+      "practice"
+    ],
+    "dataRows": 63,
+    "readbackRows": 64,
+    "readbackColumns": 4,
+    "readbackCells": 256,
+    "verified": true,
+    "verification": "Read back People!A1:D64; every value matched wnlaw/sheet-input.json exactly."
+  },
+  "people": [
+    {
+      "sourceIndex": 1,
+      "name": "Jamie Bame",
+      "first_name": "Jamie",
+      "last_name": "Bame",
+      "email": "jbame@wnlaw.com",
+      "practice": "Both",
+      "position": "Associate",
+      "profileUrl": "https://www.wnlaw.com/professional/jamie-bame/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "jbame@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Jamie Bame",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=10083"
+      ],
+      "services": [
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Litigation",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/001-jamie-bame.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 2,
+      "name": "W. Brad Barger",
+      "first_name": "W.",
+      "last_name": "Brad Barger",
+      "email": "bbarger@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/brad-barger/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "bbarger@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to W. Brad Barger",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1020"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/002-brad-barger.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 3,
+      "name": "Matthew Barlow",
+      "first_name": "Matthew",
+      "last_name": "Barlow",
+      "email": "mbarlow@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/matthew-barlow/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "mbarlow@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Matthew Barlow",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1029"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Litigation",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/003-matthew-barlow.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 4,
+      "name": "Lisa Bateman",
+      "first_name": "Lisa",
+      "last_name": "Bateman",
+      "email": "lbateman@wnlaw.com",
+      "practice": "Both",
+      "position": "Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/lisa-bateman/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "lbateman@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Lisa Bateman",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=5614"
+      ],
+      "services": [
+        "International IP",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/004-lisa-bateman.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 5,
+      "name": "Thomas Bonacci",
+      "first_name": "Thomas",
+      "last_name": "Bonacci",
+      "email": "tbonacci@wnlaw.com",
+      "practice": "Both",
+      "position": "Of Counsel",
+      "profileUrl": "https://www.wnlaw.com/professional/thomas-bonacci/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "tbonacci@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Thomas Bonacci",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1035"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/005-thomas-bonacci.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 6,
+      "name": "Ethan Boyce",
+      "first_name": "Ethan",
+      "last_name": "Boyce",
+      "email": "eboyce@wnlaw.com",
+      "practice": "Both",
+      "position": "Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/ethan-boyce/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "eboyce@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Ethan Boyce",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8529"
+      ],
+      "services": [
+        "International IP",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/006-ethan-boyce.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 7,
+      "name": "Levi Brown",
+      "first_name": "Levi",
+      "last_name": "Brown",
+      "email": "lbrown@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/levi-brown/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "lbrown@wnlaw.com",
+        "teller@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Levi Brown",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1195"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "IP Counseling",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/007-levi-brown.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 8,
+      "name": "Justin Cassell",
+      "first_name": "Justin",
+      "last_name": "Cassell",
+      "email": "jcassell@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/justin-cassell/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "jcassell@wnlaw.com",
+        "amiller@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Justin Cassell",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1070"
+      ],
+      "services": [
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/008-justin-cassell.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 9,
+      "name": "Mansi Chauhan",
+      "first_name": "Mansi",
+      "last_name": "Chauhan",
+      "email": "mchauhan@wnlaw.com",
+      "practice": "Patent",
+      "position": "Associate",
+      "profileUrl": "https://www.wnlaw.com/professional/mansi-chauhan/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "mchauhan@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Mansi Chauhan",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=9692"
+      ],
+      "services": [
+        "Patents"
+      ],
+      "profileFile": "wnlaw/profiles/009-mansi-chauhan.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": false,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 10,
+      "name": "George Chen",
+      "first_name": "George",
+      "last_name": "Chen",
+      "email": "gchen@wnlaw.com",
+      "practice": "Patent",
+      "position": "Registered Patent Agent",
+      "profileUrl": "https://www.wnlaw.com/professional/george-chen/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "gchen@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to George Chen",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=9907"
+      ],
+      "services": [
+        "International IP",
+        "IP Counseling",
+        "Patents",
+        "Post-Grant Patent Proceedings"
+      ],
+      "profileFile": "wnlaw/profiles/010-george-chen.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": false,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 11,
+      "name": "Logan Christenson",
+      "first_name": "Logan",
+      "last_name": "Christenson",
+      "email": "lchristenson@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/logan-christenson/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "lchristenson@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Logan Christenson",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1076"
+      ],
+      "services": [
+        "Copyright",
+        "IP Counseling",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/011-logan-christenson.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 12,
+      "name": "Kirk Coombs",
+      "first_name": "Kirk",
+      "last_name": "Coombs",
+      "email": "kcoombs@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/kirk-coombs/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "kcoombs@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Kirk Coombs",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1080"
+      ],
+      "services": [
+        "Copyright",
+        "IP Counseling",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/012-kirk-coombs.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 13,
+      "name": "David Dellenbach",
+      "first_name": "David",
+      "last_name": "Dellenbach",
+      "email": "ddellenbach@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/david-dellenbach/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "ddellenbach@wnlaw.com",
+        "lbateman@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to David Dellenbach",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1085"
+      ],
+      "services": [
+        "International IP",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/013-david-dellenbach.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 14,
+      "name": "Rachel Dodge",
+      "first_name": "Rachel",
+      "last_name": "Dodge",
+      "email": "rdodge@wnlaw.com",
+      "practice": "Patent",
+      "position": "Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/rachel-dodge/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "rdodge@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Rachel Dodge",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8971"
+      ],
+      "services": [
+        "Litigation",
+        "Patents"
+      ],
+      "profileFile": "wnlaw/profiles/014-rachel-dodge.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": false,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 15,
+      "name": "Kenneth Dyer",
+      "first_name": "Kenneth",
+      "last_name": "Dyer",
+      "email": "kdyer@wnlaw.com",
+      "practice": "Patent",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/kenneth-dyer/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "kdyer@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Kenneth Dyer",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8864"
+      ],
+      "services": [
+        "IP Counseling",
+        "Litigation",
+        "Patents"
+      ],
+      "profileFile": "wnlaw/profiles/015-kenneth-dyer.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": false,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 16,
+      "name": "Tyler Eller",
+      "first_name": "Tyler",
+      "last_name": "Eller",
+      "email": "teller@wnlaw.com",
+      "practice": "Both",
+      "position": "Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/tyler-eller/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "teller@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Tyler Eller",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1207"
+      ],
+      "services": [
+        "Patents"
+      ],
+      "profileFile": "wnlaw/profiles/016-tyler-eller.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 17,
+      "name": "Spencer Fennemore",
+      "first_name": "Spencer",
+      "last_name": "Fennemore",
+      "email": "sfennemore@wnlaw.com",
+      "practice": "Patent",
+      "position": "Associate",
+      "profileUrl": "https://www.wnlaw.com/professional/spencer-fennemore/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "sfennemore@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Spencer Fennemore",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8401"
+      ],
+      "services": [
+        "IP Counseling",
+        "Patents"
+      ],
+      "profileFile": "wnlaw/profiles/017-spencer-fennemore.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": false,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 18,
+      "name": "Sterling Fillmore",
+      "first_name": "Sterling",
+      "last_name": "Fillmore",
+      "email": "sfillmore@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/sterling-fillmore/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "sfillmore@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Sterling Fillmore",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1093"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/018-sterling-fillmore.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 19,
+      "name": "Brittany Frandsen",
+      "first_name": "Brittany",
+      "last_name": "Frandsen",
+      "email": "bfrandsen@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/brittany-frandsen/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "bfrandsen@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Brittany Frandsen",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=10200"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/019-brittany-frandsen.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 20,
+      "name": "Michael Frodsham",
+      "first_name": "Michael",
+      "last_name": "Frodsham",
+      "email": "mfrodsham@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/michael-frodsham/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "mfrodsham@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Michael Frodsham",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1099"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/020-michael-frodsham.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 21,
+      "name": "Lindsey Gifford",
+      "first_name": "Lindsey",
+      "last_name": "Gifford",
+      "email": "lgifford@wnlaw.com",
+      "practice": "Both",
+      "position": "Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/lindsey-gifford/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "lgifford@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Lindsey Gifford",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=5981"
+      ],
+      "services": [
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/021-lindsey-gifford.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 22,
+      "name": "John Guynn",
+      "first_name": "John",
+      "last_name": "Guynn",
+      "email": "jguynn@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/john-guynn/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "jguynn@wnlaw.com",
+        "teller@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to John Guynn",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=722"
+      ],
+      "services": [
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/022-john-guynn.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 23,
+      "name": "Collin Hansen",
+      "first_name": "Collin",
+      "last_name": "Hansen",
+      "email": "chansen@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/collin-hansen/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "chansen@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Collin Hansen",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8709"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "Litigation",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/023-collin-hansen.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 24,
+      "name": "Matthew Healey",
+      "first_name": "Matthew",
+      "last_name": "Healey",
+      "email": "mhealey@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/matthew-healey/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "mhealey@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Matthew Healey",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=4599"
+      ],
+      "services": [
+        "E-Commerce",
+        "International IP",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/024-matthew-healey.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 26,
+      "name": "Dacia Holt",
+      "first_name": "Dacia",
+      "last_name": "Holt",
+      "email": "dholt@wnlaw.com",
+      "practice": "Both",
+      "position": "Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/dacia-holt/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "dholt@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Dacia Holt",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=9979"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/026-dacia-holt.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 27,
+      "name": "J. Dustin Howell",
+      "first_name": "J.",
+      "last_name": "Dustin Howell",
+      "email": "dhowell@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/dustin-howell/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "dhowell@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to J. Dustin Howell",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1129"
+      ],
+      "services": [
+        "International IP",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/027-dustin-howell.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 28,
+      "name": "Jennifer Hunter",
+      "first_name": "Jennifer",
+      "last_name": "Hunter",
+      "email": "jhunter@wnlaw.com",
+      "practice": "Both",
+      "position": "Litigation Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/jennifer-hunter/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Jennifer Hunter",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=3973"
+      ],
+      "services": [
+        "Litigation"
+      ],
+      "profileFile": "wnlaw/profiles/028-jennifer-hunter.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 30,
+      "name": "Jens Jenkins",
+      "first_name": "Jens",
+      "last_name": "Jenkins",
+      "email": "jjenkins@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/jens-jenkins/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "jjenkins@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Jens Jenkins",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1131"
+      ],
+      "services": [
+        "E-Commerce",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/030-jens-jenkins.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 31,
+      "name": "Shane Jensen",
+      "first_name": "Shane",
+      "last_name": "Jensen",
+      "email": "sjensen@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/shane-jensen/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "sjensen@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Shane Jensen",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1135"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/031-shane-jensen.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 32,
+      "name": "David Johnson",
+      "first_name": "David",
+      "last_name": "Johnson",
+      "email": "djohnson@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/david-johnson/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "djohnson@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to David Johnson",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1138"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Litigation",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/032-david-johnson.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 33,
+      "name": "Chul-Woo Lee",
+      "first_name": "Chul-Woo",
+      "last_name": "Lee",
+      "email": "clee@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/chul-woo-lee/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "clee@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Chul-Woo Lee",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8602"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "IP Counseling",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/033-chul-woo-lee.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 34,
+      "name": "Adrian Lee",
+      "first_name": "Adrian",
+      "last_name": "Lee",
+      "email": "alee@wnlaw.com",
+      "practice": "Patent",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/adrian-lee/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "alee@wnlaw.com",
+        "teller@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Adrian Lee",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1141"
+      ],
+      "services": [
+        "International IP",
+        "IP Counseling",
+        "Litigation",
+        "Patents"
+      ],
+      "profileFile": "wnlaw/profiles/034-adrian-lee.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": false,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 35,
+      "name": "Andrew Macdonald",
+      "first_name": "Andrew",
+      "last_name": "Macdonald",
+      "email": "amacdonald@wnlaw.com",
+      "practice": "Both",
+      "position": "Associate",
+      "profileUrl": "https://www.wnlaw.com/professional/andrew-macdonald/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "amacdonald@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Andrew Macdonald",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=9695"
+      ],
+      "services": [
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/035-andrew-macdonald.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 36,
+      "name": "Peter Malen",
+      "first_name": "Peter",
+      "last_name": "Malen",
+      "email": "pmalen@wnlaw.com",
+      "practice": "Both",
+      "position": "Senior Counsel",
+      "profileUrl": "https://www.wnlaw.com/professional/peter-malen/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "pmalen@wnlaw.com",
+        "rlturner@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Peter Malen",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1147"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/036-peter-malen.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 37,
+      "name": "Charles (Chuck) Meeker",
+      "first_name": "Charles",
+      "last_name": "(Chuck) Meeker",
+      "email": "cmeeker@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/charles-meeker/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "cmeeker@wnlaw.com",
+        "rlturner@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Charles (Chuck) Meeker",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1149"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/037-charles-meeker.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 39,
+      "name": "Alysha Miller",
+      "first_name": "Alysha",
+      "last_name": "Miller",
+      "email": "amiller@wnlaw.com",
+      "practice": "Both",
+      "position": "Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/alysha-miller/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "amiller@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Alysha Miller",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=3846"
+      ],
+      "services": [
+        "International IP",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/039-alysha-miller.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 40,
+      "name": "Ryan Morris",
+      "first_name": "Ryan",
+      "last_name": "Morris",
+      "email": "rmorris@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/ryan-morris/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "rmorris@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Ryan Morris",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8838"
+      ],
+      "services": [
+        "Copyright",
+        "Litigation",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/040-ryan-morris.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 41,
+      "name": "Jinhee Nelson",
+      "first_name": "Jinhee",
+      "last_name": "Nelson",
+      "email": "jnelson@wnlaw.com",
+      "practice": "Trademark",
+      "position": "Associate",
+      "profileUrl": "https://www.wnlaw.com/professional/jinhee-nelson/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "jnelson@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Jinhee Nelson",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=10007"
+      ],
+      "services": [
+        "Copyright",
+        "Litigation",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/041-jinhee-nelson.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": true,
+        "patentInBiography": false,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 42,
+      "name": "Timothy Nichols",
+      "first_name": "Timothy",
+      "last_name": "Nichols",
+      "email": "tnichols@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/timothy-nichols/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "tnichols@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Timothy Nichols",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1151"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/042-timothy-nichols.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 43,
+      "name": "Rick Nydegger",
+      "first_name": "Rick",
+      "last_name": "Nydegger",
+      "email": "rnydegger@wnlaw.com",
+      "practice": "Both",
+      "position": "Founder and Senior Counsel",
+      "profileUrl": "https://www.wnlaw.com/professional/rick-nydegger/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "rnydegger@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Rick Nydegger",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1155"
+      ],
+      "services": [
+        "E-Commerce",
+        "Litigation",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/043-rick-nydegger.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 44,
+      "name": "Chad Nydegger",
+      "first_name": "Chad",
+      "last_name": "Nydegger",
+      "email": "cnydegger@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/chad-nydegger/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "cnydegger@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Chad Nydegger",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1078"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Litigation",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/044-chad-nydegger.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 45,
+      "name": "J. LaVar Oldham",
+      "first_name": "J.",
+      "last_name": "LaVar Oldham",
+      "email": "loldham@wnlaw.com",
+      "practice": "Both",
+      "position": "Of Counsel",
+      "profileUrl": "https://www.wnlaw.com/professional/lavar-oldham/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "loldham@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to J. LaVar Oldham",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1157"
+      ],
+      "services": [
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/045-lavar-oldham.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 47,
+      "name": "Brian Platt",
+      "first_name": "Brian",
+      "last_name": "Platt",
+      "email": "bplatt@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/brian-platt/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "bplatt@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Brian Platt",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=5786"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/047-brian-platt.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 48,
+      "name": "Lloyd Pollard",
+      "first_name": "Lloyd",
+      "last_name": "Pollard",
+      "email": "lpollard@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/lloyd-pollard/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "lpollard@wnlaw.com",
+        "teller@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Lloyd Pollard",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8950"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Litigation",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/048-lloyd-pollard.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 49,
+      "name": "Lindsey Potter",
+      "first_name": "Lindsey",
+      "last_name": "Potter",
+      "email": "lpotter@wnlaw.com",
+      "practice": "Both",
+      "position": "Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/lindsey-potter/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "lpotter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Lindsey Potter",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8680"
+      ],
+      "services": [
+        "International IP",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/049-lindsey-potter.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 50,
+      "name": "Jeremy Pratt",
+      "first_name": "Jeremy",
+      "last_name": "Pratt",
+      "email": "jpratt@wnlaw.com",
+      "practice": "Trademark",
+      "position": "Associate",
+      "profileUrl": "https://www.wnlaw.com/professional/jeremy-pratt/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "jpratt@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Jeremy Pratt",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=10011"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "Litigation",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/050-jeremy-pratt.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": true,
+        "patentInBiography": false,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 51,
+      "name": "Carl Reed",
+      "first_name": "Carl",
+      "last_name": "Reed",
+      "email": "creed@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/carl-reed/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "creed@wnlaw.com",
+        "rlturner@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Carl Reed",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1164"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/051-carl-reed.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 52,
+      "name": "Jonathan Richards",
+      "first_name": "Jonathan",
+      "last_name": "Richards",
+      "email": "jrichards@wnlaw.com",
+      "practice": "Both",
+      "position": "Senior Counsel",
+      "profileUrl": "https://www.wnlaw.com/professional/jonathan-richards/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "jrichards@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Jonathan Richards",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1168"
+      ],
+      "services": [],
+      "profileFile": "wnlaw/profiles/052-jonathan-richards.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 53,
+      "name": "Callie Rogers",
+      "first_name": "Callie",
+      "last_name": "Rogers",
+      "email": "crogers@wnlaw.com",
+      "practice": "Trademark",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/callie-buys-rogers/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "crogers@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Callie Rogers",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=3108"
+      ],
+      "services": [
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/053-callie-buys-rogers.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": true,
+        "patentInBiography": false,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 54,
+      "name": "Fraser Roy",
+      "first_name": "Fraser",
+      "last_name": "Roy",
+      "email": "froy@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/fraser-roy/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "froy@wnlaw.com",
+        "teller@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Fraser Roy",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1170"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/054-fraser-roy.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 55,
+      "name": "Shelise Rupp",
+      "first_name": "Shelise",
+      "last_name": "Rupp",
+      "email": "srupp@wnlaw.com",
+      "practice": "Trademark",
+      "position": "Associate",
+      "profileUrl": "https://www.wnlaw.com/professional/shelise-rupp/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "srupp@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Shelise Rupp",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=6064"
+      ],
+      "services": [],
+      "profileFile": "wnlaw/profiles/055-shelise-rupp.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": false,
+        "patentInBiography": false,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 56,
+      "name": "Angela Silvers",
+      "first_name": "Angela",
+      "last_name": "Silvers",
+      "email": "asilvers@wnlaw.com",
+      "practice": "Both",
+      "position": "Associate",
+      "profileUrl": "https://www.wnlaw.com/professional/angela-silvers/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "asilvers@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Angela Silvers",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=4712"
+      ],
+      "services": [
+        "International IP",
+        "Litigation",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/056-angela-silvers.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 57,
+      "name": "Emily Smith",
+      "first_name": "Emily",
+      "last_name": "Smith",
+      "email": "esmith@wnlaw.com",
+      "practice": "Patent",
+      "position": "Registered Patent Agent",
+      "profileUrl": "https://www.wnlaw.com/professional/emily-smith/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "esmith@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Emily Smith",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=10030"
+      ],
+      "services": [
+        "Patents"
+      ],
+      "profileFile": "wnlaw/profiles/057-emily-smith.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": false,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 58,
+      "name": "John Stringham",
+      "first_name": "John",
+      "last_name": "Stringham",
+      "email": "jstringham@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/john-stringham/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "jstringham@wnlaw.com",
+        "eboyce@wnlaw.com",
+        "lpotter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to John Stringham",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1175"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/058-john-stringham.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 59,
+      "name": "Dana Tangren",
+      "first_name": "Dana",
+      "last_name": "Tangren",
+      "email": "dtangren@wnlaw.com",
+      "practice": "Both",
+      "position": "President & Managing Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/dana-tangren/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "dtangren@wnlaw.com",
+        "rlturner@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Dana Tangren",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1177"
+      ],
+      "services": [
+        "International IP",
+        "IP Counseling",
+        "Licensing and Transactional Work",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/059-dana-tangren.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 60,
+      "name": "Sarah Terry",
+      "first_name": "Sarah",
+      "last_name": "Terry",
+      "email": "sterry@wnlaw.com",
+      "practice": "Both",
+      "position": "Associate",
+      "profileUrl": "https://www.wnlaw.com/professional/sarah-terry/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "sterry@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Sarah Terry",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=8933"
+      ],
+      "services": [
+        "Copyright",
+        "E-Commerce",
+        "Litigation",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/060-sarah-terry.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 61,
+      "name": "Morgan Tew",
+      "first_name": "Morgan",
+      "last_name": "Tew",
+      "email": "mtew@wnlaw.com",
+      "practice": "Patent",
+      "position": "Patent Agent",
+      "profileUrl": "https://www.wnlaw.com/professional/morgan-tew/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "mtew@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Morgan Tew",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=10096"
+      ],
+      "services": [
+        "Patents"
+      ],
+      "profileFile": "wnlaw/profiles/061-morgan-tew.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": false,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 62,
+      "name": "Matthew Todd",
+      "first_name": "Matthew",
+      "last_name": "Todd",
+      "email": "mtodd@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/matthew-todd/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "mtodd@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Matthew Todd",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1186"
+      ],
+      "services": [
+        "International IP",
+        "IP Counseling",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/062-matthew-todd.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 63,
+      "name": "David Todd",
+      "first_name": "David",
+      "last_name": "Todd",
+      "email": "dtodd@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/david-todd/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "dtodd@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to David Todd",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1088"
+      ],
+      "services": [
+        "Copyright",
+        "IP Counseling",
+        "Litigation",
+        "Patents",
+        "Post-Grant Patent Proceedings",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/063-david-todd.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 64,
+      "name": "Rachelle Turner",
+      "first_name": "Rachelle",
+      "last_name": "Turner",
+      "email": "rlturner@wnlaw.com",
+      "practice": "Both",
+      "position": "Paralegal",
+      "profileUrl": "https://www.wnlaw.com/professional/rachelle-turner/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "rlturner@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Rachelle Turner",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=6388"
+      ],
+      "services": [],
+      "profileFile": "wnlaw/profiles/064-rachelle-turner.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 65,
+      "name": "Thomas Vuksinick",
+      "first_name": "Thomas",
+      "last_name": "Vuksinick",
+      "email": "tvuksinick@wnlaw.com",
+      "practice": "Both",
+      "position": "Senior Counsel",
+      "profileUrl": "https://www.wnlaw.com/professional/thomas-vuksinick/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "tvuksinick@wnlaw.com",
+        "jhunter@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Thomas Vuksinick",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1188"
+      ],
+      "services": [
+        "IP Counseling",
+        "Litigation",
+        "Trade Secrets"
+      ],
+      "profileFile": "wnlaw/profiles/065-thomas-vuksinick.html",
+      "classificationEvidence": {
+        "patentServiceTag": false,
+        "trademarkServiceTag": false,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 66,
+      "name": "Elliott Williams",
+      "first_name": "Elliott",
+      "last_name": "Williams",
+      "email": "ewilliams@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/elliott-williams/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "ewilliams@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Elliott Williams",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=10569"
+      ],
+      "services": [
+        "Copyright",
+        "Litigation",
+        "Patents",
+        "Trade Secrets",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/066-elliott-williams.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    },
+    {
+      "sourceIndex": 67,
+      "name": "Gerrit Winkel",
+      "first_name": "Gerrit",
+      "last_name": "Winkel",
+      "email": "gwinkel@wnlaw.com",
+      "practice": "Both",
+      "position": "Shareholder",
+      "profileUrl": "https://www.wnlaw.com/professional/gerrit-winkel/",
+      "profileHttpStatus": 200,
+      "profileEmailLinks": [
+        "gwinkel@wnlaw.com"
+      ],
+      "emailSource": "Primary profile .utility-links a.email mailto link",
+      "emailSourceText": "Send email to Gerrit Winkel",
+      "vCardLinks": [
+        "https://www.wnlaw.com/vcard.php?ID=1193"
+      ],
+      "services": [
+        "Copyright",
+        "International IP",
+        "IP Counseling",
+        "Patents",
+        "Trademarks"
+      ],
+      "profileFile": "wnlaw/profiles/067-gerrit-winkel.html",
+      "classificationEvidence": {
+        "patentServiceTag": true,
+        "trademarkServiceTag": true,
+        "patentInBiography": true,
+        "trademarkInBiography": true,
+        "method": "Union of listed Patent/Trademark services and profile-specific biography/experience evidence; USPTO admissions references excluded."
+      }
+    }
+  ]
+}
