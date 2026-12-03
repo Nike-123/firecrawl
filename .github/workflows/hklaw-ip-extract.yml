@@ -42,11 +42,8 @@ jobs:
           git push origin HEAD:arena/db4c6ab3-firecrawl
       - name: Preserve failed attempt log separately
         if: failure()
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          cp hklaw-extraction.log hklaw-extraction-failure.log
-          git add -f hklaw-extraction-failure.log
-          git commit -m 'Add failed Holland & Knight extraction attempt log' || echo 'No changes'
-          git pull --rebase origin arena/db4c6ab3-firecrawl
-          git push origin HEAD:arena/db4c6ab3-firecrawl
+        uses: actions/upload-artifact@v4
+        with:
+          name: hklaw-failed-extraction-log
+          path: hklaw-extraction.log
+          if-no-files-found: ignore

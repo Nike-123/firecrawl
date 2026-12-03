@@ -11,14 +11,14 @@ const browser = await puppeteer.launch({
   headless: true,
   args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
 });
-async function get(url, attempts = 4) {
+async function get(url, attempts = 8) {
   let last;
   for (let i = 1; i <= attempts; i++) {
     const page = await browser.newPage();
     try {
       await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36');
       await page.setExtraHTTPHeaders({ 'accept-language': 'en-US,en;q=0.9' });
-      const res = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 90000 });
+      const res = await page.goto(url, { waitUntil: 'networkidle2', timeout: 120000 });
       const status = res?.status() ?? 0;
       await new Promise(r => setTimeout(r, 1500));
       const html = await page.content();
@@ -27,7 +27,7 @@ async function get(url, attempts = 4) {
       if (status === 200) return { status, title, html };
       last = `HTTP ${status}`;
     } catch (e) { last = e.message; try { await page.close(); } catch {} }
-    await new Promise(r => setTimeout(r, 2000 * i));
+    await new Promise(r => setTimeout(r, 5000 * i));
   }
   throw new Error(`${url}: ${last}`);
 }
