@@ -23,21 +23,27 @@ console.log('MX',host);
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 
 class Smtp {
-  constructor(host){this.host=host;this.sock=null;this.buf='';this.lines=[];this.waiters=[];this.closed=true;}
+  constructor(host){this.host=host;this.sock=null;this.buf='';this.pending=[];this.waiters=[];this.closed=true;}
   async connect(){
     this.sock=net.createConnection({host:this.host,port:25});
-    this.sock.setTimeout(30000);
-    this.buf='';this.lines=[];this.closed=false;
-    this.sock.on('data',d=>{this.buf+=d.toString();let i;while((i=this.buf.indexOf('\r\n'))>=0){const line=this.buf.slice(0,i);this.buf=this.buf.slice(i+2);const w=this.waiters.shift();if(w)w.resolve(line);else this.lines.push(line);}});
+    this.sock.setTimeout(45000);
+    this.buf='';this.pending=[];this.closed=false;
+    this.sock.on('data',d=>{
+      this.buf+=d.toString();let i;
+      while((i=this.buf.indexOf('\r\n'))>=0){const line=this.buf.slice(0,i);this.buf=this.buf.slice(i+2);this.pending.push(line);this.pump();}
+    });
     this.sock.on('error',e=>{const w=this.waiters.shift();if(w)w.reject(e);});
     this.sock.on('close',()=>{this.closed=true;while(this.waiters.length)this.waiters.shift().reject(new Error('closed'));});
     this.sock.on('timeout',()=>this.sock.destroy());
-    const greet=await this.next();console.log('S:',greet);
-    await this.cmd('EHLO verify.example.com');
+    await new Promise((res,rej)=>{this.sock.once('connect',res);this.sock.once('error',rej);});
+    const greet=await this.response();console.log('S:',greet.join(' | '));
+    const ip=this.sock.localAddress||'127.0.0.1';
+    await this.cmd('EHLO ['+ip+']');
     await this.cmd('MAIL FROM:<verify@gmail.com>');
   }
-  next(){return new Promise((resolve,reject)=>{if(this.lines.length)resolve(this.lines.shift());else this.waiters.push({resolve,reject});});}
-  async cmd(c){console.log('C:',c);this.sock.write(c+'\r\n');const line=await this.next();console.log('S:',line);return line;}
+  pump(){while(this.waiters.length&&this.pending.length){const w=this.waiters[0];const idx=this.pending.findIndex(l=>/^\d{3}(?: |$)/.test(l));if(idx<0)return;const lines=this.pending.splice(0,idx+1);this.waiters.shift();w.resolve(lines);}}
+  response(){return new Promise((resolve,reject)=>{this.waiters.push({resolve,reject});this.pump();});}
+  async cmd(c){console.log('C:',c);this.sock.write(c+'\r\n');const lines=await this.response();console.log('S:',lines.join(' | '));return lines[lines.length-1];}
   async rcpt(email){const line=await this.cmd('RCPT TO:<'+email+'>');return {email,code:Number(line.slice(0,3)),line};}
   async quit(){try{await this.cmd('QUIT');}catch(e){}try{this.sock.destroy();}catch(e){}}
 }
