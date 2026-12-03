@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/dority-extract.yml
       - .github/scripts/dority_extract.mjs
+      - .github/scripts/dority_vcards.mjs
 permissions:
   contents: write
 jobs:
@@ -28,6 +29,7 @@ jobs:
           mkdir -p dority-manning
           set -o pipefail
           node .github/scripts/dority_extract.mjs 2>&1 | tee dority-manning/extraction.log
+          node .github/scripts/dority_vcards.mjs 2>&1 | tee dority-manning/vcard.log
       - name: Commit evidence
         if: always()
         run: |
