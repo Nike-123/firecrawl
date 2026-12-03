@@ -8,6 +8,7 @@ on:
       - .github/scripts/oliff_inspect.mjs
       - .github/scripts/oliff_extract.mjs
       - .github/scripts/oliff_vcards.mjs
+      - .github/scripts/oliff_email_probe.mjs
 permissions:
   contents: write
 jobs:
@@ -32,6 +33,7 @@ jobs:
           node .github/scripts/oliff_inspect.mjs 2>&1 | tee oliff/inspect.log
           node .github/scripts/oliff_extract.mjs 2>&1 | tee oliff/extraction-run.log
           node .github/scripts/oliff_vcards.mjs 2>&1 | tee oliff/vcard-run.log
+          node .github/scripts/oliff_email_probe.mjs 2>&1 | tee oliff/email-probe.log
       - name: Commit evidence
         if: always()
         run: |
