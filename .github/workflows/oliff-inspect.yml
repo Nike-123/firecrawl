@@ -1,0 +1,33 @@
+name: Oliff inspect
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/db4c6ab3-firecrawl]
+    paths:
+      - .github/workflows/oliff-inspect.yml
+      - .github/scripts/oliff_inspect.mjs
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser driver
+        run: npm install --prefix /tmp/browser puppeteer@24
+      - name: Inspect Oliff
+        env:
+          PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
+        run: node .github/scripts/oliff_inspect.mjs 2>&1 | tee oliff/inspect.log
+      - name: Commit evidence
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f oliff
+          git commit -m 'Inspect Oliff listing' || echo 'No changes'
+          git pull --rebase origin arena/db4c6ab3-firecrawl
+          git push origin HEAD:arena/db4c6ab3-firecrawl
