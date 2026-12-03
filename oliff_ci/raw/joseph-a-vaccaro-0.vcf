@@ -1,0 +1,37 @@
+BEGIN:VCARD
+VERSION:2.1
+N:Vaccaro;Joseph;A.
+FN:Joseph A. Vaccaro
+ORG:Oliff PLC
+TITLE:Patent Agent
+TEL;WORK;VOICE:(703) 836-6400
+TEL;WORK;FAX:(703) 836-2787
+ADR;WORK;PREF;ENCODING=QUOTED-PRINTABLE:;;11 Canal Center Plaza=0D=0A=
+Suite 200;Alexandria;VA;22314;United States of America
+LABEL;WORK;PREF;ENCODING=QUOTED-PRINTABLE:11 Canal Center Plaza=0D=0A=
+Suite 200=0D=0A=
+Alexandria, VA 22314
+X-MS-OL-DEFAULT-POSTAL-ADDRESS:2
+EMAIL;PREF;INTERNET:email@oliff.com
+X-MS-CARDPICTURE;TYPE=JPEG;ENCODING=BASE64:
+ /9j/4AAQSkZJRgABAQEAeAB4AAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQY
+ GBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYa
+ KCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAAR
+ CACEAB8DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAA
+ AgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkK
+ FhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWG
+ h4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl
+ 5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREA
+ AgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYk
+ NOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOE
+ hYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk
+ 5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6MHFMbJPJzT24xTT1oAkhXvTbo5wKliHy
+ 81DJ80uPSgAPJoAyaKfEMtQBJ0jzUCcuTU1ydqVEgxHQAlSwDnNRdTirEYwtAEVy2SBTZDtj
+ AppO6Wic8gUAPA5qZvljqJBlge1SuC/HQetAFeMDcTQ0RY5Y4FS4WMcLk+tQSOzdTQBa4P3R
+ ioJWbdjtU68JVfBZ8npmgBznEQFQHp71PKOcZwKYzKvTmgCw/wAic9KYp/ugYpbg5amxDAzQ
+ AyY5Y1Ew6U9jkkmmtQBPMcvStxHUfVse9OmPy4oAipGpaRqAJ0HOTTJetTIQRz3prBN1AEFI
+ 1Ssg7Gm7DQBKOn4VCetFFABk03zGziiigD//2Q==
+
+X-MS-OL-DESIGN;CHARSET=utf-8:<card xmlns="http://schemas.microsoft.com/office/outlook/12/electronicbusinesscards" ver="1.0" layout="left" bgcolor="ffffff"><img xmlns="" align="fit" area="16" use="cardpicture"/><fld xmlns="" prop="org" align="left" dir="ltr" style="b" color="000000" size="10"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="telwork" align="left" dir="ltr" color="d48d2a" size="8"><label align="right" color="626262">Work</label></fld><fld xmlns="" prop="faxwork" align="left" dir="ltr" color="000000" size="8"><label align="right" color="626262">Fax</label></fld><fld xmlns="" prop="email" align="left" dir="ltr" color="d48d2a" size="8"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="addrwork" align="left" dir="ltr" color="000000" size="8"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="blank" size="8"/><fld xmlns="" prop="blank" size="8"/></card>
+REV:20261007T202721Z
+END:VCARD
