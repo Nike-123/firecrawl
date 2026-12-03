@@ -1,17 +1,26 @@
-node:fs:440
-    return binding.readFileUtf8(path, stringToFlags(options.flag));
-                   ^
+MX mx1-us1.ppe-hosted.com
+S: 220-mx1-us1.ppe-hosted.com - Please wait...
+C: EHLO verify.example.com
+S: 521 5.5.1 Protocol error. Please provide the following IP address when reporting problems: 20.64.107.197
+C: MAIL FROM:<verify@gmail.com>
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
 
-Error: ENOENT: no such file or directory, open '/home/runner/work/firecrawl/firecrawl/deliverables/harrity_ip_people.json'
-    at Object.readFileSync (node:fs:440:20)
-    at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_verify_emails.mjs:6:33
-    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
-    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
-  errno: -2,
-  code: 'ENOENT',
-  syscall: 'open',
-  path: '/home/runner/work/firecrawl/firecrawl/deliverables/harrity_ip_people.json'
+Error: write ECONNRESET
+    at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+    at writeGeneric (node:internal/stream_base_commons:150:3)
+    at Socket._writeGeneric (node:net:967:11)
+    at Socket._write (node:net:979:8)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+    at _write (node:internal/streams/writable:501:10)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at Smtp.cmd (file:///home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_verify_emails.mjs:40:46)
+    at Smtp.connect (file:///home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_verify_emails.mjs:37:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  errno: -104,
+  code: 'ECONNRESET',
+  syscall: 'write'
 }
 
 Node.js v22.23.5
