@@ -1,25 +1,28 @@
 PROFILE 1 200 184058 vcard hrefs [
   '/api/vcard?id=e27c1ffe-17c1-479f-9951-1c16e266ae9f&amp;slug=remis-anna-j&amp;site=main'
 ]
-node:internal/deps/undici/undici:15456
-      Error.captureStackTrace(err);
-            ^
-
-TypeError: Failed to parse URL from /api/vcard?id=e27c1ffe-17c1-479f-9951-1c16e266ae9f&slug=remis-anna-j&site=main
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sidley_vcard_debug.mjs:14:13 {
-  [cause]: TypeError: Invalid URL
-      at new URL (node:internal/url:818:25)
-      at new Request (node:internal/deps/undici/undici:10034:25)
-      at fetch (node:internal/deps/undici/undici:10763:25)
-      at fetch (node:internal/deps/undici/undici:15454:10)
-      at fetch (node:internal/bootstrap/web/exposed-window-or-worker:75:12)
-      at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sidley_vcard_debug.mjs:14:19
-      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
-    code: 'ERR_INVALID_URL',
-    input: '/api/vcard?id=e27c1ffe-17c1-479f-9951-1c16e266ae9f&slug=remis-anna-j&site=main'
-  }
-}
-
-Node.js v22.23.5
+VCARD 1 0 200 https://www.sidley.com/api/vcard?id=e27c1ffe-17c1-479f-9951-1c16e266ae9f&slug=remis-anna-j&site=main text/x-vcard; name="remis-anna-j.vcf" 57171 "BEGIN:VCARD\r\nVERSION:3.0\r\nFN;;CHARSET=utf-8:Anna Remis\r\nN;CHARSET=utf-8:;;;;\r\nADR;CHARSET=utf-8;ENCODING=QUOTED-PRINTABL"
+PROFILE 7 200 122619 vcard hrefs [
+  '/api/vcard?id=d89db065-dc73-4a24-a2ce-d2e02b26d20b&amp;slug=wang-bin&amp;site=main'
+]
+VCARD 7 0 200 https://www.sidley.com/api/vcard?id=d89db065-dc73-4a24-a2ce-d2e02b26d20b&slug=wang-bin&site=main text/x-vcard; name="wang-bin.vcf" 435 "BEGIN:VCARD\r\nVERSION:3.0\r\nFN;;CHARSET=utf-8:Bin Wang\r\nN;CHARSET=utf-8:;;;;\r\nADR;CHARSET=utf-8;ENCODING=QUOTED-PRINTABLE;"
+PROFILE 8 200 136146 vcard hrefs [
+  '/api/vcard?id=19252f5d-b646-47a3-b9db-0368e6e5fbc5&amp;slug=wu-joanna&amp;site=main'
+]
+VCARD 8 0 200 https://www.sidley.com/api/vcard?id=19252f5d-b646-47a3-b9db-0368e6e5fbc5&slug=wu-joanna&site=main text/x-vcard; name="wu-joanna.vcf" 55552 "BEGIN:VCARD\r\nVERSION:3.0\r\nFN;;CHARSET=utf-8:Joanna Wu\r\nN;CHARSET=utf-8:;;;;\r\nADR;CHARSET=utf-8;ENCODING=QUOTED-PRINTABLE"
+PROFILE 10 200 156633 vcard hrefs [
+  '/api/vcard?id=3f49289b-157d-4195-a782-36c3794542f1&amp;slug=hannon-mary-t&amp;site=main'
+]
+VCARD 10 0 200 https://www.sidley.com/api/vcard?id=3f49289b-157d-4195-a782-36c3794542f1&slug=hannon-mary-t&site=main text/x-vcard; name="hannon-mary-t.vcf" 70925 "BEGIN:VCARD\r\nVERSION:3.0\r\nFN;;CHARSET=utf-8:Mary T. Hannon\r\nN;CHARSET=utf-8:;;;;\r\nADR;CHARSET=utf-8;ENCODING=QUOTED-PRIN"
+PROFILE 46 200 160569 vcard hrefs [
+  '/api/vcard?id=6bc34ffb-e600-4f54-b2af-a8885feffc16&amp;slug=domino-tyler-j&amp;site=main'
+]
+VCARD 46 0 200 https://www.sidley.com/api/vcard?id=6bc34ffb-e600-4f54-b2af-a8885feffc16&slug=domino-tyler-j&site=main text/x-vcard; name="domino-tyler-j.vcf" 79957 "BEGIN:VCARD\r\nVERSION:3.0\r\nFN;;CHARSET=utf-8:Tyler J. Domino\r\nN;CHARSET=utf-8:;;;;\r\nADR;CHARSET=utf-8;ENCODING=QUOTED-PRI"
+PROFILE 47 200 161846 vcard hrefs [
+  '/api/vcard?id=583c2070-c8eb-4009-876b-120367c8bb7c&amp;slug=clark-dusan&amp;site=main'
+]
+VCARD 47 0 429 https://www.sidley.com/api/vcard?id=583c2070-c8eb-4009-876b-120367c8bb7c&slug=clark-dusan&site=main text/html; charset=UTF-8 7097 "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+PROFILE 48 200 156018 vcard hrefs [
+  '/api/vcard?id=641471ff-be34-4bf0-9cb9-e97c1eb815d9&amp;slug=pomeroycarter-cassidy-a&amp;site=main'
+]
+VCARD 48 0 429 https://www.sidley.com/api/vcard?id=641471ff-be34-4bf0-9cb9-e97c1eb815d9&slug=pomeroycarter-cassidy-a&site=main text/html; charset=UTF-8 7097 "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"

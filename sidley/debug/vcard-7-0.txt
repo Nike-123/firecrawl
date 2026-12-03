@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;;CHARSET=utf-8:Bin Wang
+N;CHARSET=utf-8:;;;;
+ADR;CHARSET=utf-8;ENCODING=QUOTED-PRINTABLE;WORK:;;70 St Mary Axe;London   EC3A 8BE;;;
+TEL;WORK:+44 20 7360 3614
+EMAIL;CHARSET=utf-8; INTERNET:bin.wang@sidley.com
+TITLE;CHARSET=utf-8;ENCODING=QUOTED-PRINTABLE:Counsel
+ROLE;CHARSET=utf-8:
+ORG;CHARSET=utf-8:Sidley Austin LLP
+URL; WORK;CHARSET=utf-8:https://www.sidley.com/en/people/w/wang-bin
+END:VCARD
