@@ -1,0 +1,14 @@
+/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/node/BrowserLauncher.js:343
+                    throw new Error(`Could not find Chrome (ver. ${this.puppeteer.browserVersion}). This can occur if either\n` +
+                          ^
+
+Error: Could not find Chrome (ver. 148.0.7778.97). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: /home/runner/.cache/puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/node/BrowserLauncher.js:343:27)
+    at ChromeLauncher.computeLaunchArguments (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/node/ChromeLauncher.js:94:24)
+    at async ChromeLauncher.launch (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/node/BrowserLauncher.js:91:28)
+    at async file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_vcards.mjs:7:17
+
+Node.js v22.23.5
