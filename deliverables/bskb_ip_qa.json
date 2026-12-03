@@ -1,12 +1,19 @@
 {
   "source": "https://www.bskb.com/professionals?&pager=1",
-  "criteria": "Include professionals whose BSKB profile lists one or more IP services (Prosecution, Post Grant Proceedings, Trademarks & Copyright, Litigation, Opinions & Counseling, Design Patents, Licensing) or whose profile biography explicitly describes intellectual-property/patent/trademark work. Exclude staff without IP service or IP biography.",
+  "criteria": "Include professionals whose BSKB profile lists one or more IP services (Prosecution, Post Grant Proceedings, Trademarks & Copyright, Litigation, Opinions & Counseling, Design Patents, Licensing) or whose profile biography explicitly describes intellectual-property/patent/trademark work. Exclude Ronald G. DeWitt, Jr., CPA: executive/accounting profile with no IP service or IP-specific biography.",
   "totalPages": 6,
   "listingCount": 47,
-  "includedPeople": 47,
-  "excluded": [],
-  "uniqueEmails": 47,
-  "uniqueNames": 47,
+  "includedPeople": 46,
+  "excluded": [
+    {
+      "index": 9,
+      "displayName": "Ronald G. DeWitt, Jr., CPA",
+      "title": "Executive Director",
+      "reason": "No IP service listed and no IP-specific biography; accounting/executive-director profile only"
+    }
+  ],
+  "uniqueEmails": 46,
+  "uniqueNames": 46,
   "profileEmailsMatched": 47,
   "vCardsVerified": 46,
   "vcardEmailConflicts": [
