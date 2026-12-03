@@ -26,17 +26,18 @@ fs.writeFileSync('harrity/team.html',await page.content());
 const people=await page.evaluate(()=>{
  const clean=s=>s?.replace(/\s+/g,' ').trim()||null;
  const out=[]; const seen=new Set();
- for(const a of document.querySelectorAll('a[href*="/team/"]')){
-  let href=a.href.split('#')[0].split('?')[0];
-  if(!/\/team\/[^/]+\/?$/.test(href)||/\/team\/?$/.test(href)||seen.has(href))continue;
-  const heading=a.querySelector('h1,h2,h3,h4,h5');
-  const name=clean(heading?.textContent);
+ for(const card of document.querySelectorAll('.team-card')){
+  const a=card.querySelector('a.team-link')||card.querySelector('a[href]');
+  const heading=card.querySelector('h3')||a?.querySelector('h1,h2,h3,h4,h5');
+  const rawHref=a?.getAttribute('href');
+  if(!rawHref)continue;
+  const href=new URL(rawHref,location.href).href.split('#')[0].split('?')[0];
+  if(!/\/team\/[^/]+\/?$/.test(href)||seen.has(href))continue;
+  const name=clean(heading?.textContent)||clean(card.getAttribute('data-name'));
   if(!name||name.length>80)continue;
-  const card=a.closest('article,li')||a.parentElement;
-  const lines=(card?.innerText||'').split('\n').map(clean).filter(Boolean);
-  const idx=lines.findIndex(x=>x===name);
-  const position=lines.slice(idx>=0?idx+1:0).find(x=>x!==name&&x.length<90&&!/view profile/i.test(x))||null;
-  const img=a.querySelector('img')||card?.querySelector('img');
+  const lines=(card.innerText||'').split('\n').map(clean).filter(Boolean);
+  const position=clean(card.querySelector('.role')?.textContent)||lines.find(x=>x!==name&&x.length<90&&!/view profile/i.test(x))||null;
+  const img=card.querySelector('img');
   seen.add(href);
   out.push({index:out.length+1,name,position,profileUrl:href,slug:href.match(/\/team\/([^/]+)/)?.[1]||null,image:img?.currentSrc||img?.src||null});
  }
