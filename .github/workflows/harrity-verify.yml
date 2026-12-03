@@ -6,7 +6,6 @@ on:
     paths:
       - .github/workflows/harrity-verify.yml
       - .github/scripts/harrity_verify_emails.mjs
-      - harrity/published-emails.json
 permissions:
   contents: write
 jobs:
