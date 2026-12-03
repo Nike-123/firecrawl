@@ -1,10 +1,261 @@
-listing 0 sourceStatus 200
-
-file:///home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_extract.mjs:48
-if(people.length<120) throw new Error('Unexpectedly small Harrity listing: '+people.length);
-                            ^
-
-Error: Unexpectedly small Harrity listing: 0
-    at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_extract.mjs:48:29
-
-Node.js v22.23.5
+listing 130 sourceStatus 200
+1	Derek Abeyta	Counsel	https://harrityllp.com/team/derek-abeyta/
+2	Andre Adkins	Counsel	https://harrityllp.com/team/andre-adkins/
+3	Gabriella Alfano	Associate	https://harrityllp.com/team/gabriella-alfano/
+4	Jafar Ali	Partner	https://harrityllp.com/team/jafar-ali/
+5	Matthew Allen	Partner	https://harrityllp.com/team/matthew-allen/
+6	Rachel Wideman Allen	Director of Practice Management	https://harrityllp.com/team/rachel-allen/
+7	Ferrell Alman	Counsel	https://harrityllp.com/team/ferrell-alman/
+8	Robert Aragona	Counsel	https://harrityllp.com/team/robert-aragona/
+9	Kim Ashwell	New Applications Specialist	https://harrityllp.com/team/kim-ashwell/
+10	Rebecca Bachner	Counsel	https://harrityllp.com/team/rebecca-bachner/
+11	Robert Bean	Counsel	https://harrityllp.com/team/robert-bean/
+12	Rocky Berndsen	Director of Analytics & AI	https://harrityllp.com/team/rocky-berndsen/
+13	Jeffrey Boomer	Innovation Specialist	https://harrityllp.com/team/jeffrey-boomer/
+14	Steven Bouknight	Counsel	https://harrityllp.com/team/steven-bouknight/
+15	Christian Bowersox	New Applications Specialist	https://harrityllp.com/team/christian-bowersox/
+16	LaTia Kimmel Brand	Patent Data Analyst	https://harrityllp.com/team/latia-brand/
+17	Clarissa Brandt	Patent Prosecution Specialist - Team Lead	https://harrityllp.com/team/clarissa-brandt/
+18	Yolanda Brewington	New Applications Specialist	https://harrityllp.com/team/yolanda-brewington/
+19	Walli Butt	Counsel	https://harrityllp.com/team/walli-butt/
+20	Yuanmin Cai	Senior Patent Agent	https://harrityllp.com/team/yuanmin-cai/
+21	Jake Christensen	Senior Patent Agent	https://harrityllp.com/team/jake-christensen/
+22	Ho Chung	Counsel	https://harrityllp.com/team/ho-chung/
+23	Jesse Coulson	Innovation Specialist	https://harrityllp.com/team/jesse-coulson/
+24	Anthony Curro	Counsel	https://harrityllp.com/team/anthony-curro/
+25	Nga Dang	Staff Accountant	https://harrityllp.com/team/nga-dang/
+26	Chris Dawson	Counsel	https://harrityllp.com/team/chris-dawson/
+27	Lucas Dibelius	Senior Patent Agent	https://harrityllp.com/team/lucas-dibelius/
+28	Steven DiPasquo	Counsel	https://harrityllp.com/team/steven-dipasquo/
+29	Scott Dobson	Counsel	https://harrityllp.com/team/scott-dobson/
+30	Sara Dodge	Director of Patent Operations	https://harrityllp.com/team/sara-dodge/
+31	Flo Doval	Senior Patent Agent	https://harrityllp.com/team/flo-doval/
+32	Jacqueline Tapia Duenas	Patent Prosecution Specialist	https://harrityllp.com/team/jacqueline-tapia-duenas/
+33	Meggan Duffy	Counsel	https://harrityllp.com/team/meggan-duffy/
+34	Patricia Feighan	Counsel	https://harrityllp.com/team/patricia-feighan/
+35	Bethany Fitzpatrick	Senior Docketing Specialist	https://harrityllp.com/team/bethany-fitzpatrick/
+36	Erika Flores	Patent Prosecution Specialist	https://harrityllp.com/team/erika-flores/
+37	Robin Galusha	Patent Prosecution Specialist	https://harrityllp.com/team/robin-galusha/
+38	Gavin Giraud	Counsel	https://harrityllp.com/team/gavin-giraud/
+39	Peter Glaser	Counsel	https://harrityllp.com/team/peter-glaser/
+40	Ashley Greco	New Applications Specialist	https://harrityllp.com/team/ashley-greco/
+41	Nathan Gundlach	Senior Patent Agent	https://harrityllp.com/team/nathan-gundlach/
+42	Paul Gurzo	Co-Managing Partner	https://harrityllp.com/team/paul-gurzo/
+43	Patrick Hansen	Partner	https://harrityllp.com/team/patrick-hansen/
+44	Ethan Harris	Senior Patent Agent	https://harrityllp.com/team/ethan-harris/
+45	John Harrity	Co-Managing Partner	https://harrityllp.com/team/john-harrity/
+46	Paul Harrity	Founding Partner	https://harrityllp.com/team/paul-harrity/
+47	Joshua Hauser	Professional Service Coordinator	https://harrityllp.com/team/joshua-hauser/
+48	Ryan Heavener	Counsel	https://harrityllp.com/team/ryan-heavener/
+49	Angelena Hitt	Billing Coordinator	https://harrityllp.com/team/angelena-hitt/
+50	George Howarah	Partner	https://harrityllp.com/team/george-howarah/
+51	Allison Howard	Senior Patent Agent	https://harrityllp.com/team/allison-howard/
+52	Jeffrey Ingalls	Counsel	https://harrityllp.com/team/jeff-ingalls/
+53	Julie Kapp	Counsel	https://harrityllp.com/team/julie-kapp/
+54	Neil Kardos	Partner	https://harrityllp.com/team/neil-kardos/
+55	Jeff Kelly	Counsel	https://harrityllp.com/team/jeff-kelly/
+56	Edward Kim	Counsel	https://harrityllp.com/team/edward-kim/
+57	Stephen Kontos	Counsel	https://harrityllp.com/team/stephen-kontos/
+58	Lauren Larson	Patent Prosecution Specialist - Team Lead	https://harrityllp.com/team/lauren-larson/
+59	Joseph Lentivech	Counsel	https://harrityllp.com/team/joseph-lentivech/
+60	Shawn Lillemo	Director of Software Development	https://harrityllp.com/team/shawn-lillemo/
+61	Suzanne Lombardo	New Applications Specialist	https://harrityllp.com/team/suzanne-lombardo/
+62	Marisa Lucchesi	Patent Prosecution Specialist	https://harrityllp.com/team/marisa-lucchesi/
+63	Anna Maddalena	New Applications Specialist	https://harrityllp.com/team/anna-maddalena/
+64	Teddi Maranzano	Counsel	https://harrityllp.com/team/teddi-maranzano/
+65	David Mattheis	Counsel	https://harrityllp.com/team/david-mattheis/
+66	Sandra Maxey	Controller and Firm Administrator	https://harrityllp.com/team/sandra-maxey/
+67	Pattilyn McLaughlin	Senior Patent Agent	https://harrityllp.com/team/pattilyn-mclaughlin/
+68	Gregory Melnick	Counsel	https://harrityllp.com/team/gregory-melnick/
+69	Liz Montano	New Applications Specialist	https://harrityllp.com/team/liz-montano/
+70	Randy Montgomery	Counsel	https://harrityllp.com/team/randy-montgomery/
+71	Matthew Morales	Associate	https://harrityllp.com/team/matthew-morales/
+72	Michael Morano	Counsel	https://harrityllp.com/team/michael-morano/
+73	Lily Neff	Counsel	https://harrityllp.com/team/lily-neff/
+74	Ted Nissly	Counsel	https://harrityllp.com/team/ted-nissly/
+75	Nelson Nolte	Counsel	https://harrityllp.com/team/nelson-nolte/
+76	Michael O’Keefe	Counsel	https://harrityllp.com/team/michael-okeefe/
+77	James L. Olsen	Senior Patent Agent	https://harrityllp.com/team/james-l-olsen/
+78	James M. Olsen	Partner	https://harrityllp.com/team/james-olsen/
+79	Maria Ortiz	Docketing Specialist	https://harrityllp.com/team/maria-ortiz/
+80	Jan Owen	Senior Patent Agent	https://harrityllp.com/team/jan-owen/
+81	Nancy Padilla-Valles	Docketing Specialist	https://harrityllp.com/team/nancy-padilla-valles/
+82	Anthony Pallone	Counsel	https://harrityllp.com/team/anthony-pallone/
+83	Rachel Palmerini	Patent Prosecution Specialist	https://harrityllp.com/team/rachel-palmerini/
+84	Shyam Pandula, Ph.D.	Counsel	https://harrityllp.com/team/shyam-pandula/
+85	Feny Pandya	Technical Specialist	https://harrityllp.com/team/feny-pandya/
+86	Natalie Parcell	Manager of Patent Operations	https://harrityllp.com/team/natalie-parcell/
+87	Keyur Parikh	Counsel	https://harrityllp.com/team/keyur-parikh/
+88	Ram Patel	Senior Patent Agent	https://harrityllp.com/team/ram-patel/
+89	Bryce Persichetti	Counsel	https://harrityllp.com/team/bryce-persichetti/
+90	Michael Petrocelli	Counsel	https://harrityllp.com/team/michael-petrocelli/
+91	Dan Petrykowski	Senior Patent Agent	https://harrityllp.com/team/dan-petrykowski/
+92	Mike Pick	Docketing Manager	https://harrityllp.com/team/mike-pick/
+93	Aaron Pontikos	Counsel	https://harrityllp.com/team/aaron-pontikos/
+94	Madhu Ramanujam	Counsel	https://harrityllp.com/team/madhu-ramanujam/
+95	Alberto Ramirez	Senior Patent Agent	https://harrityllp.com/team/alberto-ramirez/
+96	Kris Rhu	Counsel	https://harrityllp.com/team/kris-rhu/
+97	Kimberly Robinson	New Applications Specialist	https://harrityllp.com/team/kimberly-robinson/
+98	Matt Rodgers	Chief Revenue Officer	https://harrityllp.com/team/matt-rodgers/
+99	Jenny Rosenfeld	Patent Prosecution Specialist	https://harrityllp.com/team/jenny-rosenfeld/
+100	Stosch Sabo	Senior Patent Agent	https://harrityllp.com/team/stosch-sabo/
+101	Jordan Schiller	Counsel	https://harrityllp.com/team/jordan-schiller/
+102	Lee Schmelzel	Senior Patent Agent	https://harrityllp.com/team/lee-schmelzel/
+103	Jessica Schulze	Attorney	https://harrityllp.com/team/jessica-schulze/
+104	Jazmine Settle	Patent Prosecution Specialist	https://harrityllp.com/team/jazmine-settle/
+105	Malika Ash Shakur	New Applications Specialist - Team Lead	https://harrityllp.com/team/malika-ash-shakur/
+106	Tiffany Shelton	Patent Prosecution Specialist	https://harrityllp.com/team/tiffany-shelton/
+107	Elliott Shine	Counsel	https://harrityllp.com/team/elliott-shine/
+108	Alex Skripnikov	Senior Patent Agent	https://harrityllp.com/team/alex-skripnikov/
+109	Elaine Spector	Partner	https://harrityllp.com/team/elaine-spector/
+110	Nicholas Stango	Counsel	https://harrityllp.com/team/nick-stango/
+111	N’Dea Stewart-Coltrane	New Applications Specialist	https://harrityllp.com/team/ndea-stewart-coltrane/
+112	Samantha Sullivan	Director of Digital Marketing	https://harrityllp.com/team/samantha-sullivan/
+113	Erin Swagler	Patent Prosecution Specialist	https://harrityllp.com/team/erin-swagler/
+114	Julie Swartz	Docketing Specialist	https://harrityllp.com/team/julie-swartz/
+115	Ryan Thelen	Partner	https://harrityllp.com/team/ryan-thelen/
+116	Jeffrey Tom	Innovation Specialist	https://harrityllp.com/team/jeffrey-tom/
+117	Mike Tonkinson	Counsel	https://harrityllp.com/team/mike-tonkinson/
+118	Steven Underwood	Counsel	https://harrityllp.com/team/steven-underwood/
+119	Autumn Vanatta	Patent Prosecution Specialist	https://harrityllp.com/team/autumn-vanatta/
+120	Joy Waters	New Applications Specialist	https://harrityllp.com/team/joy-waters/
+121	Joshua “JD” Watkins	New Applications Specialist	https://harrityllp.com/team/joshua-jd-watkins/
+122	Jim Weixel	Counsel	https://harrityllp.com/team/jim-weixel/
+123	Brittany Wells	New Applications Specialist	https://harrityllp.com/team/brittany-wells/
+124	Chris Wen	Counsel	https://harrityllp.com/team/christopher-wen/
+125	Stephanie Whelpley	Counsel	https://harrityllp.com/team/stephanie-whelpley/
+126	Caleb Wilkes	Counsel	https://harrityllp.com/team/caleb-wilkes/
+127	Michael Woodward	Partner	https://harrityllp.com/team/michael-woodward/
+128	Stephen Yoder	Counsel	https://harrityllp.com/team/stephen-yoder/
+129	Alexander Zajac	Counsel	https://harrityllp.com/team/alexander-zajac/
+130	David Zuckerman	Counsel	https://harrityllp.com/team/david-zuckerman/
+profile 1 Derek Abeyta status=200 emails=[] raw=[]
+profile 2 Andre Adkins status=200 emails=[] raw=[]
+profile 3 Gabriella Alfano status=200 emails=[] raw=[]
+profile 4 Jafar Ali status=200 emails=[] raw=[]
+profile 5 Matthew Allen status=200 emails=[] raw=[]
+profile 6 Rachel Wideman Allen status=200 emails=[] raw=[]
+profile 7 Ferrell Alman status=200 emails=[] raw=[]
+profile 8 Robert Aragona status=200 emails=[] raw=[]
+profile 9 Kim Ashwell status=200 emails=[] raw=[]
+profile 10 Rebecca Bachner status=200 emails=[] raw=[]
+profile 11 Robert Bean status=200 emails=[] raw=[]
+profile 12 Rocky Berndsen status=200 emails=[] raw=[]
+profile 13 Jeffrey Boomer status=200 emails=[] raw=[]
+profile 14 Steven Bouknight status=200 emails=[] raw=[]
+profile 15 Christian Bowersox status=200 emails=[] raw=[]
+profile 16 LaTia Kimmel Brand status=200 emails=[] raw=[]
+profile 17 Clarissa Brandt status=200 emails=[] raw=[]
+profile 18 Yolanda Brewington status=200 emails=[] raw=[]
+profile 19 Walli Butt status=200 emails=[] raw=[]
+profile 20 Yuanmin Cai status=200 emails=[] raw=[]
+profile 21 Jake Christensen status=200 emails=[] raw=[]
+profile 22 Ho Chung status=200 emails=[] raw=[]
+profile 23 Jesse Coulson status=200 emails=[] raw=[]
+profile 24 Anthony Curro status=200 emails=[] raw=[]
+profile 25 Nga Dang status=200 emails=[] raw=[]
+profile 26 Chris Dawson status=200 emails=[] raw=[]
+profile 27 Lucas Dibelius status=200 emails=[] raw=[]
+profile 28 Steven DiPasquo status=200 emails=[] raw=[]
+profile 29 Scott Dobson status=200 emails=[] raw=[]
+profile 30 Sara Dodge status=200 emails=[] raw=[]
+profile 31 Flo Doval status=200 emails=[] raw=[]
+profile 32 Jacqueline Tapia Duenas status=200 emails=[] raw=[]
+profile 33 Meggan Duffy status=200 emails=[] raw=[]
+profile 34 Patricia Feighan status=200 emails=[] raw=[]
+profile 35 Bethany Fitzpatrick status=200 emails=[] raw=[]
+profile 36 Erika Flores status=200 emails=[] raw=[]
+profile 37 Robin Galusha status=200 emails=[] raw=[]
+profile 38 Gavin Giraud status=200 emails=[] raw=[]
+profile 39 Peter Glaser status=200 emails=[] raw=[]
+profile 40 Ashley Greco status=200 emails=[] raw=[]
+profile 41 Nathan Gundlach status=200 emails=[] raw=[]
+profile 42 Paul Gurzo status=200 emails=[] raw=[]
+profile 43 Patrick Hansen status=200 emails=[] raw=[]
+profile 44 Ethan Harris status=200 emails=[] raw=[]
+profile 45 John Harrity status=200 emails=[] raw=[]
+profile 46 Paul Harrity status=200 emails=[] raw=[]
+profile 47 Joshua Hauser status=200 emails=[] raw=[]
+profile 48 Ryan Heavener status=200 emails=[] raw=[]
+profile 49 Angelena Hitt status=200 emails=[] raw=[]
+profile 50 George Howarah status=200 emails=[] raw=[]
+profile 51 Allison Howard status=200 emails=[] raw=[]
+profile 52 Jeffrey Ingalls status=200 emails=[] raw=[]
+profile 53 Julie Kapp status=200 emails=[] raw=[]
+profile 54 Neil Kardos status=200 emails=[] raw=[]
+profile 55 Jeff Kelly status=200 emails=[] raw=[]
+profile 56 Edward Kim status=200 emails=[] raw=[]
+profile 57 Stephen Kontos status=200 emails=[] raw=[]
+profile 58 Lauren Larson status=200 emails=[] raw=[]
+profile 59 Joseph Lentivech status=200 emails=[] raw=[]
+profile 60 Shawn Lillemo status=200 emails=[] raw=[]
+profile 61 Suzanne Lombardo status=200 emails=[] raw=[]
+profile 62 Marisa Lucchesi status=200 emails=[] raw=[]
+profile 63 Anna Maddalena status=200 emails=[] raw=[]
+profile 64 Teddi Maranzano status=200 emails=[] raw=[]
+profile 65 David Mattheis status=200 emails=[] raw=[]
+profile 66 Sandra Maxey status=200 emails=[] raw=[]
+profile 67 Pattilyn McLaughlin status=200 emails=[] raw=[]
+profile 68 Gregory Melnick status=200 emails=[] raw=[]
+profile 69 Liz Montano status=200 emails=[] raw=[]
+profile 70 Randy Montgomery status=200 emails=[] raw=[]
+profile 71 Matthew Morales status=200 emails=[] raw=[]
+profile 72 Michael Morano status=200 emails=[] raw=[]
+profile 73 Lily Neff status=200 emails=[] raw=[]
+profile 74 Ted Nissly status=200 emails=[] raw=[]
+profile 75 Nelson Nolte status=200 emails=[] raw=[]
+profile 76 Michael O’Keefe status=200 emails=[] raw=[]
+profile 77 James L. Olsen status=200 emails=[] raw=[]
+profile 78 James M. Olsen status=200 emails=[] raw=[]
+profile 79 Maria Ortiz status=200 emails=[] raw=[]
+profile 80 Jan Owen status=200 emails=[] raw=[]
+profile 81 Nancy Padilla-Valles status=200 emails=[] raw=[]
+profile 82 Anthony Pallone status=200 emails=[] raw=[]
+profile 83 Rachel Palmerini status=200 emails=[] raw=[]
+profile 84 Shyam Pandula, Ph.D. status=200 emails=[] raw=[]
+profile 85 Feny Pandya status=200 emails=[] raw=[]
+profile 86 Natalie Parcell status=200 emails=[] raw=[]
+profile 87 Keyur Parikh status=200 emails=[] raw=[]
+profile 88 Ram Patel status=200 emails=[] raw=[]
+profile 89 Bryce Persichetti status=200 emails=[] raw=[]
+profile 90 Michael Petrocelli status=200 emails=[] raw=[]
+profile 91 Dan Petrykowski status=200 emails=[] raw=[]
+profile 92 Mike Pick status=200 emails=[] raw=[]
+profile 93 Aaron Pontikos status=200 emails=[] raw=[]
+profile 94 Madhu Ramanujam status=200 emails=[] raw=[]
+profile 95 Alberto Ramirez status=200 emails=[] raw=[]
+profile 96 Kris Rhu status=200 emails=[] raw=[]
+profile 97 Kimberly Robinson status=200 emails=[] raw=[]
+profile 98 Matt Rodgers status=200 emails=[] raw=[]
+profile 99 Jenny Rosenfeld status=200 emails=[] raw=[]
+profile 100 Stosch Sabo status=200 emails=[] raw=[]
+profile 101 Jordan Schiller status=200 emails=[] raw=[]
+profile 102 Lee Schmelzel status=200 emails=[] raw=[]
+profile 103 Jessica Schulze status=200 emails=[] raw=[]
+profile 104 Jazmine Settle status=200 emails=[] raw=[]
+profile 105 Malika Ash Shakur status=200 emails=[] raw=[]
+profile 106 Tiffany Shelton status=200 emails=[] raw=[]
+profile 107 Elliott Shine status=200 emails=[] raw=[]
+profile 108 Alex Skripnikov status=200 emails=[] raw=[]
+profile 109 Elaine Spector status=200 emails=[] raw=[]
+profile 110 Nicholas Stango status=200 emails=[] raw=[]
+profile 111 N’Dea Stewart-Coltrane status=200 emails=[] raw=[]
+profile 112 Samantha Sullivan status=200 emails=[] raw=[]
+profile 113 Erin Swagler status=200 emails=[] raw=[]
+profile 114 Julie Swartz status=200 emails=[] raw=[]
+profile 115 Ryan Thelen status=200 emails=[] raw=[]
+profile 116 Jeffrey Tom status=200 emails=[] raw=[]
+profile 117 Mike Tonkinson status=200 emails=[] raw=[]
+profile 118 Steven Underwood status=200 emails=[] raw=[]
+profile 119 Autumn Vanatta status=200 emails=[] raw=[]
+profile 120 Joy Waters status=200 emails=[] raw=[]
+profile 121 Joshua “JD” Watkins status=200 emails=[] raw=[]
+profile 122 Jim Weixel status=200 emails=[] raw=[]
+profile 123 Brittany Wells status=200 emails=[] raw=[]
+profile 124 Chris Wen status=200 emails=[] raw=[]
+profile 125 Stephanie Whelpley status=200 emails=[] raw=[]
+profile 126 Caleb Wilkes status=200 emails=[] raw=[]
+profile 127 Michael Woodward status=200 emails=[] raw=[]
+profile 128 Stephen Yoder status=200 emails=[] raw=[]
+profile 129 Alexander Zajac status=200 emails=[] raw=[]
+profile 130 David Zuckerman status=200 emails=[] raw=[]

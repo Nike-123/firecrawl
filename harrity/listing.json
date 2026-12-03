@@ -1,1 +1,1042 @@
-[]
+[
+  {
+    "index": 1,
+    "name": "Derek Abeyta",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/derek-abeyta/",
+    "slug": "derek-abeyta",
+    "image": "https://harrityllp.com/team/images/derek-abeyta.jpg"
+  },
+  {
+    "index": 2,
+    "name": "Andre Adkins",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/andre-adkins/",
+    "slug": "andre-adkins",
+    "image": "https://harrityllp.com/team/images/andre-adkins.png"
+  },
+  {
+    "index": 3,
+    "name": "Gabriella Alfano",
+    "position": "Associate",
+    "profileUrl": "https://harrityllp.com/team/gabriella-alfano/",
+    "slug": "gabriella-alfano",
+    "image": "https://harrityllp.com/team/images/gabriella-alfano.jpg"
+  },
+  {
+    "index": 4,
+    "name": "Jafar Ali",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/jafar-ali/",
+    "slug": "jafar-ali",
+    "image": "https://harrityllp.com/team/images/jafar-ali.jpg"
+  },
+  {
+    "index": 5,
+    "name": "Matthew Allen",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/matthew-allen/",
+    "slug": "matthew-allen",
+    "image": "https://harrityllp.com/team/images/matthew-allen.jpg"
+  },
+  {
+    "index": 6,
+    "name": "Rachel Wideman Allen",
+    "position": "Director of Practice Management",
+    "profileUrl": "https://harrityllp.com/team/rachel-allen/",
+    "slug": "rachel-allen",
+    "image": "https://harrityllp.com/team/images/rachel-allen.jpg"
+  },
+  {
+    "index": 7,
+    "name": "Ferrell Alman",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/ferrell-alman/",
+    "slug": "ferrell-alman",
+    "image": "https://harrityllp.com/team/images/ferrell-alman.jpg"
+  },
+  {
+    "index": 8,
+    "name": "Robert Aragona",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/robert-aragona/",
+    "slug": "robert-aragona",
+    "image": "https://harrityllp.com/team/images/robert-aragona.png"
+  },
+  {
+    "index": 9,
+    "name": "Kim Ashwell",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/kim-ashwell/",
+    "slug": "kim-ashwell",
+    "image": "https://harrityllp.com/team/images/kim-ashwell.jpg"
+  },
+  {
+    "index": 10,
+    "name": "Rebecca Bachner",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/rebecca-bachner/",
+    "slug": "rebecca-bachner",
+    "image": "https://harrityllp.com/team/images/rebecca-bachner.jpg"
+  },
+  {
+    "index": 11,
+    "name": "Robert Bean",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/robert-bean/",
+    "slug": "robert-bean",
+    "image": null
+  },
+  {
+    "index": 12,
+    "name": "Rocky Berndsen",
+    "position": "Director of Analytics & AI",
+    "profileUrl": "https://harrityllp.com/team/rocky-berndsen/",
+    "slug": "rocky-berndsen",
+    "image": "https://harrityllp.com/team/images/rocky-berndsen.jpg"
+  },
+  {
+    "index": 13,
+    "name": "Jeffrey Boomer",
+    "position": "Innovation Specialist",
+    "profileUrl": "https://harrityllp.com/team/jeffrey-boomer/",
+    "slug": "jeffrey-boomer",
+    "image": "https://harrityllp.com/team/images/jeffrey-boomer.jpg"
+  },
+  {
+    "index": 14,
+    "name": "Steven Bouknight",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/steven-bouknight/",
+    "slug": "steven-bouknight",
+    "image": "https://harrityllp.com/team/images/steven-bouknight.png"
+  },
+  {
+    "index": 15,
+    "name": "Christian Bowersox",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/christian-bowersox/",
+    "slug": "christian-bowersox",
+    "image": "https://harrityllp.com/team/images/christian-bowersox.jpg"
+  },
+  {
+    "index": 16,
+    "name": "LaTia Kimmel Brand",
+    "position": "Patent Data Analyst",
+    "profileUrl": "https://harrityllp.com/team/latia-brand/",
+    "slug": "latia-brand",
+    "image": "https://harrityllp.com/team/images/latia-brand.jpg"
+  },
+  {
+    "index": 17,
+    "name": "Clarissa Brandt",
+    "position": "Patent Prosecution Specialist - Team Lead",
+    "profileUrl": "https://harrityllp.com/team/clarissa-brandt/",
+    "slug": "clarissa-brandt",
+    "image": "https://harrityllp.com/team/images/clarissa-brandt.jpg"
+  },
+  {
+    "index": 18,
+    "name": "Yolanda Brewington",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/yolanda-brewington/",
+    "slug": "yolanda-brewington",
+    "image": "https://harrityllp.com/team/images/yolanda-brewington.jpg"
+  },
+  {
+    "index": 19,
+    "name": "Walli Butt",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/walli-butt/",
+    "slug": "walli-butt",
+    "image": "https://harrityllp.com/team/images/walli-butt.jpg"
+  },
+  {
+    "index": 20,
+    "name": "Yuanmin Cai",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/yuanmin-cai/",
+    "slug": "yuanmin-cai",
+    "image": "https://harrityllp.com/team/images/yuanmin-cai.png"
+  },
+  {
+    "index": 21,
+    "name": "Jake Christensen",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/jake-christensen/",
+    "slug": "jake-christensen",
+    "image": "https://harrityllp.com/team/images/jake-christensen.png"
+  },
+  {
+    "index": 22,
+    "name": "Ho Chung",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/ho-chung/",
+    "slug": "ho-chung",
+    "image": "https://harrityllp.com/team/images/ho-chung.jpg"
+  },
+  {
+    "index": 23,
+    "name": "Jesse Coulson",
+    "position": "Innovation Specialist",
+    "profileUrl": "https://harrityllp.com/team/jesse-coulson/",
+    "slug": "jesse-coulson",
+    "image": "https://harrityllp.com/team/images/jesse-coulson.jpg"
+  },
+  {
+    "index": 24,
+    "name": "Anthony Curro",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/anthony-curro/",
+    "slug": "anthony-curro",
+    "image": null
+  },
+  {
+    "index": 25,
+    "name": "Nga Dang",
+    "position": "Staff Accountant",
+    "profileUrl": "https://harrityllp.com/team/nga-dang/",
+    "slug": "nga-dang",
+    "image": "https://harrityllp.com/team/images/nga-dang.jpg"
+  },
+  {
+    "index": 26,
+    "name": "Chris Dawson",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/chris-dawson/",
+    "slug": "chris-dawson",
+    "image": "https://harrityllp.com/team/images/chris-dawson.jpg"
+  },
+  {
+    "index": 27,
+    "name": "Lucas Dibelius",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/lucas-dibelius/",
+    "slug": "lucas-dibelius",
+    "image": "https://harrityllp.com/team/images/lucas-dibelius.jpg"
+  },
+  {
+    "index": 28,
+    "name": "Steven DiPasquo",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/steven-dipasquo/",
+    "slug": "steven-dipasquo",
+    "image": "https://harrityllp.com/team/images/steven-dipasquo.jpg"
+  },
+  {
+    "index": 29,
+    "name": "Scott Dobson",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/scott-dobson/",
+    "slug": "scott-dobson",
+    "image": "https://harrityllp.com/team/images/scott-dobson.jpg"
+  },
+  {
+    "index": 30,
+    "name": "Sara Dodge",
+    "position": "Director of Patent Operations",
+    "profileUrl": "https://harrityllp.com/team/sara-dodge/",
+    "slug": "sara-dodge",
+    "image": "https://harrityllp.com/team/images/sara-dodge.jpg"
+  },
+  {
+    "index": 31,
+    "name": "Flo Doval",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/flo-doval/",
+    "slug": "flo-doval",
+    "image": "https://harrityllp.com/team/images/flo-doval.jpg"
+  },
+  {
+    "index": 32,
+    "name": "Jacqueline Tapia Duenas",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/jacqueline-tapia-duenas/",
+    "slug": "jacqueline-tapia-duenas",
+    "image": "https://harrityllp.com/team/images/jacqueline-duenas.png"
+  },
+  {
+    "index": 33,
+    "name": "Meggan Duffy",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/meggan-duffy/",
+    "slug": "meggan-duffy",
+    "image": "https://harrityllp.com/team/images/meggan-duffy.png"
+  },
+  {
+    "index": 34,
+    "name": "Patricia Feighan",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/patricia-feighan/",
+    "slug": "patricia-feighan",
+    "image": "https://harrityllp.com/team/images/patricia-feighan.png"
+  },
+  {
+    "index": 35,
+    "name": "Bethany Fitzpatrick",
+    "position": "Senior Docketing Specialist",
+    "profileUrl": "https://harrityllp.com/team/bethany-fitzpatrick/",
+    "slug": "bethany-fitzpatrick",
+    "image": "https://harrityllp.com/team/images/bethany-fitzpatrick.png"
+  },
+  {
+    "index": 36,
+    "name": "Erika Flores",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/erika-flores/",
+    "slug": "erika-flores",
+    "image": null
+  },
+  {
+    "index": 37,
+    "name": "Robin Galusha",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/robin-galusha/",
+    "slug": "robin-galusha",
+    "image": null
+  },
+  {
+    "index": 38,
+    "name": "Gavin Giraud",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/gavin-giraud/",
+    "slug": "gavin-giraud",
+    "image": "https://harrityllp.com/team/images/gavin-giraud.png"
+  },
+  {
+    "index": 39,
+    "name": "Peter Glaser",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/peter-glaser/",
+    "slug": "peter-glaser",
+    "image": "https://harrityllp.com/team/images/peter-glaser.jpg"
+  },
+  {
+    "index": 40,
+    "name": "Ashley Greco",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/ashley-greco/",
+    "slug": "ashley-greco",
+    "image": "https://harrityllp.com/team/images/ashley-greco.jpg"
+  },
+  {
+    "index": 41,
+    "name": "Nathan Gundlach",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/nathan-gundlach/",
+    "slug": "nathan-gundlach",
+    "image": "https://harrityllp.com/team/images/nathan-gundlach.jpg"
+  },
+  {
+    "index": 42,
+    "name": "Paul Gurzo",
+    "position": "Co-Managing Partner",
+    "profileUrl": "https://harrityllp.com/team/paul-gurzo/",
+    "slug": "paul-gurzo",
+    "image": "https://harrityllp.com/team/images/paul-gurzo.jpg"
+  },
+  {
+    "index": 43,
+    "name": "Patrick Hansen",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/patrick-hansen/",
+    "slug": "patrick-hansen",
+    "image": "https://harrityllp.com/team/images/patrick-hansen.jpg"
+  },
+  {
+    "index": 44,
+    "name": "Ethan Harris",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/ethan-harris/",
+    "slug": "ethan-harris",
+    "image": "https://harrityllp.com/team/images/ethan-harris.jpg"
+  },
+  {
+    "index": 45,
+    "name": "John Harrity",
+    "position": "Co-Managing Partner",
+    "profileUrl": "https://harrityllp.com/team/john-harrity/",
+    "slug": "john-harrity",
+    "image": "https://harrityllp.com/team/images/john-harrity.jpg"
+  },
+  {
+    "index": 46,
+    "name": "Paul Harrity",
+    "position": "Founding Partner",
+    "profileUrl": "https://harrityllp.com/team/paul-harrity/",
+    "slug": "paul-harrity",
+    "image": "https://harrityllp.com/team/images/paul-harrity.jpg"
+  },
+  {
+    "index": 47,
+    "name": "Joshua Hauser",
+    "position": "Professional Service Coordinator",
+    "profileUrl": "https://harrityllp.com/team/joshua-hauser/",
+    "slug": "joshua-hauser",
+    "image": "https://harrityllp.com/team/images/joshua-hauser.jpg"
+  },
+  {
+    "index": 48,
+    "name": "Ryan Heavener",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/ryan-heavener/",
+    "slug": "ryan-heavener",
+    "image": "https://harrityllp.com/team/images/ryan-heavener.jpg"
+  },
+  {
+    "index": 49,
+    "name": "Angelena Hitt",
+    "position": "Billing Coordinator",
+    "profileUrl": "https://harrityllp.com/team/angelena-hitt/",
+    "slug": "angelena-hitt",
+    "image": "https://harrityllp.com/team/images/angelena-hitt.jpg"
+  },
+  {
+    "index": 50,
+    "name": "George Howarah",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/george-howarah/",
+    "slug": "george-howarah",
+    "image": "https://harrityllp.com/team/images/george-howarah.jpg"
+  },
+  {
+    "index": 51,
+    "name": "Allison Howard",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/allison-howard/",
+    "slug": "allison-howard",
+    "image": "https://harrityllp.com/team/images/allison-howard.jpg"
+  },
+  {
+    "index": 52,
+    "name": "Jeffrey Ingalls",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/jeff-ingalls/",
+    "slug": "jeff-ingalls",
+    "image": "https://harrityllp.com/team/images/jeff-ingalls.png"
+  },
+  {
+    "index": 53,
+    "name": "Julie Kapp",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/julie-kapp/",
+    "slug": "julie-kapp",
+    "image": "https://harrityllp.com/team/images/julie-kapp.jpg"
+  },
+  {
+    "index": 54,
+    "name": "Neil Kardos",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/neil-kardos/",
+    "slug": "neil-kardos",
+    "image": "https://harrityllp.com/team/images/neil-kardos.jpg"
+  },
+  {
+    "index": 55,
+    "name": "Jeff Kelly",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/jeff-kelly/",
+    "slug": "jeff-kelly",
+    "image": "https://harrityllp.com/team/images/jeff-kelly.png"
+  },
+  {
+    "index": 56,
+    "name": "Edward Kim",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/edward-kim/",
+    "slug": "edward-kim",
+    "image": "https://harrityllp.com/team/images/edward-kim.jpg"
+  },
+  {
+    "index": 57,
+    "name": "Stephen Kontos",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/stephen-kontos/",
+    "slug": "stephen-kontos",
+    "image": "https://harrityllp.com/team/images/stephen-kontos.jpg"
+  },
+  {
+    "index": 58,
+    "name": "Lauren Larson",
+    "position": "Patent Prosecution Specialist - Team Lead",
+    "profileUrl": "https://harrityllp.com/team/lauren-larson/",
+    "slug": "lauren-larson",
+    "image": "https://harrityllp.com/team/images/lauren-larson.jpg"
+  },
+  {
+    "index": 59,
+    "name": "Joseph Lentivech",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/joseph-lentivech/",
+    "slug": "joseph-lentivech",
+    "image": "https://harrityllp.com/team/images/joseph-lentivech.jpg"
+  },
+  {
+    "index": 60,
+    "name": "Shawn Lillemo",
+    "position": "Director of Software Development",
+    "profileUrl": "https://harrityllp.com/team/shawn-lillemo/",
+    "slug": "shawn-lillemo",
+    "image": "https://harrityllp.com/team/images/shawn-lillemo.jpg"
+  },
+  {
+    "index": 61,
+    "name": "Suzanne Lombardo",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/suzanne-lombardo/",
+    "slug": "suzanne-lombardo",
+    "image": "https://harrityllp.com/team/images/suzanne-lombardo.png"
+  },
+  {
+    "index": 62,
+    "name": "Marisa Lucchesi",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/marisa-lucchesi/",
+    "slug": "marisa-lucchesi",
+    "image": "https://harrityllp.com/team/images/marisa-lucchesi.jpg"
+  },
+  {
+    "index": 63,
+    "name": "Anna Maddalena",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/anna-maddalena/",
+    "slug": "anna-maddalena",
+    "image": "https://harrityllp.com/team/images/anna-maddalena.png"
+  },
+  {
+    "index": 64,
+    "name": "Teddi Maranzano",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/teddi-maranzano/",
+    "slug": "teddi-maranzano",
+    "image": null
+  },
+  {
+    "index": 65,
+    "name": "David Mattheis",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/david-mattheis/",
+    "slug": "david-mattheis",
+    "image": "https://harrityllp.com/team/images/david-mattheis.png"
+  },
+  {
+    "index": 66,
+    "name": "Sandra Maxey",
+    "position": "Controller and Firm Administrator",
+    "profileUrl": "https://harrityllp.com/team/sandra-maxey/",
+    "slug": "sandra-maxey",
+    "image": "https://harrityllp.com/team/images/sandra-maxey.png"
+  },
+  {
+    "index": 67,
+    "name": "Pattilyn McLaughlin",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/pattilyn-mclaughlin/",
+    "slug": "pattilyn-mclaughlin",
+    "image": "https://harrityllp.com/team/images/pattilyn-mclaughlin.jpg"
+  },
+  {
+    "index": 68,
+    "name": "Gregory Melnick",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/gregory-melnick/",
+    "slug": "gregory-melnick",
+    "image": "https://harrityllp.com/team/images/gregory-melnick.jpg"
+  },
+  {
+    "index": 69,
+    "name": "Liz Montano",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/liz-montano/",
+    "slug": "liz-montano",
+    "image": "https://harrityllp.com/team/images/liz-montano.jpg"
+  },
+  {
+    "index": 70,
+    "name": "Randy Montgomery",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/randy-montgomery/",
+    "slug": "randy-montgomery",
+    "image": "https://harrityllp.com/team/images/randy-montgomery.jpg"
+  },
+  {
+    "index": 71,
+    "name": "Matthew Morales",
+    "position": "Associate",
+    "profileUrl": "https://harrityllp.com/team/matthew-morales/",
+    "slug": "matthew-morales",
+    "image": "https://harrityllp.com/team/images/matthew-morales.jpg"
+  },
+  {
+    "index": 72,
+    "name": "Michael Morano",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/michael-morano/",
+    "slug": "michael-morano",
+    "image": "https://harrityllp.com/team/images/michael-morano.jpg"
+  },
+  {
+    "index": 73,
+    "name": "Lily Neff",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/lily-neff/",
+    "slug": "lily-neff",
+    "image": null
+  },
+  {
+    "index": 74,
+    "name": "Ted Nissly",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/ted-nissly/",
+    "slug": "ted-nissly",
+    "image": "https://harrityllp.com/team/images/ted-nissly.jpg"
+  },
+  {
+    "index": 75,
+    "name": "Nelson Nolte",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/nelson-nolte/",
+    "slug": "nelson-nolte",
+    "image": "https://harrityllp.com/team/images/nelson-nolte.jpg"
+  },
+  {
+    "index": 76,
+    "name": "Michael O’Keefe",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/michael-okeefe/",
+    "slug": "michael-okeefe",
+    "image": "https://harrityllp.com/team/images/michael-okeefe.png"
+  },
+  {
+    "index": 77,
+    "name": "James L. Olsen",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/james-l-olsen/",
+    "slug": "james-l-olsen",
+    "image": "https://harrityllp.com/team/images/james-l-olsen.png"
+  },
+  {
+    "index": 78,
+    "name": "James M. Olsen",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/james-olsen/",
+    "slug": "james-olsen",
+    "image": "https://harrityllp.com/team/images/james-olsen.jpg"
+  },
+  {
+    "index": 79,
+    "name": "Maria Ortiz",
+    "position": "Docketing Specialist",
+    "profileUrl": "https://harrityllp.com/team/maria-ortiz/",
+    "slug": "maria-ortiz",
+    "image": "https://harrityllp.com/team/images/maria-ortiz.jpg"
+  },
+  {
+    "index": 80,
+    "name": "Jan Owen",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/jan-owen/",
+    "slug": "jan-owen",
+    "image": "https://harrityllp.com/team/images/jan-owen.jpg"
+  },
+  {
+    "index": 81,
+    "name": "Nancy Padilla-Valles",
+    "position": "Docketing Specialist",
+    "profileUrl": "https://harrityllp.com/team/nancy-padilla-valles/",
+    "slug": "nancy-padilla-valles",
+    "image": "https://harrityllp.com/team/images/nancy-padilla-valles.jpg"
+  },
+  {
+    "index": 82,
+    "name": "Anthony Pallone",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/anthony-pallone/",
+    "slug": "anthony-pallone",
+    "image": null
+  },
+  {
+    "index": 83,
+    "name": "Rachel Palmerini",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/rachel-palmerini/",
+    "slug": "rachel-palmerini",
+    "image": "https://harrityllp.com/team/images/rachel-palmerini.png"
+  },
+  {
+    "index": 84,
+    "name": "Shyam Pandula, Ph.D.",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/shyam-pandula/",
+    "slug": "shyam-pandula",
+    "image": "https://harrityllp.com/team/images/shyam-pandula.jpg"
+  },
+  {
+    "index": 85,
+    "name": "Feny Pandya",
+    "position": "Technical Specialist",
+    "profileUrl": "https://harrityllp.com/team/feny-pandya/",
+    "slug": "feny-pandya",
+    "image": "https://harrityllp.com/team/images/feny-pandya.jpg"
+  },
+  {
+    "index": 86,
+    "name": "Natalie Parcell",
+    "position": "Manager of Patent Operations",
+    "profileUrl": "https://harrityllp.com/team/natalie-parcell/",
+    "slug": "natalie-parcell",
+    "image": "https://harrityllp.com/team/images/natalie-parcell.jpg"
+  },
+  {
+    "index": 87,
+    "name": "Keyur Parikh",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/keyur-parikh/",
+    "slug": "keyur-parikh",
+    "image": "https://harrityllp.com/team/images/keyur-parikh.png"
+  },
+  {
+    "index": 88,
+    "name": "Ram Patel",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/ram-patel/",
+    "slug": "ram-patel",
+    "image": "https://harrityllp.com/team/images/ram-patel.jpg"
+  },
+  {
+    "index": 89,
+    "name": "Bryce Persichetti",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/bryce-persichetti/",
+    "slug": "bryce-persichetti",
+    "image": "https://harrityllp.com/team/images/bryce-persichetti.jpg"
+  },
+  {
+    "index": 90,
+    "name": "Michael Petrocelli",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/michael-petrocelli/",
+    "slug": "michael-petrocelli",
+    "image": "https://harrityllp.com/team/images/michael-petrocelli.jpg"
+  },
+  {
+    "index": 91,
+    "name": "Dan Petrykowski",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/dan-petrykowski/",
+    "slug": "dan-petrykowski",
+    "image": "https://harrityllp.com/team/images/dan-petrykowski.jpg"
+  },
+  {
+    "index": 92,
+    "name": "Mike Pick",
+    "position": "Docketing Manager",
+    "profileUrl": "https://harrityllp.com/team/mike-pick/",
+    "slug": "mike-pick",
+    "image": "https://harrityllp.com/team/images/mike-pick.jpg"
+  },
+  {
+    "index": 93,
+    "name": "Aaron Pontikos",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/aaron-pontikos/",
+    "slug": "aaron-pontikos",
+    "image": null
+  },
+  {
+    "index": 94,
+    "name": "Madhu Ramanujam",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/madhu-ramanujam/",
+    "slug": "madhu-ramanujam",
+    "image": "https://harrityllp.com/team/images/madhu-ramanujam.jpg"
+  },
+  {
+    "index": 95,
+    "name": "Alberto Ramirez",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/alberto-ramirez/",
+    "slug": "alberto-ramirez",
+    "image": "https://harrityllp.com/team/images/alberto-ramirez.jpg"
+  },
+  {
+    "index": 96,
+    "name": "Kris Rhu",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/kris-rhu/",
+    "slug": "kris-rhu",
+    "image": "https://harrityllp.com/team/images/kris-rhu.jpg"
+  },
+  {
+    "index": 97,
+    "name": "Kimberly Robinson",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/kimberly-robinson/",
+    "slug": "kimberly-robinson",
+    "image": "https://harrityllp.com/team/images/kimberly-robinson.jpg"
+  },
+  {
+    "index": 98,
+    "name": "Matt Rodgers",
+    "position": "Chief Revenue Officer",
+    "profileUrl": "https://harrityllp.com/team/matt-rodgers/",
+    "slug": "matt-rodgers",
+    "image": "https://harrityllp.com/team/images/matt-rodgers.jpg"
+  },
+  {
+    "index": 99,
+    "name": "Jenny Rosenfeld",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/jenny-rosenfeld/",
+    "slug": "jenny-rosenfeld",
+    "image": "https://harrityllp.com/team/images/jenny-rosenfeld.jpg"
+  },
+  {
+    "index": 100,
+    "name": "Stosch Sabo",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/stosch-sabo/",
+    "slug": "stosch-sabo",
+    "image": "https://harrityllp.com/team/images/stosch-sabo.png"
+  },
+  {
+    "index": 101,
+    "name": "Jordan Schiller",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/jordan-schiller/",
+    "slug": "jordan-schiller",
+    "image": null
+  },
+  {
+    "index": 102,
+    "name": "Lee Schmelzel",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/lee-schmelzel/",
+    "slug": "lee-schmelzel",
+    "image": "https://harrityllp.com/team/images/lee-schmelzel.jpg"
+  },
+  {
+    "index": 103,
+    "name": "Jessica Schulze",
+    "position": "Attorney",
+    "profileUrl": "https://harrityllp.com/team/jessica-schulze/",
+    "slug": "jessica-schulze",
+    "image": "https://harrityllp.com/team/images/jessica-schulze.jpg"
+  },
+  {
+    "index": 104,
+    "name": "Jazmine Settle",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/jazmine-settle/",
+    "slug": "jazmine-settle",
+    "image": "https://harrityllp.com/team/images/jazmine-settle.jpg"
+  },
+  {
+    "index": 105,
+    "name": "Malika Ash Shakur",
+    "position": "New Applications Specialist - Team Lead",
+    "profileUrl": "https://harrityllp.com/team/malika-ash-shakur/",
+    "slug": "malika-ash-shakur",
+    "image": "https://harrityllp.com/team/images/malika-ash-shakur.jpg"
+  },
+  {
+    "index": 106,
+    "name": "Tiffany Shelton",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/tiffany-shelton/",
+    "slug": "tiffany-shelton",
+    "image": "https://harrityllp.com/team/images/tiffany-shelton.jpg"
+  },
+  {
+    "index": 107,
+    "name": "Elliott Shine",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/elliott-shine/",
+    "slug": "elliott-shine",
+    "image": "https://harrityllp.com/team/images/elliott-shine.png"
+  },
+  {
+    "index": 108,
+    "name": "Alex Skripnikov",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/alex-skripnikov/",
+    "slug": "alex-skripnikov",
+    "image": "https://harrityllp.com/team/images/alex-skripnikov.jpg"
+  },
+  {
+    "index": 109,
+    "name": "Elaine Spector",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/elaine-spector/",
+    "slug": "elaine-spector",
+    "image": "https://harrityllp.com/team/images/elaine-spector.jpg"
+  },
+  {
+    "index": 110,
+    "name": "Nicholas Stango",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/nick-stango/",
+    "slug": "nick-stango",
+    "image": "https://harrityllp.com/team/images/nick-stango.png"
+  },
+  {
+    "index": 111,
+    "name": "N’Dea Stewart-Coltrane",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/ndea-stewart-coltrane/",
+    "slug": "ndea-stewart-coltrane",
+    "image": "https://harrityllp.com/team/images/ndea-stewart-coltrane.jpg"
+  },
+  {
+    "index": 112,
+    "name": "Samantha Sullivan",
+    "position": "Director of Digital Marketing",
+    "profileUrl": "https://harrityllp.com/team/samantha-sullivan/",
+    "slug": "samantha-sullivan",
+    "image": "https://harrityllp.com/team/images/samantha-sullivan.jpg"
+  },
+  {
+    "index": 113,
+    "name": "Erin Swagler",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/erin-swagler/",
+    "slug": "erin-swagler",
+    "image": null
+  },
+  {
+    "index": 114,
+    "name": "Julie Swartz",
+    "position": "Docketing Specialist",
+    "profileUrl": "https://harrityllp.com/team/julie-swartz/",
+    "slug": "julie-swartz",
+    "image": "https://harrityllp.com/team/images/julie-swartz.jpg"
+  },
+  {
+    "index": 115,
+    "name": "Ryan Thelen",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/ryan-thelen/",
+    "slug": "ryan-thelen",
+    "image": "https://harrityllp.com/team/images/ryan-thelen.jpg"
+  },
+  {
+    "index": 116,
+    "name": "Jeffrey Tom",
+    "position": "Innovation Specialist",
+    "profileUrl": "https://harrityllp.com/team/jeffrey-tom/",
+    "slug": "jeffrey-tom",
+    "image": "https://harrityllp.com/team/images/jeffrey-tom.jpg"
+  },
+  {
+    "index": 117,
+    "name": "Mike Tonkinson",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/mike-tonkinson/",
+    "slug": "mike-tonkinson",
+    "image": "https://harrityllp.com/team/images/mike-tonkinson.jpg"
+  },
+  {
+    "index": 118,
+    "name": "Steven Underwood",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/steven-underwood/",
+    "slug": "steven-underwood",
+    "image": "https://harrityllp.com/team/images/steven-underwood.jpg"
+  },
+  {
+    "index": 119,
+    "name": "Autumn Vanatta",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/autumn-vanatta/",
+    "slug": "autumn-vanatta",
+    "image": "https://harrityllp.com/team/images/autumn-vanatta.jpg"
+  },
+  {
+    "index": 120,
+    "name": "Joy Waters",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/joy-waters/",
+    "slug": "joy-waters",
+    "image": "https://harrityllp.com/team/images/joy-waters.png"
+  },
+  {
+    "index": 121,
+    "name": "Joshua “JD” Watkins",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/joshua-jd-watkins/",
+    "slug": "joshua-jd-watkins",
+    "image": "https://harrityllp.com/team/images/joshua-jd-watkins.png"
+  },
+  {
+    "index": 122,
+    "name": "Jim Weixel",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/jim-weixel/",
+    "slug": "jim-weixel",
+    "image": "https://harrityllp.com/team/images/jim-weixel.jpg"
+  },
+  {
+    "index": 123,
+    "name": "Brittany Wells",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/brittany-wells/",
+    "slug": "brittany-wells",
+    "image": "https://harrityllp.com/team/images/brittany-wells.jpg"
+  },
+  {
+    "index": 124,
+    "name": "Chris Wen",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/christopher-wen/",
+    "slug": "christopher-wen",
+    "image": "https://harrityllp.com/team/images/christopher-wen.jpg"
+  },
+  {
+    "index": 125,
+    "name": "Stephanie Whelpley",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/stephanie-whelpley/",
+    "slug": "stephanie-whelpley",
+    "image": "https://harrityllp.com/team/images/stephanie-whelpley.jpg"
+  },
+  {
+    "index": 126,
+    "name": "Caleb Wilkes",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/caleb-wilkes/",
+    "slug": "caleb-wilkes",
+    "image": "https://harrityllp.com/team/images/caleb-wilkes.png"
+  },
+  {
+    "index": 127,
+    "name": "Michael Woodward",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/michael-woodward/",
+    "slug": "michael-woodward",
+    "image": "https://harrityllp.com/team/images/michael-woodward.jpg"
+  },
+  {
+    "index": 128,
+    "name": "Stephen Yoder",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/stephen-yoder/",
+    "slug": "stephen-yoder",
+    "image": null
+  },
+  {
+    "index": 129,
+    "name": "Alexander Zajac",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/alexander-zajac/",
+    "slug": "alexander-zajac",
+    "image": "https://harrityllp.com/team/images/alexander-zajac.jpg"
+  },
+  {
+    "index": 130,
+    "name": "David Zuckerman",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/david-zuckerman/",
+    "slug": "david-zuckerman",
+    "image": "https://harrityllp.com/team/images/david-zuckerman.jpg"
+  }
+]
