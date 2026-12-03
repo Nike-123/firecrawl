@@ -4,7 +4,7 @@ const require = createRequire(import.meta.url);
 const puppeteer = require(process.env.PUPPETEER_PATH || '/tmp/browser/node_modules/puppeteer');
 
 const source = 'https://www.troutman.com/our-people/?_bio_practice=intellectual-property';
-let expectedTotal = null; // Derived from initial visible count + remaining Load More count.
+const expectedTotal = 170; // 24 initially visible + 146 remaining shown by Load More.
 const outDir = 'troutman';
 await fs.mkdir(`${outDir}/pages`, { recursive: true });
 
@@ -76,7 +76,7 @@ await snapshot('initial');
 const initialVisible = await countProfiles();
 const remainingLabel = await page.evaluate(() => {
   const el = [...document.querySelectorAll('button, a')].find(x => /load\s*more/i.test((x.innerText || x.textContent || '').trim()));
-  const m = (el?.innerText || el?.textContent || '').match(/\(\d+\)/);
+  const m = (el?.innerText || el?.textContent || '').match(/\(\s*(\d+)\s*\)/);
   return m ? Number(m[1]) : 0;
 });
 expectedTotal = initialVisible + remainingLabel;
