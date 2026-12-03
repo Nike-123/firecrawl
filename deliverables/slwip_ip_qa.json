@@ -2286,5 +2286,44 @@
       "vcardFN": "Joseph Wang",
       "delivered": "Justin Wang"
     }
-  ]
+  ],
+  "extractionRun": "https://github.com/Nike-123/firecrawl/actions/runs/47051559642",
+  "vCardVerificationRun": "https://github.com/Nike-123/firecrawl/actions/runs/47052143487",
+  "vCardRetryRun": "https://github.com/Nike-123/firecrawl/actions/runs/47053117125",
+  "vCardsUnavailableIndexes": [
+    7,
+    27,
+    49,
+    70,
+    71,
+    74,
+    78,
+    79,
+    81,
+    83,
+    84,
+    86,
+    88,
+    89,
+    91,
+    92,
+    93,
+    96,
+    97,
+    100,
+    101,
+    102,
+    104,
+    106,
+    110,
+    111
+  ],
+  "sheet": {
+    "spreadsheetId": "1R_9bfKq6yG63FhUGrRbDaQjinBwV_6p69C9Em-A0A-k",
+    "url": "https://docs.google.com/spreadsheets/d/1R_9bfKq6yG63FhUGrRbDaQjinBwV_6p69C9Em-A0A-k/edit",
+    "range": "People!A1:C112",
+    "verifiedValues": 111,
+    "verifiedColumns": 3,
+    "readback": "Full-range readback matched CSV/JSON rows in order after correcting transient email cell updates; header counts A/B/C 111 each, no blank rows."
+  }
 }
