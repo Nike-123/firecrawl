@@ -80,6 +80,7 @@ for (let offset = 0; offset <= 240; offset += 24) {
   if (batch.length === 0) break;
 }
 console.log('TOTAL_UNIQUE', allListings.length);
+if (allListings.length < 100) throw new Error(`Incomplete directory extraction: ${allListings.length}`);
 const listing = allListings;
 const html = await page.content();
 fs.writeFileSync('wolfgreenfield/listing.html', html);
