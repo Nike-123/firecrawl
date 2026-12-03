@@ -79,8 +79,8 @@ const remainingLabel = await page.evaluate(() => {
   const m = (el?.innerText || el?.textContent || '').match(/\(\s*(\d+)\s*\)/);
   return m ? Number(m[1]) : 0;
 });
-expectedTotal = initialVisible + remainingLabel;
-console.log(`initial visible=${initialVisible} remaining=${remainingLabel} derivedTotal=${expectedTotal}`);
+const derivedTotal = initialVisible + remainingLabel;
+console.log(`initial visible=${initialVisible} remaining=${remainingLabel} derivedTotal=${derivedTotal} expectedTotal=${expectedTotal}`);
 
 let clicks = 0;
 for (let i = 0; i < 30; i++) {
