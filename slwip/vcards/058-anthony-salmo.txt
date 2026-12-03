@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:2.1
+FN;CHARSET=utf-8:Tony Salmo
+N;CHARSET=utf-8;LANGUAGE=en-us:Salmo;Tony;;;
+ORG;CHARSET=utf-8:Schwegman Lundberg & Woessner, P.A.
+TITLE;CHARSET=utf-8:
+EMAIL;PREF;INTERNET;CHARSET=utf-8:asalmo@slwip,com
+ADR;WORK;PREF;;CHARSET=utf-8;ENCODING=QUOTED-PRINTABLE:;;1600 TCF Tower=0D=0A=
+121 South Eighth Street;Minneapolis;MN;55402;
+LABEL;WORK;PREF;CHARSET=utf-8;ENCODING=QUOTED-PRINTABLE:1600 TCF Tower=0D=0A=
+121 South Eighth Street=0D=0A=
+Minneapolis, MN 55402 
+TEL;WORK;VOICE:(651) 305-2709
+URL;WORK:http://www.slwip.com
+
+END:VCARD
