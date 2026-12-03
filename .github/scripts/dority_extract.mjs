@@ -25,37 +25,25 @@ await sleep(1000);
 fs.writeFileSync('dority-manning/our-team.html', await page.content());
 const people = await page.evaluate(() => {
   const clean=s=>s?.replace(/\s+/g,' ').trim()||null;
-  const mailtos=[...document.querySelectorAll('a[href^="mailto:"]')];
-  const seen=new Set();
-  const out=[];
-  for(const a of mailtos){
-    const email=a.getAttribute('href').replace(/^mailto:/i,'').split('?')[0].trim().toLowerCase();
-    if(!email || seen.has(email)) continue;
-    let card=a;
-    for(let i=0;i<8 && card.parentElement;i++){
-      card=card.parentElement;
-      const profile=[...card.querySelectorAll('a[href*="/our-team/"]')].find(x=>/\/our-team\/[^/]+\/?$/.test(x.pathname));
-      if(profile && card.querySelector('img')) break;
-    }
-    const profile=[...card.querySelectorAll('a[href*="/our-team/"]')].find(x=>/\/our-team\/[^/]+\/?$/.test(x.pathname));
-    const heading=card.querySelector('h1,h2,h3,h4,h5,strong,b');
+  return [...document.querySelectorAll('article.m-professional-card')].map((card,i)=>{
+    const link=card.querySelector('a.m-professional-card__link')?.href||null;
     const img=card.querySelector('img');
-    let name=clean(heading?.textContent);
-    if(!name && profile) name=clean(profile.textContent);
-    if(!name) name=clean(a.closest('div')?.textContent)?.replace(email,'').trim();
-    const lines=(card.innerText||'').split('\n').map(clean).filter(Boolean);
-    const nameIdx=lines.findIndex(x=>x===name);
-    const role=lines.slice(nameIdx>=0?nameIdx+1:0).find(x=>x!==name && !x.toLowerCase().includes(email) && !/^view|^read|^email/i.test(x)) || null;
-    const href=profile?.href||null;
-    seen.add(email);
-    out.push({index:out.length+1,name,position:role,email,profileUrl:href,slug:href?.match(/\/our-team\/([^/]+)/)?.[1]||null,image:img?.currentSrc||img?.src||null,cardText:lines.join(' | ')});
-  }
-  return out;
+    return {
+      index:i+1,
+      name:clean(card.querySelector('.m-professional-card__heading')?.textContent),
+      position:clean(card.querySelector('.m-professional-card__position')?.textContent),
+      email:clean(card.querySelector('.m-professional-card__email')?.textContent)?.toLowerCase()||null,
+      profileUrl:link,
+      slug:link?.match(/\/our-team\/([^/]+)/)?.[1]||null,
+      image:img?.currentSrc||img?.src||null,
+      cardText:clean(card.innerText),
+    };
+  });
 });
 fs.writeFileSync('dority-manning/listing.json',JSON.stringify(people,null,2)+'\n');
 console.log('listing',people.length);
 console.log(people.map(p=>`${p.index}\t${p.name}\t${p.position}\t${p.email}\t${p.profileUrl}`).join('\n'));
-if(people.length<80 || people.length>100) throw new Error(`Unexpected Dority & Manning count ${people.length}`);
+if(people.length!==87) throw new Error(`Unexpected Dority & Manning count ${people.length}`);
 const rows=[];
 for(const p of people){
   if(!p.profileUrl){ rows.push({...p,status:'no-profile-link'}); continue; }
