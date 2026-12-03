@@ -39,22 +39,26 @@ for (const r of rows.filter(r => r.profileStatus !== 200)) {
   retries.push(result);
 }
 const vcards = [];
+await page.goto('https://www.sughrue.com/', { waitUntil: 'domcontentloaded', timeout: 90000 });
+await sleep(3000);
 for (const r of rows) {
   const slug = r.profileUrl.split('/').filter(Boolean).pop();
   const url = `${r.profileUrl}.vcf`;
   let result;
   for (let attempt = 1; attempt <= 5; attempt++) {
-    const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 90000 });
-    await sleep(1000);
-    const text = await page.evaluate(() => document.body?.innerText || document.documentElement?.innerText || '');
-    const status = resp?.status() || 0;
-    if (status === 200 && /BEGIN:VCARD/i.test(text)) {
-      const file = `sughrue/vcards/${String(r.index).padStart(2, '0')}-${slug}.txt`;
-      fs.writeFileSync(file, text);
-      result = { index: r.index, status, url, file, fn: text.match(/^FN[^:]*:(.*)$/mi)?.[1]?.trim(), n: text.match(/^N[^:]*:(.*)$/mi)?.[1]?.trim(), email: text.match(/^EMAIL[^:]*:(.*)$/mi)?.[1]?.trim().toLowerCase(), bytes: text.length };
-      break;
-    }
-    result = { index: r.index, status, url, attempt, snippet: text.slice(0, 100) };
+    try {
+      const fetched = await page.evaluate(async url => {
+        const res = await fetch(url, { credentials: 'include' });
+        return { status: res.status, contentType: res.headers.get('content-type'), text: await res.text() };
+      }, url);
+      if (fetched.status === 200 && /BEGIN:VCARD/i.test(fetched.text)) {
+        const file = `sughrue/vcards/${String(r.index).padStart(2, '0')}-${slug}.txt`;
+        fs.writeFileSync(file, fetched.text);
+        result = { index: r.index, status: 200, url, file, fn: fetched.text.match(/^FN[^:]*:(.*)$/mi)?.[1]?.trim(), n: fetched.text.match(/^N[^:]*:(.*)$/mi)?.[1]?.trim(), email: fetched.text.match(/^EMAIL[^:]*:(.*)$/mi)?.[1]?.trim().toLowerCase(), bytes: fetched.text.length };
+        break;
+      }
+      result = { index: r.index, status: fetched.status, contentType: fetched.contentType, url, attempt, snippet: fetched.text.slice(0, 100) };
+    } catch (e) { result = { index: r.index, url, attempt, error: e.message }; }
     await sleep(Math.min(30000, 2000 * 2 ** (attempt - 1)));
   }
   console.log('vcard', JSON.stringify(result));
