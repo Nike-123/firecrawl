@@ -41,8 +41,11 @@ jobs:
           git push origin HEAD:arena/db4c6ab3-firecrawl
       - name: Preserve failed attempt log separately
         if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: troutman-failed-extraction-log
-          path: troutman-extraction.log
-          if-no-files-found: ignore
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          cp troutman-extraction.log troutman-extraction-failure.log
+          git add -f troutman-extraction-failure.log
+          git commit -m 'Add failed Troutman extraction attempt log' || echo 'No changes'
+          git pull --rebase origin arena/db4c6ab3-firecrawl
+          git push origin HEAD:arena/db4c6ab3-firecrawl
