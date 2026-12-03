@@ -4,7 +4,7 @@ const require = createRequire(import.meta.url);
 const puppeteer = require(process.env.PUPPETEER_PATH || '/tmp/browser/node_modules/puppeteer');
 
 const source = 'https://www.troutman.com/our-people/?_bio_practice=intellectual-property';
-const expectedTotal = 146;
+const expectedTotal = 168;
 const outDir = 'troutman';
 await fs.mkdir(`${outDir}/pages`, { recursive: true });
 
