@@ -1,0 +1,98 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Wang_Julian_Bio-800x1500.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Julian Wang, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Julian Wang</span>
+					<a href="mailto:jwang@slatermatsil.com" class="email">jwang@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="julian-wang.vcf" href="https://slatermatsil.com/professionals/vcard/julian-wang">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/julian-wang" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>												<li><a href="#associations">Associations</a></li>						<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>												<option value="#associations">Associations</option>						<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Julian is a technical advisor with experience in semiconductors, materials science, and chemistry. He has a Ph.D. degree in Chemistry. His doctoral research focuses on polymer photovoltaics, which includes design and synthesis of novel active layer material, optimization of device fabrication and characterization techniques, and thin film morphology characterization. He also enjoyed teaching undergraduate Chemistry courses. Prior to joining Slater Matsil, Julian was a Process Engineer at Leonardo DRS for three years, where he worked on various aspects of infra-red detector fabrication, including process development and sustaining, tool release and maintenance, capacity expansion, failure analysis, and yield improvement.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Julian received a Bachelor’s degree in Materials Chemistry from Beijing Institute of Technology in 2010. He attended graduate school in the University of Florida, where he obtained a Master’s degree in Materials Science and Engineering in 2012, as well as a Ph.D. degree in Chemistry in 2017.</p>
+				</div>
+				
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p>Julian is a member of the American Chemical Society.</p>
+				</div>
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<ul><li>Interaction of a Poly(phenylene vinylene) with an Organometallic Lewis Acid Additive: Fundamentals and Application in Polymer Solar Cells, Chemistry of Materials 2018 30 (17)</li><li>The Interaction Between Perfluoro-arynes and Conjugated Polymers and Its Application in Polymer Solar Cells, University of Florida Dissertation, 2017</li><li>Cyclometalated Platinum-Containing Diketopyrrolopyrrole Complexes and Polymers: Photophysics and Photovoltaic Applications, Chemistry of Materials 2017 29 (19)</li><li>π-Conjugated Organometallic Isoindigo Oligomer and Polymer Chromophores: Singlet and Triplet Excited State Dynamics and Application in Polymer Solar Cells, ACS Applied Materials & Interfaces 2015 7 (48)</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

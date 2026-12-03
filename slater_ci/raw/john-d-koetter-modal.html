@@ -1,0 +1,100 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/john.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>John D. Koetter</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">John D. Koetter</span>
+					<a href="mailto:jkoetter@slatermatsil.com" class="email">jkoetter@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="john-d-koetter.vcf" href="https://slatermatsil.com/professionals/vcard/john-d-koetter">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/john-d-koetter" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>						<li><a href="#associations">Associations</a></li>											</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>						<option value="#associations">Associations</option>											</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>John, one of the partners of the firm, practices in all aspects of intellectual property law with an emphasis on patent prosecution across a wide range of technologies, including CPU and GPU architectures, semiconductor processing and packaging, high-performance computing, data center technologies, electrical circuits, computer hardware and software, and mechanical devices. In addition to his patent prosecution practice, John handles opinion letters, licensing matters, and inter partes reviews, bringing valuable perspective from his experience representing both petitioners and patent owners before the Patent Trial and Appeal Board.</p>
+<p>John leverages his deep technical background to serve clients' intellectual property needs. Prior to joining Slater Matsil, he gained extensive hands-on experience in software engineering and system design in the aerospace and aviation industries. At Honeywell FM&T and FlightSafety, John designed and developed software for nuclear weapons test systems, created web-based aviation certification platforms, and contributed to simulation-based aviation training systems. His technical expertise spans software engineering, computer architecture, hardware design, electrical systems, and networking.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>John graduated with a Bachelor of Science in computer engineering from the University of Oklahoma in 2003. He received his Juris Doctor cum laude from Southern Methodist University's Dedman School of Law in 2012 where he was an Articles Editor on the SMU Science and Technology Law Review. </p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>John is a member of the State Bar of Texas and is registered to practice before the United States Patent and Trademark Office. <br></p>
+<ul><li>Named Texas Super Lawyers Rising Star by Thomson Reuters (2021)</li><li>Member of Honorable Barbara M.G. Lynn American Inn of Court (2019-2021)</li><li>Mentor in Dallas Bar Association (DBA) STEER Mentoring Program (2021)</li><li>Dean’s List in law school, multiple times</li><li>Article’s Editor at SMU Science and Technology Law Review</li></ul>
+				</div>
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p> John is a member of Dallas Bar Association (DBA) Publications Committee (2019-2021)</p><ul></ul>
+				</div>
+				
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

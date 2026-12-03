@@ -1,0 +1,109 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/ira.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Ira S. Matsil</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Ira S. Matsil</span>
+					<a href="mailto:imatsil@slatermatsil.com" class="email">imatsil@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="ira-matsil.vcf" href="https://slatermatsil.com/professionals/vcard/ira-matsil">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/ira-matsil" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>						<li><a href="#associations">Associations</a></li>						<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>						<option value="#associations">Associations</option>						<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Ira, one of the founders of the firm, focuses his practice on the technical aspects of patent portfolio management and strategy, including patent licensing, patent litigation support, and all phases of patent prosecution, including reexaminations and reissues. His practice also involves patent opinion work, including infringement and validity studies.</p>
+<p> Ira’s background at a Fortune 200 technology company allows him to fully appreciate his clients’ overall business needs and objectives. Using his experience as an electrical engineer, Ira helps his clients to reach their business goals by protecting and leveraging their intellectual property assets. Ira’s clients appreciate his in-depth understanding of their technology and his innovative approaches to their legal and business needs. </p>
+<p> Ira routinely works with large corporate clients, both domestic and foreign, on their most complex and challenging intellectual property matters. He also works with growing companies to devise ways to develop their portfolios. This includes working with engineers, managers, and in-house attorneys to determine what can and should be protected. </p>
+<p> Ira has been retained as a technical resource on patent infringement cases and has worked with litigation teams at law firms nationwide. In these matters, Ira assists with critically important, highly technical patent and technology issues. Ira's technical expertise includes electronic circuits, semiconductors, telecommunications, optics, and computer hardware and software.</p>
+<p> Prior to working in private practice, Ira worked at Texas Instruments as a lead engineer and program manager and later in the TI legal department as a patent agent during law school and then as an attorney. At TI, Ira was involved in semiconductor license negotiations and patent prosecution in numerous fields.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Ira graduated with a bachelor of science degree in electrical engineering from The University of Texas at Austin in 1987, received a master’s degree in electrical engineering from The University of Texas at Arlington in 1992, and graduated magna cum laude from Southern Methodist University’s Dedman School of Law in 1995. Ira was an Editor of the SMU Law Review and an Order of the Coif law school graduate.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>
+Ira is
+a member of the State Bar of Texas and is registered to practice before the United States Patent and Trademark Office. Ira’s honors include:</p>
+<ul><li>Chambers ranked 2021-2025</li><li>Texas Super Lawyer from 2012-2025</li><li>IAM Patent 1000 Recommended for Patent Prosecution </li></ul>
+				</div>
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p>Ira is a member of the Institute of Electrical and Electronic Engineers, the American Intellectual Property Law Association, and the Dallas Bar Association. He is a member and former director for the Intellectual Property Section of the Dallas Bar Association.</p>
+				</div>
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<ul><li>Speaker. “Preparing & Prosecuting Patent Applications To Defeat 101 Challenges,” 59th Annual Intellectual Property Law Program at The Center for American and International Law, November 2021</li><li>Speaker. “Navigating IP Issues in Your Practice: A Primer for Non-Patent Lawyers,” Dallas Bar Association, June 2019</li><li>Speaker. “Management of an IP Portfolio: In-house Counsel's Perspectives,” Intellectual Property Section of Dallas Bar Association, April 2016</li><li>Speaker. "Indefiniteness in Patent Prosecution," 53rd Annual Intellectual Property Law Program at The Center for American and International Law, November 2015</li><li>Panelist. “A Panel Discussion of Section 101 – Substance and Procedure at the Patent Office and in Court,” Intellectual Property Section of Dallas Bar Association, March 2015</li><li>Session moderator. "Patent Prosecution," Annual Intellectual Property Law Program at The Center for American and International Law, November 2008-2013</li><li>Panelist. "Method Patents in view of In re Bilski," State Bar of Texas, Annual Meeting, June 2010</li><li>Speaker. "Software Patents in view of In re Bilski," State Bar of Texas, Annual Meeting, June 2009</li><li>Presenter. "Patent Prosecution Update," January 2008 meeting of the Dallas Bar Association's Intellectual Property Section</li><li>Presenter. "Obviousness in the Patent Office: Implications of KSR on Patent Prosecution," 45th Annual Intellectual Property Law Program at The Center for American and International Law, November 2007</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

@@ -1,0 +1,155 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Jonathan-Insler-main-page-2_180730_101431.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Jonathan Insler, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Jonathan Insler</span>
+					<a href="mailto:jinsler@slatermatsil.com" class="email">jinsler@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="jonathan-insler.vcf" href="https://slatermatsil.com/professionals/vcard/jonathan-insler">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/jonathan-insler" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Jonathan’s
+practice focuses on patent preparation and prosecution in technical areas
+including semiconductor manufacturing, artificial intelligence, sensors,
+wireless communications, and others.</p>
+<p>Jonathan
+has extensive experience in experimental particle physics, focusing on neutrino
+oscillations and the physics of charmed mesons. Prior to joining Slater Matsil,
+Jonathan worked as a postdoctoral research associate at Drexel University's
+Department of Physics on the DUNE and Precision Reactor Oscillation and
+Spectrum (PROSPECT) collaborations. Jonathan served as deputy run coordinator
+during the commissioning and running of the Deep Neutrino Underground
+Experiment (DUNE) 35 ton prototype liquid argon detector at Fermi National
+Accelerator Laboratory, specializing on quantifying the performance of the 35
+ton prototype’s silicon photomultiplier-based photon detectors. Jonathan also
+has experience with Monte Carlo simulation and the analysis of large data sets.
+As an adjunct professor at Rowan University, Jonathan taught calculus-based
+introductory mechanics. Jonathan also worked as a postdoctoral associate for
+Louisiana State University on the T2K and DUNE collaborations. Jonathan’s
+dissertation topic was on the measurement of exclusive semileptonic branching
+fractions of Ds meson decays as part of the CLEO collaboration.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Jonathan graduated summa cum laude with his J.D. from the University of New Hampshire Franklin Pierce School of Law with a focus on Intellectual Property, Technology, and Information Law in 2025. Jonathan received his Ph.D. in experimental particle physics from the University of Rochester in 2011 and obtained a Master of Arts in physics from the University of Rochester in 2005. Jonathan graduated from Cornell University with a Bachelor of Arts in 2003, majoring in physics and mathematics.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Jonathan is a member of the State Bar of Texas. Jonathan is registered to practice before the United States Patent and Trademark Office.</p>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<p>D.L. Adams
+et al. (DUNE Collaboration), “Design and performance of a 35-ton liquid argon
+time projection chamber as a prototype for future very large detectors.”
+arXiv:1912.08739 [physics.ins-det]. JINST 15 (2020) no. 03, P03035.</p>
+<p>J.
+Ashenfelter et al. (PROSPECT Collaboration), “First search for short-baseline
+neutrino oscillations at HFIR with PROSPECT.” arXiv:1806.02784 [hep-ex].</p>
+<p>J.
+Ashenfelter et al. (PROSPECT Collaboration), “Performance of a segmented
+6Li-loaded liquid scintillator detector for the PROSPECT
+experiment.”arXiv:1805.09245 [physics.ins-det]. JINST 13 (2018) no.06, P06023.</p>
+<p>D.L. Adams
+et al. (DUNE Collaboration), “Photon detector system timing performance in the
+DUNE 35-ton prototype liquid argon time projection chamber.” arXiv:1803.06379
+[physics.ins-det]. JINST 13 (2018) no.06, P06022.</p>
+<p>K. Abe et
+al. (T2K Collaboration), “First measurement of the νμ charged-current cross
+section on a water target without pions in the final state.” arXiv:1708.06771
+[hep-ex]. Phys.Rev. D97 (2018) no.1, 012001.</p>
+<p>K. Abe et
+al. (T2K Collaboration), “Measurement of neutrino and antineutrino oscillations
+by the T2K experiment including a new additional sample of νe interactions at
+the far detector.” arXiv:1707.01048 [hep-ex]. Phys.Rev. D96 (2017) no.9,
+092006.</p>
+<p>B. Abi et
+al. (DUNE Collaboration), “The Single-Phase ProtoDUNE Technical Design Report,”
+arXiv:1706.07081 [physics.ins-det].</p>
+<p>Invited
+talks:</p>
+<p>Lake Louise
+Winter Institute, 2/23/2017, Chateau Lake Louise, Alberta, Canada. “Status of
+DUNE.”</p>
+<p>Experimental
+Particle Physics Seminar, 9/20/2016, University of Pennsylvania, Philadelphia,
+PA. “Results from the DUNE 35-ton Prototype Detector.”</p>
+<p>International
+Workshop for the Next Generation Nucleon Decay and Neutrino Detector (NNN15),
+10/28/2015, Stony Brook University, Stony Brook, NY. “DUNE Single Phase Liquid
+Argon TPC prototyping at CERN and Fermilab.”</p>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

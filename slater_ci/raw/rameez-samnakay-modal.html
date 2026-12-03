@@ -1,0 +1,105 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Rameez-Samnakay-1500x800-04-16-19.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Rameez Samnakay, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Rameez Samnakay</span>
+					<a href="mailto:rsamnakay@slatermatsil.com" class="email">rsamnakay@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="rameez-samnakay.vcf" href="https://slatermatsil.com/professionals/vcard/rameez-samnakay">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/rameez-samnakay" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>												<li><a href="#associations">Associations</a></li>						<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>												<option value="#associations">Associations</option>						<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Rameez is a registered patent agent admitted to practice before the United States Patent and Trademark Office. He works primarily with patent application preparation and prosecution in the specialized areas of semiconductor devices and materials, solid-state electronics, fabrication processes, cleanroom tool and design, sensors, hybrid cloud environments, networking in cloud environments, and storage across hybrid cloud environments.</p>
+<p>Rameez has extensive research and development experience in multiple areas of the semiconductor industry. The main body of his research work involved working with semiconductor thin films of different kinds, device and transistor design and fabrication, materials characterization and thermal conductivity analysis as well as studies of low-frequency electronic noise on fabricated thin film devices and planar high-k MOSFETs. Prior to joining Slater Matsil, he worked at the Intel Corporation in their Research and Development facility in Portland. Rameez was a Technology Development Engineer and he worked on developing and improving thin films destined for use in emerging technologies and future electronics.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Rameez received his Bachelor of Science degree in Mechanical Engineering from the University of Nairobi in 2010 and a Master of Science degree in Electrical Engineering from the University of California - Riverside in 2015. He obtained a Ph.D. in Materials Science and Engineering from the University of California - Riverside in 2016. </p>
+				</div>
+				
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p>Rameez was inducted to the University of California-Riverside (UCR) IEEE Honors society - Eta Kappa Nu, Lambda Sigma Chapter and was the President of both the UCR chapters of the Institute of Electrical and Electronics Engineers (IEEE) and the International Society for Optics and Photonics (SPIE). He was also awarded the Dean’s Distinguished Fellowship Award (2012-2016).</p>
+				</div>
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<p>Rameez has authored over 15 publications in leading journals and conferences and is a peer reviewer for at least eight leading scientific journals in his field, including Applied Physics Letters, 2D Materials, Nanotechnology, Semiconductor Science and Technology and Journal of Physics: Condensed Matter.</p>
+<p>A few of his articles and presentations are listed below:</p>
+<p>- R. Samnakay, C. Jiang, S. L. Rumyantsev, M. S. Shur and A. A. Balandin, "Selective Chemical Vapor Sensing with MoS2 Thin-Film Transistors: Comparison with Graphene Devices." App. Phys. Lett. 106 ,2, 023115 (2015).</p>
+<p>- R. Samnakay, D. Wickramaratne, T.R. Pope, R.K. Lake, T.T. Salguero and A. A. Balandin, "Zone-Folded Phonons and the Commensurate-Incommensurate Charge-Density-Wave Transition in 1T-TaSe2 Thin Films." Nano Lett. 15, 5, 2965-73 (2015).</p>
+<p>- R. Samnakay, A. Balandin and S. Purushothaman, "Reliability Characterization of SiON and MGHK MOSFETs Using Flicker Noise and its Correlation with the Bias Temperature Instability." Solid State Electron. 135,37-42 (2017).</p>
+<p>- J. Renteria, R. Samnakay, S. L. Rumyantsev, C. Jiang, P. Goli, M. S. Shur and A. A. Balandin, "Low-Frequency 1/f Noise in Molybdenum Disulfide Transistors." App. Phys. Lett. 104, 15, 153104 (2014).</p>
+<p>- J. Renteria, R. Samnakay, C. Jiang, T.R. Pope, P. Goli, Z. yan, D. Wickramaratne, T. T. Salguero, A. G. Khitun, R. K. Lake and A. A. Balandin, "All-metallic electrically gated 2H-TaSe2 thin-film switches and logic circuits." Journ. App. Phys. 115, 3, 34305 (2014).</p>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

@@ -1,0 +1,107 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Chad.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Chad Terrell</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Chad Terrell</span>
+					<a href="mailto:cterrell@slatermatsil.com" class="email">cterrell@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="chad-terrell.vcf" href="https://slatermatsil.com/professionals/vcard/chad-terrell">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/chad-terrell" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Chad’s law practice covers all areas of intellectual property law, with an emphasis on patent portfolio development and assessment, patent procurement, licensing and litigation involving a wide range of technologies. He helps clients of all sizes identify, develop, and protect their intellectual property assets. He has prepared and prosecuted patent applications in many technology areas, including software, business methods, information technology management, supply chain management, touch sensors, telecommunications, RFID, wireless components, network infrastructure, electronics, semiconductors, medical equipment, and the mechanical arts. He also has participated in various clients’ patent committees, helping to sort through inventor submissions to identify those worth pursuing and reviewing outside counsel’s work.<br></p>
+<p>Chad has performed offensive and defensive patent studies regarding the possible applicability of a client’s patents to third-party products and activities or, conversely, the potential applicability of third-party patents to products or activities of a client. He has also performed due diligence reviews, including evaluating the intellectual property assets of potential acquisition targets and evaluating and categorizing patent portfolios of clients.</p>
+<p>Chad’s litigation experience includes controversies related to patent infringement and breach of agreements governing intellectual property assets.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Chad graduated with bachelor's degrees in computer science and economics, both <em>cum laude</em>, from Southern Methodist University in 1998, and graduated, with honors, from the University of Texas School of Law in 2001. While in law school, Chad participated in the Texas Intellectual Property Law Journal and moot court competitions, and completed a semester abroad in London at both University College London and Queen Mary & Westfield College.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p><br>Chad is a member of the State Bar of Texas and is admitted to practice before the Northern and Eastern Districts of Texas. He is registered to practice before the United States Patent and Trademark Office.<br></p>
+<p><br></p>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<ul><li>“Patentable Subject Matter - I Know It When I See It,” presented internally at prior law firm and to the Dallas Bar Association, Computer Law Section, June and August 2012.<br>
+ </li><li>“Patent Prosecution Overview;” annual internal presentation at prior law firm to new IP associates firm-wide.
+ </li><li>“Design Patents - Protecting Your Client’s Product Design,” presented internally at prior law firm to firm-wide IP section, March 2010.
+ </li><li>“Does Recent Acacia Media <em>Markman </em>Order Signal Increased Scrutiny of ‘Junk Patents’ under 35 U.S.C. Section 112?,” Baker Botts Intellectual Property Report, October 2004.
+ </li><li>“Infringement Notice Letters Alone may not Subject Patentee to Personal Jurisdiction of a Foreign Forum in a Declaratory Judgment Action,” Baker Botts Intellectual Property Report, June 2003.
+ </li><li>“The Federal Circuit Refuses to Apply the Doctrine of Equivalents to Subject Matter Disclosed but not Claimed,” Baker Botts Intellectual Property Report, May 2002.
+</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

@@ -1,0 +1,100 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Roger-Knapp-main-page.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Roger C. Knapp</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Roger C. Knapp</span>
+					<a href="mailto:rknapp@slatermatsil.com" class="email">rknapp@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="roger-knapp.vcf" href="https://slatermatsil.com/professionals/vcard/roger-knapp">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/roger-knapp" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>						<li><a href="#associations">Associations</a></li>											</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>						<option value="#associations">Associations</option>											</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Roger represents clients in all aspects of intellectual property, including patent portfolio management and all phases of patent preparation and prosecution. His practice also involves providing patent litigation support, assisting with claims analysis, infringement and validity issues, and Markman hearings. Roger also provides opinion letters regarding invalidity and non-infringement studies.</p>
+<p>Roger has more than 15 years of engineering experience with several major technology and telecommunications companies. While at Texas Instruments and Alcatel, he was involved in designing and developing telecommunications networks, telecommunications platforms, and providing voice-activated products to service providers. In addition to his background in telecommunications, Roger also has experience in optics, computer architecture, computer hardware and software, electrical and mechanical systems, Internet services and signaling, business methods, and computer networking. </p>
+<p>As the holder of a business degree and a former manager, Roger is attuned to the need for a company to maximize the value of its intellectual property portfolio in line with the company’s business goals and priorities. Roger’s clients appreciate the depth of his technical background and the benefits his experience brings to their representation.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Roger received his Bachelor of Science in computer science from the University of Iowa in 1983, his Masters of Business Association with highest honors from the University of Dallas in 1994, and his Juris Doctor cum laude from Southern Methodist University’s Dedman School of Law in 2000.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Roger is a member of the State Bar of Texas and is admitted to practice before the Northern and Eastern Districts of Texas. He is registered to practice before the United States Patent and Trademark Office. Roger was honored to be named Top Patent Prosecutor by PatentBuddy (2011) and top patent attorney in Top 100 Best Performing Attorneys in High-Tech by Patexia (2022).</p>
+				</div>
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p>Roger is a member of the American Intellectual Property Law Association, and the Dallas Bar Association.</p>
+				</div>
+				
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

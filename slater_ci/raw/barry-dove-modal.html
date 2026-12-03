@@ -1,0 +1,109 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/1500x800-Barry.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Barry Dove</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Barry Dove</span>
+					<a href="mailto:bdove@slatermatsil.com" class="email">bdove@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="barry-dove.vcf" href="https://slatermatsil.com/professionals/vcard/barry-dove">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/barry-dove" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Barry has more than 25 years of legal experience covering a variety of legal areas, mostly Intellectual Property related, including IP protection for small, medium, and very large international companies, worldwide patent and trademark portfolio management, worldwide patent and trademark strategy, IP asset sales and transfers, patent preparation, patent prosecution, patent licensing, trademark strategy, trademark licensing, anti-counterfeiting enforcement, copyright, software license agreements, music licensing, mergers and acquisitions, real estate transactions, corporate structuring, contract drafting, and negotiations. Barry's technical experience covers numerous areas, including mechanical engineering, electrical engineering, and software, and more particularly including automotive, fuel cells, engines, suspension, self-driving systems, semiconductors (processing and structures), MEMS, digital processors, video processors, memory, telecommunications, wireless, networking, image sensors, HDD, RFID, manufacturing quality control, database systems, blockchain, infrared camera systems, optics, oil production equipment and methods, nanotechnology, robotics, automation, manufacturing, medical devices, mechanical devices, exercise devices, non-destructive testing, composite material mechanics and structures, motorcycles, bicycles, tractor trucks, aircraft structures, spacecraft structures, steam turbines, and electric power generation.</p>
+<p>As outside counsel, Barry has written more than a hundred patent applications. One thing that distinguishes Barry from most patent writers is that Barry has actually used, enforced, and defended against hundreds of patents in patent licensing and litigation disputes (offensive and defensive). Barry understands in-house budget constraints and objectives because as an in-house attorney and IP department head/manager, Barry has advised senior managers and top-level executives, reviewed hundreds of invention disclosures, managed multi-million-dollar patent budgets for portfolios having tens of thousands of global patents and trademarks, and managed large global teams of patent and trademark attorneys/engineers and legal assistants. Barry has handled large patent sale transactions while pruning patent portfolios, including negotiations, due diligence, and closing. Barry has participated on an executive team handling a very large-scale merger and acquisition, including the transfer of tens of thousands of IP assets. Barry has handled counterfeit semiconductor chip prevention in the US and China, including advising government agencies and US Congress on policy and legislative issues in DC leading to a new US law, and including active participation in the Semiconductor Industry Association and raid operations with federal law enforcement. Barry also understands the unique needs and situations of startups and entrepreneurs because Barry has founded/co-founded five successful startups as small businesses, in general counsel and CEO roles.</p>
+<p>While working as an engineer before attending law school, Barry designed, built, and field tested a computer controlled robotic system for non-destructive testing of steam turbines using ultrasonic sensors, along with designing and programming the accompanying software for control, graphical user interface, data acquisition, data analysis, and data display.</p>
+<p>Barry has more than 40 years of experience and passion for automotive activities and motorsports. Barry built a drag race car with his dad as a child, restored classic Mustangs during high school, worked as a car mechanic during high school, did paint and body repairs at a car dealership during college, designed and built high-end car audio systems during college, designed and built a carbon-fiber-monocoque formula race car during college, owned and drove a Formula Mazda race car, various exotic sports cars, shifter karts, and sport and track motorcycles, and provided scrutineering for MotoGP and FIA World Endurance Championships.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Barry graduated with a bachelor's degree in mechanical engineering with honors (top 10%) from the University of Texas at Austin in 1994 (with an emphasis on robotics and automation), completed the Intellectual Property Summer Institute at UNH Franklin Pierce Law School in 1997 (with an emphasis on patent claim drafting and advanced IP licensing), and graduated with a Juris Doctor degree (top 1/3) from Southern Methodist University School of Law in 1999 (with an emphasis on IP and business law). During engineering studies, Barry spent his weekends building a formula race car as part of the Society of Automotive Engineers (SAE) student competition representing UT. During law studies, Barry was the Managing Editor of the Computer Law Review and Technology Journal and President of the student Intellectual Property Organization at SMU.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Barry is a member of the State Bar of Texas, is registered with the United States Patent and Trademark Office, and is admitted to practice before the US District Court in the Northern District of Texas.</p>
+<p>Personal Patents:</p>
+<p>US 8,216,904: Strained Transistor and Method for Forming the Same<br>US 8,609,508: Method of Fabricating an Integrated Circuit having a Strain Inducing Hollow Trench Isolation Region<br>US 8,659,059: Strained Transistor Structure<br>US 8,716,752: Structure and Method for Making a Strained Silicon Transistor<br>US 9,018,051: Strained Transistor Structure</p>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<p>Publications—Engineering and Law:</p>
+
+
+
+
+
+<ul><li><em>Combating Counterfeiting: Industry’s Practical Solutions, Best Approaches & Winning Tactics</em>, AIPLA Spring Meeting 2010, May 6-8, 2010, New York, NY.</li><li><em>Substantive Content and Structure of a Patent Non-Infringement Opinion Letter in Light of Markman and Hilton Davis</em>, COMPUTER L. REV. & TECH. J., Fall 1998 (submitted under pseudonym).</li><li><em>A Survey of the Patent Search Tools and Services Used by Law Firms in Austin, Texas</em>, (July 1997, previously published on Franklin Pierce Law Center’s website).</li><li><em>Computer Assisted Planning & Technical Direction of Turbine Generator Outages</em>, American Society of Mechanical Engineers (ASME) Proceedings, International Joint Power Generation Conference, Houston, Tex. (October 1996).</li><li><em>Turbine NDE Systems Based on Visually Programmed Software and Compact Computers</em>, Fourth Annual Electric Power Research Institute (EPRI) Turbine/Generator Workshop, Milwaukee, Wis. (August 1995).</li><li><em>Specialized NDT and Material Tests for Repair of Turbines and Generators</em>, Fourth Annual Electric Power Research Institute (EPRI) Turbine/Generator Workshop, Milwaukee, Wis. (August 1995).</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

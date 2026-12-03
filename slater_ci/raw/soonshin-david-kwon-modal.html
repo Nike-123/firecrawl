@@ -1,0 +1,106 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Shoonshin-Kwon-Headshot_1500x800-crop.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Soonshin D. Kwon, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Soonshin D. Kwon</span>
+					<a href="mailto:skwon@slatermatsil.com" class="email">skwon@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="soonshin-david-kwon.vcf" href="https://slatermatsil.com/professionals/vcard/soonshin-david-kwon">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/soonshin-david-kwon" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Soonshin is a Technical Advisor with extensive experience in semiconductor and nanotechnology research and development. His doctoral research focused on semiconductor nanomaterial synthesis, nanoelectromechanical field-effect transistors (NEMFETs), biochemical sensors, nanoscale thermal transport, and thermoelectrics. He has deep expertise in microfabrication, material and device characterization, and data analysis, including statistical methods and finite element modeling. Prior to joining Slater Matsil, Soonshin was a Senior Process Engineer at Intel’s Logic Technology Development group in Portland, where he led dry etch module development for FinFET and GAA transistor fabrication and served as a key stakeholder across multiple process development teams. He also collaborated closely with equipment vendors to develop advanced plasma etch systems.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Soonshin received his Bachelor of Science degree in Physics with a sub-major in Electrical Engineering from Kyungpook National University, Republic of Korea. He obtained a Master of Science in Materials Science and Engineering from the Gwangju Institute of Science and Technology (GIST), Republic in Korea. He later completed his Ph.D. in Materials Science and Engineering at the University of California, San Diego. Following his doctorate, he pursued postdoctoral research with a focus on nanoscale thermal transport and led a U.S. Department of Energy ARPA-E project aimed at developing thermally adaptive smart textiles.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Soonshin was honored by ACS Publications as one of the most cited and widely read authors. He also served as a peer reviewer for scientific journals. At Intel, he received two departmental awards in recognition of his contributions to defect reduction, metrology and analysis (MA), and yield improvement.</p>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<p>Soonshin has authored over 20 publications in multiple high-impact journals, with his work cited more than 1,600 times. He has also presented his research at various conferences.</p>
+<p>Selected publications include:</p>
+<p> (1) Soonshin Kwon, Jianlin Zheng, Matthew C.Wingert, Shuang Cui, Renkun Chen, “Unusually High and Anisotropic Thermal Conductivity in Amorphous Silicon Nanostructure” ACS Nano, 2017, 11(3), 2470</p>
+<p> (2) Soonshin Kwon, Dylan Lu, Zhelin Sun, Deli Wang, Zhaowei Liu, and Jie Xiang, “Highly stretchable, printable nanowire array optical polarizer”, Nanoscale, 2016, 8, 15850</p>
+<p> (3) Matthew C. Wingert‡, Soonshin Kwon‡, Ming Hu‡, Dimos Poulikakos, Jie Xiang, and Renkun Chen, “Sub-Amorphous Thermal Conductivity in Ultra-Thin Crystalline Silicon Nanotubes” Nano Letters, 2015, 15 (4), 2605-2611. (‡ equal contribution)</p>
+<p> (4) Matthew C. Wingert, Soonshin Kwon, Shengqiang Cai, Renkun Chen, “Fluid-like surface layer and its flow Characteristics in glassy nanotubes” Nano Letters, 2016, 16(12), 7545 (‡ equal contribution)</p>
+<p> (5) Soonshin Kwon‡, Zack C. Y. Chen‡, Hyunwoo Noh‡, Ju Hun Lee, Hang Liu, Jennifer N. Cha, and Jie Xiang, “Selective Functionalization and Loading of Biomolecules in Crystalline Silicon Nanotube Field-Effect-Transistors”, Nanoscale, 2014,6, 7847-7852 (‡ equal contribution)</p>
+<p> (6) Ji-Hun Kim, Zack C. Y. Chen, Soonshin Kwon, and Jie Xiang, "Three-Terminal nanoelectromechanical Field Effect Transistor with Abrupt Subthreshold Slope", Nano Letters, 14, 1687–1691 (2014).</p>
+<p> (7) Soonshin Kwon, Zack C. Y. Chen, Ji-Hun Kim, and Jie Xiang, "Misfit-guided self-organization of anticorrelated Ge quantum dot arrays on Si nanowires", Nano Letters, 12, 4757–4762 (2012)</p>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

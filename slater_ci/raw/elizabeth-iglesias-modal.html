@@ -1,0 +1,101 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/elizabeth_i_new.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Elizabeth D. Iglesias</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Elizabeth D. Iglesias</span>
+					<a href="mailto:eiglesias@slatermatsil.com" class="email">eiglesias@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="elizabeth-iglesias.vcf" href="https://slatermatsil.com/professionals/vcard/elizabeth-iglesias">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/elizabeth-iglesias" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Elizabeth Iglesias, one of the partners of the firm, is a patent attorney with over 15 years of experience. A former patent litigator, she now focuses her practice on all aspects of patent portfolio management and patent prosecution. Elizabeth’s technical expertise includes telecommunications, enterprise networks, computer hardware and software, consumer electronic products, and semiconductors. Her practice routinely involves prosecuting patent applications to become standard essential patents (SEPs) and advising clients on complex issues relating thereto. Many of the inventions Elizabeth works on are being patented in multiple jurisdictions around the world, and Elizabeth helps her clients to navigate complex interjurisdictional patent issues.</p>
+<p>Previously, Elizabeth was a judicial extern for The Honorable Ronald M. Whyte of the United States District Court for the Northern District of California.</p>
+<p>Prior to becoming an attorney, Elizabeth worked as an engineer for West Fraser Mills Ltd. and Newterra Ltd. Her experience includes software development, hardware design, and project management.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Elizabeth graduated with a bachelor's degree in electrical engineering from Carleton University in 2006 where she received the Senate Medal for academic achievement. In 2009, Elizabeth graduated from the University of California, Berkeley School of Law where she received an American Jurisprudence award in patent law and served as an Articles Editor for the Berkeley Technology Law Journal.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Elizabeth is admitted to practice before the following Bars and Courts:</p>
+<ul><li>California</li><li>United States Patent and Trademark Office</li><li>United States Court of Appeals for the Federal Circuit</li><li>United States Court of Appeals for the Ninth Circuit</li><li>United States District Court for the Central District of California</li><li>United States District Court for the Southern District of California</li></ul>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<ul><li>Author, "Will the Proposed Amendments to the Federal Rules of Civil Procedure Reduce Discovery Burdens?" Westlaw J. Computer & Internet, August 22, 2013</li><li>Coauthor, "Discoverability of Settlement Negotiation Docs Post-MSTG," Law360, February 26, 2013, <a href="http://web.archive.org/web/20140811043510/http:/www.law360.com/articles/415119/a-snapshot-of-the-post-mstg-landscape">http://www.law360.com/articles/415119/a-snapshot-of-the-post-mstg-landscape</a> </li><li>Coauthor, "Inter Partes Review is the New Normal: What Has Been Lost? What Has Been Gained?" 40 AIPLA Q. J. 539, 2012</li><li>Coauthor, "Proving Willful Infringement: Is There a Role for Experts?" Landslide: A Publication of the ABA Section of Intellectual Property Law, November/December 2012</li><li>Coauthor, "Rethinking Protective Orders," The Recorder, September 11, 2012</li><li>Coauthor, "Challenging Validity of Issued Patents Before the PTO: Inter Partes Reexam Now or Inter Partes Review Later?" 94 J. PAT. & Trademark Off. Soc'y 148, 2012</li><li>Coauthor, "Toward Streamlined Patent Litigation: Will Early Disclosure of Damages Improve the System?" L.A.& S.F. Daily J., February 23, 2012 </li><li>Coauthor, "New Developments In Controlling E-Discovery Costs," Law360, January 30, 2012, <a href="http://www.law360.com/articles/301238/new-developments-in-controlling-e-discovery-costs">http://www.law360.com/articles/301238/new-developments-in-controlling-e-discovery-costs</a> </li><li>Coauthor, "Patent Reexamination is the New Shield in Patent Litigation," The Recorder, December 27, 2010</li><li>Coauthor, "Patent Reexamination: Strategic Considerations In Patent Litigation," The Intellectual Property Strategist, October 2010 </li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

@@ -1,0 +1,101 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/ZhuHe.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Zhu He</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Zhu He</span>
+					<a href="mailto:zhe@slatermatsil.com" class="email">zhe@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="zhu-he.vcf" href="https://slatermatsil.com/professionals/vcard/zhu-he">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/zhu-he" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Zhu, one of the partners of the firm, focuses on the preparation and prosecution of patent applications. He uses his technical knowledge to assist clients in a number of technological fields including software, hardware, semiconductors, telecommunications, data networking, geographic information systems, business methods, and computer graphics. He has also been involved in more than thirty inter partes review and covered business method review proceedings at the Patent Trial and Appeal Board for both the patent owners and petitioners. Representative technologies include computer hardware and software, computer graphics, computer networks, web-based applications, and sensor technologies.</p>
+<p>Prior to law school, Zhu served as a senior software engineer at a Fortune 500 company. He led several software development projects in areas such as firewall and application inspection control and he was also involved in the design, development and implementation of software projects in VOIP (SIP), Java and Web based GUI applications, and Network Management.<br></p>
+<p>Zhu also worked as a research assistant in the graphics lab in the computer science department at UNC-Chapel Hill.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Zhu graduated with a Juris Doctor, cum laude, from Duke University School of Law in 2013. While in law school, Zhu was the recipient of the Rosita King Ho Scholarship for three years, and he received the James S. Bidlake Memorial Award for Superior Achievement in Legal Analysis, Research, & Writing awarded to students obtaining top grades in each legal writing section. He received a master degree in Computer Science from University of North Carolina at Chapel Hill in 2000, and a bachelor degree, cum laude, in Computer Science from Denison University in 1998.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Zhu is admitted to practice before the following Bars and Courts:</p>
+<p>District of Columbia<br>Virginia<br>United States Patent and Trademark Office</p>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<ul><li>Aditi Majumder, Zhu He, Herman Towles and Greg Welch. “Achieving Color Uniformity Across Multi-Projector Displays,” Proc. IEEE Visualization 2000, Salt Lake City, Utah, 8-13 October 2000, 117-124.</li><li>Zhu is a contributing author of Patent Office Litigation, Second Edition, published in 2017 by Thomson Reuters Westlaw. The book provides a fresh and comprehensive exploration of patent office litigation proceedings, including how the proceedings interact with other aspects of patent procurement and enforcement, while delivering practical analysis and advice.</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

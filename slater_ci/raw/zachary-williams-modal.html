@@ -1,0 +1,99 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Williams_Zachary-Bio_1500x800.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Zachary Williams, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Zachary Williams</span>
+										<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="zachary-williams.vcf" href="https://slatermatsil.com/professionals/vcard/zachary-williams">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/zachary-williams" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>						<li><a href="#associations">Associations</a></li>											</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>						<option value="#associations">Associations</option>											</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Zachary has research experience in particle physics working with liquid argon time projection chambers (LArTPCs) to study neutrino interactions. Zachary led the installation and commissioning, as the working group leader, of the Drift High Voltage (HV) subsystem of the ICARUS experiment at Fermilab. Zachary has worked with many types of photodetectors during his graduate studies, and also published a paper looking at the solubility of a common wavelength shifting coating used on PMTs in LArTPC detectors. In his advisor’s lab at the University of Texas at Arlington, Zachary helped build a liquid argon purification system.</p>
+<p>Zachary’s dissertation topic was a cross section measurement of neutrino induced charged-current coherent pion production on argon with the MicroBooNE detector at Fermilab. Zachary was also fortunate to be able to serve as an officer in the Fermilab Student and Postdoc Association (FSPA) while working on his research analysis at Fermilab.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Zachary graduated from Stephen F. Austin State University in Nacogdoches, TX in 2015, majoring in physics. He then received his Ph.D. in physics from the University of Texas at Arlington in 2022.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<ul><li>Graduated Summa Cum Laude in 2015</li><li>Sigma Pi Sigma Outstanding Physics Student Award recipient in 2015</li><li>William Bailey Outstanding Graduate Award recipient in 2015</li></ul>
+				</div>
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p>Zachary is a member of the American Physical Society.</p>
+				</div>
+				
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

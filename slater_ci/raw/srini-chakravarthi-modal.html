@@ -1,0 +1,106 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/srini.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Srini Chakravarthi, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Srini Chakravarthi</span>
+					<a href="mailto:schakravarthi@slatermatsil.com" class="email">schakravarthi@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="srini-chakravarthi.vcf" href="https://slatermatsil.com/professionals/vcard/srini-chakravarthi">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/srini-chakravarthi" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>						<li><a href="#associations">Associations</a></li>						<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>						<option value="#associations">Associations</option>						<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Srini Chakravarthi, one of the partners of the firm, is a seasoned patent attorney practicing in Intellectual Property for over 16 years. With over a decade’s experience in engineering and research, he possesses a well-rounded perspective that allows him to excel in all aspects of his practice in patent law. His proficiency extends to all aspects of patent portfolio management including portfolio strategy and procurement, licensing and litigation support. His practice also involves opinion letters, post-grant proceedings, due diligence, and infringement and invalidity analysis for licensing/litigation.</p>
+<p>Srini manages a practice group specializing in advanced technologies, where he routinely works with a wide range of complex technologies, including semiconductor technology, mixed-signal and analog circuits, signal and image processing, networking, communication, and artificial intelligence. With a unique background spanning various areas of engineering and science including nanotechnology, materials science, and electrical engineering, Srini brings a valuable blend of technical prowess and legal insight to his clients. Previously, for many years he worked in industrial research, developing industry-leading technologies. Clients greatly appreciate his ability to quickly understand their intricate technologies and effectively align them with their legal and business objectives. Srini is a named inventor of 25 issued U.S. patents and has authored many highly cited research articles.</p>
+<p>Srini is also very active in the legal community and involved in various committees at the Dallas Bar and IP section of the Dallas Bar as well as being part of The Honorable Barbara M.G. Lynn American Inn of Court. Clients and peers have repeatedly recognized Srini for his exceptional services such as his recognition in Chambers USA (2023-2025) and IAM 1000 (2021-2025). Srini Chakravarthi has also been appointed as Adjunct Professor of Law at Texas A&M Law School (Spring 2024, Spring 2025).</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Srini received his bachelor’s degree in engineering from the Indian Institute of Technology, BHU, India. Srini’s graduate education was at the crossroads of electrical engineering and materials science, and included fundamental modeling of nanoscale mechanisms observed during semiconductor fabrication. For this original work, he was granted a doctorate in engineering from Boston University. Srini received his Juris Doctor cum laude from the Dedman School of Law at Southern Methodist University.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Srini is admitted to practice in Texas and is a registered practitioner with the United States Patent and Trademark Office. He is a member of the State Bar of Texas.</p>
+<ul><li>Named in Chambers USA 2023, 2024, 2025</li><li>Named in 2020-2025 IAM Patent 1000: The World’s Leading Patent Professionals</li><li>Barrister (2023-2026), The Honorable Barbara M.G. Lynn American Inn of Court</li><li>Council Member (2024, 2025), Dallas Bar Association, IP Section</li><li>CLE Co-Chair, Dallas Bar Association, IP Section</li><li>Board Member (2024), South Asian Bar Association of Dallas/Fort Worth</li><li>Dean’s List in law school, multiple times</li><li>Article’s Editor at SMU Science and Technology Law Review</li><li>Outstanding paper award at International Reliability Physics Symposium 2004 for path-breaking research in the area of PMOS NBTI</li><li>Elected to Technical Ladder in recognition of technical contributions to Texas Instruments</li><li>Member Patent Review Committee (TI), 2005-2007</li><li>Symposium Organizing Committee and session chair at the international meeting of Materials Research Society, 2007</li><li>Technical Program Committee of the international semiconductor modeling conference (SISPAD), 2006</li></ul>
+				</div>
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<ul><li>Adjunct Professor of Law, Texas A&M School of Law</li><li>The Honorable Barbara M.G. Lynn American Inn of Court</li><li>Dallas Bar Association, IP Section</li><li>Dallas Bar Association</li><li>Dallas Asian American Bar Association</li><li>South Asian Bar Association of Dallas/Fort Worth </li></ul>
+				</div>
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<p>Srini has presented a number of talks, including many invited presentations, in leading international conferences. He has authored more than 50 publications in leading journals and conferences that have received 2500 citations. A few of his articles and presentations are listed below:</p>
+<ul><li>“Ethical Considerations in Your IP Practice,” Organizer / MC of moderated session, Dallas DBA IP Section CLE, May 22, 2025.</li><li>“Ethical Considerations in Your IP Practice,” Organizer / MC of moderated session, Dallas DBA IP Section CLE, October 24, 2024.</li><li>“Strategies for Drafting Claims and Ethics in Patent Prosecution,” Organizer / MC of moderated session, North Dallas DBA IP Section CLE, Wednesday, April 12, 2023</li><li>“Strategies in Developing a Global Patent Portfolio and Ethical Considerations in Patent Prosecution,” Organizer / MC of moderated session, North Dallas DBA IP Section CLE on Thursday, May 19, 2022</li><li>“Engineering a Patent Portfolio – Augmenting R&D Value with Patent Protection” presented on December 9, 2022 at the Colloquium Lecture Series, Department of Materials Science & Engineering, University of Texas, Dallas</li><li>“Building and Monetizing the 'Perfect' Patent Portfolio” presented on November 19, 2020 at the 2020 ACP MetroCon</li><li>“A renewed focus on patent quality – implications for patent owners,” Ira Matsil and Srini Chakravarthi, IAM Yearbook -2018, Global Business Media Group – IP Division (2018)</li><li>“A comprehensive framework for predictive modeling of negative bias temperature instability,” S. Chakravarthi, A. Krishnan, V. Reddy, C.F. Machala, S. Krishnan, IEEE International Reliability Physics Symposium Proceedings, 273-282, 2004</li><li>“Probing negative bias temperature instability using a continuum numerical framework: physics to real world operation,” S. Chakravarthi, Microelectronics Reliability, 47, 863-872, Elsevier Science (2007), and International Workshop on Computational Electronics (IWCE-11), Vienna, 2005, (Invited)</li><li>“Atomistic based process modeling for state of the art nanoscale CMOS device design,” S. Chakravarthi, NanoTech 2003, Nano Science and Technology Institute, (Invited)</li><li>“Fundamentals of silicon material properties for successful exploitation of strain engineering in modern CMOS manufacturing,” P.R. Chidambaram, C. Bowen, S. Chakravarthi, C. Machala, and R. Wise, Special Issue on Non-Classical Si CMOS Devices and Technologies: Extending the Roadmap, IEEE Trans. Elec. Dev., 53, 944- 964, 2006, (Invited Review Paper)</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

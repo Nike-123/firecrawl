@@ -1,0 +1,104 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Amitava-Chatterjee-Main-Page-1500x800-72.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Amitava Chatterjee, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Amitava Chatterjee</span>
+					<a href="mailto:achatterjee@slatermatsil.com" class="email">achatterjee@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="amitava-chatterjee.vcf" href="https://slatermatsil.com/professionals/vcard/amitava-chatterjee">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/amitava-chatterjee" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Amitava is a Technical Advisor at Slater Matsil who has in-depth knowledge of semiconductor physics and extensive experience in silicon CMOS technology. From 1985 to 2012 he was an individual contributor at Texas Instruments (TI) performing research on transistor and isolation scaling, latchup prevention, on-chip electrostatic discharge protection, proprietary compact models for analog circuit design, and process integration of I/O transistors, drain-extended MOSFETs, thyristors, bandgap reference bipolars, and passives for digital and analog technology platforms. Amitava’s contributions include innovations for TI’s first shallow trench isolation technology, the industry’s first demonstration of replacement gate CMOS, and core transistor design and process integration for TI’s 65 nm low-power platform used in prototype samples to Nokia for the world’s first 65 nm phone call.<br></p>
+<p>During 2013 Amitava was PDF Fellow at PDF Solutions where he was an engineering consultant to Globalfoundries for development and yield improvement of 22 nm planar CMOS and 14 nm FinFET technology nodes. He was Lecturer and Senior Lecturer at University of Texas at Dallas, Electrical Engineering Department during 2014 – 2016. From 2013-2019 he was a Visiting Scholar at the Materials Science and Engineering Department of UTD, and affiliated with Plano Senior High School as a tutor in their Advancement via Individual Determination (AVID) tutoring program.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<ul><li>B.Tech. (Hons.), Electronics and Electrical Communication Engineering, Indian Institute of Technology, Kharagpur</li><li>M.S., Electrical Engineering, Louisiana State University</li><li>Ph.D., Electrical Engineering, Rensselaer Polytechnic Institute</li></ul>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<ul><li>He is an inventor on over 100 US patents, several of which received patent incentive awards for his inventions. Examples of patents include:<br> • US <a href="http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO2&Sect2=HITOFF&p=1&u=%2Fnetahtml%2FPTO%2Fsearch-adv.htm&r=9&f=G&l=50&d=PALL&S1=6,413,824&OS=6,413,824&RS=6,413,824" target="_blank">6,413,824 </a>– low-cost halo-free transistors in a flow using halo in core CMOS • US <a href="http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&d=PALL&p=1&u=%2Fnetahtml%2FPTO%2Fsrchnum.htm&r=1&f=G&l=50&s1=5,909,628.PN.&OS=PN/5,909,628&RS=PN/5,909,628" target="_blank">5,909,628 </a>– dummy active for planarity of shallow trench isolation (STI) oxide • US <a href="http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&d=PALL&p=1&u=%2Fnetahtml%2FPTO%2Fsrchnum.htm&r=1&f=G&l=50&s1=6,313,010.PN.&OS=PN/6,313,010&RS=PN/6,313,010" target="_blank">6,313,010 </a>– high-density plasma (HDP-CVD) oxide for STI trench-fill dielectric • US <a href="http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&d=PALL&p=1&u=%2Fnetahtml%2FPTO%2Fsrchnum.htm&r=1&f=G&l=50&s1=5,907,462.PN.&OS=PN/5,907,462&RS=PN/5,907,462" target="_blank">5,907,462 </a>US <a href="http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&d=PALL&p=1&u=%2Fnetahtml%2FPTO%2Fsrchnum.htm&r=1&f=G&l=50&s1=5,539,233.PN.&OS=PN/5,539,233&RS=PN/5,539,233" target="_blank">5,539,233</a>, US <a href="http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&d=PALL&p=1&u=%2Fnetahtml%2FPTO%2Fsrchnum.htm&r=1&f=G&l=50&s1=5,465,189.PN.&OS=PN/5,465,189&RS=PN/5,465,189" target="_blank">5,465,189</a>, US <a href="http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&d=PALL&p=1&u=%2Fnetahtml%2FPTO%2Fsrchnum.htm&r=1&f=G&l=50&s1=4,896,243.PN.&OS=PN/4,896,243&RS=PN/4,896,243" target="_blank">4,896,243 </a>– various ESD protection schemes </li><li>Elected to Institute of Electrical and Electronics Engineers (IEEE) Fellow (2010), Citation: “For contributions to complementary metal oxide semiconductor device technology and on-chip electrostatic discharge protection.”</li><li>Elected to Texas Instruments Fellow (2006), Citation: “For his contributions to CMOS process integration, electrostatic discharge protection, and semiconductor device modeling.”</li><li>IEEE Electron Device Letters: Editor-in-Chief, (2012 - 2015), Associate Editor, (2001 - 2010)</li><li>IEEE Transactions on Electron Devices: Guest Editor, special issue on “Device Integration Technology for RF and Mixed-Signal SOC,” (March, 2003)</li><li>IEEE International Electron Device Meeting: Subcommittee on CMOS Devices (1999 - 2000)</li><li>SPIE Microelectronics Device Technology Conference:- Program Committee (1997 - 1999)</li></ul>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<p>Amitava has co-authored 82 journal and conference papers including seven invited papers and two contributed papers demonstrating the first replacement gate transistors:
+ </p>
+<p>1. A. Chatterjee, R.A. Chapman, G. Dixit, J. Kuehne, S. Hattangady, H. Yang, G.A. Brown, R. Aggarwal, U. Erdogan, Q. He, M. Hanratty, D. Rogers, S. Murtaza, SJ Fang, R. Kraft, ALP Rotondaro, JC Hu, M. Terry, W Lee, C. Fernando, A. Konecni, G. Wells, D. Frystak, C. Bowen, M. Rodder, and I-C Chen, “Sub-100nm gate length metal gate NMOS transistors fabricated by a replacement gate process,” International Electron Device Meeting Tech. Dig., pp. 821-824, 1997.
+ </p>
+<p>2. A. Chatterjee R.A. Chapman, K. Joyner, M. Otobe, S. Hattangady, M. Bevan, G.A. Brown, H. Yang, Q. He, D. Rogers, S.J. Fang, R. Kraft, A.L.P. Rotondaro, M. Terry, K. Brennan, S-W Aur, J.C. Hu, H.L. Tsai, P. Jones, G. Wilk, M. Aoki, M. Rodder, and I-C Chen, “CMOS Metal Replacement Gate Transistors using Tantalum Pentoxide Gate Insulator,” International Electron Device Meeting Tech. Dig., pp. 777-780, 1998</p>
+<p><br></p>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

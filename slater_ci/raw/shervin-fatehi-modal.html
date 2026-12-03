@@ -1,0 +1,107 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Fatehi_Shervin_Bio-1500x800.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Shervin Fatehi, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Shervin Fatehi</span>
+					<a href="mailto:SFatehi@slatermatsil.com" class="email">SFatehi@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="shervin-fatehi.vcf" href="https://slatermatsil.com/professionals/vcard/shervin-fatehi">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/shervin-fatehi" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>												<li><a href="#associations">Associations</a></li>						<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>												<option value="#associations">Associations</option>						<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Shervin is a technical advisor with broad experience in physical, theoretical, and computational chemistry. His abiding technical interest has been in developing accurate methods for simulating molecules in motion and for describing the delicate quantum-mechanical interplay between nuclei and electrons (and among the electrons themselves). He is presently working as part of the Novel Materials, Devices, and Applied Physics group. </p>
+<p>Prior to joining the Firm in February 2024, Shervin was an Assistant Professor of Chemistry at the University of Texas Rio Grande Valley (2015–2023), where he led an externally funded research program on topics ranging from the interactions between X-rays and condensed-phase systems to new methods in stochastic quantum chemistry. During that time he was privileged to teach general and physical chemistry to nearly 1,300 students and to organize and chair a venerable regional conference, Southwest Theoretical and Computational Chemistry (2018). Shervin has also worked as a scientific consultant with BrightSpec, Inc. (2023–2024), the only commercial manufacturer of analytical microwave spectrometers, where he developed new methods for extracting information about unknown constituents of a sample from their observed spectroscopic parameters.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Shervin graduated from the Massachusetts Institute of Technology in 2004 with the SB in Course V (Chemistry). Shervin was awarded the PhD in Chemistry (with a concentration in Physical Chemistry) from the University of California, Berkeley in 2010. His dissertation, <em>Excursions in Chemical Dynamics</em>, summarizes his research in approximate methods for quantum dynamics (with William H. Miller) and the theory of X-ray spectroscopy (with Richard J. Saykally). Shervin completed his training with postdoctoral appointments in Chemistry at the University of Pennsylvania (2011–2013), where he worked with Joseph E. Subotnik on several interconnected aspects of quantum chemistry relating to nonadiabatic dynamics and photochemistry, and at the University of Utah (2013–2015), where he developed multiple-timestep <em>ab initio </em>molecular dynamics methods with Ryan P. Steele.</p>
+				</div>
+				
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p>Shervin has been a member of the American Chemical Society since 2006 and is currently a member of the Division of Physical Chemistry (PHYS); the associated Theoretical Subdivision; the Division of the History of Chemistry (HIST); and the Division of Chemistry and the Law (CHAL).</p>
+				</div>
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<p>Shervin is the author of over a dozen original research papers and has presented his work in venues including annual meetings of the American Chemical Society; triennial congresses of the International Society for Theoretical Chemical Physics; and regional conferences, departmental seminars, and group meetings at institutions ranging from Harvard and MIT to the University of Trieste and Singapore’s A*STAR. Publication highlights include:</p>
+
+<ul>
+ <li>“Saturable absorption of free-electron laser radiation by graphite near the carbon K-edge.” L. Hoffmann, S. Jamnuch, C. P. Schwartz, T. Helk, S. L. Raj, H. Mizuno, R. Mincigrucci, L. Foglia, E. Principi, R. J. Saykally, W. S. Drisdell, <strong>S. Fatehi*</strong>, T. A. Pascal*, and M. Zuerch*, <em>J. Phys. Chem. Lett. </em><strong>13</strong>, 8963 (2022). DOI: 10.1021/acs.jpclett.2c01020</li>
+ <li>“Software for the frontiers of quantum chemistry: An overview of developments in the Q-Chem 5 package.” E. Epifanovsky, A. T. B. Gilbert, X. Feng, J. Lee, Y. Mao, [. . . ], <strong>S. Fatehi</strong>, <em>et al.</em>, <em>J. Chem. Phys. </em><strong>155</strong>, 084801 (2021). DOI: 10.1063/5.0055522</li>
+ <li>“Multiple-timestep <em>ab initio </em>molecular dynamics based on two-electron integral screening.” <strong>S. Fatehi </strong>and R. P. Steele*, <em>J. Chem. Theory Comput. </em><strong>11</strong>, 884 (2015). DOI: 10.1021/ct500904x</li>
+ <li>“Derivative couplings and analytic gradients for diabatic states, with an implementation for Boys-localized configuration-interaction singles.” <strong>S. Fatehi</strong>, E. Alguire, and J. E. Subotnik*, <em>J. Chem. Phys. </em><strong>139</strong>, 124112 (2013). DOI: 10.1063/1.4820485</li>
+ <li>“Importance of electronic relaxation for inter-Coulombic decay in aqueous systems.” C. P. Schwartz, <strong>S. Fatehi</strong>, R. J. Saykally, and D. Prendergast*, <em>Phys. Rev. Lett. </em><strong>105</strong>, 198102 (2010). DOI: 10.1103/PhysRevLett.105.198102</li>
+</ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

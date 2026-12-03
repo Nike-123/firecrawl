@@ -1,0 +1,96 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/robert.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Robert G. Graham</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Robert G. Graham</span>
+					<a href="mailto:rgraham@slatermatsil.com" class="email">rgraham@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="robert-graham.vcf" href="https://slatermatsil.com/professionals/vcard/robert-graham">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/robert-graham" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>																	</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>																	</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Robert, one of the partners of the firm, is an attorney providing his clients with all forms of intellectual property representation. He assists his clients in drafting and prosecuting patent applications in the software, semiconductor, electrical circuit, telecommunications, and financial and business method fields. Some of Robert's patent application projects include semiconductor and solar processing and devices, semiconductor packaging, analog and digital circuit and devices, e-commerce systems, enterprise data management, consumer and military optics systems, wireless telecommunications handsets, telecommunications networking, motor vehicle electrical circuit systems, and hybrid vehicle power systems. </p>
+<p>Prior to law school, Robert was a software developer and project manager for almost a decade in the property and casualty insurance, professional tax and air transportation fields, with his experience including most major enterprise database and software development systems. Robert has had the opportunity to use this broad technical background to represent his clients in patent litigations, with clients ranging from Fortune 500 technical and retail giants to small research and development companies. </p>
+<p>Robert has developed and presented several Markman presentations for various courts, with hearings and related litigation extending from the Eastern District of Texas through Florida, New York, New Jersey, and the Central and Northern Districts of California. During his career, he has advised clients in patent licensing negotiations, portfolio analysis and valuation, trademark acquisition and litigation, and in copyright analysis and licensing. Additionally, Robert has also done extensive work drafting opinions on patent, copyright, and trademark issues.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Robert received a Bachelor of Science in electrical engineering from The University of Texas at Dallas in 2002 and a Juris Doctor degree from St. John's University School of Law in 2006.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Robert is a member of the State Bar of Texas and the New York State Bar. He is registered to practice before the United States Patent and Trademark Office; the Northern and Eastern Districts of Texas; and the Southern, Eastern, and Northern Districts of New York.</p>
+				</div>
+				
+				
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

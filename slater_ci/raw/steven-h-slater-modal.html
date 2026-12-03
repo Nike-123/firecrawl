@@ -1,0 +1,105 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/steve.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Steven H. Slater</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Steven H. Slater</span>
+					<a href="mailto:sslater@slatermatsil.com" class="email">sslater@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="steven-h-slater.vcf" href="https://slatermatsil.com/professionals/vcard/steven-h-slater">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/steven-h-slater" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Steve, one of the founders of the firm, negotiates complex patent licenses, technology transfers, and alliance agreements, and represents his clients in related patent preparation and prosecution matters. Formerly a trial attorney at a well-known litigation boutique, Steve is in the unique position of being able to draw upon his substantial litigation background to help his clients to fully assess their patent portfolios, take the steps needed to safeguard highly valuable intellectual property assets, and avoid litigation risk. </p>
+<p> Steve is regularly called upon to work in tandem with litigation teams at other law firms throughout the United States to provide technical expertise and patent-in-case assessments in substantial patent infringement matters. He has prepared attorney opinion letters, participated in Markman hearings, and testified as an expert witness.</p>
+<p> Steve also helps his clients to develop and implement effective licensing programs, whether licensing technology in or licensing technology out. Steve has represented both domestic and foreign corporations in complex patent cross-license negotiations that involve businesses, technologies, and patent portfolios that literally span the globe.</p>
+<p> Whether creating licensing programs, negotiating license terms, prosecuting a patent, or providing technical assistance to a litigation team, Steve ensures that no stone goes unturned in protecting his client’s intellectual property. Steve thoroughly considers all aspects at play in any given situation – procedural, legal, and business-related – always striving to optimize his client’s position.</p>
+<p> Steve previously was a product engineer and patent agent at Texas Instruments, where he prosecuted patent applications in the semiconductor, microprocessor, and software areas. He has additional technical expertise in electronics, telecommunications, analysis equipment for the oil and gas industry, and computer consumer products. </p>
+<p> In addition to Fortune 500 companies, Steve also works closely with a wide variety of clients, including international clients. Steve supports these clients on a wide range of patent-related issues, including international patent prosecution strategies and international licensing transactions.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Steve graduated with a degree in electrical engineering from the University of South Florida in 1985 and received his Juris Doctor cum laude from Southern Methodist University’s Dedman School of Law in 1992. Steve was an Associate Managing Editor of the SMU Law Review, an Order of the Coif law school graduate, and a member of the American Inns of Court.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Steve is a member of the State Bar of Texas and is admitted to practice before all federal district courts in Texas, the Fifth Circuit Court of Appeals, and is registered with the United States Patent and Trademark Office. Steve was honored to become an inaugural Master of the Honorable Barbara M.G. Lynn American Inn of Court, one of the few Inns of Court in the U.S. focused on Intellectual Property practice. Steve was also honored as a <a href="https://profiles.superlawyers.com/texas/dallas/lawyer/steven-h-slater/aee2c418-a841-472a-a889-624a4c6a264b.html" target="_blank">Texas Super Lawyer (a Thomson Reuters Service) from 2009-2021</a> and by D Magazine as "Best Lawyers in Dallas in 2015-2018, 2020." </p>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<p>Steve has presented a variety of intellectual property seminars to his clients on an individual basis. He has formally spoken and written on a number of topics that include:</p>
+<ul><li>Presenter, “Negotiating and Drafting Effective Patent Litigation Settlements,” State Bar of Texas’ 2015 Advanced Patent Litigation, July 2015</li><li>Panelist, "Impact of IP Licenses on Third Parties," 49th Annual Intellectual Property Law Program at The Center for American and International Law, November 2011</li><li>Panelist, "IP Agreement Terms and Conditions," Dallas Bar Association IP Section, September 2011</li><li>Speaker, "Patent Law's Next Top Model," 47th Annual Intellectual Property Law Program at The Center for American and International Law, November 2009</li><li>Speaker and contributor, "Building a Better Patent License," 46th Annual Intellectual Property Law Program at The Center for American and International Law, November 2008.</li><li>Speaker and contributor, "Patent Prosecution Update," 41st Annual Program on Intellectual Property Law, Institute for Law and Technology of the Center for American and International Law, Dallas, Texas, November 6-7, 2003</li><li>Speaker, Responding to Allegations of Patent Infringement, Science Based Industrial Park Consortium, Hsin-chu, Taiwan, 2002</li><li>Panelist, "Best Practices for Patent Prosecution," Annual Meeting of the State Bar of Texas, Dallas, Texas. 2002</li><li>Panelist, Alternative Career Paths for Engineering Majors, College of Engineering of the University of South Florida, Tampa, Florida 2002</li></ul>
+<p><br></p>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

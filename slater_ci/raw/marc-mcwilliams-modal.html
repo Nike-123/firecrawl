@@ -1,0 +1,105 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Marc-McWilliams.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Marc McWilliams, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Marc McWilliams</span>
+					<a href="mailto:mmcwilliams@slatermatsil.com" class="email">mmcwilliams@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="marc-mcwilliams.vcf" href="https://slatermatsil.com/professionals/vcard/marc-mcwilliams">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/marc-mcwilliams" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>						<li><a href="#associations">Associations</a></li>						<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>						<option value="#associations">Associations</option>						<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Marc focuses his practice on patent preparation and prosecution in a variety of diverse technical areas including semiconductor devices, packaging, and fabrication, integrated circuits, computer hardware and software, artificial intelligence, photonic circuits, telecommunications, sensors, and others. He has also provided litigation support and strategic portfolio advice.</p>
+<p>Marc has research experience in fundamental charge transport through organic materials. Specifically, his work has encompassed such diverse areas as DNA synthesis and modification, device fabrication using photolithography and electron beam lithography, electrospun nanofibers, DNA nanowires, electrochemical characterization and computer simulation of DNA monolayers, nonlinear optimization and big data analysis, and real-time sensing of enzymes using DNA electrochemistry.</p>
+<p>Marc has a broad range of experience in physics, materials science, chemistry, biology, and computer science with a desire to understand technology at a fundamental level. He has always taken a hands-on approach to his research by making his own devices, developing his own lab protocols, and writing his own analysis software. Marc published several papers while at The University of Texas at Dallas as well as serving as a Teaching Assistant for more than five years, where he taught a variety of physics labs and courses, both undergraduate and graduate.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Marc graduated magna cum laude with his J.D. from the University of New Hampshire Franklin Pierce School of Law in 2022. He has also received a Ph.D. in physics from The University of Texas at Dallas in 2015 and obtained his Master of Science in physics from The University of Texas at Dallas in 2010. He also graduated cum laude with a Bachelor of Science and a double major in computer science and physics from The University of Texas at Dallas in 2008.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Marc is admitted to practice in Texas and is a registered practitioner with the United States Patent and Trademark Office. He is a member of the State Bar of Texas.</p>
+<ul><li>Several CALI awards recognizing the top performing student in various law school courses</li><li>Hyer Award recipient for excellence in research from the Texas Section of the American Physical Society (2014)</li><li>Graduated cum laude and with Collegium V honors (2008)</li><li>Academic Excellence Scholarship recipient (2004)</li></ul>
+				</div>
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<ul><li>Dallas Bar Association</li><li>Dallas Association of Young Lawyers</li><li>American Physical Society</li></ul>
+				</div>
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<ul><li>“The Electronic Influence of Abasic Sites in DNA,” MA McWilliams, R Bhui, DW Taylor, JD Slinker, Journal of the American Chemical Society, 137 (34) 11150-11155 (2015)</li><li> “Sensitive and Selective Real-time Electrochemical Monitoring of DNA Repair,” MA McWilliams, FH Anka, KJ Balkus, JD Slinker, Biosensors & Bioelectronics, 54, 541-546 (2013)</li><li>“DNA as a Molecular Wire: Distance and Sequence Dependence,” CH Wohlgamuth, MA McWilliams, JD Slinker, Analytical Chemistry, 85 (18), 8634-8640 (2013)</li><li>“Using Chip-Based Synthetic Biology to Track Anticancer Drug Activity,” D Kahanda, G Chakrabarti, MA McWilliams, DA Bootman, JD Slinker, Biosensors & Bioelectronics, (2016)</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

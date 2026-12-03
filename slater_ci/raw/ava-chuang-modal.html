@@ -1,0 +1,94 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Chuang_Ava_Bio-1500x800.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Ava Chuang</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Ava Chuang</span>
+					<a href="mailto:achuang@slatermatsil.com" class="email">achuang@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="ava-chuang.vcf" href="https://slatermatsil.com/professionals/vcard/ava-chuang">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/ava-chuang" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>																	</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>																	</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Ava focuses her practice on patent application preparation and prosecution as well as providing litigation support. She assists her clients in drafting and prosecuting patent applications in various technical areas.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Ava earned her Juris Doctor degree from the University of New Hampshire Franklin Pierce School of Law in 2023. She also earned a Bachelor of Science degree in electrical engineering from the University of Texas at Dallas in 2018 and a Bachelor of Science degree in psychology with a minor in biology from the University of Houston in 2010.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Ava was admitted to the Texas State Bar in 2023 and is registered to practice before the United States Patent and Trademark Office.</p>
+				</div>
+				
+				
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

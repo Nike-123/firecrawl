@@ -1,0 +1,119 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Kuo_Hsin-Ya_Bio-1500x800.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Hsin-Ya Kuo, Ph.D</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Hsin-Ya Kuo</span>
+					<a href="mailto:hkuo@slatermatsil.com" class="email">hkuo@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="hsin-ya-kuo.vcf" href="https://slatermatsil.com/professionals/vcard/hsin-ya-kuo">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/hsin-ya-kuo" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>						<li><a href="#associations">Associations</a></li>						<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>						<option value="#associations">Associations</option>						<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Hsin-Ya is a patent agent with a combined ten years of academic and industrial research experience in electrochemistry, analytical chemistry, and organometallics catalysis. She holds a Ph.D. in Chemistry from Princeton University, specializing in molecular catalysts for electrochemical CO₂ reduction and fostering collaborative research in materials science, ultrafast spectroscopy, and theoretical chemistry. Prior to joining the firm, Hsin-Ya worked as an R&D Associate at Reckitt, where she leveraged her chemistry background to drive innovations in hygiene and personal care products. Being native in Mandarin and fluent in English, she is committed to leveraging her scientific expertise and technical curiosity to safeguard clients' intellectual properties. </p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Hsin-Ya received her Ph.D. in Chemistry from Princeton University, where she was awarded the Edward C. Taylor Fellowship and the Natural Sciences and Engineering Fellowship. Prior to Princeton, she completed both her M.S. and B.S. in Chemistry at National Taiwan University, where her catalysis research was awarded the Outstanding Poster Award from Catalysis and Fine Chemicals in Japan and the Dean's Award from the School of Science.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Hsin-Ya is a Registered Patent Agent before the United States Patent and Trademark Office. She is a recipient of the following honors and awards:</p>
+<ul>
+ <li>Edward C. Taylor Fellowship, Princeton University (2017)</li>
+ <li>Natural Sciences and Engineering Fellowship, Princeton University (2015)</li>
+ <li>Excellent Chemistry Teaching Award, National Taiwan University (2013)</li>
+ <li>Dean's Award of School of Science, National Taiwan University (2012)</li>
+ <li>Distinguished Research Poster Award, National Taiwan University (2012)</li>
+ <li>Outstanding Poster Award, Catalysis and Fine Chemicals, Japan (2011)</li>
+ <li>Dr. Bing Y. Yeh Scholarship, National Taiwan University (2008)</li>
+ <li>Presidential Award, National Taiwan University (2006 & 2007)</li>
+</ul>
+				</div>
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p>Hsin-Ya is a member of the American Chemical Society (ACS).</p>
+				</div>
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<p>Hsin-Ya is a co-author of eight peer-reviewed publications and has delivered presentations at ACS National Meetings and international symposia. Selected works include:</p>
+<ul>
+ <li>Kuo, H.-Y.; Lee, T.; Chu, A.; Tignor, S.; Scholes, G.; Bocarsly, A. "A Cyanide-Bridged Di-Manganese Carbonyl Complex that Photochemically Reduces CO₂ to CO." <em>Dalton Transactions</em>, 2019, 48, 1226. <em>(Oral presentations, ACS National Meeting, 2016 & 2019)</em></li>
+ <li>Tignor, S.; Kuo, H.-Y.; et al. "Manganese Based Catalysts with Varying Ligand Substituents for the Electrochemical Reduction of CO₂ to CO." <em>Organometallics</em>, 2019, 38, 1292. <em>(Invited issue: "Organometallic Electrochemistry – Going Redox-Catalysis the Smart Way")</em></li>
+ <li>Ni, D.; Kuo, H.-Y.; et al. "Improved H₂ Evolution in Quaternary SCIGS Chalcopyrite Semiconductors." <em>Journal of Physical Chemistry C</em>, 2018, 122, 24512.</li>
+ <li>Ni, D.; Guo, S.; Yang, Z.S.; Kuo, H.-Y.; et al. "A Monoclinic Form of Anhydrous Cs₂PdCl₄." <em>Solid State Sciences</em>, 2019, 87, 118.</li>
+ <li>Kuo, H.-Y.; Liu, Y.-H.; Peng, S.-M.; Liu, S.-T. "N,N′-Dialkylation Catalyzed by Bimetallic Iridium Complexes Containing a Saturated Bis-N-Heterocyclic Carbene (NHC) Ligand." <em>Organometallics</em>, 2012, 31, 7248. <em>(Awarded poster, Catalysis and Fine Chemicals, Japan, 2011)</em></li>
+</ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

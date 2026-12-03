@@ -1,0 +1,103 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/1Meza.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Peter J. Meza</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Peter J. Meza</span>
+					<a href="mailto:pmeza@slatermatsil.com" class="email">pmeza@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="peter-meza.vcf" href="https://slatermatsil.com/professionals/vcard/peter-meza">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/peter-meza" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>						<li><a href="#associations">Associations</a></li>											</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>						<option value="#associations">Associations</option>											</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Peter Meza is a registered patent attorney. His background includes nine years of engineering experience working in the semiconductor industry (Texas Instruments, Harris Semiconductor, and Tektronix) specializing in analog integrated circuit design and device modeling. He is an inventor of two issued patents. Peter’s years of experience in the semiconductor industry allow him to understand both the technical aspects of inventions and the business issues surrounding them. Subsequent to obtaining his law degree, Peter represented semiconductor and other related technology clients in a boutique patent firm, as in-house patent counsel, and at a large international law firm. </p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Peter received a Bachelor of Science degree in Electrical Engineering from Lehigh University in 1975, a Master of Science degree in Electrical Engineering from Southern Methodist University in 1979, and a Juris Doctor degree from Lewis & Clark Law School in 1987.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Peter is a member of the State Bars of Colorado and Oregon and is registered to practice as a patent attorney before the United States Patent and Trademark Office and the Court of Appeals for the Federal Circuit.</p>
+<p>Patents:
+ </p>
+<p>P. Meza, "High voltage current mirror," U.S. Patent Number: <a href="http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO2&Sect2=HITOFF&p=1&u=%2Fnetahtml%2FPTO%2Fsearch-bool.html&r=1&f=G&l=50&co1=AND&d=PTXT&s1=meza.INNM.&s2=harris.ASNM.&OS=IN/meza+AND+AN/harris&RS=IN/meza+AND+AN/harris">4,532,481</a>
+ </p>
+<p>P. Meza, A. Plaza, "SLIC II--common-mode current rejection," U.S. Patent Number: <a href="http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO2&Sect2=HITOFF&p=1&u=%2Fnetahtml%2FPTO%2Fsearch-bool.html&r=2&f=G&l=50&co1=AND&d=PTXT&s1=meza.INNM.&s2=harris.ASNM.&OS=IN/meza+AND+AN/harris&RS=IN/meza+AND+AN/harris">4,524,246</a></p>
+				</div>
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p>Peter is a past member of the Institute of Electrical and Electronic Engineers, the American Bar Association Section of Patent, Trademark, and Copyright Law, as well as the American Intellectual Property Law Association.</p>
+				</div>
+				
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

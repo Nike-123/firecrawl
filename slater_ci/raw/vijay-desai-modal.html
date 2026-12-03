@@ -1,0 +1,106 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/vijay.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Vijay D. Desai</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Vijay D. Desai</span>
+					<a href="mailto:vdesai@slatermatsil.com" class="email">vdesai@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="vijay-desai.vcf" href="https://slatermatsil.com/professionals/vcard/vijay-desai">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/vijay-desai" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>						<li><a href="#associations">Associations</a></li>											</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>						<option value="#associations">Associations</option>											</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Vijay has primarily focused his practice on patent prosecution and patent litigation. He assists clients by drafting and prosecuting patent applications in an assortment of fields and technologies, such as involving semiconductors, material science, and mechanical and computer system components for aircrafts. Vijay also has experience preparing inter partes review petitions and working with technical and consulting experts in connection with patent litigations and inter partes reviews. Vijay’s patent experience before and at Slater Matsil includes representations in a variety of technologies, such as semiconductors, fiber optic communications, wireless telecommunications, and infrared cameras.</p>
+<p>Prior to joining Slater Matsil, Vijay gained litigation experience through all stages of intellectual property litigation – such as involving initial contentions, depositions, and trial support, as well as motion practice from discovery through summary judgment to pretrial. Outside of intellectual property law, Vijay has represented clients in other forms of complex commercial litigation and has provided representation to low-income clients in landlord-tenant disputes. Before practicing law, Vijay applied his chemical engineering background toward business and technology consulting with a focus on adapting software platforms to the business infrastructures of major chemical companies.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Vijay graduated cum laude with a Bachelor of Science degree in chemical engineering from the University of Texas at Austin in 2004, with focuses in polymer chemistry and pre-med. While earning his B.S. degree, he served as vice president of Tau Beta Pi engineering honors fraternity. Vijay earned his Juris Doctor degree from the University of Texas School of Law in 2009, where he served as development editor of the Texas Intellectual Property Law Journal and vice president of the Asian Law Students Association.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Vijay is admitted to practice before the following Offices and Courts:
+ </p>
+<ul><li>The United States Patent and Trademark Office
+ </li><li>Texas Supreme Court
+ </li><li>United States District Court for the Eastern District of Texas
+ </li><li>United States District Court for the Northern District of Texas
+</li></ul>
+				</div>
+				
+								<div id="associations" class="tab">
+					<h3>Associations</h3>
+					<p>Vijay is a member of the State Bar of Texas, the Dallas Bar Association, the Dallas Association of Young Lawyers, the Dallas Asian American Bar Association, and the South Asian Bar Association.
+</p>
+				</div>
+				
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

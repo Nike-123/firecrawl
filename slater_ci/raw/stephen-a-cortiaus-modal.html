@@ -1,0 +1,104 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/stephen_c.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Stephen A. Cortiaus</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Stephen A. Cortiaus</span>
+					<a href="mailto:scortiaus@slatermatsil.com" class="email">scortiaus@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="stephen-a-cortiaus.vcf" href="https://slatermatsil.com/professionals/vcard/stephen-a-cortiaus">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/stephen-a-cortiaus" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>																	</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>																	</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Stephen, one of the partners of the firm, works primarily with patent preparation and prosecution in high-tech fields, including semiconductors, software, and artificial intelligence. With a deep understanding of technologies such as semiconductor processing and packaging, artificial intelligence accelerators, and cloud computing, Stephen brings a wealth of technical expertise to his legal practice.</p>
+<p>In addition to his extensive experience in patent preparation and prosecution, Stephen provides support for patent litigation and licensing matters, including conducting patent validity and infringement analyses. He has successfully handled high-stakes post-grant patent challenges across a wide range of technologies, showcasing his ability to navigate complex patent matters and deliver favorable outcomes.</p>
+<p>Stephen is proud to serve a diverse client base, including established entities and emerging companies, as well as foreign and domestic clients. He tailors his approach to meet the needs of each client, providing the necessary level of guidance and support to help them successfully navigate the patent process, regardless of their size, resources, or level of experience.</p>
+<p>Prior to joining Slater Matsil, Stephen gained engineering experience in designing, developing, deploying, and testing computer hardware and software. During his time at Hewlett-Packard as a firmware engineer, he worked on the lights-out management platform used in standalone and blade servers, gaining expertise in real-time operating systems, networking, and digital video technologies.</p>
+<p>Beyond his background in firmware and embedded devices, Stephen has experience in computer software and cloud computing. He has developed and maintained applications for Microsoft Windows and data-driven web applications. Stephen has also designed, tested, and assisted in the manufacture of Bluetooth devices used in the oil and gas industry.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Stephen graduated magna cum laude with a Bachelor of Science in
+electrical engineering from the University of Houston in 2010. He received his
+Juris Doctor cum laude from Southern Methodist University's Dedman School of
+Law in 2015.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Stephen was admitted to the Texas State Bar in 2015, and is registered
+to practice before the United States Patent and Trademark Office. While
+studying electrical engineering, Stephen was admitted as a member of Tau Beta
+Pi.</p>
+				</div>
+				
+				
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

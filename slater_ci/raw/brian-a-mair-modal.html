@@ -1,0 +1,100 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/brian_m.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Brian A. Mair</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Brian A. Mair</span>
+					<a href="mailto:bmair@slatermatsil.com" class="email">bmair@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="brian-a-mair.vcf" href="https://slatermatsil.com/professionals/vcard/brian-a-mair">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/brian-a-mair" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Brian, one of the partners of the firm, provides his technologically diverse clients a wide range of services in the patent field. He prepares and prosecutes patents in such technology fields as semiconductor manufacturing, telecommunications, and chemical processing. He works with clients to not only generate and file patent applications, but to actively shepherd the applications through the United States Patent and Trademark Office so that the patent applications provide an enhanced amount of protection for the client. He is especially versed in preparing and prosecuting patent applications dealing with the complicated processes, chemistry, and controls surrounding the manufacturing of semiconductors.</p>
+<p>Brian also helps clients during patent license negotiations. He has actively defended his clients’ right in patent licensing meetings, both asserting and defending against patents for them. From initial strategy, through patent analysis and infringement contentions, Brian works with clients to reach a successful resolution of the negotiations. </p>
+<p>Prior to returning to law school, Brian spent years honing his chemical and process engineering skills as a consultant to numerous facilities (chemical plants, refineries, and power plants) throughout the southeast. As a consultant, Brian worked closely with clients at all levels in defining their needs and producing meaningful results. He brings that same focus and client-oriented performance and commitment to the clients in his patent practice.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Brian has an undergraduate degree in chemical engineering from Louisiana State University. He obtained his Juris Doctor and a bachelor’s degree in civil law from the Paul M. Hebert School of Law. Brian ranked in the top ten percent of his law school graduating class and served on the Louisiana Law Review Association.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Brian is registered to practice as a patent attorney before the United States Patent and Trademark Office.</p>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<ul><li>"The Consequences of In re Bilski in the Courts and at the Board of Patent Appeals and Interferences," 2009</li><li>"Obviousness in the Patent Office: Implications of KSR on Patent Prosecution," 45th Annual Intellectual Property Law Program at The Center for American and International Law, November 2007</li><li>Brian Mair, "Calculating Plantwide NOx Emission Limitations under the Newly Proposed NOx RACT Plan," URS Corporate Seminar, Baton Rouge, 2001</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

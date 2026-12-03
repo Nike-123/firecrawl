@@ -1,0 +1,102 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/Kakashvili_Paata_1500x800_bio_0100-1.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Paata Kakashvili, Ph.D.</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Paata Kakashvili</span>
+					<a href="mailto:pkakashvili@slatermatsil.com" class="email">pkakashvili@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="paata-kakashvili.vcf" href="https://slatermatsil.com/professionals/vcard/paata-kakashvili">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/paata-kakashvili" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>																		<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>																		<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Paata has research experience in areas such as theoretical condensed matter physics and physics of ultracold atoms. In particular, he has been interested in low-dimensional meso- and nanoscopic systems with strong correlations, quantum magnetism, and superconductivity. In addition, he has experience with statistical data analysis and computer modeling.</p>
+<p>Paata worked as a research associate at the Department of Physics and Astronomy at Rutgers University. He studied nonequilibrium properties of quantum systems such as the steady-state transport in one-dimensional quantum impurity systems.</p>
+<p>Prior to his work at Rutgers University, Paata was a Fellow at the Nordic Institute of Theoretical Physics (NORDITA), a postdoctoral research associate at the Department of Physics and Astronomy at Rice University, and an engineer at Radiocarbon and Low-level Counting Lab at Tbilisi State University. He worked on numerous problems relevant to quantum magnetism and ultracold atom physics. He collaborated closely with experimentalists to test his research results. In addition, Paata gave several lectures at the University of Gothenburg and at NORDITA Winter School on Condensed Matter Physics.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Paata received his Bachelor of Science degree in physics from Tbilisi State University in 1999 and a Master of Science degree in solid state physics from Tbilisi State University in 2001. He obtained a Ph.D. in theoretical physics from Chalmers University of Technology in 2006.</p>
+				</div>
+				
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<ul><li>
+ P. Kakashvili and E. Ardonne, Phys. Rev. B 85, 115116, "Integrability in anyonic quantum spin chains via a composite height model,” 2012</li><li>
+ Sangwoo S. Chung, P. Kakashvili, and C. J. Bolech, Phys. Rev. B 86, 134525, "Numerical Simulation of the Nernst Effect in Extreme Type-II Superconductors: A Negative Nernst Signal and its Noise Power Spectra," 2012</li><li>
+ S. G. Bhongale, P. Kakashvili, H. Pu, and C. J. Bolech, Phys. Rev. A 82, 053632, "Dissipative transport of a Bose-Einstein condensate in an optical speckle potential," 2010</li><li>
+ P. Kakashvili and C. J. Bolech, Phys. Rev. A 79, 041603(R), "Paired states in spin- imbalanced atomic Fermi gases in one dimension," 2009</li><li>
+ P. Kakashvili, H. Johannesson, and S. Eggert, Phys. Rev. B 74, 085114, "Local spectral weight of a Luttinger liquid: effects from edges and impurities," 2006</li><li>
+ P. Kakashvili and H. Johannesson, Phys. Rev. Lett. 91, 186403, "Measuring Luttinger liquid correlations from charge fluctuations in a nanoscale structure," 2003</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>

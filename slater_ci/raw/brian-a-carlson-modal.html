@@ -1,0 +1,101 @@
+
+<div class="wrapper">
+
+	<script>
+
+		jQuery(document).ready(function($) {
+
+			function initModal() {
+				$('.tab-menu-select').selectOrDie({
+					onChange: function() {
+						selectTab( $(this).val() );
+					}
+				});
+
+				$('.tab-menu-links a').click(function(e) {
+					e.preventDefault();
+					// Make select drive everything
+					$('.tab-menu-select').val($(this).attr('href')).change();
+				});
+			}
+
+			function selectTab(id) {
+				// Update active link
+				$('.tab-menu-links a').removeClass('active');
+				$('.tab-menu-links a[href="' + id + '"]').addClass('active');
+
+				// Show active tab
+				$('.tab').removeClass('active');
+				$(id).addClass('active');
+			}
+
+			initModal();
+
+		});
+
+	</script>
+
+	<div class="entry--professional" style="background-image: url('https://slatermatsil.com/uploads/professionals/brian_c.jpg');">
+
+		<div class="entry__content">
+
+			<header>
+
+				<h1>Brian A. Carlson</h1>
+
+				<div class="contact-info vcard">
+					<span class="hide fn">Brian A. Carlson</span>
+					<a href="mailto:bcarlson@slatermatsil.com" class="email">bcarlson@slatermatsil.com</a>					<a href="tel:972.732.1001" class="tel">972.732.1001</a>
+				</div>
+				
+												
+				<div class="share-links">
+															<a class="share-icon i-vcard" download="brian-a-carlson.vcf" href="https://slatermatsil.com/professionals/vcard/brian-a-carlson">vCard</a>
+																					<a class="share-icon i-print" href="https://slatermatsil.com/professionals/pdf/brian-a-carlson" target="_blank">Print Dynamic PDF</a>
+									</div>
+
+				<div class="tab-menu">
+					<ul class="tab-menu-links">
+						<li><a href="#bio" class="active">Bio</a></li>						<li><a href="#education">Education</a></li>						<li><a href="#admissions-honors">Admissions &amp; Honors</a></li>												<li><a href="#articles-presentations">Articles &amp; Presentations</a></li>					</ul>
+					<select class="tab-menu-select">
+						<option value="#bio">Bio</option>						<option value="#education">Education</option>						<option value="#admissions-honors">Admissions &amp; Honors</option>												<option value="#articles-presentations">Articles &amp; Presentations</option>					</select>
+				</div>
+
+			</header>
+
+			<hr />
+
+			<div class="tab-group">
+
+								<div id="bio" class="tab active">
+					<h3>Bio</h3>
+					<p>Brian has extensive technical and legal expertise in numerous areas, including electronics; semiconductor processing; telecommunications; system, hardware and software design; signal processing; and the Internet. Over the past 40 years, Brian has honed his experience in these areas, first as an electrical engineer and later as both an in-house attorney and outside counsel. </p>
+<p> Brian’s in-house counsel experience allows him to appreciate the many considerations that his corporate clients face when making decisions about their intellectual property. With these factors in mind, Brian works closely with company engineers to fully understand a company’s intellectual property assets and inventions. He collaborates with in-house lawyers to identify product development options and priorities that are consistent with overall company goals and objectives. Brian then devises customized patent development strategies for his clients and assists with the implementation of those strategies.</p>
+<p> In addition to working with established companies and law firms, Brian also works with new and developing companies to obtain the best possible protection for their inventions. Brian learns the intricate details of their inventions and helps them take the steps necessary to turn their ideas into a business reality.</p>
+<p> Brian’s practice further includes advising clients on complex patent issues and preparing patent opinions relating to validity and infringement. Brian has provided patent opinions in technical areas that include semiconductor devices and processes, and telecommunications. He has also worked in conjunction with other law firms to provide technical and patent support in litigation matters and to provide strategic prosecution, including reissues and reexaminations for licensing and patent enforcement programs.</p>
+				</div>
+				
+								<div id="education" class="tab">
+					<h3>Education</h3>
+					<p>Brian graduated with a bachelor's degree in electrical engineering with great distinction from Clarkson University in 1982, received a master’s degree in electrical engineering from Southern Methodist University in 1987, and graduated, magna cum laude, from Southern Methodist University’s Dedman School of Law in 1997. Brian was a business editor of the SMU Law Review, an Order of the Coif law school graduate, and a Golden Gavel recipient.</p>
+				</div>
+				
+								<div id="admissions-honors" class="tab">
+					<h3>Admissions &amp; Honors</h3>
+					<p>Brian is a member of the State Bar of Texas and is admitted to practice before the Northern and Eastern Districts of Texas. He is registered to practice before the United States Patent and Trademark Office.</p>
+				</div>
+				
+				
+								<div id="articles-presentations" class="tab">
+					<h3>Articles &amp; Presentations</h3>
+					<ul><li>Charles A. Brill & Brian A. Carlson, “U.S. and Japanese Antimonopoly Policy and the Extraterritorial Enforcement of Competition Laws,” 33 International Lawyer 75, 1999</li><li>Brian A. Carlson, “Balancing the Digital Scales of Copyright Law,” 50 SMU L. Rev. 825, 1997</li></ul>
+				</div>
+				
+			</div>
+
+
+		</div>
+
+	</div>
+
+</div>
