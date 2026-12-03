@@ -24,6 +24,7 @@ jobs:
         env:
           PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
           PUPPETEER_CACHE_DIR: /tmp/browser/cache
+          SKIP_SITE_TARGETS: '1'
         run: |
           mkdir -p harrity/recovery
           set -o pipefail

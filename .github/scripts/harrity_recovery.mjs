@@ -10,7 +10,7 @@ await page.setExtraHTTPHeaders({'Accept-Language':'en-US,en;q=0.9'});
 await page.evaluateOnNewDocument(()=>{Object.defineProperty(navigator,'webdriver',{get:()=>false});});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const cleanEmails=html=>[...new Set([...html.matchAll(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g)].map(m=>m[0].toLowerCase()))].filter(e=>!e.endsWith('.png')&&!e.endsWith('.jpg')&&!e.endsWith('.webp')&&!e.endsWith('.jpeg')&&!e.endsWith('.svg'));
-const targets=[
+const targets=process.env.SKIP_SITE_TARGETS==='1'?[]:[
  'https://harrityllp.com/',
  'https://harrityllp.com/contact-us/',
  'https://harrityllp.com/sitemap.xml',
@@ -50,7 +50,8 @@ for(let i=0;i<targets.length;i++){
  console.log('recovery',i+1,url,'status',row.status,'emails',JSON.stringify([...new Set([...row.emails,...row.rawEmails])]));
  fs.writeFileSync('harrity/recovery-index.json',JSON.stringify(results,null,2)+'\n');
 }
-const archiveRows=require('./harrity/rows.json');
+const archiveRows=JSON.parse(fs.readFileSync(new URL('../../harrity/rows.json',import.meta.url),'utf8'));
+if(process.env.ARCHIVE_LIMIT)archiveRows.splice(Number(process.env.ARCHIVE_LIMIT));
 const archiveTargets=archiveRows.map(r=>`https://web.archive.org/web/20250701000000id_/${r.profileUrl}`);
 const archiveResults=[];
 for(let i=0;i<archiveTargets.length;i++){
