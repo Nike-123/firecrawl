@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:2.1
+N:Noronha;Rajesh;C.;;
+FN:Rajesh C. Noronha
+ORG:Sughrue Mion
+URL;WORK:https://www.sughrue.com/rajesh-c-noronha/
+TITLE:Of Counsel
+EMAIL;INTERNET:rnoronha@sughrue.com
+ADR;DOM;WORK:;;2000 Pennsylvania Ave NW, Suite 9000;Washington;D.C.;20006;
+LABEL;DOM;WORK;ENCODING=QUOTED-PRINTABLE:2000 Pennsylvania Ave NW=0D=0A=
+Suite 9000=0D=0A=
+Washington, D.C., 20006
+X-MS-OL-DESIGN;CHARSET=utf-8:<card xmlns="http://schemas.microsoft.com/office/outlook/12/electronicbusinesscards" ver="1.0" layout="left" bgcolor="ffffff"><fld xmlns="" prop="name" align="left" dir="ltr" style="b" color="000000" size="10"/><fld xmlns="" prop="org" align="left" dir="ltr" color="000000" size="8"/><fld xmlns="" prop="title" align="left" dir="ltr" color="000000" size="8"/><fld xmlns="" prop="email" align="left" dir="ltr" color="d48d2a" size="8"/><fld xmlns="" prop="addrwork" align="left" dir="ltr" color="000000" size="8"/></card>
+
+END:VCARD

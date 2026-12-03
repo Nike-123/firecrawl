@@ -1,14 +1,54 @@
 retry {"index":24,"status":200,"h1":"John T. Callahan","title":"John T. Callahan","emails":["jcallahan@sughrue.com"],"ld":[{"name":"John T. Callahan","givenName":"John","familyName":"Callahan","email":"jcallahan@sughrue.com","jobTitle":"Partner"}],"profileFile":"sughrue/profiles/24-john-t-callahan.html"}
 retry {"index":43,"status":200,"h1":"Hui Chen Wauters","title":"Hui Chen Wauters","emails":["hwauters@sughrue.com"],"ld":[{"name":"Hui Chen Wauters","givenName":"Hui","familyName":"Wauters","email":"hwauters@sughrue.com","jobTitle":"Partner"}],"profileFile":"sughrue/profiles/43-hui-chen-wauters.html"}
-/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Frame.js:189
-                        ? new Error(`${response.errorText} at ${url}`)
-                          ^
-
-Error: net::ERR_ABORTED at https://www.sughrue.com/sujin-park.vcf
-    at navigate (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Frame.js:189:27)
-    at async Deferred.race (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/util/Deferred.js:36:20)
-    at async CdpFrame.goto (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Frame.js:155:25)
-    at async CdpPage.goto (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/api/Page.js:580:20)
-    at async file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_vcards.mjs:47:18
-
-Node.js v22.23.5
+vcard {"index":1,"status":200,"url":"https://www.sughrue.com/sujin-park.vcf","file":"sughrue/vcards/01-sujin-park.txt","fn":"Sujin Park","n":"Park;Sujin;;;","email":"spark@sughrue.com","bytes":60717}
+vcard {"index":2,"status":200,"url":"https://www.sughrue.com/keiko-k-takagi.vcf","file":"sughrue/vcards/02-keiko-k-takagi.txt","fn":"Keiko K. Takagi","n":"Takagi;Keiko;K.;;","email":"ktakagi@sughrue.com","bytes":38260}
+vcard {"index":3,"status":200,"url":"https://www.sughrue.com/j-warren-lytle-jr.vcf","file":"sughrue/vcards/03-j-warren-lytle-jr.txt","fn":"J. Warren Lytle, Jr.","n":"Lytle;J. Warren;;;Jr.","email":"jlytle@sughrue.com","bytes":65116}
+vcard {"index":4,"status":200,"url":"https://www.sughrue.com/michael-g-raucci.vcf","file":"sughrue/vcards/04-michael-g-raucci.txt","fn":"Michael G. Raucci","n":"Raucci;Michael;G.;;","email":"mraucci@sughrue.com","bytes":40225}
+vcard {"index":5,"status":200,"url":"https://www.sughrue.com/michael-r-dzwonczyk.vcf","file":"sughrue/vcards/05-michael-r-dzwonczyk.txt","fn":"Michael R. Dzwonczyk","n":"Dzwonczyk;Michael;R.;;","email":"mdzwonczyk@sughrue.com","bytes":61672}
+vcard {"index":6,"status":200,"url":"https://www.sughrue.com/brian-w-hannon.vcf","file":"sughrue/vcards/06-brian-w-hannon.txt","fn":"Brian W. Hannon","n":"Hannon;Brian;W.;;","email":"bhannon@sughrue.com","bytes":34344}
+vcard {"index":7,"status":200,"url":"https://www.sughrue.com/sang-young-brad-han.vcf","file":"sughrue/vcards/07-sang-young-brad-han.txt","fn":"Sang Young \"Brad\" Han","n":"Han;Sang Young \"Brad\";;;","email":"shan@sughrue.com","bytes":74810}
+vcard {"index":8,"status":200,"url":"https://www.sughrue.com/andrew-j-taska.vcf","file":"sughrue/vcards/08-andrew-j-taska.txt","fn":"Andrew J. Taska","n":"Taska;Andrew;J.;;","email":"ataska@sughrue.com","bytes":34421}
+vcard {"index":9,"status":200,"url":"https://www.sughrue.com/brett-s-sylvester.vcf","file":"sughrue/vcards/09-brett-s-sylvester.txt","fn":"Brett S. Sylvester","n":"Sylvester;Brett;S.;;","email":"bsylvester@sughrue.com","bytes":37608}
+vcard {"index":10,"status":200,"url":"https://www.sughrue.com/thomas-a-negley.vcf","file":"sughrue/vcards/10-thomas-a-negley.txt","fn":"Thomas A. Negley","n":"Negley;Thomas;A.;;","email":"tnegley@sughrue.com","bytes":59932}
+vcard {"index":11,"status":200,"url":"https://www.sughrue.com/jody-haller-drake.vcf","file":"sughrue/vcards/11-jody-haller-drake.txt","fn":"Jody Haller Drake","n":"Drake;Jody Haller;;;","email":"jdrake@sughrue.com","bytes":43309}
+vcard {"index":12,"status":200,"url":"https://www.sughrue.com/kevin-c-kunzendorf.vcf","file":"sughrue/vcards/12-kevin-c-kunzendorf.txt","fn":"Kevin C. Kunzendorf","n":"Kunzendorf;Kevin;C.;;","email":"kkunzendorf@sughrue.com","bytes":56838}
+vcard {"index":13,"status":200,"url":"https://www.sughrue.com/julie-s-shursky.vcf","file":"sughrue/vcards/13-julie-s-shursky.txt","fn":"Julie S. Shursky","n":"Shursky;Julie;S.;;","email":"jshursky@sughrue.com","bytes":1091}
+vcard {"index":14,"status":200,"url":"https://www.sughrue.com/ian-c-barras.vcf","file":"sughrue/vcards/14-ian-c-barras.txt","fn":"Ian C. Barras","n":"Barras;Ian;C.;;","email":"ibarras@sughrue.com","bytes":72334}
+vcard {"index":15,"status":200,"url":"https://www.sughrue.com/david-p-emery.vcf","file":"sughrue/vcards/15-david-p-emery.txt","fn":"David P. Emery","n":"Emery;David;P.;;","email":"demery@sughrue.com","bytes":66912}
+vcard {"index":16,"status":200,"url":"https://www.sughrue.com/s-stuart-lee.vcf","file":"sughrue/vcards/16-s-stuart-lee.txt","fn":"S. Stuart Lee","n":"Lee;S. Stuart;;;","email":"slee@sughrue.com","bytes":64910}
+vcard {"index":17,"status":200,"url":"https://www.sughrue.com/carl-j-pellegrini.vcf","file":"sughrue/vcards/17-carl-j-pellegrini.txt","fn":"Carl J. Pellegrini","n":"Pellegrini;Carl;J.;;","email":"cpellegrini@sughrue.com","bytes":33686}
+vcard {"index":18,"status":200,"url":"https://www.sughrue.com/robert-bobby-j-bronchick.vcf","file":"sughrue/vcards/18-robert-bobby-j-bronchick.txt","fn":"Robert \"Bobby\" J. Bronchick","n":"Bronchick;Robert \"Bobby\";J.;;","email":"rbronchick@sughrue.com","bytes":56217}
+vcard {"index":19,"status":200,"url":"https://www.sughrue.com/yejin-kim.vcf","file":"sughrue/vcards/19-yejin-kim.txt","fn":"Yejin Kim","n":"Kim;Yejin;;;","email":"yjkim@sughrue.com","bytes":40642}
+vcard {"index":20,"status":200,"url":"https://www.sughrue.com/matthew-gordon.vcf","file":"sughrue/vcards/20-matthew-gordon.txt","fn":"Matthew Gordon","n":"Gordon;Matthew;;;","email":"mgordon@sughrue.com","bytes":58892}
+vcard {"index":21,"status":200,"url":"https://www.sughrue.com/rajesh-c-noronha.vcf","file":"sughrue/vcards/21-rajesh-c-noronha.txt","fn":"Rajesh C. Noronha","n":"Noronha;Rajesh;C.;;","email":"rnoronha@sughrue.com","bytes":937}
+vcard {"index":22,"status":200,"url":"https://www.sughrue.com/young-sun-kwon.vcf","file":"sughrue/vcards/22-young-sun-kwon.txt","fn":"Young Sun Kwon","n":"Kwon;Young Sun;;;","email":"ykwon@sughrue.com","bytes":40751}
+vcard {"index":23,"status":200,"url":"https://www.sughrue.com/mark-boland.vcf","file":"sughrue/vcards/23-mark-boland.txt","fn":"Mark Boland","n":"Boland;Mark;;;","email":"mboland@sughrue.com","bytes":37764}
+vcard {"index":24,"status":200,"url":"https://www.sughrue.com/john-t-callahan.vcf","file":"sughrue/vcards/24-john-t-callahan.txt","fn":"John T. Callahan","n":"Callahan;John;T.;;","email":"jcallahan@sughrue.com","bytes":35875}
+vcard {"index":25,"status":200,"url":"https://www.sughrue.com/hyunseok-park.vcf","file":"sughrue/vcards/25-hyunseok-park.txt","fn":"Hyunseok Park","n":"Park;Hyunseok;;;","email":"hpark@sughrue.com","bytes":36714}
+vcard {"index":26,"status":200,"url":"https://www.sughrue.com/meiling-chen-low.vcf","file":"sughrue/vcards/26-meiling-chen-low.txt","fn":"Meiling Chen Low","n":"Chen Low;Meiling;;;","email":"mchen@sughrue.com","bytes":42630}
+vcard {"index":27,"status":200,"url":"https://www.sughrue.com/ellen-resnick-smith.vcf","file":"sughrue/vcards/27-ellen-resnick-smith.txt","fn":"Ellen Resnick Smith","n":"Smith;Ellen;Resnick;;","email":"esmith@sughrue.com","bytes":67407}
+vcard {"index":28,"status":200,"url":"https://www.sughrue.com/raja-n-saliba.vcf","file":"sughrue/vcards/28-raja-n-saliba.txt","fn":"Raja N. Saliba","n":"Saliba;Raja;N.;;","email":"rsaliba@sughrue.com","bytes":59520}
+vcard {"index":29,"status":200,"url":"https://www.sughrue.com/justin-b-pokotylo.vcf","file":"sughrue/vcards/29-justin-b-pokotylo.txt","fn":"Justin B. Pokotylo","n":"Pokotylo;Justin;B.;;","email":"jpokotylo@sughrue.com","bytes":54153}
+vcard {"index":30,"status":200,"url":"https://www.sughrue.com/joshua-hwang.vcf","file":"sughrue/vcards/30-joshua-hwang.txt","fn":"Joshua Hwang","n":"Hwang;Joshua;;;","email":"jwhang@sughrue.com","bytes":65089}
+vcard {"index":31,"status":200,"url":"https://www.sughrue.com/john-f-rabena.vcf","file":"sughrue/vcards/31-john-f-rabena.txt","fn":"John F. Rabena","n":"Rabena;John;F.;;","email":"jrabena@sughrue.com","bytes":65638}
+vcard {"index":32,"status":200,"url":"https://www.sughrue.com/william-h-mandir.vcf","file":"sughrue/vcards/32-william-h-mandir.txt","fn":"William H. Mandir","n":"Mandir;William;H.;;","email":"wmandir@sughrue.com","bytes":34412}
+vcard {"index":33,"status":200,"url":"https://www.sughrue.com/john-m-bird.vcf","file":"sughrue/vcards/33-john-m-bird.txt","fn":"John M. Bird","n":"Bird;John;M.;;","email":"jbird@sughrue.com","bytes":60132}
+vcard {"index":34,"status":200,"url":"https://www.sughrue.com/christian-r-lapense.vcf","file":"sughrue/vcards/34-christian-r-lapense.txt","fn":"Christian R. LaPense","n":"LaPense;Christian;R.;;","email":"clapense@sughrue.com","bytes":62783}
+vcard {"index":35,"status":200,"url":"https://www.sughrue.com/joshua-s-dean.vcf","file":"sughrue/vcards/35-joshua-s-dean.txt","fn":"Joshua S. Dean","n":"Dean;Joshua;S.;;","email":"jdean@sughrue.com","bytes":55568}
+vcard {"index":36,"status":200,"url":"https://www.sughrue.com/nelson-d-runkle.vcf","file":"sughrue/vcards/36-nelson-d-runkle.txt","fn":"Nelson D. Runkle","n":"Runkle;Nelson;D.;;","email":"nrunkle@sughrue.com","bytes":34890}
+vcard {"index":37,"status":200,"url":"https://www.sughrue.com/maki-saitoh.vcf","file":"sughrue/vcards/37-maki-saitoh.txt","fn":"Maki Saitoh","n":"Saitoh;Maki;;;","email":"msaitoh@sughrue.com","bytes":65994}
+vcard {"index":38,"status":200,"url":"https://www.sughrue.com/fadi-n-kiblawi.vcf","file":"sughrue/vcards/38-fadi-n-kiblawi.txt","fn":"Fadi N. Kiblawi","n":"Kiblawi;Fadi;N.;;","email":"fkiblawi@sughrue.com","bytes":53427}
+vcard {"index":39,"status":200,"url":"https://www.sughrue.com/sunhee-sunny-lee.vcf","file":"sughrue/vcards/39-sunhee-sunny-lee.txt","fn":"Sunhee (Sunny) Lee","n":"Lee;Sunhee (Sunny);;;","email":"sxlee@sughrue.com","bytes":38232}
+vcard {"index":40,"status":200,"url":"https://www.sughrue.com/andrew-g-yeretsky.vcf","file":"sughrue/vcards/40-andrew-g-yeretsky.txt","fn":"Andrew G. Yeretsky","n":"Yeretsky;Andrew;G.;;","email":"ayeretsky@sughrue.com","bytes":63844}
+vcard {"index":41,"status":200,"url":"https://www.sughrue.com/stephanie-k-wade.vcf","file":"sughrue/vcards/41-stephanie-k-wade.txt","fn":"Stephanie K. Wade","n":"Wade;Stephanie;K.;;","email":"swade@sughrue.com","bytes":38902}
+vcard {"index":42,"status":200,"url":"https://www.sughrue.com/peter-s-park.vcf","file":"sughrue/vcards/42-peter-s-park.txt","fn":"Peter S. Park","n":"Park;Peter;S.;;","email":"pspark@sughrue.com","bytes":37740}
+vcard {"index":43,"status":200,"url":"https://www.sughrue.com/hui-chen-wauters.vcf","file":"sughrue/vcards/43-hui-chen-wauters.txt","fn":"Hui Chen Wauters","n":"Wauters;Hui;Chen;;","email":"hwauters@sughrue.com","bytes":35556}
+vcard {"index":44,"status":200,"url":"https://www.sughrue.com/jae-seok-ahn.vcf","file":"sughrue/vcards/44-jae-seok-ahn.txt","fn":"Jae Seok Ahn","n":"Ahn;Jae Seok;;;","email":"jahn@sughrue.com","bytes":38091}
+vcard {"index":45,"status":200,"url":"https://www.sughrue.com/ebenesar-thomas.vcf","file":"sughrue/vcards/45-ebenesar-thomas.txt","fn":"Ebenesar Thomas","n":"Thomas;Ebenesar;;;","email":"ethomas@sughrue.com","bytes":57415}
+vcard {"index":46,"status":200,"url":"https://www.sughrue.com/bruce-e-kramer.vcf","file":"sughrue/vcards/46-bruce-e-kramer.txt","fn":"Bruce E. Kramer","n":"Kramer;Bruce;E.;;","email":"bkramer@sughrue.com","bytes":35727}
+vcard {"index":47,"status":200,"url":"https://www.sughrue.com/susan-p-pan.vcf","file":"sughrue/vcards/47-susan-p-pan.txt","fn":"Susan P. Pan","n":"Pan;Susan;P.;;","email":"span@sughrue.com","bytes":43468}
+vcard {"index":48,"status":200,"url":"https://www.sughrue.com/christopher-r-lipp.vcf","file":"sughrue/vcards/48-christopher-r-lipp.txt","fn":"Christopher R. Lipp","n":"Lipp;Christopher;R.;;","email":"clipp@sughrue.com","bytes":36230}
+vcard {"index":49,"status":200,"url":"https://www.sughrue.com/gabrielle-s-roth.vcf","file":"sughrue/vcards/49-gabrielle-s-roth.txt","fn":"Gabrielle S. Roth","n":"Roth;Gabrielle;S.;;","email":"groth@sughrue.com","bytes":43926}
+vcard {"index":50,"status":200,"url":"https://www.sughrue.com/leigh-ann-lindquist.vcf","file":"sughrue/vcards/50-leigh-ann-lindquist.txt","fn":"Leigh Ann Lindquist","n":"Lindquist;Leigh Ann;;;","email":"llindquist@sughrue.com","bytes":40301}
+vcard {"index":51,"status":200,"url":"https://www.sughrue.com/danny-xufeng-hou.vcf","file":"sughrue/vcards/51-danny-xufeng-hou.txt","fn":"Danny (Xufeng) Hou","n":"Hou;Danny (Xufeng);;;","email":"dhou@sughrue.com","bytes":53245}
+vcard {"index":52,"status":200,"url":"https://www.sughrue.com/l-roman-rachuba-ii.vcf","file":"sughrue/vcards/52-l-roman-rachuba-ii.txt","fn":"L. Roman Rachuba II","n":"Rachuba II;L. Roman;;;","email":"lrachuba@sughrue.com","bytes":58298}
