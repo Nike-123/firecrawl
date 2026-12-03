@@ -590,5 +590,126 @@
         "body_fetched": true
       }
     ]
+  },
+  "https://www.oliff.com/professional/george-f-alves/": {
+    "name": "George F. Alves",
+    "url": "https://www.oliff.com/professional/george-f-alves/",
+    "id": 12030,
+    "sort_name": "Alves, George F.",
+    "position": "Office Services Manager",
+    "listing_email": "email@oliff.com",
+    "file": "george-f-alves.html",
+    "sha256": "bf1d313c5a47c243ea3e207b448b6c2e1a8255819637e4f5ee083c0ae7a4937b",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/13365/": {
+    "name": "Megan J. Bowers",
+    "url": "https://www.oliff.com/professional/13365/",
+    "id": 13365,
+    "sort_name": "Bowers, Megan",
+    "position": "Client Relations Manager",
+    "listing_email": "email@oliff.com",
+    "file": "13365.html",
+    "sha256": "51a9e6aeb4058c4cbc62e7c6ebc4534b556fb0443e63ca65c2a5ae88c42ba660",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/sharisse-brooks/": {
+    "name": "Sharisse M. Brooks",
+    "url": "https://www.oliff.com/professional/sharisse-brooks/",
+    "id": 12032,
+    "sort_name": "Brooks, Sharisse",
+    "position": "Firm Administrator",
+    "listing_email": "email@oliff.com",
+    "file": "sharisse-brooks.html",
+    "sha256": "3d766d07ae52a05b7eea2d1ec1dc6d716b2696642a099f9f5ca7e718102c48e7",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/erin-m-wadsworth/": {
+    "name": "Erin M. McCarthy",
+    "url": "https://www.oliff.com/professional/erin-m-wadsworth/",
+    "id": 12087,
+    "sort_name": "McCarthy, Erin M.",
+    "position": "Human Resources Manager",
+    "listing_email": "hr@oliff.com",
+    "file": "erin-m-wadsworth.html",
+    "sha256": "e4359ad6a1366f0ca5f659c9b30b4c901948ec5da64e53829b1e3040abfa5b7d",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/felicia-m-powell/": {
+    "name": "Felicia M. Powell",
+    "url": "https://www.oliff.com/professional/felicia-m-powell/",
+    "id": 12064,
+    "sort_name": "Powell, Felicia M.",
+    "position": "Docketing Manager",
+    "listing_email": "email@oliff.com",
+    "file": "felicia-m-powell.html",
+    "sha256": "7f3ba225e1a62383a4e8c0afb91f172f480b9c12c3bc18312fb1f7296e9d051d",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/amber-cook/": {
+    "name": "Amber L. Raines",
+    "url": "https://www.oliff.com/professional/amber-cook/",
+    "id": 16704,
+    "sort_name": "Raines, Amber L.",
+    "position": "IP Training and Support Manager",
+    "listing_email": "email@oliff.com",
+    "file": "amber-cook.html",
+    "sha256": "adb18440b8fb2694b64e77b97fffa59845dfacd9115b01a6c715e1ba1c5bece5",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/jovita-l-rudd/": {
+    "name": "Jovita L. Rudd",
+    "url": "https://www.oliff.com/professional/jovita-l-rudd/",
+    "id": 12065,
+    "sort_name": "Rudd, Jovita L.",
+    "position": "Prosecution Systems Manager",
+    "listing_email": "email@oliff.com",
+    "file": "jovita-l-rudd.html",
+    "sha256": "1d40374fe16f4d06d45278a4d66b1225bafcc8a85eced8c0b62e17789bfa7c36",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/laketa-r-scott/": {
+    "name": "Laketa R. Scott",
+    "url": "https://www.oliff.com/professional/laketa-r-scott/",
+    "id": 27991,
+    "sort_name": "Scott, Laketa R.",
+    "position": "IT Manager",
+    "listing_email": "email@oliff.com",
+    "file": "laketa-r-scott.html",
+    "sha256": "8aff89efea77018db8c0dfb2c8e19f6edbe1c3b0375f002615afc764a12f005a",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/carrie-h-smith/": {
+    "name": "Carrie H. Smith",
+    "url": "https://www.oliff.com/professional/carrie-h-smith/",
+    "id": 12066,
+    "sort_name": "Smith, Carrie H.",
+    "position": "IP Specialist Manager",
+    "listing_email": "email@oliff.com",
+    "file": "carrie-h-smith.html",
+    "sha256": "c173b7d23ff4931d0be49281d12fafbb51d2d6e07751aed15f67766f607ed3a1",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/28015/": {
+    "name": "Phyllis K. Smith",
+    "url": "https://www.oliff.com/professional/28015/",
+    "id": 28015,
+    "sort_name": "Smith, Phyllis K.",
+    "position": "Controller",
+    "listing_email": "email@oliff.com",
+    "file": "28015.html",
+    "sha256": "e6f77a6d1c85169b4a57e0d6f740d785e49d579db9aad6cbafba87e7dd0b3dbd",
+    "vcards": []
+  },
+  "https://www.oliff.com/professional/ashley-m-tobias/": {
+    "name": "Ashley M. Tobias",
+    "url": "https://www.oliff.com/professional/ashley-m-tobias/",
+    "id": 12067,
+    "sort_name": "Tobias, Ashley M.",
+    "position": "Media and Special Projects Manager",
+    "listing_email": "email@oliff.com",
+    "file": "ashley-m-tobias.html",
+    "sha256": "4a3f2e3c600dd5ca7567a6c296aab13d0386dab77a38f9623b46ea7f8bd07700",
+    "vcards": []
   }
 }
