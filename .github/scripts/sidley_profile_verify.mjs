@@ -59,8 +59,10 @@ async function worker() {
       rec.profileTitle = title(profile.body);
       rec.profileH1 = h1(profile.body);
       rec.pageEmails = emails(profile.body);
+      const vcardHref = profile.body.match(/href=["']([^"']*\/api\/vcard[^"']+)["']/i)?.[1];
+      rec.vcardUrl = vcardHref ? decode(vcardHref).replace(/&amp;/g, '&') : '';
     } else rec.error = profile.error;
-    const vcardUrl = `https://www.sidley.com/api/vcard?id=${row.siteName}&slug=${row.profileUrl.split('/').pop()}&site=main`;
+    const vcardUrl = rec.vcardUrl || `https://www.sidley.com/api/vcard?id=${row.siteName}&slug=${row.profileUrl.split('/').pop()}&site=main`;
     const vcard = await fetchText(vcardUrl);
     if (vcard.ok && /BEGIN:VCARD/i.test(vcard.body)) {
       rec.vcardFetched = true;
