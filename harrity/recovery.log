@@ -1,0 +1,40 @@
+recovery 1 https://harrityllp.com/ status 200 emails ["info@harrityllp.com"]
+recovery 2 https://harrityllp.com/contact-us/ status 404 emails []
+recovery 3 https://harrityllp.com/sitemap.xml status 200 emails []
+recovery 4 https://harrityllp.com/wp-sitemap.xml status 404 emails ["info@harrityllp.com"]
+recovery 5 https://harrityllp.com/page-sitemap.xml status 404 emails ["info@harrityllp.com"]
+recovery 6 https://harrityllp.com/team-sitemap.xml status 404 emails ["info@harrityllp.com"]
+recovery 7 https://harrityllp.com/robots.txt status 200 emails []
+recovery 8 https://harrityllp.com/wp-json/wp/v2/team?per_page=100&page=1 status 404 emails []
+recovery 9 https://harrityllp.com/wp-json/wp/v2/types status 404 emails []
+recovery 10 https://harrityllp.com/wp-json/wp/v2/search?search=harrityllp.com&per_page=100 status 404 emails []
+recovery 11 https://harrityllp.com/wp-content/uploads/2024/01/H4C-DGHH-Sponsor-Info.pdf status 404 emails []
+recovery 12 https://harrityllp.com/diversity/ status 404 emails []
+recovery 13 https://harrityllp.com/harrity4charity/ status 200 emails []
+recovery 14 https://harrityllp.com/patent300/ status 200 emails []
+recovery 15 https://harrityllp.com/news/ status 200 emails []
+recovery 16 https://harrityllp.com/commitment-to-progress/ status 200 emails []
+recovery 17 https://harrityllp.com/tag/minorities-in-ip/ status 404 emails []
+recovery 18 https://harrityllp.com/cryptography-and-security-ranks-as-the-10-technology-area-in-the-2019-patent-300-report/ status 404 emails []
+node:internal/modules/cjs/loader:1430
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module './harrity/rows.json'
+Require stack:
+- /home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_recovery.mjs
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
+    at Function._load (node:internal/modules/cjs/loader:1216:25)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Module.require (node:internal/modules/cjs/loader:1527:12)
+    at require (node:internal/modules/helpers:147:16)
+    at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_recovery.mjs:53:19 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_recovery.mjs'
+  ]
+}
+
+Node.js v22.23.5
