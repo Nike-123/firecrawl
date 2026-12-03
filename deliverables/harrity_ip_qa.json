@@ -1512,5 +1512,19 @@
       "archivePublishedEmails": [],
       "verified": true
     }
-  ]
+  ],
+  "googleSheet": {
+    "spreadsheetId": "1SgpdVTJhaezF-Jd4_buAfd1D_y08Z55LpDgL1MnMJMs",
+    "url": "https://docs.google.com/spreadsheets/d/1SgpdVTJhaezF-Jd4_buAfd1D_y08Z55LpDgL1MnMJMs/edit",
+    "range": "People!A1:C126",
+    "verifiedRows": 126,
+    "verifiedAt": "2026-12-03T09:26:02.976005+00:00"
+  },
+  "finalEmailVerification": {
+    "file": "harrity/final-email-verification.json",
+    "checkedAt": "2026-12-03T09:21:59.752Z",
+    "verified": 125,
+    "total": 125,
+    "unverified": 0
+  }
 }
