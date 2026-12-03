@@ -1,0 +1,536 @@
+[
+  {
+    "first_name": "Shannon",
+    "last_name": "Armstrong",
+    "email": "Shannon.Armstrong@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Danny",
+    "last_name": "Athenour",
+    "email": "Danny.Athenour@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Jacob K.",
+    "last_name": "Baron",
+    "email": "Jacob.Baron@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Daniel J.",
+    "last_name": "Barsky",
+    "email": "Daniel.Barsky@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Courtney L.",
+    "last_name": "Batliner",
+    "email": "Courtney.Batliner@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Neal N.",
+    "last_name": "Beaton",
+    "email": "Neal.Beaton@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Julian L.",
+    "last_name": "Bibb IV",
+    "email": "Julian.Bibb@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Paul",
+    "last_name": "Bond",
+    "email": "Paul.Bond@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Nick",
+    "last_name": "Boyd",
+    "email": "Nicholas.Boyd@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Thomas W.",
+    "last_name": "Brooke",
+    "email": "thomas.brooke@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Lauren",
+    "last_name": "Caverly",
+    "email": "Lauren.Caverly@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Ken",
+    "last_name": "Chang",
+    "email": "Ken.Chang@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Brian J.",
+    "last_name": "Colandreo",
+    "email": "brian.colandreo@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "John David",
+    "last_name": "Colter Garza",
+    "email": "John.Colter@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Vito A.",
+    "last_name": "Costanzo",
+    "email": "Vito.Costanzo@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Matthew C.",
+    "last_name": "Cox",
+    "email": "Matt.Cox@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Morgan J.",
+    "last_name": "Delabar",
+    "email": "Morgan.Delabar@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Shardul",
+    "last_name": "Desai",
+    "email": "Shardul.Desai@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Adrienne E.",
+    "last_name": "Dominguez",
+    "email": "Adrienne.Dominguez@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Kirsten",
+    "last_name": "Donaldson",
+    "email": "Kirsten.Donaldson@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "R. David",
+    "last_name": "Donoghue",
+    "email": "David.Donoghue@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Robert P.",
+    "last_name": "Felber Jr.",
+    "email": "Robert.Felber@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Mark H.",
+    "last_name": "Francis",
+    "email": "Mark.Francis@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Anthony J.",
+    "last_name": "Fuga",
+    "email": "Anthony.Fuga@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Mark T.",
+    "last_name": "Goracke",
+    "email": "Mark.Goracke@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Ted",
+    "last_name": "Habermann",
+    "email": "Ted.Habermann@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Theodore F.",
+    "last_name": "Hanselman",
+    "email": "Theodore.Hanselman@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Nicholas M.",
+    "last_name": "Hasenfus",
+    "email": "Nicholas.Hasenfus@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Robert S.",
+    "last_name": "Hill",
+    "email": "Robert.Hill@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Allia",
+    "last_name": "Howard",
+    "email": "Allia.Howard@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Lisa",
+    "last_name": "Howley",
+    "email": "Lisa.Howley@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Bart",
+    "last_name": "Huffman",
+    "email": "Bart.Huffman@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Stephen J.",
+    "last_name": "Jeffries",
+    "email": "Stephen.Jeffries@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Robert J.",
+    "last_name": "Kaler",
+    "email": "Robert.Kaler@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Gordon P.",
+    "last_name": "Katz",
+    "email": "gordon.katz@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Joshua C.",
+    "last_name": "Krumholz",
+    "email": "joshua.krumholz@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Ezra",
+    "last_name": "Laemmle",
+    "email": "Ezra.Laemmle@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Ruth L.",
+    "last_name": "Lansner",
+    "email": "Ruth.Lansner@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "H. Harold",
+    "last_name": "Lee",
+    "email": "Harold.Lee@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Ryan",
+    "last_name": "Letson",
+    "email": "Ryan.Letson@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Camila",
+    "last_name": "Lopez",
+    "email": "Camila.Lopez@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Sam J.",
+    "last_name": "Louis",
+    "email": "Samuel.Louis@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Allison M.",
+    "last_name": "Lucier",
+    "email": "Allison.Lucier@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Ieuan G.",
+    "last_name": "Mahony",
+    "email": "ieuan.mahony@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "J. Allen",
+    "last_name": "Maines",
+    "email": "Allen.Maines@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Ji",
+    "last_name": "Mao",
+    "email": "Ji.Mao@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Christie",
+    "last_name": "Masanka",
+    "email": "Christie.Masanka@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Mark",
+    "last_name": "Masutani",
+    "email": "Mark.Masutani@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Farris Suhail",
+    "last_name": "Matariyeh",
+    "email": "Farris.Matariyeh@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Adam D.",
+    "last_name": "Matherly",
+    "email": "Adam.Matherly@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Ted",
+    "last_name": "Mayle",
+    "email": "Edward.Mayle@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Dina",
+    "last_name": "McKenney",
+    "email": "Dina.McKenney@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Mark S.",
+    "last_name": "Melodia",
+    "email": "Mark.Melodia@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Judith M.",
+    "last_name": "Mercier",
+    "email": "Judy.Mercier@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Dan",
+    "last_name": "Neustadt",
+    "email": "Dan.Neustadt@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "John C.",
+    "last_name": "Nix",
+    "email": "John.Nix@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "William Howard",
+    "last_name": "Oliver III",
+    "email": "William.Oliver@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Nathan T.",
+    "last_name": "Paine",
+    "email": "Nathan.Paine@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Sarah E.",
+    "last_name": "Parker",
+    "email": "Sarah.Parker@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Tanisha",
+    "last_name": "Pinkins",
+    "email": "Tanisha.Pinkins@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Jeffrey",
+    "last_name": "Placker",
+    "email": "jeffrey.placker@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Scott D.",
+    "last_name": "Ponce",
+    "email": "Scott.Ponce@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Melissa",
+    "last_name": "Pregasen",
+    "email": "Melissa.Pregasen@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Juan Esteban",
+    "last_name": "Quiroz",
+    "email": "Juan.Quiroz@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Eduardo A.",
+    "last_name": "Ramos",
+    "email": "ed.ramos@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Kris",
+    "last_name": "Reed",
+    "email": "Kris.Reed@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "David A.",
+    "last_name": "Robinson",
+    "email": "David.Robinson@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Danilo",
+    "last_name": "Romero Raad",
+    "email": "danilo.romero@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Dawn",
+    "last_name": "Rudenko Albert",
+    "email": "Dawn.Rudenko@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Heath M.",
+    "last_name": "Sargeant",
+    "email": "Heath.Sargeant@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Allysan P.",
+    "last_name": "Scatterday",
+    "email": "Allysan.Scatterday@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Jacob W. S.",
+    "last_name": "Schneider",
+    "email": "Jacob.Schneider@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "David C.",
+    "last_name": "Schulte",
+    "email": "David.Schulte@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jeffrey R.",
+    "last_name": "Seul",
+    "email": "jeff.seul@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Amy E.",
+    "last_name": "Simpson",
+    "email": "Amy.Simpson@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Sara",
+    "last_name": "Schretenthaler Staha",
+    "email": "Sara.Staha@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Leigh",
+    "last_name": "Stanfield",
+    "email": "Leigh.Stanfield@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Will",
+    "last_name": "Sterling",
+    "email": "will.sterling@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Kyle Bryce",
+    "last_name": "Straughan",
+    "email": "Kyle.Straughan@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Albert J.",
+    "last_name": "Sueiras",
+    "email": "Albert.Sueiras@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Caroline J.",
+    "last_name": "Tanner",
+    "email": "caroline.tanner@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Forrest Sunderman",
+    "last_name": "Tinnin",
+    "email": "Forrest.Tinnin@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jose Luis",
+    "last_name": "Villareal",
+    "email": "JoseLuis.Villareal@hklaw.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Stacey H.",
+    "last_name": "Wang",
+    "email": "stacey.wang@hklaw.com",
+    "practice": "Neither"
+  },
+  {
+    "first_name": "Emmett",
+    "last_name": "Weindruch",
+    "email": "Emmett.Weindruch@hklaw.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Charles A.",
+    "last_name": "Weiss",
+    "email": "Charles.Weiss@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Mark H.",
+    "last_name": "Whittenberger",
+    "email": "mark.whittenberger@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Terry J.",
+    "last_name": "Wikberg",
+    "email": "Terry.Wikberg@hklaw.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Collins",
+    "last_name": "Yawe",
+    "email": "Collins.Yawe@hklaw.com",
+    "practice": "Neither"
+  }
+]

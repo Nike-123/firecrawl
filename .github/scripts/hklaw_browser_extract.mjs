@@ -62,13 +62,17 @@ function parseListing(html, sourcePage, sourceUrl) {
   return out;
 }
 function parsePractices(html) {
+  // Scope strictly to the profile Practices qualification column, not the
+  // similar-looking but empty Industries column or the navigation menu.
+  const marker = /<div class="[^"]*\bbio-card__practices\b[^"]*">\s*<div class="bio-card__subtitle">Practices<\/div>/i.exec(html);
   let scope = '';
-  const marker = /<([a-z0-9]+)\b[^>]*>\s*Practices\s*<\/\1>/i.exec(html);
   if (marker) {
     const rest = html.slice(marker.index + marker[0].length);
-    const end = rest.search(/<([a-z0-9]+)\b[^>]*>\s*(?:Industries|Industry|Overview|Credentials|Education|Bar Admissions)\s*<\/\1>/i);
+    const end = rest.search(/<\/div>\s*<\/div>\s*<\/div>/i);
     scope = end >= 0 ? rest.slice(0, end) : rest.slice(0, 8000);
-  } else scope = html.slice(0, 20000);
+  } else {
+    scope = '';
+  }
   const links = [...scope.matchAll(/<a\b[^>]*href=["']([^"']*\/en\/services\/practices\/[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi)]
     .map(m => ({ name: decode(m[2]), url: m[1].replace(/&amp;/g, '&') }))
     .filter(x => x.name);

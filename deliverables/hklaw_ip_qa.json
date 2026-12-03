@@ -1,0 +1,1382 @@
+{
+  "source": "https://www.hklaw.com/en/professionals?practice=97a32dbc-170e-4ef8-ad6d-2cc94a6450ef",
+  "scope": "All 89 people in the supplied filtered Holland & Knight Intellectual Property result set, across five listing pages.",
+  "classificationRule": "Patent = Patent Litigation and/or Patent Protection and Prosecution on the profile Practices list; Trademark = Trademark on that list; Both = at least one from each; Neither = neither requested label. Biography keywords do not override the list.",
+  "listingCount": 89,
+  "includedPeople": 89,
+  "uniqueProfileUrls": 89,
+  "uniqueEmails": 89,
+  "titleCounts": {
+    "Partner": 64,
+    "Associate": 20,
+    "Senior Counsel": 4,
+    "Of Counsel": 1
+  },
+  "counts": {
+    "Patent": 16,
+    "Trademark": 18,
+    "Both": 20,
+    "Neither": 35
+  },
+  "itcOnly": [
+    "delabar-morgan",
+    "mao-ji",
+    "masanka-christie"
+  ],
+  "extractionRun": "https://github.com/Nike-123/firecrawl/actions/runs/47095018805",
+  "profileEvidence": {
+    "files": 89,
+    "http200": 89,
+    "emailsMatched": 89,
+    "independentVerification": "deliverables/hklaw_profile_verification.json",
+    "classificationMismatches": 0
+  },
+  "googleSheet": {
+    "spreadsheetId": "1cpwcLJ-IRYRXiCLhOhsUtRFKu_9Fv0IzJlOSY3GNvyg",
+    "url": "https://docs.google.com/spreadsheets/d/1cpwcLJ-IRYRXiCLhOhsUtRFKu_9Fv0IzJlOSY3GNvyg/edit",
+    "range": "People!A1:D90",
+    "readBackCells": 360,
+    "readBackMatchesCsv": true,
+    "filterRange": "People!A1:D90"
+  },
+  "validation": "HK_FINAL_VALIDATION_OK",
+  "people": [
+    {
+      "index": 1,
+      "first_name": "Shannon",
+      "last_name": "Armstrong",
+      "email": "Shannon.Armstrong@hklaw.com",
+      "title": "Partner",
+      "office": "Portland; Seattle",
+      "profileUrl": "https://www.hklaw.com/en/professionals/a/armstrong-shannon",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 2,
+      "first_name": "Danny",
+      "last_name": "Athenour",
+      "email": "Danny.Athenour@hklaw.com",
+      "title": "Associate",
+      "office": "Denver",
+      "profileUrl": "https://www.hklaw.com/en/professionals/a/athenour-danny",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 3,
+      "first_name": "Jacob K.",
+      "last_name": "Baron",
+      "email": "Jacob.Baron@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/baron-jacob-k",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 4,
+      "first_name": "Daniel J.",
+      "last_name": "Barsky",
+      "email": "Daniel.Barsky@hklaw.com",
+      "title": "Partner",
+      "office": "Miami",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/barsky-daniel-j",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 5,
+      "first_name": "Courtney L.",
+      "last_name": "Batliner",
+      "email": "Courtney.Batliner@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/batliner-courtney-l",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 6,
+      "first_name": "Neal N.",
+      "last_name": "Beaton",
+      "email": "Neal.Beaton@hklaw.com",
+      "title": "Partner",
+      "office": "New York",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/beaton-neal-n",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 7,
+      "first_name": "Julian L.",
+      "last_name": "Bibb IV",
+      "email": "Julian.Bibb@hklaw.com",
+      "title": "Partner",
+      "office": "Nashville",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/bibb-julian",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 8,
+      "first_name": "Paul",
+      "last_name": "Bond",
+      "email": "Paul.Bond@hklaw.com",
+      "title": "Partner",
+      "office": "Philadelphia",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/bond-paul",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 9,
+      "first_name": "Nick",
+      "last_name": "Boyd",
+      "email": "Nicholas.Boyd@hklaw.com",
+      "title": "Senior Counsel",
+      "office": "Atlanta",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/boyd-nicholas",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 10,
+      "first_name": "Thomas W.",
+      "last_name": "Brooke",
+      "email": "thomas.brooke@hklaw.com",
+      "title": "Partner",
+      "office": "Washington, D.C.",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/brooke-thomas-w",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 11,
+      "first_name": "Lauren",
+      "last_name": "Caverly",
+      "email": "Lauren.Caverly@hklaw.com",
+      "title": "Associate",
+      "office": "Nashville",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/caverly-lauren",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 12,
+      "first_name": "Ken",
+      "last_name": "Chang",
+      "email": "Ken.Chang@hklaw.com",
+      "title": "Partner",
+      "office": "Denver",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/chang-kenneth",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 13,
+      "first_name": "Brian J.",
+      "last_name": "Colandreo",
+      "email": "brian.colandreo@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/colandreo-brian-j",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 14,
+      "first_name": "John David",
+      "last_name": "Colter Garza",
+      "email": "John.Colter@hklaw.com",
+      "title": "Associate",
+      "office": "Monterrey",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/colter-garza-john-david",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 15,
+      "first_name": "Vito A.",
+      "last_name": "Costanzo",
+      "email": "Vito.Costanzo@hklaw.com",
+      "title": "Partner",
+      "office": "Los Angeles",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/costanzo-vito-a",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 16,
+      "first_name": "Matthew C.",
+      "last_name": "Cox",
+      "email": "Matt.Cox@hklaw.com",
+      "title": "Partner",
+      "office": "Nashville",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/cox-matthew",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 17,
+      "first_name": "Morgan J.",
+      "last_name": "Delabar",
+      "email": "Morgan.Delabar@hklaw.com",
+      "title": "Associate",
+      "office": "Dallas",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/delabar-morgan",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property",
+        "ITC Section 337 Litigation"
+      ],
+      "itcOnlyNote": "ITC Section 337 Litigation is displayed, but neither Patent Litigation nor Patent Protection and Prosecution is displayed; classified Neither under the explicit-practice rule."
+    },
+    {
+      "index": 18,
+      "first_name": "Shardul",
+      "last_name": "Desai",
+      "email": "Shardul.Desai@hklaw.com",
+      "title": "Partner",
+      "office": "Washington, D.C.",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/desai-shardul",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 19,
+      "first_name": "Adrienne E.",
+      "last_name": "Dominguez",
+      "email": "Adrienne.Dominguez@hklaw.com",
+      "title": "Partner",
+      "office": "Dallas",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/dominguez-adrienne-e",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 20,
+      "first_name": "Kirsten",
+      "last_name": "Donaldson",
+      "email": "Kirsten.Donaldson@hklaw.com",
+      "title": "Partner",
+      "office": "Washington, D.C.",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/donaldson-kirsten-elizabeth",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 21,
+      "first_name": "R. David",
+      "last_name": "Donoghue",
+      "email": "David.Donoghue@hklaw.com",
+      "title": "Partner",
+      "office": "Chicago",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/donoghue-r-david",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 22,
+      "first_name": "Robert P.",
+      "last_name": "Felber Jr.",
+      "email": "Robert.Felber@hklaw.com",
+      "title": "Partner",
+      "office": "Nashville",
+      "profileUrl": "https://www.hklaw.com/en/professionals/f/felber-robert",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 23,
+      "first_name": "Mark H.",
+      "last_name": "Francis",
+      "email": "Mark.Francis@hklaw.com",
+      "title": "Partner",
+      "office": "New York",
+      "profileUrl": "https://www.hklaw.com/en/professionals/f/francis-mark-h",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 24,
+      "first_name": "Anthony J.",
+      "last_name": "Fuga",
+      "email": "Anthony.Fuga@hklaw.com",
+      "title": "Partner",
+      "office": "Chicago",
+      "profileUrl": "https://www.hklaw.com/en/professionals/f/fuga-anthony-j",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 25,
+      "first_name": "Mark T.",
+      "last_name": "Goracke",
+      "email": "Mark.Goracke@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/g/goracke-mark-t",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 26,
+      "first_name": "Ted",
+      "last_name": "Habermann",
+      "email": "Ted.Habermann@hklaw.com",
+      "title": "Of Counsel",
+      "office": "Nashville",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/habermann-ted",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 27,
+      "first_name": "Theodore F.",
+      "last_name": "Hanselman",
+      "email": "Theodore.Hanselman@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/hanselman-theodore-f",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 28,
+      "first_name": "Nicholas M.",
+      "last_name": "Hasenfus",
+      "email": "Nicholas.Hasenfus@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/hasenfus-nicholas-m",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 29,
+      "first_name": "Robert S.",
+      "last_name": "Hill",
+      "email": "Robert.Hill@hklaw.com",
+      "title": "Partner",
+      "office": "Dallas",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/hill-robert-s",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 30,
+      "first_name": "Allia",
+      "last_name": "Howard",
+      "email": "Allia.Howard@hklaw.com",
+      "title": "Associate",
+      "office": "Chicago",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/howard-allia",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 31,
+      "first_name": "Lisa",
+      "last_name": "Howley",
+      "email": "Lisa.Howley@hklaw.com",
+      "title": "Partner",
+      "office": "Portland",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/howley-lisa",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 32,
+      "first_name": "Bart",
+      "last_name": "Huffman",
+      "email": "Bart.Huffman@hklaw.com",
+      "title": "Partner",
+      "office": "Houston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/huffman-bart",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 33,
+      "first_name": "Stephen J.",
+      "last_name": "Jeffries",
+      "email": "Stephen.Jeffries@hklaw.com",
+      "title": "Partner",
+      "office": "Washington, D.C.",
+      "profileUrl": "https://www.hklaw.com/en/professionals/j/jeffries-stephen-j",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 34,
+      "first_name": "Robert J.",
+      "last_name": "Kaler",
+      "email": "Robert.Kaler@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/k/kaler-robert-j",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 35,
+      "first_name": "Gordon P.",
+      "last_name": "Katz",
+      "email": "gordon.katz@hklaw.com",
+      "title": "Partner",
+      "office": "New York; Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/k/katz-gordon-p",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 36,
+      "first_name": "Joshua C.",
+      "last_name": "Krumholz",
+      "email": "joshua.krumholz@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/k/krumholz-joshua-c",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 37,
+      "first_name": "Ezra",
+      "last_name": "Laemmle",
+      "email": "Ezra.Laemmle@hklaw.com",
+      "title": "Associate",
+      "office": "Portland",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/laemmle-ezra",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 38,
+      "first_name": "Ruth L.",
+      "last_name": "Lansner",
+      "email": "Ruth.Lansner@hklaw.com",
+      "title": "Partner",
+      "office": "New York",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/lansner-ruth-l",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 39,
+      "first_name": "H. Harold",
+      "last_name": "Lee",
+      "email": "Harold.Lee@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/lee-hwi-harold",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 40,
+      "first_name": "Ryan",
+      "last_name": "Letson",
+      "email": "Ryan.Letson@hklaw.com",
+      "title": "Partner",
+      "office": "Huntsville",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/letson-ryan",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 41,
+      "first_name": "Camila",
+      "last_name": "Lopez",
+      "email": "Camila.Lopez@hklaw.com",
+      "title": "Associate",
+      "office": "Bogot\u00e1",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/lopez-camila",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 42,
+      "first_name": "Sam J.",
+      "last_name": "Louis",
+      "email": "Samuel.Louis@hklaw.com",
+      "title": "Partner",
+      "office": "Houston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/louis-samuel",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 43,
+      "first_name": "Allison M.",
+      "last_name": "Lucier",
+      "email": "Allison.Lucier@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/lucier-allison-m",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 44,
+      "first_name": "Ieuan G.",
+      "last_name": "Mahony",
+      "email": "ieuan.mahony@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mahony-ieuan-g",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 45,
+      "first_name": "J. Allen",
+      "last_name": "Maines",
+      "email": "Allen.Maines@hklaw.com",
+      "title": "Partner",
+      "office": "Atlanta",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/maines-j-allen",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 46,
+      "first_name": "Ji",
+      "last_name": "Mao",
+      "email": "Ji.Mao@hklaw.com",
+      "title": "Associate",
+      "office": "New York",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mao-ji",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property",
+        "ITC Section 337 Litigation"
+      ],
+      "itcOnlyNote": "ITC Section 337 Litigation is displayed, but neither Patent Litigation nor Patent Protection and Prosecution is displayed; classified Neither under the explicit-practice rule."
+    },
+    {
+      "index": 47,
+      "first_name": "Christie",
+      "last_name": "Masanka",
+      "email": "Christie.Masanka@hklaw.com",
+      "title": "Associate",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/masanka-christie",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property",
+        "ITC Section 337 Litigation"
+      ],
+      "itcOnlyNote": "ITC Section 337 Litigation is displayed, but neither Patent Litigation nor Patent Protection and Prosecution is displayed; classified Neither under the explicit-practice rule."
+    },
+    {
+      "index": 48,
+      "first_name": "Mark",
+      "last_name": "Masutani",
+      "email": "Mark.Masutani@hklaw.com",
+      "title": "Associate",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/masutani-mark",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 49,
+      "first_name": "Farris Suhail",
+      "last_name": "Matariyeh",
+      "email": "Farris.Matariyeh@hklaw.com",
+      "title": "Associate",
+      "office": "Chicago",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/matariyeh-farris-suhail",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 50,
+      "first_name": "Adam D.",
+      "last_name": "Matherly",
+      "email": "Adam.Matherly@hklaw.com",
+      "title": "Partner",
+      "office": "Seattle",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/matherly-adam",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 51,
+      "first_name": "Ted",
+      "last_name": "Mayle",
+      "email": "Edward.Mayle@hklaw.com",
+      "title": "Partner",
+      "office": "Denver",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mayle-edward",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 52,
+      "first_name": "Dina",
+      "last_name": "McKenney",
+      "email": "Dina.McKenney@hklaw.com",
+      "title": "Partner",
+      "office": "Dallas",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mckenney-dina-w",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 53,
+      "first_name": "Mark S.",
+      "last_name": "Melodia",
+      "email": "Mark.Melodia@hklaw.com",
+      "title": "Partner",
+      "office": "New York",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/melodia-mark-s",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 54,
+      "first_name": "Judith M.",
+      "last_name": "Mercier",
+      "email": "Judy.Mercier@hklaw.com",
+      "title": "Partner",
+      "office": "Orlando",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mercier-judith-m",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 55,
+      "first_name": "Dan",
+      "last_name": "Neustadt",
+      "email": "Dan.Neustadt@hklaw.com",
+      "title": "Partner",
+      "office": "Washington, D.C.",
+      "profileUrl": "https://www.hklaw.com/en/professionals/n/neustadt-daniel-c",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 56,
+      "first_name": "John C.",
+      "last_name": "Nix",
+      "email": "John.Nix@hklaw.com",
+      "title": "Associate",
+      "office": "Nashville",
+      "profileUrl": "https://www.hklaw.com/en/professionals/n/nix-john",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 57,
+      "first_name": "William Howard",
+      "last_name": "Oliver III",
+      "email": "William.Oliver@hklaw.com",
+      "title": "Associate",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/o/oliver-william",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 58,
+      "first_name": "Nathan T.",
+      "last_name": "Paine",
+      "email": "Nathan.Paine@hklaw.com",
+      "title": "Partner",
+      "office": "Seattle",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/paine-nathan",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 59,
+      "first_name": "Sarah E.",
+      "last_name": "Parker",
+      "email": "Sarah.Parker@hklaw.com",
+      "title": "Partner",
+      "office": "Atlanta",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/parker-sarah-e",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 60,
+      "first_name": "Tanisha",
+      "last_name": "Pinkins",
+      "email": "Tanisha.Pinkins@hklaw.com",
+      "title": "Associate",
+      "office": "Atlanta",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/pinkins-tanisha",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 61,
+      "first_name": "Jeffrey",
+      "last_name": "Placker",
+      "email": "jeffrey.placker@hklaw.com",
+      "title": "Senior Counsel",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/placker-jeffrey",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Protection and Prosecution"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 62,
+      "first_name": "Scott D.",
+      "last_name": "Ponce",
+      "email": "Scott.Ponce@hklaw.com",
+      "title": "Partner",
+      "office": "Miami",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/ponce-scott-d",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 63,
+      "first_name": "Melissa",
+      "last_name": "Pregasen",
+      "email": "Melissa.Pregasen@hklaw.com",
+      "title": "Associate",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/pregasen-melissa",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 64,
+      "first_name": "Juan Esteban",
+      "last_name": "Quiroz",
+      "email": "Juan.Quiroz@hklaw.com",
+      "title": "Associate",
+      "office": "Bogot\u00e1",
+      "profileUrl": "https://www.hklaw.com/en/professionals/q/quiroz-juan-esteban",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 65,
+      "first_name": "Eduardo A.",
+      "last_name": "Ramos",
+      "email": "ed.ramos@hklaw.com",
+      "title": "Partner",
+      "office": "Miami",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/ramos-eduardo-a",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 66,
+      "first_name": "Kris",
+      "last_name": "Reed",
+      "email": "Kris.Reed@hklaw.com",
+      "title": "Partner",
+      "office": "Dallas",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/reed-kristopher",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 67,
+      "first_name": "David A.",
+      "last_name": "Robinson",
+      "email": "David.Robinson@hklaw.com",
+      "title": "Partner",
+      "office": "Newport Beach; San Francisco",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/robinson-david-a",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 68,
+      "first_name": "Danilo",
+      "last_name": "Romero Raad",
+      "email": "danilo.romero@hklaw.com",
+      "title": "Partner",
+      "office": "Bogot\u00e1",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/romero-raad-danilo",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 69,
+      "first_name": "Dawn",
+      "last_name": "Rudenko Albert",
+      "email": "Dawn.Rudenko@hklaw.com",
+      "title": "Partner",
+      "office": "Stamford",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/rudenko-albert-dawn",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 70,
+      "first_name": "Heath M.",
+      "last_name": "Sargeant",
+      "email": "Heath.Sargeant@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/sargeant-heath-m",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 71,
+      "first_name": "Allysan P.",
+      "last_name": "Scatterday",
+      "email": "Allysan.Scatterday@hklaw.com",
+      "title": "Associate",
+      "office": "Nashville",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/scatterday-ally",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 72,
+      "first_name": "Jacob W. S.",
+      "last_name": "Schneider",
+      "email": "Jacob.Schneider@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/schneider-jacob-w-s",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 73,
+      "first_name": "David C.",
+      "last_name": "Schulte",
+      "email": "David.Schulte@hklaw.com",
+      "title": "Partner",
+      "office": "Dallas",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/schulte-david-c",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 74,
+      "first_name": "Jeffrey R.",
+      "last_name": "Seul",
+      "email": "jeff.seul@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/seul-jeffrey-r",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 75,
+      "first_name": "Amy E.",
+      "last_name": "Simpson",
+      "email": "Amy.Simpson@hklaw.com",
+      "title": "Partner",
+      "office": "Century City",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/simpson-amy-e",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 76,
+      "first_name": "Sara",
+      "last_name": "Schretenthaler Staha",
+      "email": "Sara.Staha@hklaw.com",
+      "title": "Partner",
+      "office": "Dallas",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/staha-sara-a",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 77,
+      "first_name": "Leigh",
+      "last_name": "Stanfield",
+      "email": "Leigh.Stanfield@hklaw.com",
+      "title": "Associate",
+      "office": "Nashville",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/stanfield-morgan",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 78,
+      "first_name": "Will",
+      "last_name": "Sterling",
+      "email": "will.sterling@hklaw.com",
+      "title": "Partner",
+      "office": "San Francisco",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/sterling-william-e",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 79,
+      "first_name": "Kyle Bryce",
+      "last_name": "Straughan",
+      "email": "Kyle.Straughan@hklaw.com",
+      "title": "Partner",
+      "office": "Seattle",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/straughan-kyle",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 80,
+      "first_name": "Albert J.",
+      "last_name": "Sueiras",
+      "email": "Albert.Sueiras@hklaw.com",
+      "title": "Senior Counsel",
+      "office": "Miami",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/sueiras-albert",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 81,
+      "first_name": "Caroline J.",
+      "last_name": "Tanner",
+      "email": "caroline.tanner@hklaw.com",
+      "title": "Partner",
+      "office": "Atlanta",
+      "profileUrl": "https://www.hklaw.com/en/professionals/t/tanner-caroline-j",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 82,
+      "first_name": "Forrest Sunderman",
+      "last_name": "Tinnin",
+      "email": "Forrest.Tinnin@hklaw.com",
+      "title": "Associate",
+      "office": "Denver",
+      "profileUrl": "https://www.hklaw.com/en/professionals/t/tinnin-forrest",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Protection and Prosecution"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 83,
+      "first_name": "Jose Luis",
+      "last_name": "Villareal",
+      "email": "JoseLuis.Villareal@hklaw.com",
+      "title": "Senior Counsel",
+      "office": "Monterrey",
+      "profileUrl": "https://www.hklaw.com/en/professionals/v/villareal-jose-luis",
+      "classification": "Both",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 84,
+      "first_name": "Stacey H.",
+      "last_name": "Wang",
+      "email": "stacey.wang@hklaw.com",
+      "title": "Partner",
+      "office": "Los Angeles",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/wang-stacey-hsiang-chun",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 85,
+      "first_name": "Emmett",
+      "last_name": "Weindruch",
+      "email": "Emmett.Weindruch@hklaw.com",
+      "title": "Partner",
+      "office": "Charlotte",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/weindruch-f-emmett",
+      "classification": "Trademark",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Trademark"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 86,
+      "first_name": "Charles A.",
+      "last_name": "Weiss",
+      "email": "Charles.Weiss@hklaw.com",
+      "title": "Partner",
+      "office": "New York",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/weiss-charles-a",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 87,
+      "first_name": "Mark H.",
+      "last_name": "Whittenberger",
+      "email": "mark.whittenberger@hklaw.com",
+      "title": "Partner",
+      "office": "Boston",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/whittenberger-mark-h",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Protection and Prosecution"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 88,
+      "first_name": "Terry J.",
+      "last_name": "Wikberg",
+      "email": "Terry.Wikberg@hklaw.com",
+      "title": "Partner",
+      "office": "Washington, D.C.",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/wikberg-terry-j",
+      "classification": "Patent",
+      "evidencePractices": [
+        "Intellectual Property",
+        "Patent Litigation",
+        "Patent Protection and Prosecution"
+      ],
+      "itcOnlyNote": null
+    },
+    {
+      "index": 89,
+      "first_name": "Collins",
+      "last_name": "Yawe",
+      "email": "Collins.Yawe@hklaw.com",
+      "title": "Associate",
+      "office": "Dallas",
+      "profileUrl": "https://www.hklaw.com/en/professionals/y/yawe-collins",
+      "classification": "Neither",
+      "evidencePractices": [
+        "Intellectual Property"
+      ],
+      "itcOnlyNote": null
+    }
+  ]
+}

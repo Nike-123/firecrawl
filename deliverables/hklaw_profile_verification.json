@@ -1,0 +1,4171 @@
+{
+  "source": "https://www.hklaw.com/en/professionals?practice=97a32dbc-170e-4ef8-ad6d-2cc94a6450ef",
+  "profileHtmlFiles": 89,
+  "profilesChecked": 89,
+  "http200": 89,
+  "emailsMatched": 89,
+  "counts": {
+    "Neither": 35,
+    "Both": 20,
+    "Patent": 16,
+    "Trademark": 18
+  },
+  "mismatches": [],
+  "validated": true,
+  "people": [
+    {
+      "index": 1,
+      "name": "Shannon Armstrong",
+      "email": "shannon.armstrong@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/a/armstrong-shannon",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Healthcare Litigation",
+          "url": "/en/services/practices/healthcare/healthcare-litigation"
+        },
+        {
+          "name": "Sports Law",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/sports-law"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/001-armstrong-shannon.html"
+    },
+    {
+      "index": 2,
+      "name": "Danny Athenour",
+      "email": "danny.athenour@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/a/athenour-danny",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/002-athenour-danny.html"
+    },
+    {
+      "index": 3,
+      "name": "Jacob K. Baron",
+      "email": "jacob.baron@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/baron-jacob-k",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/003-baron-jacob-k.html"
+    },
+    {
+      "index": 4,
+      "name": "Daniel J. Barsky",
+      "email": "daniel.barsky@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/barsky-daniel-j",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/mergers-and-acquisitions"
+        },
+        {
+          "name": "Digital Assets and Blockchain Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/digital-assets-and-blockchain-technology"
+        },
+        {
+          "name": "Representations and Warranties Insurance",
+          "url": "/en/services/practices/corporate-transactions-and-finance/representations-and-warranties-insurance"
+        },
+        {
+          "name": "Marketing, Advertising and Sweepstakes",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/marketing-advertising-and-sweepstakes"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Artificial Intelligence Policy & Regulation",
+          "url": "/en/services/practices/regulatory-and-government-affairs/artificial-intelligence-policy-regulation"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/004-barsky-daniel-j.html"
+    },
+    {
+      "index": 5,
+      "name": "Courtney L. Batliner",
+      "email": "courtney.batliner@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/batliner-courtney-l",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/005-batliner-courtney-l.html"
+    },
+    {
+      "index": 6,
+      "name": "Neal N. Beaton",
+      "email": "neal.beaton@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/beaton-neal-n",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/mergers-and-acquisitions"
+        },
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "International and Cross-Border Transactions",
+          "url": "/en/services/practices/international-business-and-trade/international-and-cross-border-transactions"
+        },
+        {
+          "name": "Immigration",
+          "url": "/en/services/practices/international-business-and-trade/immigration"
+        },
+        {
+          "name": "Healthcare",
+          "url": "/en/services/practices/healthcare/healthcare"
+        },
+        {
+          "name": "Japan Practice",
+          "url": "/en/services/practices/international-business-and-trade/japan-practice"
+        },
+        {
+          "name": "Nordic: Finland and Scandinavia Practice",
+          "url": "/en/services/practices/international-business-and-trade/nordic-finland-and-scandinavia-practice"
+        },
+        {
+          "name": "International Practices",
+          "url": "/en/services/practices/international-business-and-trade/international-practices"
+        },
+        {
+          "name": "Embassies and Sovereign Governments",
+          "url": "/en/services/practices/international-business-and-trade/embassies-and-sovereign-governments"
+        },
+        {
+          "name": "Life Sciences",
+          "url": "/en/services/practices/life-sciences/life-sciences"
+        },
+        {
+          "name": "Cell and Gene Therapy",
+          "url": "/en/services/practices/life-sciences/cell-and-gene-therapy"
+        },
+        {
+          "name": "Medical Devices",
+          "url": "/en/services/practices/life-sciences/medical-devices"
+        },
+        {
+          "name": "Pharmaceuticals and Biotechnology",
+          "url": "/en/services/practices/life-sciences/pharmaceuticals-and-biotechnology"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/006-beaton-neal-n.html"
+    },
+    {
+      "index": 7,
+      "name": "Julian L. Bibb IV",
+      "email": "julian.bibb@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/bibb-julian",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Media",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/media"
+        },
+        {
+          "name": "Website Agreements and Domain Names",
+          "url": "/en/services/practices/intellectual-property/website-agreements-and-domain-names"
+        },
+        {
+          "name": "Digital Health",
+          "url": "/en/services/practices/healthcare/digital-health"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Outsourcing and Technology Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/outsourcing-and-technology-transactions"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/007-bibb-julian.html"
+    },
+    {
+      "index": 8,
+      "name": "Paul Bond",
+      "email": "paul.bond@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/bond-paul",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Media",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/media"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Consumer Protection Defense and Compliance",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/consumer-protection-defense-and-compliance"
+        },
+        {
+          "name": "Financial Services Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/financial-services-litigation"
+        },
+        {
+          "name": "TCPA Class Action Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/tcpa-class-action-litigation"
+        },
+        {
+          "name": "Marketing, Advertising and Sweepstakes",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/marketing-advertising-and-sweepstakes"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/008-bond-paul.html"
+    },
+    {
+      "index": 9,
+      "name": "Nick Boyd",
+      "email": "nicholas.boyd@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/boyd-nicholas",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Appellate",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/appellate"
+        },
+        {
+          "name": "Education",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/education"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/009-boyd-nicholas.html"
+    },
+    {
+      "index": 10,
+      "name": "Thomas W. Brooke",
+      "email": "thomas.brooke@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/b/brooke-thomas-w",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Sports Law",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/sports-law"
+        },
+        {
+          "name": "Marketing, Advertising and Sweepstakes",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/marketing-advertising-and-sweepstakes"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/010-brooke-thomas-w.html"
+    },
+    {
+      "index": 11,
+      "name": "Lauren Caverly",
+      "email": "lauren.caverly@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/caverly-lauren",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "HIPAA and Healthcare Privacy",
+          "url": "/en/services/practices/healthcare/hipaa-and-healthcare-privacy"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/011-caverly-lauren.html"
+    },
+    {
+      "index": 12,
+      "name": "Ken Chang",
+      "email": "ken.chang@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/chang-kenneth",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "International Practices",
+          "url": "/en/services/practices/international-business-and-trade/international-practices"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/012-chang-kenneth.html"
+    },
+    {
+      "index": 13,
+      "name": "Brian J. Colandreo",
+      "email": "brian.colandreo@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/colandreo-brian-j",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Autonomous Transportation",
+          "url": "/en/services/practices/transportation/autonomous-transportation"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/013-colandreo-brian-j.html"
+    },
+    {
+      "index": 14,
+      "name": "John David Colter Garza",
+      "email": "john.colter@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/colter-garza-john-david",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Latin America Practice",
+          "url": "/en/services/practices/latin-america/latin-america-practice"
+        },
+        {
+          "name": "Mexico Practice",
+          "url": "/en/services/practices/latin-america/mexico-practice"
+        },
+        {
+          "name": "Joint Ventures",
+          "url": "/en/services/practices/corporate-transactions-and-finance/joint-ventures"
+        },
+        {
+          "name": "Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/mergers-and-acquisitions"
+        },
+        {
+          "name": "Corporate Governance",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-governance"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/014-colter-garza-john-david.html"
+    },
+    {
+      "index": 15,
+      "name": "Vito A. Costanzo",
+      "email": "vito.costanzo@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/costanzo-vito-a",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Wealth Planning and Preservation",
+          "url": "/en/services/practices/private-wealth-services/wealth-planning-and-preservation"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/015-costanzo-vito-a.html"
+    },
+    {
+      "index": 16,
+      "name": "Matthew C. Cox",
+      "email": "matt.cox@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/c/cox-matthew",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Agriculture & Food Policy",
+          "url": "/en/services/practices/regulatory-and-government-affairs/agriculture-and-food-policy"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Emerging Companies",
+          "url": "/en/services/practices/corporate-transactions-and-finance/emerging-companies"
+        },
+        {
+          "name": "Digital Health",
+          "url": "/en/services/practices/healthcare/digital-health"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Clinical Research",
+          "url": "/en/services/practices/healthcare/clinical-research"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/016-cox-matthew.html"
+    },
+    {
+      "index": 17,
+      "name": "Morgan J. Delabar",
+      "email": "morgan.delabar@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/delabar-morgan",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/017-delabar-morgan.html"
+    },
+    {
+      "index": 18,
+      "name": "Shardul Desai",
+      "email": "shardul.desai@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/desai-shardul",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "White Collar Defense and Investigations",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/white-collar-defense-and-investigations"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Autonomous Transportation",
+          "url": "/en/services/practices/transportation/autonomous-transportation"
+        },
+        {
+          "name": "Financial Investigations",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/financial-investigations"
+        },
+        {
+          "name": "Risk and Crisis Management",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/risk-and-crisis-management"
+        },
+        {
+          "name": "Environmental, Social and Governance (ESG)",
+          "url": "/en/services/practices/corporate-transactions-and-finance/environmental-social-and-governance-esg"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Securities Enforcement Defense",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/securities-enforcement-defense"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/018-desai-shardul.html"
+    },
+    {
+      "index": 19,
+      "name": "Adrienne E. Dominguez",
+      "email": "adrienne.dominguez@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/dominguez-adrienne-e",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Aviation",
+          "url": "/en/services/practices/transportation/aviation"
+        },
+        {
+          "name": "Representations and Warranties Insurance",
+          "url": "/en/services/practices/corporate-transactions-and-finance/representations-and-warranties-insurance"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/019-dominguez-adrienne-e.html"
+    },
+    {
+      "index": 20,
+      "name": "Kirsten Donaldson",
+      "email": "kirsten.donaldson@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/donaldson-kirsten-elizabeth",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Public Policy & Regulation",
+          "url": "/en/services/practices/regulatory-and-government-affairs/public-policy-regulation"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Federal Practice",
+          "url": "/en/services/practices/regulatory-and-government-affairs/federal-practice"
+        },
+        {
+          "name": "Media",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/media"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Marketing, Advertising and Sweepstakes",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/marketing-advertising-and-sweepstakes"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/020-donaldson-kirsten-elizabeth.html"
+    },
+    {
+      "index": 21,
+      "name": "R. David Donoghue",
+      "email": "david.donoghue@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/d/donoghue-r-david",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Aviation",
+          "url": "/en/services/practices/transportation/aviation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Autonomous Transportation",
+          "url": "/en/services/practices/transportation/autonomous-transportation"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Sports Law",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/sports-law"
+        },
+        {
+          "name": "Gaming",
+          "url": "/en/services/practices/regulatory-and-government-affairs/gaming"
+        },
+        {
+          "name": "Marketing, Advertising and Sweepstakes",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/marketing-advertising-and-sweepstakes"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/021-donoghue-r-david.html"
+    },
+    {
+      "index": 22,
+      "name": "Robert P. Felber Jr.",
+      "email": "robert.felber@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/f/felber-robert",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Website Agreements and Domain Names",
+          "url": "/en/services/practices/intellectual-property/website-agreements-and-domain-names"
+        },
+        {
+          "name": "Franchise",
+          "url": "/en/services/practices/corporate-transactions-and-finance/franchise"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/022-felber-robert.html"
+    },
+    {
+      "index": 23,
+      "name": "Mark H. Francis",
+      "email": "mark.francis@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/f/francis-mark-h",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Outsourcing and Technology Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/outsourcing-and-technology-transactions"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Healthcare",
+          "url": "/en/services/practices/healthcare/healthcare"
+        },
+        {
+          "name": "Financial Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/financial-services"
+        },
+        {
+          "name": "Israel Practice",
+          "url": "/en/services/practices/international-business-and-trade/israel-practice"
+        },
+        {
+          "name": "Digital Health",
+          "url": "/en/services/practices/healthcare/digital-health"
+        },
+        {
+          "name": "Gaming",
+          "url": "/en/services/practices/regulatory-and-government-affairs/gaming"
+        },
+        {
+          "name": "Quantum Computing",
+          "url": "/en/services/practices/technology-and-cybersecurity/quantum-computing"
+        },
+        {
+          "name": "Marketing, Advertising and Sweepstakes",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/marketing-advertising-and-sweepstakes"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/023-francis-mark-h.html"
+    },
+    {
+      "index": 24,
+      "name": "Anthony J. Fuga",
+      "email": "anthony.fuga@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/f/fuga-anthony-j",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Autonomous Transportation",
+          "url": "/en/services/practices/transportation/autonomous-transportation"
+        },
+        {
+          "name": "Gaming",
+          "url": "/en/services/practices/regulatory-and-government-affairs/gaming"
+        },
+        {
+          "name": "Food and Beverage Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/food-and-beverage-litigation"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/024-fuga-anthony-j.html"
+    },
+    {
+      "index": 25,
+      "name": "Mark T. Goracke",
+      "email": "mark.goracke@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/g/goracke-mark-t",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/025-goracke-mark-t.html"
+    },
+    {
+      "index": 26,
+      "name": "Ted Habermann",
+      "email": "ted.habermann@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/habermann-ted",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Emerging Companies",
+          "url": "/en/services/practices/corporate-transactions-and-finance/emerging-companies"
+        },
+        {
+          "name": "Franchise",
+          "url": "/en/services/practices/corporate-transactions-and-finance/franchise"
+        },
+        {
+          "name": "Hospitality",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/hospitality"
+        },
+        {
+          "name": "Retail Development and Leasing",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/retail-development-and-leasing"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Clear Diligence",
+          "url": "/en/services/practices/corporate-transactions-and-finance/clear-diligence"
+        },
+        {
+          "name": "Food and Beverage Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/food-and-beverage-litigation"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/026-habermann-ted.html"
+    },
+    {
+      "index": 27,
+      "name": "Theodore F. Hanselman",
+      "email": "theodore.hanselman@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/hanselman-theodore-f",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/mergers-and-acquisitions"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "Emerging Companies",
+          "url": "/en/services/practices/corporate-transactions-and-finance/emerging-companies"
+        },
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Education",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/education"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/027-hanselman-theodore-f.html"
+    },
+    {
+      "index": 28,
+      "name": "Nicholas M. Hasenfus",
+      "email": "nicholas.hasenfus@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/hasenfus-nicholas-m",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Transit",
+          "url": "/en/services/practices/transportation/transit"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Life Sciences Transactions",
+          "url": "/en/services/practices/life-sciences/life-sciences-transactions"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/028-hasenfus-nicholas-m.html"
+    },
+    {
+      "index": 29,
+      "name": "Robert S. Hill",
+      "email": "robert.hill@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/hill-robert-s",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Financial Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/financial-services"
+        },
+        {
+          "name": "Digital Health",
+          "url": "/en/services/practices/healthcare/digital-health"
+        },
+        {
+          "name": "Antitrust",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/antitrust"
+        },
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "Representations and Warranties Insurance",
+          "url": "/en/services/practices/corporate-transactions-and-finance/representations-and-warranties-insurance"
+        },
+        {
+          "name": "Product Liability \u2013 Life Sciences",
+          "url": "/en/services/practices/life-sciences/product-liability-life-sciences"
+        },
+        {
+          "name": "Quantum Computing",
+          "url": "/en/services/practices/technology-and-cybersecurity/quantum-computing"
+        },
+        {
+          "name": "Marketing, Advertising and Sweepstakes",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/marketing-advertising-and-sweepstakes"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Life Sciences Litigation",
+          "url": "/en/services/practices/life-sciences/life-sciences-litigation"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/029-hill-robert-s.html"
+    },
+    {
+      "index": 30,
+      "name": "Allia Howard",
+      "email": "allia.howard@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/howard-allia",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Sports Law",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/sports-law"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Food and Beverage Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/food-and-beverage-litigation"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/030-howard-allia.html"
+    },
+    {
+      "index": 31,
+      "name": "Lisa Howley",
+      "email": "lisa.howley@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/howley-lisa",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Securities Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/securities-litigation"
+        },
+        {
+          "name": "International and Cross-Border Transactions",
+          "url": "/en/services/practices/international-business-and-trade/international-and-cross-border-transactions"
+        },
+        {
+          "name": "Construction",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/construction"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Shareholder Rights, Relations and Dispute Resolution",
+          "url": "/en/services/practices/corporate-transactions-and-finance/shareholder-rights-relations-and-dispute-resolutio"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Political Law and Government Ethics",
+          "url": "/en/services/practices/regulatory-and-government-affairs/political-law-and-government-ethics"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/031-howley-lisa.html"
+    },
+    {
+      "index": 32,
+      "name": "Bart Huffman",
+      "email": "bart.huffman@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/h/huffman-bart",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Risk and Crisis Management",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/risk-and-crisis-management"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/032-huffman-bart.html"
+    },
+    {
+      "index": 33,
+      "name": "Stephen J. Jeffries",
+      "email": "stephen.jeffries@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/j/jeffries-stephen-j",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/033-jeffries-stephen-j.html"
+    },
+    {
+      "index": 34,
+      "name": "Robert J. Kaler",
+      "email": "robert.kaler@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/k/kaler-robert-j",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "International Arbitration and Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/international-arbitration-and-litigation"
+        },
+        {
+          "name": "Construction",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/construction"
+        },
+        {
+          "name": "Financial Services Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/financial-services-litigation"
+        },
+        {
+          "name": "Antitrust",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/antitrust"
+        },
+        {
+          "name": "Appellate",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/appellate"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Healthcare Litigation",
+          "url": "/en/services/practices/healthcare/healthcare-litigation"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Regulatory and Federal Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/regulatory-and-federal-litigation"
+        },
+        {
+          "name": "Securities Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/securities-litigation"
+        },
+        {
+          "name": "Consumer Protection Defense and Compliance",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/consumer-protection-defense-and-compliance"
+        },
+        {
+          "name": "Representations and Warranties Insurance",
+          "url": "/en/services/practices/corporate-transactions-and-finance/representations-and-warranties-insurance"
+        },
+        {
+          "name": "Life Sciences",
+          "url": "/en/services/practices/life-sciences/life-sciences"
+        },
+        {
+          "name": "Life Sciences Litigation",
+          "url": "/en/services/practices/life-sciences/life-sciences-litigation"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/034-kaler-robert-j.html"
+    },
+    {
+      "index": 35,
+      "name": "Gordon P. Katz",
+      "email": "gordon.katz@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/k/katz-gordon-p",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Real Estate Disputes and Advocacy",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/real-estate-disputes-and-advocacy"
+        },
+        {
+          "name": "Education",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/education"
+        },
+        {
+          "name": "Private Client Dispute Resolution",
+          "url": "/en/services/practices/private-wealth-services/private-client-dispute-resolution"
+        },
+        {
+          "name": "Financial Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/financial-services"
+        },
+        {
+          "name": "Hospitality",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/hospitality"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Media",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/media"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/035-katz-gordon-p.html"
+    },
+    {
+      "index": 36,
+      "name": "Joshua C. Krumholz",
+      "email": "joshua.krumholz@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/k/krumholz-joshua-c",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Nordic: Finland and Scandinavia Practice",
+          "url": "/en/services/practices/international-business-and-trade/nordic-finland-and-scandinavia-practice"
+        },
+        {
+          "name": "Risk and Crisis Management",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/risk-and-crisis-management"
+        },
+        {
+          "name": "Digital Health",
+          "url": "/en/services/practices/healthcare/digital-health"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/036-krumholz-joshua-c.html"
+    },
+    {
+      "index": 37,
+      "name": "Ezra Laemmle",
+      "email": "ezra.laemmle@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/laemmle-ezra",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Product Liability",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/product-liability"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/037-laemmle-ezra.html"
+    },
+    {
+      "index": 38,
+      "name": "Ruth L. Lansner",
+      "email": "ruth.lansner@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/lansner-ruth-l",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/mergers-and-acquisitions"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Emerging Companies",
+          "url": "/en/services/practices/corporate-transactions-and-finance/emerging-companies"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "International and Cross-Border Transactions",
+          "url": "/en/services/practices/international-business-and-trade/international-and-cross-border-transactions"
+        },
+        {
+          "name": "Structured Finance and Securitization",
+          "url": "/en/services/practices/corporate-transactions-and-finance/structured-finance-and-securitization"
+        },
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/038-lansner-ruth-l.html"
+    },
+    {
+      "index": 39,
+      "name": "H. Harold Lee",
+      "email": "harold.lee@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/lee-hwi-harold",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Korea Practice",
+          "url": "/en/services/practices/international-business-and-trade/korea-practice"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "Gaming",
+          "url": "/en/services/practices/regulatory-and-government-affairs/gaming"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/039-lee-hwi-harold.html"
+    },
+    {
+      "index": 40,
+      "name": "Ryan Letson",
+      "email": "ryan.letson@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/letson-ryan",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Government Contracts",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/government-contracts"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Drone Practice",
+          "url": "/en/services/practices/transportation/drone-practice"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/040-letson-ryan.html"
+    },
+    {
+      "index": 41,
+      "name": "Camila Lopez",
+      "email": "camila.lopez@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/lopez-camila",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Colombia Practice",
+          "url": "/en/services/practices/latin-america/colombia-practice"
+        },
+        {
+          "name": "International and Cross-Border Transactions",
+          "url": "/en/services/practices/international-business-and-trade/international-and-cross-border-transactions"
+        },
+        {
+          "name": "Latin America Practice",
+          "url": "/en/services/practices/latin-america/latin-america-practice"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/041-lopez-camila.html"
+    },
+    {
+      "index": 42,
+      "name": "Sam J. Louis",
+      "email": "samuel.louis@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/louis-samuel",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Healthcare",
+          "url": "/en/services/practices/healthcare/healthcare"
+        },
+        {
+          "name": "Healthcare Litigation",
+          "url": "/en/services/practices/healthcare/healthcare-litigation"
+        },
+        {
+          "name": "White Collar Defense and Investigations",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/white-collar-defense-and-investigations"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Environmental, Social and Governance (ESG)",
+          "url": "/en/services/practices/corporate-transactions-and-finance/environmental-social-and-governance-esg"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "Healthcare Government Investigations and Audits",
+          "url": "/en/services/practices/healthcare/healthcare-government-investigations-and-audits"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/042-louis-samuel.html"
+    },
+    {
+      "index": 43,
+      "name": "Allison M. Lucier",
+      "email": "allison.lucier@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/l/lucier-allison-m",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/043-lucier-allison-m.html"
+    },
+    {
+      "index": 44,
+      "name": "Ieuan G. Mahony",
+      "email": "ieuan.mahony@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mahony-ieuan-g",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Education",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/education"
+        },
+        {
+          "name": "Cyber Liability Insurance",
+          "url": "/en/services/practices/technology-and-cybersecurity/cyber-liability-insurance"
+        },
+        {
+          "name": "Digital Assets and Blockchain Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/digital-assets-and-blockchain-technology"
+        },
+        {
+          "name": "Digital Health",
+          "url": "/en/services/practices/healthcare/digital-health"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Financial Services Regulations",
+          "url": "/en/services/practices/corporate-transactions-and-finance/financial-services-regulations"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/044-mahony-ieuan-g.html"
+    },
+    {
+      "index": 45,
+      "name": "J. Allen Maines",
+      "email": "allen.maines@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/maines-j-allen",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Securities Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/securities-litigation"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Consumer Protection Defense and Compliance",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/consumer-protection-defense-and-compliance"
+        },
+        {
+          "name": "Financial Services Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/financial-services-litigation"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/045-maines-j-allen.html"
+    },
+    {
+      "index": 46,
+      "name": "Ji Mao",
+      "email": "ji.mao@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mao-ji",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Healthcare",
+          "url": "/en/services/practices/healthcare/healthcare"
+        },
+        {
+          "name": "Medical Devices",
+          "url": "/en/services/practices/life-sciences/medical-devices"
+        },
+        {
+          "name": "Pharmaceuticals and Biotechnology",
+          "url": "/en/services/practices/life-sciences/pharmaceuticals-and-biotechnology"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/046-mao-ji.html"
+    },
+    {
+      "index": 47,
+      "name": "Christie Masanka",
+      "email": "christie.masanka@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/masanka-christie",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/047-masanka-christie.html"
+    },
+    {
+      "index": 48,
+      "name": "Mark Masutani",
+      "email": "mark.masutani@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/masutani-mark",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/048-masutani-mark.html"
+    },
+    {
+      "index": 49,
+      "name": "Farris Suhail Matariyeh",
+      "email": "farris.matariyeh@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/matariyeh-farris-suhail",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/049-matariyeh-farris-suhail.html"
+    },
+    {
+      "index": 50,
+      "name": "Adam D. Matherly",
+      "email": "adam.matherly@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/matherly-adam",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Emerging Companies",
+          "url": "/en/services/practices/corporate-transactions-and-finance/emerging-companies"
+        },
+        {
+          "name": "Venture Capital",
+          "url": "/en/services/practices/corporate-transactions-and-finance/venture-capital"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/mergers-and-acquisitions"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Financial Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/financial-services"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/050-matherly-adam.html"
+    },
+    {
+      "index": 51,
+      "name": "Ted Mayle",
+      "email": "edward.mayle@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mayle-edward",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Healthcare",
+          "url": "/en/services/practices/healthcare/healthcare"
+        },
+        {
+          "name": "Medical Devices",
+          "url": "/en/services/practices/life-sciences/medical-devices"
+        },
+        {
+          "name": "Pharmaceuticals and Biotechnology",
+          "url": "/en/services/practices/life-sciences/pharmaceuticals-and-biotechnology"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/051-mayle-edward.html"
+    },
+    {
+      "index": 52,
+      "name": "Dina McKenney",
+      "email": "dina.mckenney@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mckenney-dina-w",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Appellate",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/appellate"
+        },
+        {
+          "name": "Healthcare Litigation",
+          "url": "/en/services/practices/healthcare/healthcare-litigation"
+        },
+        {
+          "name": "Antitrust",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/antitrust"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Oil and Gas",
+          "url": "/en/services/practices/energy/oil-and-gas"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "International Arbitration and Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/international-arbitration-and-litigation"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/052-mckenney-dina-w.html"
+    },
+    {
+      "index": 53,
+      "name": "Mark S. Melodia",
+      "email": "mark.melodia@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/melodia-mark-s",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Consumer Protection Defense and Compliance",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/consumer-protection-defense-and-compliance"
+        },
+        {
+          "name": "Healthcare",
+          "url": "/en/services/practices/healthcare/healthcare"
+        },
+        {
+          "name": "Financial Services Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/financial-services-litigation"
+        },
+        {
+          "name": "Digital Health",
+          "url": "/en/services/practices/healthcare/digital-health"
+        },
+        {
+          "name": "Environmental, Social and Governance (ESG)",
+          "url": "/en/services/practices/corporate-transactions-and-finance/environmental-social-and-governance-esg"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Gaming",
+          "url": "/en/services/practices/regulatory-and-government-affairs/gaming"
+        },
+        {
+          "name": "Marketing, Advertising and Sweepstakes",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/marketing-advertising-and-sweepstakes"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/053-melodia-mark-s.html"
+    },
+    {
+      "index": 54,
+      "name": "Judith M. Mercier",
+      "email": "judy.mercier@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/m/mercier-judith-m",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Financial Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/financial-services"
+        },
+        {
+          "name": "Financial Services Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/financial-services-litigation"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Consumer Protection Defense and Compliance",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/consumer-protection-defense-and-compliance"
+        },
+        {
+          "name": "TCPA Class Action Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/tcpa-class-action-litigation"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Media",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/media"
+        },
+        {
+          "name": "Sports Law",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/sports-law"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/054-mercier-judith-m.html"
+    },
+    {
+      "index": 55,
+      "name": "Dan Neustadt",
+      "email": "dan.neustadt@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/n/neustadt-daniel-c",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Sports Law",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/sports-law"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/055-neustadt-daniel-c.html"
+    },
+    {
+      "index": 56,
+      "name": "John C. Nix",
+      "email": "john.nix@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/n/nix-john",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/056-nix-john.html"
+    },
+    {
+      "index": 57,
+      "name": "William Howard Oliver III",
+      "email": "william.oliver@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/o/oliver-william",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/057-oliver-william.html"
+    },
+    {
+      "index": 58,
+      "name": "Nathan T. Paine",
+      "email": "nathan.paine@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/paine-nathan",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/058-paine-nathan.html"
+    },
+    {
+      "index": 59,
+      "name": "Sarah E. Parker",
+      "email": "sarah.parker@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/parker-sarah-e",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Outsourcing and Technology Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/outsourcing-and-technology-transactions"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        },
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/059-parker-sarah-e.html"
+    },
+    {
+      "index": 60,
+      "name": "Tanisha Pinkins",
+      "email": "tanisha.pinkins@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/pinkins-tanisha",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/mergers-and-acquisitions"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Sports Law",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/sports-law"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/060-pinkins-tanisha.html"
+    },
+    {
+      "index": 61,
+      "name": "Jeffrey Placker",
+      "email": "jeffrey.placker@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/placker-jeffrey",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/061-placker-jeffrey.html"
+    },
+    {
+      "index": 62,
+      "name": "Scott D. Ponce",
+      "email": "scott.ponce@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/ponce-scott-d",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Media",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/media"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Cruise Lines and Yachts",
+          "url": "/en/services/practices/transportation/cruise-lines-and-yachts"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Sports Law",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/sports-law"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/062-ponce-scott-d.html"
+    },
+    {
+      "index": 63,
+      "name": "Melissa Pregasen",
+      "email": "melissa.pregasen@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/p/pregasen-melissa",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/063-pregasen-melissa.html"
+    },
+    {
+      "index": 64,
+      "name": "Juan Esteban Quiroz",
+      "email": "juan.quiroz@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/q/quiroz-juan-esteban",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/064-quiroz-juan-esteban.html"
+    },
+    {
+      "index": 65,
+      "name": "Eduardo A. Ramos",
+      "email": "ed.ramos@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/ramos-eduardo-a",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "International Arbitration and Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/international-arbitration-and-litigation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Private Client Dispute Resolution",
+          "url": "/en/services/practices/private-wealth-services/private-client-dispute-resolution"
+        },
+        {
+          "name": "Latin America Practice",
+          "url": "/en/services/practices/latin-america/latin-america-practice"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/065-ramos-eduardo-a.html"
+    },
+    {
+      "index": 66,
+      "name": "Kris Reed",
+      "email": "kris.reed@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/reed-kristopher",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/066-reed-kristopher.html"
+    },
+    {
+      "index": 67,
+      "name": "David A. Robinson",
+      "email": "david.robinson@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/robinson-david-a",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Healthcare Litigation",
+          "url": "/en/services/practices/healthcare/healthcare-litigation"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Product Liability",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/product-liability"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Corporate Governance",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-governance"
+        },
+        {
+          "name": "Real Estate",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/real-estate"
+        },
+        {
+          "name": "Environment",
+          "url": "/en/services/practices/environment/environment"
+        },
+        {
+          "name": "Joint Ventures",
+          "url": "/en/services/practices/corporate-transactions-and-finance/joint-ventures"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/067-robinson-david-a.html"
+    },
+    {
+      "index": 68,
+      "name": "Danilo Romero Raad",
+      "email": "danilo.romero@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/romero-raad-danilo",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        },
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Antitrust",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/antitrust"
+        },
+        {
+          "name": "Colombia Practice",
+          "url": "/en/services/practices/latin-america/colombia-practice"
+        },
+        {
+          "name": "Latin America Practice",
+          "url": "/en/services/practices/latin-america/latin-america-practice"
+        },
+        {
+          "name": "Israel Practice",
+          "url": "/en/services/practices/international-business-and-trade/israel-practice"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Healthcare",
+          "url": "/en/services/practices/healthcare/healthcare"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/068-romero-raad-danilo.html"
+    },
+    {
+      "index": 69,
+      "name": "Dawn Rudenko Albert",
+      "email": "dawn.rudenko@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/r/rudenko-albert-dawn",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Fashion, Beauty and Wellness",
+          "url": "/en/services/practices/corporate-transactions-and-finance/fashion-beauty-and-wellness"
+        },
+        {
+          "name": "Consumer Products Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/consumer-products-mergers-and-acquisitions"
+        },
+        {
+          "name": "Food and Beverage Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/food-and-beverage-litigation"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/069-rudenko-albert-dawn.html"
+    },
+    {
+      "index": 70,
+      "name": "Heath M. Sargeant",
+      "email": "heath.sargeant@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/sargeant-heath-m",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/070-sargeant-heath-m.html"
+    },
+    {
+      "index": 71,
+      "name": "Allysan P. Scatterday",
+      "email": "allysan.scatterday@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/scatterday-ally",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Website Agreements and Domain Names",
+          "url": "/en/services/practices/intellectual-property/website-agreements-and-domain-names"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/071-scatterday-ally.html"
+    },
+    {
+      "index": 72,
+      "name": "Jacob W. S. Schneider",
+      "email": "jacob.schneider@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/schneider-jacob-w-s",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "E-Commerce",
+          "url": "/en/services/practices/technology-and-cybersecurity/ecommerce"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Digital Assets and Blockchain Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/digital-assets-and-blockchain-technology"
+        },
+        {
+          "name": "Quantum Computing",
+          "url": "/en/services/practices/technology-and-cybersecurity/quantum-computing"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/072-schneider-jacob-w-s.html"
+    },
+    {
+      "index": 73,
+      "name": "David C. Schulte",
+      "email": "david.schulte@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/schulte-david-c",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Financial Services Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/financial-services-litigation"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Environmental Litigation",
+          "url": "/en/services/practices/environment/environmental-litigation"
+        },
+        {
+          "name": "Product Liability",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/product-liability"
+        },
+        {
+          "name": "Real Estate",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/real-estate"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/073-schulte-david-c.html"
+    },
+    {
+      "index": 74,
+      "name": "Jeffrey R. Seul",
+      "email": "jeff.seul@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/seul-jeffrey-r",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Corporate Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-services"
+        },
+        {
+          "name": "Corporate Governance",
+          "url": "/en/services/practices/corporate-transactions-and-finance/corporate-governance"
+        },
+        {
+          "name": "Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/mergers-and-acquisitions"
+        },
+        {
+          "name": "Emerging Companies",
+          "url": "/en/services/practices/corporate-transactions-and-finance/emerging-companies"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Autonomous Transportation",
+          "url": "/en/services/practices/transportation/autonomous-transportation"
+        },
+        {
+          "name": "Energy Technology",
+          "url": "/en/services/practices/energy/energy-technology"
+        },
+        {
+          "name": "PropTech (Property Technology)",
+          "url": "/en/services/practices/technology-and-cybersecurity/proptech-property-technology"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Insurance Technology (InsurTech)",
+          "url": "/en/services/practices/corporate-transactions-and-finance/insurance-technology"
+        },
+        {
+          "name": "Legal Services Transactions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/legal-services-transactions"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/074-seul-jeffrey-r.html"
+    },
+    {
+      "index": 75,
+      "name": "Amy E. Simpson",
+      "email": "amy.simpson@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/simpson-amy-e",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Digital Assets and Blockchain Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/digital-assets-and-blockchain-technology"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/075-simpson-amy-e.html"
+    },
+    {
+      "index": 76,
+      "name": "Sara Schretenthaler Staha",
+      "email": "sara.staha@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/staha-sara-a",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Labor and Employment",
+          "url": "/en/services/practices/labor-employment-and-benefits/labor-and-employment"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Franchise",
+          "url": "/en/services/practices/corporate-transactions-and-finance/franchise"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Private Equity",
+          "url": "/en/services/practices/corporate-transactions-and-finance/private-equity"
+        },
+        {
+          "name": "Representations and Warranties Insurance",
+          "url": "/en/services/practices/corporate-transactions-and-finance/representations-and-warranties-insurance"
+        },
+        {
+          "name": "Cell and Gene Therapy",
+          "url": "/en/services/practices/life-sciences/cell-and-gene-therapy"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/076-staha-sara-a.html"
+    },
+    {
+      "index": 77,
+      "name": "Leigh Stanfield",
+      "email": "leigh.stanfield@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/stanfield-morgan",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Media",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/media"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Retail Development and Leasing",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/retail-development-and-leasing"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Data Strategy, Security & Privacy",
+          "url": "/en/services/practices/technology-and-cybersecurity/data-strategy-security-and-privacy"
+        },
+        {
+          "name": "Digital Health",
+          "url": "/en/services/practices/healthcare/digital-health"
+        },
+        {
+          "name": "Clinical Research",
+          "url": "/en/services/practices/healthcare/clinical-research"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/077-stanfield-morgan.html"
+    },
+    {
+      "index": 78,
+      "name": "Will Sterling",
+      "email": "will.sterling@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/sterling-william-e",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "West Coast Land Use and Environment",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/west-coast-land-use-and-environment"
+        },
+        {
+          "name": "Land Use and Government",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/land-use-and-government"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Trade Secrets and Restrictive Covenants",
+          "url": "/en/services/practices/labor-employment-and-benefits/trade-secrets-and-restrictive-covenants"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/078-sterling-william-e.html"
+    },
+    {
+      "index": 79,
+      "name": "Kyle Bryce Straughan",
+      "email": "kyle.straughan@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/straughan-kyle",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "url": "/en/services/practices/technology-and-cybersecurity/artificial-intelligence"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Website Agreements and Domain Names",
+          "url": "/en/services/practices/intellectual-property/website-agreements-and-domain-names"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/079-straughan-kyle.html"
+    },
+    {
+      "index": 80,
+      "name": "Albert J. Sueiras",
+      "email": "albert.sueiras@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/s/sueiras-albert",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Mergers and Acquisitions",
+          "url": "/en/services/practices/corporate-transactions-and-finance/mergers-and-acquisitions"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Digital Health",
+          "url": "/en/services/practices/healthcare/digital-health"
+        },
+        {
+          "name": "Emerging Companies",
+          "url": "/en/services/practices/corporate-transactions-and-finance/emerging-companies"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Medical Devices",
+          "url": "/en/services/practices/life-sciences/medical-devices"
+        },
+        {
+          "name": "Pharmaceuticals and Biotechnology",
+          "url": "/en/services/practices/life-sciences/pharmaceuticals-and-biotechnology"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/080-sueiras-albert.html"
+    },
+    {
+      "index": 81,
+      "name": "Caroline J. Tanner",
+      "email": "caroline.tanner@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/t/tanner-caroline-j",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Product Liability",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/product-liability"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Emerging Contaminants and PFAS",
+          "url": "/en/services/practices/environment/emerging-contaminants-and-pfas"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/081-tanner-caroline-j.html"
+    },
+    {
+      "index": 82,
+      "name": "Forrest Sunderman Tinnin",
+      "email": "forrest.tinnin@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/t/tinnin-forrest",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/082-tinnin-forrest.html"
+    },
+    {
+      "index": 83,
+      "name": "Jose Luis Villareal",
+      "email": "joseluis.villareal@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/v/villareal-jose-luis",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "International and Cross-Border Transactions",
+          "url": "/en/services/practices/international-business-and-trade/international-and-cross-border-transactions"
+        },
+        {
+          "name": "Latin America Practice",
+          "url": "/en/services/practices/latin-america/latin-america-practice"
+        },
+        {
+          "name": "Mexico Practice",
+          "url": "/en/services/practices/latin-america/mexico-practice"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Copyright",
+          "url": "/en/services/practices/intellectual-property/copyright"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Structured Finance and Securitization",
+          "url": "/en/services/practices/corporate-transactions-and-finance/structured-finance-and-securitization"
+        },
+        {
+          "name": "Banking Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/banking-law"
+        },
+        {
+          "name": "Financial Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/financial-services"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        }
+      ],
+      "classification": "Both",
+      "deliveredClassification": "Both",
+      "matches": true,
+      "profileFile": "hklaw/profiles/083-villareal-jose-luis.html"
+    },
+    {
+      "index": 84,
+      "name": "Stacey H. Wang",
+      "email": "stacey.wang@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/wang-stacey-hsiang-chun",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Appellate",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/appellate"
+        },
+        {
+          "name": "Product Liability",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/product-liability"
+        },
+        {
+          "name": "Class Action Litigation and Arbitration",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/class-action-litigation-and-arbitration"
+        },
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Securities Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/securities-litigation"
+        },
+        {
+          "name": "White Collar Defense and Investigations",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/white-collar-defense-and-investigations"
+        },
+        {
+          "name": "Consumer Protection Defense and Compliance",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/consumer-protection-defense-and-compliance"
+        },
+        {
+          "name": "Compliance Services",
+          "url": "/en/services/practices/corporate-transactions-and-finance/compliance-services"
+        },
+        {
+          "name": "Entertainment Law",
+          "url": "/en/services/practices/corporate-transactions-and-finance/entertainment-law"
+        },
+        {
+          "name": "Representations and Warranties Insurance",
+          "url": "/en/services/practices/corporate-transactions-and-finance/representations-and-warranties-insurance"
+        },
+        {
+          "name": "Gaming",
+          "url": "/en/services/practices/regulatory-and-government-affairs/gaming"
+        },
+        {
+          "name": "Marketing, Advertising and Sweepstakes",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/marketing-advertising-and-sweepstakes"
+        },
+        {
+          "name": "Food and Beverage Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/food-and-beverage-litigation"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/084-wang-stacey-hsiang-chun.html"
+    },
+    {
+      "index": 85,
+      "name": "Emmett Weindruch",
+      "email": "emmett.weindruch@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/weindruch-f-emmett",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Technology",
+          "url": "/en/services/practices/technology-and-cybersecurity/technology"
+        },
+        {
+          "name": "Tech & Data Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/tech-data-transactions"
+        },
+        {
+          "name": "Outsourcing and Technology Transactions",
+          "url": "/en/services/practices/technology-and-cybersecurity/outsourcing-and-technology-transactions"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Trademark",
+          "url": "/en/services/practices/intellectual-property/trademark"
+        }
+      ],
+      "classification": "Trademark",
+      "deliveredClassification": "Trademark",
+      "matches": true,
+      "profileFile": "hklaw/profiles/085-weindruch-f-emmett.html"
+    },
+    {
+      "index": 86,
+      "name": "Charles A. Weiss",
+      "email": "charles.weiss@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/weiss-charles-a",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Healthcare",
+          "url": "/en/services/practices/healthcare/healthcare"
+        },
+        {
+          "name": "Antitrust",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/antitrust"
+        },
+        {
+          "name": "Israel Practice",
+          "url": "/en/services/practices/international-business-and-trade/israel-practice"
+        },
+        {
+          "name": "Hospitals and Health Systems",
+          "url": "/en/services/practices/healthcare/hospitals-and-health-systems"
+        },
+        {
+          "name": "Food and Beverage Litigation",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/food-and-beverage-litigation"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Clinical Research",
+          "url": "/en/services/practices/healthcare/clinical-research"
+        },
+        {
+          "name": "Life Sciences",
+          "url": "/en/services/practices/life-sciences/life-sciences"
+        },
+        {
+          "name": "Medical Devices",
+          "url": "/en/services/practices/life-sciences/medical-devices"
+        },
+        {
+          "name": "Pharmaceuticals and Biotechnology",
+          "url": "/en/services/practices/life-sciences/pharmaceuticals-and-biotechnology"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/086-weiss-charles-a.html"
+    },
+    {
+      "index": 87,
+      "name": "Mark H. Whittenberger",
+      "email": "mark.whittenberger@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/whittenberger-mark-h",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Licensing and Transactions",
+          "url": "/en/services/practices/intellectual-property/licensing-and-transactions"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "Gaming",
+          "url": "/en/services/practices/regulatory-and-government-affairs/gaming"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/087-whittenberger-mark-h.html"
+    },
+    {
+      "index": 88,
+      "name": "Terry J. Wikberg",
+      "email": "terry.wikberg@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/w/wikberg-terry-j",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Patent Litigation",
+          "url": "/en/services/practices/intellectual-property/patent-litigation"
+        },
+        {
+          "name": "Patent Protection and Prosecution",
+          "url": "/en/services/practices/intellectual-property/patent-protection-and-prosecution"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        },
+        {
+          "name": "ITC Section 337 Litigation",
+          "url": "/en/services/practices/intellectual-property/itc-section-337-litigation"
+        },
+        {
+          "name": "Data Centers",
+          "url": "/en/services/practices/real-estate-hospitality-and-leisure/data-centers"
+        },
+        {
+          "name": "Drone Practice",
+          "url": "/en/services/practices/transportation/drone-practice"
+        }
+      ],
+      "classification": "Patent",
+      "deliveredClassification": "Patent",
+      "matches": true,
+      "profileFile": "hklaw/profiles/088-wikberg-terry-j.html"
+    },
+    {
+      "index": 89,
+      "name": "Collins Yawe",
+      "email": "collins.yawe@hklaw.com",
+      "profileUrl": "https://www.hklaw.com/en/professionals/y/yawe-collins",
+      "httpStatus": 200,
+      "profileEmailMatched": true,
+      "practices": [
+        {
+          "name": "Intellectual Property",
+          "url": "/en/services/practices/intellectual-property/intellectual-property"
+        },
+        {
+          "name": "Litigation and Dispute Resolution",
+          "url": "/en/services/practices/litigation-and-dispute-resolution/litigation-and-dispute-resolution"
+        }
+      ],
+      "classification": "Neither",
+      "deliveredClassification": "Neither",
+      "matches": true,
+      "profileFile": "hklaw/profiles/089-yawe-collins.html"
+    }
+  ]
+}
