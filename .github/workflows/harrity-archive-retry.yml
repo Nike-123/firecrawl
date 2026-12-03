@@ -1,0 +1,45 @@
+name: Harrity archive retry
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/db4c6ab3-firecrawl]
+    paths:
+      - .github/workflows/harrity-archive-retry.yml
+      - .github/scripts/harrity_archive_retry.mjs
+      - harrity/archive-retry-indexes.json
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser driver
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+        run: npm install --prefix /tmp/browser puppeteer@24
+      - name: Retry archived profiles
+        env:
+          PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+          SHARD_INDEX: ${{ matrix.shard }}
+          SHARD_COUNT: '6'
+        run: |
+          mkdir -p harrity/recovery
+          set -o pipefail
+          node .github/scripts/harrity_archive_retry.mjs 2>&1 | tee harrity/archive-retry-${{ matrix.shard }}.log
+      - name: Commit evidence
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f harrity
+          git commit -m 'Retry archived Harrity profiles shard ${{ matrix.shard }}' || echo 'No changes'
+          for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase origin arena/db4c6ab3-firecrawl && git push origin HEAD:arena/db4c6ab3-firecrawl && break; sleep $((RANDOM % 15 + 3)); done
