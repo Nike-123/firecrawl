@@ -1,0 +1,49 @@
+listing 24
+1	Michael Chambers	Chief Executive Officer	https://www.chambers.law/lawyer/michael-chambers/
+2	Suzanne Makedona	Chief Operations Officer	https://www.chambers.law/lawyer/suzanne-makedona/
+3	Katie Courtney	Legal Counsel	https://www.chambers.law/lawyer/katie-courtney/
+4	Konstantina Diola	Senior Associate	https://www.chambers.law/lawyer/konstantina-diola/
+5	Dr. Andreas Hadjigeorgiou	Senior Associate	https://www.chambers.law/lawyer/andreas-hadjigeorgiou/
+6	Andreas Xiaris	Senior Associate	https://www.chambers.law/lawyer/andreas-xiaris/
+7	Tanya Rawat	Senior Associate	https://www.chambers.law/lawyer/tanya-rawat/
+8	Christina Ioannou	Legal Counsel	https://www.chambers.law/lawyer/christina-ioannou/
+9	Fani Stavrou	Head of Corporate	https://www.chambers.law/lawyer/fani-stavrou/
+10	Elpida Stylianou	Corporate Administrator	https://www.chambers.law/lawyer/elpida-stylianou/
+11	Alexandra Papadimitriou	Corporate Administrator	https://www.chambers.law/lawyer/alexandra-papadimitriou/
+12	Andri Pantelidou	Corporate Administrator	https://www.chambers.law/lawyer/andri-pantelidou/
+13	Rafaella Miroslavova	Executive Business Development	https://www.chambers.law/lawyer/rafaella-miroslavova/
+14	Marina Gregoriadou	Banking Relationship Manager	https://www.chambers.law/lawyer/marina-gregoriadou/
+15	Amalia Christofi	Head of Accounting	https://www.chambers.law/lawyer/amalia-christofi/
+16	Rafaella Neofytou	Accountant	https://www.chambers.law/lawyer/rafaella-neofytou/
+17	Katerina Platriti	Accountant	https://www.chambers.law/lawyer/katerina-platriti/
+18	Sofia Sialou	Accountant	https://www.chambers.law/lawyer/sofia-sialou/
+19	Savvas Loumakos	Chief Marketing & Technology Officer	https://www.chambers.law/lawyer/savvas-loumakos/
+20	Marios Kallis	Marketing Specialist	https://www.chambers.law/lawyer/marios-kallis/
+21	Annita Gianni	Marketing Specialist	https://www.chambers.law/lawyer/annita-gianni/
+22	Elina Kyriakou	Receptionist - Office Administrator	https://www.chambers.law/lawyer/elina-kyriakou/
+23	Maya Baroud	Head of Operations - Curaçao	https://www.chambers.law/lawyer/maya-baroud/
+24	Josenne Mambre	Operations Officer	https://www.chambers.law/lawyer/josenne-mambre/
+profile 1 Michael Chambers status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 2 Suzanne Makedona status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 3 Katie Courtney status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 4 Konstantina Diola status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 5 Dr. Andreas Hadjigeorgiou status=200 emails=["andreas.hadjigeorgiou@chambers.law","info@chambers.law"] raw=["info@chambers.law","andreas.hadjigeorgiou@chambers.law"]
+profile 6 Andreas Xiaris status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 7 Tanya Rawat status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 8 Christina Ioannou status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 9 Fani Stavrou status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 10 Elpida Stylianou status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 11 Alexandra Papadimitriou status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 12 Andri Pantelidou status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 13 Rafaella Miroslavova status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 14 Marina Gregoriadou status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 15 Amalia Christofi status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 16 Rafaella Neofytou status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 17 Katerina Platriti status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 18 Sofia Sialou status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 19 Savvas Loumakos status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 20 Marios Kallis status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 21 Annita Gianni status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 22 Elina Kyriakou status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 23 Maya Baroud status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]
+profile 24 Josenne Mambre status=200 emails=["info@chambers.law"] raw=["info@chambers.law"]

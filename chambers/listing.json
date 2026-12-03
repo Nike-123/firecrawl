@@ -1,0 +1,194 @@
+[
+  {
+    "index": 1,
+    "name": "Michael Chambers",
+    "position": "Chief Executive Officer",
+    "profileUrl": "https://www.chambers.law/lawyer/michael-chambers/",
+    "slug": "michael-chambers",
+    "image": "https://www.chambers.law/wp-content/uploads/Michael_Chambers-Profile-1024x1024.webp"
+  },
+  {
+    "index": 2,
+    "name": "Suzanne Makedona",
+    "position": "Chief Operations Officer",
+    "profileUrl": "https://www.chambers.law/lawyer/suzanne-makedona/",
+    "slug": "suzanne-makedona",
+    "image": "https://www.chambers.law/wp-content/uploads/Suzanne_Makedona-Profile-1024x1024.webp"
+  },
+  {
+    "index": 3,
+    "name": "Katie Courtney",
+    "position": "Legal Counsel",
+    "profileUrl": "https://www.chambers.law/lawyer/katie-courtney/",
+    "slug": "katie-courtney",
+    "image": "https://www.chambers.law/wp-content/uploads/Katie_Courtney-Profile-1024x1024.webp"
+  },
+  {
+    "index": 4,
+    "name": "Konstantina Diola",
+    "position": "Senior Associate",
+    "profileUrl": "https://www.chambers.law/lawyer/konstantina-diola/",
+    "slug": "konstantina-diola",
+    "image": "https://www.chambers.law/wp-content/uploads/Konstantina_Diola-Profile-1024x1024.webp"
+  },
+  {
+    "index": 5,
+    "name": "Dr. Andreas Hadjigeorgiou",
+    "position": "Senior Associate",
+    "profileUrl": "https://www.chambers.law/lawyer/andreas-hadjigeorgiou/",
+    "slug": "andreas-hadjigeorgiou",
+    "image": "https://www.chambers.law/wp-content/uploads/Andreas_Hadjigeorgiou-Profile-1024x1024.webp"
+  },
+  {
+    "index": 6,
+    "name": "Andreas Xiaris",
+    "position": "Senior Associate",
+    "profileUrl": "https://www.chambers.law/lawyer/andreas-xiaris/",
+    "slug": "andreas-xiaris",
+    "image": "https://www.chambers.law/wp-content/uploads/Andreas_Xiaris-Profile-1024x1024.webp"
+  },
+  {
+    "index": 7,
+    "name": "Tanya Rawat",
+    "position": "Senior Associate",
+    "profileUrl": "https://www.chambers.law/lawyer/tanya-rawat/",
+    "slug": "tanya-rawat",
+    "image": "https://www.chambers.law/wp-content/uploads/Tanya_Rawat-Profile-1024x1024.webp"
+  },
+  {
+    "index": 8,
+    "name": "Christina Ioannou",
+    "position": "Legal Counsel",
+    "profileUrl": "https://www.chambers.law/lawyer/christina-ioannou/",
+    "slug": "christina-ioannou",
+    "image": "https://www.chambers.law/wp-content/uploads/Christina-Ioannou-Profile_2026-1024x1024.webp"
+  },
+  {
+    "index": 9,
+    "name": "Fani Stavrou",
+    "position": "Head of Corporate",
+    "profileUrl": "https://www.chambers.law/lawyer/fani-stavrou/",
+    "slug": "fani-stavrou",
+    "image": "https://www.chambers.law/wp-content/uploads/Fani_Stavrou-Profile-1024x1024.webp"
+  },
+  {
+    "index": 10,
+    "name": "Elpida Stylianou",
+    "position": "Corporate Administrator",
+    "profileUrl": "https://www.chambers.law/lawyer/elpida-stylianou/",
+    "slug": "elpida-stylianou",
+    "image": "https://www.chambers.law/wp-content/uploads/Elpida-Stylianou-Profile_2026-1024x1024.webp"
+  },
+  {
+    "index": 11,
+    "name": "Alexandra Papadimitriou",
+    "position": "Corporate Administrator",
+    "profileUrl": "https://www.chambers.law/lawyer/alexandra-papadimitriou/",
+    "slug": "alexandra-papadimitriou",
+    "image": "https://www.chambers.law/wp-content/uploads/Alexandra-Papadimitriou-Profile_2026-1024x1024.webp"
+  },
+  {
+    "index": 12,
+    "name": "Andri Pantelidou",
+    "position": "Corporate Administrator",
+    "profileUrl": "https://www.chambers.law/lawyer/andri-pantelidou/",
+    "slug": "andri-pantelidou",
+    "image": "https://www.chambers.law/wp-content/uploads/Andri-Pantelidou-Profile-1024x1024.webp"
+  },
+  {
+    "index": 13,
+    "name": "Rafaella Miroslavova",
+    "position": "Executive Business Development",
+    "profileUrl": "https://www.chambers.law/lawyer/rafaella-miroslavova/",
+    "slug": "rafaella-miroslavova",
+    "image": "https://www.chambers.law/wp-content/uploads/Rafaella_Miroslavova-Profile_Photo-1024x1024.webp"
+  },
+  {
+    "index": 14,
+    "name": "Marina Gregoriadou",
+    "position": "Banking Relationship Manager",
+    "profileUrl": "https://www.chambers.law/lawyer/marina-gregoriadou/",
+    "slug": "marina-gregoriadou",
+    "image": "https://www.chambers.law/wp-content/uploads/Marina_Gregoriadou-Profile-1024x1024.webp"
+  },
+  {
+    "index": 15,
+    "name": "Amalia Christofi",
+    "position": "Head of Accounting",
+    "profileUrl": "https://www.chambers.law/lawyer/amalia-christofi/",
+    "slug": "amalia-christofi",
+    "image": "https://www.chambers.law/wp-content/uploads/Amalia_Christofi-Profile-1024x1024.webp"
+  },
+  {
+    "index": 16,
+    "name": "Rafaella Neofytou",
+    "position": "Accountant",
+    "profileUrl": "https://www.chambers.law/lawyer/rafaella-neofytou/",
+    "slug": "rafaella-neofytou",
+    "image": "https://www.chambers.law/wp-content/uploads/Rafaella-Neofytou-Profile-1024x1024.webp"
+  },
+  {
+    "index": 17,
+    "name": "Katerina Platriti",
+    "position": "Accountant",
+    "profileUrl": "https://www.chambers.law/lawyer/katerina-platriti/",
+    "slug": "katerina-platriti",
+    "image": "https://www.chambers.law/wp-content/uploads/Katerina_Platriti-Profile-1024x1024.webp"
+  },
+  {
+    "index": 18,
+    "name": "Sofia Sialou",
+    "position": "Accountant",
+    "profileUrl": "https://www.chambers.law/lawyer/sofia-sialou/",
+    "slug": "sofia-sialou",
+    "image": "https://www.chambers.law/wp-content/uploads/Sofia-Sialou-Profile-1024x1024.webp"
+  },
+  {
+    "index": 19,
+    "name": "Savvas Loumakos",
+    "position": "Chief Marketing & Technology Officer",
+    "profileUrl": "https://www.chambers.law/lawyer/savvas-loumakos/",
+    "slug": "savvas-loumakos",
+    "image": "https://www.chambers.law/wp-content/uploads/Savvas_Loumakos-Profile-1024x1024.webp"
+  },
+  {
+    "index": 20,
+    "name": "Marios Kallis",
+    "position": "Marketing Specialist",
+    "profileUrl": "https://www.chambers.law/lawyer/marios-kallis/",
+    "slug": "marios-kallis",
+    "image": "https://www.chambers.law/wp-content/uploads/Marios_Kallis-Profile-1024x1024.webp"
+  },
+  {
+    "index": 21,
+    "name": "Annita Gianni",
+    "position": "Marketing Specialist",
+    "profileUrl": "https://www.chambers.law/lawyer/annita-gianni/",
+    "slug": "annita-gianni",
+    "image": "https://www.chambers.law/wp-content/uploads/Annita_Gianni-Profile-1024x1024.webp"
+  },
+  {
+    "index": 22,
+    "name": "Elina Kyriakou",
+    "position": "Receptionist - Office Administrator",
+    "profileUrl": "https://www.chambers.law/lawyer/elina-kyriakou/",
+    "slug": "elina-kyriakou",
+    "image": "https://www.chambers.law/wp-content/uploads/Elina-Kyriakou-Profile-1024x1024.webp"
+  },
+  {
+    "index": 23,
+    "name": "Maya Baroud",
+    "position": "Head of Operations - Curaçao",
+    "profileUrl": "https://www.chambers.law/lawyer/maya-baroud/",
+    "slug": "maya-baroud",
+    "image": "https://www.chambers.law/wp-content/uploads/Maya_Baroud-Curacao-1024x1024.webp"
+  },
+  {
+    "index": 24,
+    "name": "Josenne Mambre",
+    "position": "Operations Officer",
+    "profileUrl": "https://www.chambers.law/lawyer/josenne-mambre/",
+    "slug": "josenne-mambre",
+    "image": "https://www.chambers.law/wp-content/uploads/Josenne-Mambre-Profile-1024x1024.webp"
+  }
+]
