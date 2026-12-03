@@ -40,3 +40,7 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
  for x in ex.map(work,[x for x in links if x['url'] not in done or done[x['url']].get('error')]):
   done[x['url']]=x;checkpoint.write_text(json.dumps(done,indent=2));print(len(done),x['url'],flush=True)
 (out/'results.json').write_text(json.dumps([done[x['url']] for x in links],indent=2));(out/'fetch_log.json').write_text(json.dumps(log,indent=2))
+for x in links:
+ slug=urlparse(x['url']).path.split('/')[-1]; u=base+'modal/'+slug
+ fetch(u,raw/(slug+'-modal.html'))
+(out/'fetch_log.json').write_text(json.dumps(log,indent=2))
