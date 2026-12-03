@@ -1,0 +1,38 @@
+name: SLW vCard retry
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/db4c6ab3-firecrawl]
+    paths:
+      - .github/workflows/slwip-vcard-retry.yml
+      - .github/scripts/slwip_vcard_retry.mjs
+permissions:
+  contents: write
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser driver
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+        run: npm install --prefix /tmp/browser puppeteer@24
+      - name: Retry rate-limited vCards
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+          PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
+        run: |
+          set -euo pipefail
+          node .github/scripts/slwip_vcard_retry.mjs 2>&1 | tee slwip/vcard-retry-run.log
+      - name: Commit retry evidence
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f slwip
+          git commit -m 'Retry rate-limited SLW vCards' || echo 'No changes'
+          git pull --rebase origin arena/db4c6ab3-firecrawl
+          git push origin HEAD:arena/db4c6ab3-firecrawl
