@@ -17,11 +17,17 @@ jobs:
         with:
           node-version: '22'
       - name: Install browser driver
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
         run: npm install --prefix /tmp/browser puppeteer@24
       - name: Inspect Oliff
         env:
           PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
-        run: node .github/scripts/oliff_inspect.mjs 2>&1 | tee oliff/inspect.log
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+        run: |
+          mkdir -p oliff
+          set -o pipefail
+          node .github/scripts/oliff_inspect.mjs 2>&1 | tee oliff/inspect.log
       - name: Commit evidence
         if: always()
         run: |
