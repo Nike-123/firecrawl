@@ -40,10 +40,11 @@ function parsePeople(html, sourceUrl) {
     const mail = after.match(/href=["']mailto:([^"'?]+)[^"']*["']/i);
     if (!mail) continue;
     seen.add(url);
-    const between = decode(after.slice(0, after.search(/href=["']mailto:/i)));
-    const title = between && between.length < 100 ? between : '';
+    const beforeMail = after.slice(0, after.search(/href=["']mailto:/i));
+    const title = decode(beforeMail.match(/<p class=["']title["'][^>]*>([\s\S]*?)<\/p>/i)?.[1] || '').replace(/<a[\s\S]*$/i, '').trim();
     const phone = after.match(/href=["']tel:([^"']+)["']/i)?.[1] || '';
-    const office = [...after.slice(0, after.search(/href=["']mailto:/i)).matchAll(/href=["']https:\/\/www\.troutman\.com\/office\/[^"']*["'][^>]*>([\s\S]*?)<\/a>/gi)].map(x => decode(x[1])).filter(Boolean);
+    const office = [...beforeMail.matchAll(/<p class=["']location["'][^>]*>([\s\S]*?)<\/p>/gi)]
+      .flatMap(m => [...m[1].matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)].map(x => decode(x[1]))).filter(Boolean);
     out.push({ displayName: name, email: decode(mail[1]).toLowerCase(), profileUrl: url, title, phone, office, sourceUrl });
   }
   return out;
