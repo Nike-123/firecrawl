@@ -1,6 +1,6 @@
 {
   "host": "mx1-us1.ppe-hosted.com",
-  "checkedAt": "2026-12-03T09:13:17.983Z",
+  "checkedAt": "2026-12-03T09:14:31.520Z",
   "controls": [
     {
       "email": "zzzzz-not-a-user-91827@harrityllp.com",
@@ -117,7 +117,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:01.794Z",
+        "checkedAt": "2026-12-03T09:14:15.721Z",
         "email": "rberndsen@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -151,7 +151,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:02.229Z",
+        "checkedAt": "2026-12-03T09:14:16.141Z",
         "email": "cbowersox@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -169,7 +169,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:02.681Z",
+        "checkedAt": "2026-12-03T09:14:16.560Z",
         "email": "tbrand@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -283,7 +283,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:03.112Z",
+        "checkedAt": "2026-12-03T09:14:16.979Z",
         "email": "sdodge@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -314,7 +314,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:03.547Z",
+        "checkedAt": "2026-12-03T09:14:17.401Z",
         "email": "jtapia@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -345,7 +345,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:03.982Z",
+        "checkedAt": "2026-12-03T09:14:17.871Z",
         "email": "tfeighan@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -419,7 +419,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:04.418Z",
+        "checkedAt": "2026-12-03T09:14:18.290Z",
         "email": "pgurzo@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -453,7 +453,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:04.850Z",
+        "checkedAt": "2026-12-03T09:14:18.715Z",
         "email": "jharrity@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -655,7 +655,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:05.281Z",
+        "checkedAt": "2026-12-03T09:14:19.135Z",
         "email": "mmorano@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -710,7 +710,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:05.712Z",
+        "checkedAt": "2026-12-03T09:14:19.611Z",
         "email": "jlolsen@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -733,7 +733,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:06.144Z",
+        "checkedAt": "2026-12-03T09:14:20.035Z",
         "email": "jolsen@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -751,7 +751,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:06.575Z",
+        "checkedAt": "2026-12-03T09:14:20.454Z",
         "email": "mortiz@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -817,7 +817,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:10.534Z",
+        "checkedAt": "2026-12-03T09:14:24.538Z",
         "email": "nparcell@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -899,7 +899,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:10.957Z",
+        "checkedAt": "2026-12-03T09:14:24.955Z",
         "email": "aramirez@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -933,7 +933,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:11.383Z",
+        "checkedAt": "2026-12-03T09:14:25.374Z",
         "email": "jrosenfeld@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -967,7 +967,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:11.807Z",
+        "checkedAt": "2026-12-03T09:14:25.793Z",
         "email": "lschmelzel@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -1033,7 +1033,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:12.231Z",
+        "checkedAt": "2026-12-03T09:14:26.211Z",
         "email": "espector@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -1059,7 +1059,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:12.656Z",
+        "checkedAt": "2026-12-03T09:14:26.628Z",
         "email": "nstewart-coltrane@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -1085,7 +1085,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:13.078Z",
+        "checkedAt": "2026-12-03T09:14:27.045Z",
         "email": "jswartz@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
@@ -1236,7 +1236,7 @@
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:13:13.508Z",
+        "checkedAt": "2026-12-03T09:14:27.462Z",
         "email": "slillemo@harrityllp.com",
         "code": 250,
         "line": "250 2.1.5 Ok",
