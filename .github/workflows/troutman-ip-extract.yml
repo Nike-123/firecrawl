@@ -42,10 +42,13 @@ jobs:
       - name: Preserve failed attempt log separately
         if: failure()
         run: |
+          cp troutman-extraction.log /tmp/troutman-extraction-failure.log
+          git reset --hard HEAD
+          git clean -fd
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          cp troutman-extraction.log troutman-extraction-failure.log
+          git pull --rebase origin arena/db4c6ab3-firecrawl
+          cp /tmp/troutman-extraction-failure.log troutman-extraction-failure.log
           git add -f troutman-extraction-failure.log
           git commit -m 'Add failed Troutman extraction attempt log' || echo 'No changes'
-          git pull --rebase origin arena/db4c6ab3-firecrawl
           git push origin HEAD:arena/db4c6ab3-firecrawl
