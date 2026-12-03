@@ -22,6 +22,7 @@ jobs:
           mkdir -p sughrue/pages sughrue/profiles
           node .github/scripts/sughrue_extract.mjs 2>&1 | tee sughrue/extraction-run.log
       - name: Commit Sughrue evidence
+        if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

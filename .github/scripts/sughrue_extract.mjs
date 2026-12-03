@@ -30,8 +30,9 @@ function parsePage(html) {
   const re = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
   const seen = new Set();
   for (const m of html.matchAll(re)) {
-    const href = m[1].replace(/&amp;/g, '&');
-    if (!/^https?:\/\/www\.sughrue\.com\/[a-z0-9-]+\/?$/i.test(href) || /\/(people|news|events|services|about|contact|search|careers|locations|privacy|cookie-policy|legal|professionals)\b/i.test(href)) continue;
+    let href = m[1].replace(/&amp;/g, '&');
+    if (href.startsWith('/')) href = new URL(href, 'https://www.sughrue.com').href;
+    if (!/^https?:\/\/(?:www\.)?sughrue\.com\/[a-z0-9-]+\/?$/i.test(href) || /\/(people|news|events|services|about|contact|search|careers|locations|privacy|cookie-policy|legal|professionals)\b/i.test(href)) continue;
     const label = decode(m[2]);
     if (!label || label.length < 3 || label.length > 120 || /^(email|read more|view profile|next|prev)$/i.test(label)) continue;
     const after = html.slice(m.index + m[0].length, m.index + m[0].length + 1800);
@@ -52,7 +53,8 @@ for (let i = 0; i < offsets.length; i++) {
   const page = await fetchText(url);
   await fs.writeFile(`sughrue/pages/page-${i + 1}.html`, page.text);
   const people = parsePage(page.text);
-  console.log(`page ${i + 1}: parsed ${people.length} people`);
+  console.log(`page ${i + 1}: status=${page.status} finalUrl=${page.url} bytes=${page.text.length} title=${decode(page.text.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '')} parsed=${people.length}`);
+  if (!people.length) console.log(page.text.slice(0, 3000));
   raw.push(...people.map(p => ({ ...p, sourcePage: i + 1, sourceUrl: url })));
 }
 const seen = new Set();
