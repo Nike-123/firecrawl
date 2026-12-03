@@ -1,10 +1,175 @@
-listing 0
-
-file:///home/runner/work/firecrawl/firecrawl/.github/scripts/dority_extract.mjs:58
-if(people.length!==87) throw new Error(`Expected 87 Dority & Manning people, got ${people.length}`);
-                             ^
-
-Error: Expected 87 Dority & Manning people, got 0
-    at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/dority_extract.mjs:58:30
-
-Node.js v22.23.5
+listing 87
+1	Yousuf U. Ahmed	Associate	yahmed@dority-manning.com	https://www.dority-manning.com/our-team/yousuf-u-ahmed/
+2	James M. Bagarazzi	Senior Counsel	jmb@dority-manning.com	https://www.dority-manning.com/our-team/james-bagarazzi/
+3	Neil M. Batavia	Principal	nbatavia@dority-manning.com	https://www.dority-manning.com/our-team/neil-batavia/
+4	James L. Baudino	Of Counsel	jbaudino@dority-manning.com	https://www.dority-manning.com/our-team/james-l-baudino/
+5	Samuel G. Beckworth	Associate	sbeckworth@dority-manning.com	https://www.dority-manning.com/our-team/samuel-g-beckworth/
+6	Stephen E. Bondura	Principal	seb@dority-manning.com	https://www.dority-manning.com/our-team/stephen-bondura/
+7	Justin J. Brown	Associate	jbrown@dority-manning.com	https://www.dority-manning.com/our-team/justin-brown/
+8	Jay I. Burns	Of Counsel	jburns@dority-manning.com	https://www.dority-manning.com/our-team/jay-burns/
+9	Catherine A. Callahan	Associate	ccallahan@dority-manning.com	https://www.dority-manning.com/our-team/catherine-a-callahan/
+10	Tim A. Cassidy	Principal	tim@dority-manning.com	https://www.dority-manning.com/our-team/timothy-cassidy/
+11	Liam A. Christ	Associate	lchrist@dority-manning.com	https://www.dority-manning.com/our-team/liam-a-christ/
+12	Scott A. Cole	Principal	scole@dority-manning.com	https://www.dority-manning.com/our-team/scott-a-cole/
+13	Warren W. Conway	Associate	wconway@dority-manning.com	https://www.dority-manning.com/our-team/warren-w-conway/
+14	Gillian C. Cox	Associate	gcox@dority-manning.com	https://www.dority-manning.com/our-team/gillian-c-cox/
+15	Jordan M. Cox	Of Counsel	jcox@dority-manning.com	https://www.dority-manning.com/our-team/jordan-m-cox/
+16	David E. Cromer	Principal	dcromer@dority-manning.com	https://www.dority-manning.com/our-team/david-e-cromer/
+17	Noah M. Crosswhite	Associate	ncrosswhite@dority-manning.com	https://www.dority-manning.com/our-team/noah-m-crosswhite/
+18	Matthew I. DeIulio	Principal	mdeiulio@dority-manning.com	https://www.dority-manning.com/our-team/matthew-i-deiulio/
+19	Nicholas T. DeSetto	Associate	ndesetto@dority-manning.com	https://www.dority-manning.com/our-team/nicholas-t-desetto/
+20	Lillian G. Fant	Associate	lfant@dority-manning.com	https://www.dority-manning.com/our-team/lillian-fant/
+21	Justen D. Fauth	Of Counsel	jfauth@dority-manning.com	https://www.dority-manning.com/our-team/justen-d-fauth/
+22	Michael D. Gagliano	Associate	mgagliano@dority-manning.com	https://www.dority-manning.com/our-team/michael-d-gagliano/
+23	Bryson M. Glenn	Patent Agent	bglenn@dority-manning.com	https://www.dority-manning.com/our-team/bryson-m-glenn/
+24	Wesley D. Greenwell	Principal	wgreenwell@dority-manning.com	https://www.dority-manning.com/our-team/wesley-greenwell/
+25	D. Wes Griffith, III	Associate	wgriffith@dority-manning.com	https://www.dority-manning.com/our-team/d-wes-griffith-iii/
+26	Sarah M. Guichard	Of Counsel	sguichard@dority-manning.com	https://www.dority-manning.com/our-team/sarah-m-guichard/
+27	Jonathan A. Gundana	Patent Agent	jgundana@dority-manning.com	https://www.dority-manning.com/our-team/jonathan-a-gundana/
+28	Hong Jun Ha	Principal	jha@dority-manning.com	https://www.dority-manning.com/our-team/hong-jun-us-korea-patent-attorney/
+29	J. Crockett Hailey, III	Principal	chailey@dority-manning.com	https://www.dority-manning.com/our-team/j-crockett-hailey-iii/
+30	Joseph P. Harvey	Associate	jharvey@dority-manning.com	https://www.dority-manning.com/our-team/joseph-p-harvey/
+31	Heidi C. Hood	Associate	hhood@dority-manning.com	https://www.dority-manning.com/our-team/heidi-c-hood/
+32	Thomas D. Huycke	Principal	thuycke@dority-manning.com	https://www.dority-manning.com/our-team/thomas-d-huycke/
+33	Nadia A. Iacoletti	Patent Agent	niacoletti@dority-manning.com	https://www.dority-manning.com/our-team/nadia-a-iacoletti/
+34	Andrea M. Idler	Associate	aidler@dority-manning.com	https://www.dority-manning.com/our-team/andrea-m-idler/
+35	Daniel J. Jaeger	Patent Agent	djaeger@dority-manning.com	https://www.dority-manning.com/our-team/daniel-j-jaeger/
+36	Jason A. Jennings	Principal	jjennings@dority-manning.com	https://www.dority-manning.com/our-team/jason-a-jennings/
+37	Eric P. Jensen	Principal	ejensen@dority-manning.com	https://www.dority-manning.com/our-team/eric-p-jensen/
+38	Luke R. Jensen	Associate	ljensen@dority-manning.com	https://www.dority-manning.com/our-team/luke-jensen/
+39	Jason W. Johnston	Principal	jwj@dority-manning.com	https://www.dority-manning.com/our-team/jason-w-johnston/
+40	Mark H. Johnson	Associate	mjohnson@dority-manning.com	https://www.dority-manning.com/our-team/mark-h-johnson/
+41	Seth E. Jones	Principal	sjones@dority-manning.com	https://www.dority-manning.com/our-team/seth-e-jones/
+42	Peter E. Keros	Associate	pkeros@dority-manning.com	https://www.dority-manning.com/our-team/peter-e-keros/
+43	Rebecca E. Kahn	Associate	rkahn@dority-manning.com	https://www.dority-manning.com/our-team/rebecca-e-kahn/
+44	Dominic L. Knisely	Associate	dknisely@dority-manning.com	https://www.dority-manning.com/our-team/dominic-l-knisely/
+45	Tanner Long	Patent Agent	tlong@dority-manning.com	https://www.dority-manning.com/our-team/tanner-long/
+46	Kathrynn M. Lyddane	Principal	klyddane@dority-manning.com	https://www.dority-manning.com/our-team/kathrynn-m-lyddane/
+47	W. Duncan MacIlwinen	Associate	dmacilwinen@dority-manning.com	https://www.dority-manning.com/our-team/w-duncan-macilwinen/
+48	Seth D. Mancuso	Patent Agent	smancuso@dority-manning.com	https://www.dority-manning.com/our-team/seth-d-mancuso/
+49	Alan R. Marshall	Principal	amarshall@dority-manning.com	https://www.dority-manning.com/our-team/alan-r-marshall/
+50	Evan M. Martin	Associate	emartin@dority-manning.com	https://www.dority-manning.com/our-team/evan-m-martin/
+51	Nicholas S. McDonald	Patent Agent	nmcdonald@dority-manning.com	https://www.dority-manning.com/our-team/nicholas-s-mcdonald/
+52	Richard M. Moose	Principal	rmm@dority-manning.com	https://www.dority-manning.com/our-team/richard-m-moose/
+53	Yama D. Nezam	Principal	ynezam@dority-manning.com	https://www.dority-manning.com/our-team/yama-d-nezam/
+54	James H. Noel	Associate	jnoel@dority-manning.com	https://www.dority-manning.com/our-team/james-h-noel/
+55	Brooke M. Northup	Patent Agent	bnorthup@dority-manning.com	https://www.dority-manning.com/our-team/brooke-m-northup/
+56	Lawrence Nwaesei	Of Counsel	lnwaesei@dority-manning.com	https://www.dority-manning.com/our-team/lawrence-nwaesei/
+57	Anand K. Patel	Principal	apatel@dority-manning.com	https://www.dority-manning.com/our-team/anand-k-patel/
+58	Jeffrey D. Patterson, Ph.D.	Of Counsel	jpatterson@dority-manning.com	https://www.dority-manning.com/our-team/jeffrey-d-patterson-ph-d/
+59	Jason A. Pittman	Principal	jpittman@dority-manning.com	https://www.dority-manning.com/our-team/jason-a-pittman/
+60	Joseph J. Probst	Principal	jprobst@dority-manning.com	https://www.dority-manning.com/our-team/joseph-j-probst/
+61	Derion F. Reid, Ph.D.	Associate	dreid@dority-manning.com	https://www.dority-manning.com/our-team/derion-f-reid-ph-d/
+62	Logan J.T. Riley	Associate	lriley@dority-manning.com	https://www.dority-manning.com/our-team/logan-j-t-riley/
+63	Connor T. Roche	Associate	croche@dority-manning.com	https://www.dority-manning.com/our-team/connor-t-roche/
+64	Sarah E. Schlager	Associate	sschlager@dority-manning.com	https://www.dority-manning.com/our-team/sarah-e-schlager/
+65	Spenser E. Schwabe	Associate	sschwabe@dority-manning.com	https://www.dority-manning.com/our-team/spenser-e-schwabe/
+66	Erik K. Sivertson	Principal	esivertson@dority-manning.com	https://www.dority-manning.com/our-team/erik-k-sivertson/
+67	Caroline L. Smith	Associate	cleadmon@dority-manning.com	https://www.dority-manning.com/our-team/caroline-l-smith/
+68	Nathan A. Smith	Associate	nsmith@dority-manning.com	https://www.dority-manning.com/our-team/nathan-a-smith/
+69	Aynsley E. Stier	Associate	astier@dority-manning.com	https://www.dority-manning.com/our-team/aynsley-e-stier/
+70	Maegen W. Stokes	Principal	mstokes@dority-manning.com	https://www.dority-manning.com/our-team/maegen-w-stokes/
+71	Aaron J. Stonehocker	Associate	astonehocker@dority-manning.com	https://www.dority-manning.com/our-team/aaron-j-stonehocker/
+72	Jeremy M. Stroh	Of Counsel	jstroh@dority-manning.com	https://www.dority-manning.com/our-team/jeremy-m-stroh/
+73	Samuel J. Sturman	Associate	ssturman@dority-manning.com	https://www.dority-manning.com/our-team/samuel-j-sturman/
+74	Matthew J. Sutch	Principal	msutch@dority-manning.com	https://www.dority-manning.com/our-team/matthew-j-sutch/
+75	Michael D. Templeton	Principal	mtempleton@dority-manning.com	https://www.dority-manning.com/our-team/michael-d-templeton/
+76	David M. Terry	Associate	dterry@dority-manning.com	https://www.dority-manning.com/our-team/david-m-terry/
+77	Kristen R. Tuiletufuga	Patent Agent	ktuiletufuga@dority-manning.com	https://www.dority-manning.com/our-team/kristen-r-tuiletufuga/
+78	Jennifer L. Ulsh	Principal	julsh@dority-manning.com	https://www.dority-manning.com/our-team/jennifer-l-ulsh/
+79	Bill R. Waite	Associate	bwaite@dority-manning.com	https://www.dority-manning.com/our-team/bill-r-waite/
+80	Michael S. Walters	Associate	mwalters@dority-manning.com	https://www.dority-manning.com/our-team/michael-s-walters-2/
+81	Bethany J. Whelan	Principal	bwhelan@dority-manning.com	https://www.dority-manning.com/our-team/bethany-j-whelan/
+82	J. Rhoades White, Jr.	Principal	rwhite@dority-manning.com	https://www.dority-manning.com/our-team/rhoades-white/
+83	Robert H. Williams	Associate	rwilliams@dority-manning.com	https://www.dority-manning.com/our-team/robert-h-williams/
+84	Tim F. Williams	Principal | Litigation Chair	timw@dority-manning.com	https://www.dority-manning.com/our-team/tim-f-williams/
+85	Andrew T. Wood	Associate	awood@dority-manning.com	https://www.dority-manning.com/our-team/andrew-t-wood/
+86	J. Parks Workman	Principal	pworkman@dority-manning.com	https://www.dority-manning.com/our-team/j-parks-workman/
+87	Helen Zhang	Associate	hzhang@dority-manning.com	https://www.dority-manning.com/our-team/helen-zhang/
+profile 1 Yousuf U. Ahmed status=200 emails=["yahmed@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 2 James M. Bagarazzi status=200 emails=["jmb@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 3 Neil M. Batavia status=200 emails=["nbatavia@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 4 James L. Baudino status=200 emails=["jbaudino@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 5 Samuel G. Beckworth status=200 emails=["sbeckworth@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 6 Stephen E. Bondura status=200 emails=["seb@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 7 Justin J. Brown status=200 emails=["jbrown@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 8 Jay I. Burns status=200 emails=["jburns@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 9 Catherine A. Callahan status=200 emails=["ccallahan@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 10 Tim A. Cassidy status=200 emails=["tim@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 11 Liam A. Christ status=200 emails=["lchrist@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 12 Scott A. Cole status=200 emails=["scole@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 13 Warren W. Conway status=200 emails=["wconway@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 14 Gillian C. Cox status=200 emails=["gcox@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 15 Jordan M. Cox status=200 emails=["jcox@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 16 David E. Cromer status=200 emails=["dcromer@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 17 Noah M. Crosswhite status=200 emails=["ncrosswhite@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 18 Matthew I. DeIulio status=200 emails=["mdeiulio@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 19 Nicholas T. DeSetto status=200 emails=["ndesetto@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 20 Lillian G. Fant status=200 emails=["lfant@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 21 Justen D. Fauth status=200 emails=["jfauth@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 22 Michael D. Gagliano status=200 emails=["mgagliano@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 23 Bryson M. Glenn status=200 emails=["bglenn@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 24 Wesley D. Greenwell status=200 emails=["wgreenwell@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 25 D. Wes Griffith, III status=200 emails=["wgriffith@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 26 Sarah M. Guichard status=200 emails=["sguichard@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 27 Jonathan A. Gundana status=200 emails=["jgundana@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 28 Hong Jun Ha status=200 emails=["jha@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 29 J. Crockett Hailey, III status=200 emails=["chailey@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 30 Joseph P. Harvey status=200 emails=["jharvey@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 31 Heidi C. Hood status=200 emails=["hhood@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 32 Thomas D. Huycke status=200 emails=["thuycke@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 33 Nadia A. Iacoletti status=200 emails=["niacoletti@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 34 Andrea M. Idler status=200 emails=["aidler@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 35 Daniel J. Jaeger status=200 emails=["djaeger@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 36 Jason A. Jennings status=200 emails=["jjennings@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 37 Eric P. Jensen status=200 emails=["ejensen@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 38 Luke R. Jensen status=200 emails=["ljensen@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 39 Jason W. Johnston status=200 emails=["jwj@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 40 Mark H. Johnson status=200 emails=["mjohnson@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 41 Seth E. Jones status=200 emails=["sjones@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 42 Peter E. Keros status=200 emails=["pkeros@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 43 Rebecca E. Kahn status=200 emails=["rkahn@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 44 Dominic L. Knisely status=200 emails=["dknisely@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 45 Tanner Long status=200 emails=["tlong@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 46 Kathrynn M. Lyddane status=200 emails=["klyddane@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 47 W. Duncan MacIlwinen status=200 emails=["dmacilwinen@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 48 Seth D. Mancuso status=200 emails=["smancuso@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 49 Alan R. Marshall status=200 emails=["amarshall@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 50 Evan M. Martin status=200 emails=["emartin@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 51 Nicholas S. McDonald status=200 emails=["nmcdonald@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 52 Richard M. Moose status=200 emails=["rmm@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 53 Yama D. Nezam status=200 emails=["ynezam@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 54 James H. Noel status=200 emails=["jnoel@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 55 Brooke M. Northup status=200 emails=["bnorthup@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 56 Lawrence Nwaesei status=200 emails=["lnwaesei@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 57 Anand K. Patel status=200 emails=["apatel@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 58 Jeffrey D. Patterson, Ph.D. status=200 emails=["jpatterson@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 59 Jason A. Pittman status=200 emails=["jpittman@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 60 Joseph J. Probst status=200 emails=["jprobst@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 61 Derion F. Reid, Ph.D. status=200 emails=["dreid@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 62 Logan J.T. Riley status=200 emails=["lriley@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 63 Connor T. Roche status=200 emails=["croche@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 64 Sarah E. Schlager status=200 emails=["sschlager@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 65 Spenser E. Schwabe status=200 emails=["sschwabe@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 66 Erik K. Sivertson status=200 emails=["esivertson@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 67 Caroline L. Smith status=200 emails=["cleadmon@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 68 Nathan A. Smith status=200 emails=["nsmith@dority-manning.com"] vcards=0 h1=Dority & Manning
+profile 69 Aynsley E. Stier status=200 emails=["astier@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 70 Maegen W. Stokes status=200 emails=["mstokes@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 71 Aaron J. Stonehocker status=200 emails=["astonehocker@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 72 Jeremy M. Stroh status=200 emails=["jstroh@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 73 Samuel J. Sturman status=200 emails=["ssturman@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 74 Matthew J. Sutch status=200 emails=["msutch@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 75 Michael D. Templeton status=200 emails=["mtempleton@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 76 David M. Terry status=200 emails=["dterry@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 77 Kristen R. Tuiletufuga status=200 emails=["ktuiletufuga@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 78 Jennifer L. Ulsh status=200 emails=["julsh@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 79 Bill R. Waite status=200 emails=["bwaite@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 80 Michael S. Walters status=200 emails=["mwalters@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 81 Bethany J. Whelan status=200 emails=["bwhelan@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 82 J. Rhoades White, Jr. status=200 emails=["rwhite@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 83 Robert H. Williams status=200 emails=["rwilliams@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 84 Tim F. Williams status=200 emails=["timw@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 85 Andrew T. Wood status=200 emails=["awood@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 86 J. Parks Workman status=200 emails=["pworkman@dority-manning.com"] vcards=1 h1=Dority & Manning
+profile 87 Helen Zhang status=200 emails=["hzhang@dority-manning.com"] vcards=1 h1=Dority & Manning

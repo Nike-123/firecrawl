@@ -1,1 +1,872 @@
-[]
+[
+  {
+    "index": 1,
+    "name": "Yousuf U. Ahmed",
+    "position": "Associate",
+    "email": "yahmed@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/yousuf-u-ahmed/",
+    "slug": "yousuf-u-ahmed",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossless+w_157+to_webp+ret_img/www.dority-manning.com/wp-content/uploads/2026/07/Yousuf_Resized-for-Web-260x390.jpg",
+    "cardText": "Yousuf U. Ahmed Associate yahmed@dority-manning.com"
+  },
+  {
+    "index": 2,
+    "name": "James M. Bagarazzi",
+    "position": "Senior Counsel",
+    "email": "jmb@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/james-bagarazzi/",
+    "slug": "james-bagarazzi",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossless+w_157+to_webp+ret_img/www.dority-manning.com/wp-content/uploads/2015/10/James-M.-Bagarazzi-e1668526280343-260x390.jpg",
+    "cardText": "James M. Bagarazzi Senior Counsel jmb@dority-manning.com"
+  },
+  {
+    "index": 3,
+    "name": "Neil M. Batavia",
+    "position": "Principal",
+    "email": "nbatavia@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/neil-batavia/",
+    "slug": "neil-batavia",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossless+w_157+to_webp+ret_img/www.dority-manning.com/wp-content/uploads/2015/11/Neil-M.-Batavia-e1668526232989-260x390.jpg",
+    "cardText": "Neil M. Batavia Principal nbatavia@dority-manning.com"
+  },
+  {
+    "index": 4,
+    "name": "James L. Baudino",
+    "position": "Of Counsel",
+    "email": "jbaudino@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/james-l-baudino/",
+    "slug": "james-l-baudino",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossless+w_157+to_webp+ret_img/www.dority-manning.com/wp-content/uploads/2022/12/Professionals-17.png",
+    "cardText": "James L. Baudino Of Counsel jbaudino@dority-manning.com"
+  },
+  {
+    "index": 5,
+    "name": "Samuel G. Beckworth",
+    "position": "Associate",
+    "email": "sbeckworth@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/samuel-g-beckworth/",
+    "slug": "samuel-g-beckworth",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossless+w_157+to_webp+ret_img/www.dority-manning.com/wp-content/uploads/2022/11/Professionals-1.jpg",
+    "cardText": "Samuel G. Beckworth Associate sbeckworth@dority-manning.com"
+  },
+  {
+    "index": 6,
+    "name": "Stephen E. Bondura",
+    "position": "Principal",
+    "email": "seb@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/stephen-bondura/",
+    "slug": "stephen-bondura",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossless+w_157+to_webp+ret_img/www.dority-manning.com/wp-content/uploads/2015/11/Stephen-E.-Bondura-e1670957723349-260x390.jpg",
+    "cardText": "Stephen E. Bondura Principal seb@dority-manning.com"
+  },
+  {
+    "index": 7,
+    "name": "Justin J. Brown",
+    "position": "Associate",
+    "email": "jbrown@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/justin-brown/",
+    "slug": "justin-brown",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossless+w_157+to_webp+ret_img/www.dority-manning.com/wp-content/uploads/2022/10/30F_11C_437496_1157590081_4-e1670957789897-260x390.jpg",
+    "cardText": "Justin J. Brown Associate jbrown@dority-manning.com"
+  },
+  {
+    "index": 8,
+    "name": "Jay I. Burns",
+    "position": "Of Counsel",
+    "email": "jburns@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/jay-burns/",
+    "slug": "jay-burns",
+    "image": "https://cdn.shortpixel.ai/spai/q_lossless+w_157+to_webp+ret_img/www.dority-manning.com/wp-content/uploads/2022/05/Jay-Burns-e1668526353652-260x390.jpg",
+    "cardText": "Jay I. Burns Of Counsel jburns@dority-manning.com"
+  },
+  {
+    "index": 9,
+    "name": "Catherine A. Callahan",
+    "position": "Associate",
+    "email": "ccallahan@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/catherine-a-callahan/",
+    "slug": "catherine-a-callahan",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjYlMkYwOCUyRkhlYWRzaG90LVJlc2l6aW5nLTEtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Catherine A. Callahan Associate ccallahan@dority-manning.com"
+  },
+  {
+    "index": 10,
+    "name": "Tim A. Cassidy",
+    "position": "Principal",
+    "email": "tim@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/timothy-cassidy/",
+    "slug": "timothy-cassidy",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTUlMkYxMSUyRlRpbW90aHktQS4tQ2Fzc2lkeS1lMTY3MDk1NzY3OTU5Ny0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Tim A. Cassidy Principal tim@dority-manning.com"
+  },
+  {
+    "index": 11,
+    "name": "Liam A. Christ",
+    "position": "Associate",
+    "email": "lchrist@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/liam-a-christ/",
+    "slug": "liam-a-christ",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjAlMkYxMSUyRjM3Ql8yMjZfNDM3NDk2XzY3NzA3OTE2MV81LWUxNjY4NTI2NDM5OTEwLTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Liam A. Christ Associate lchrist@dority-manning.com"
+  },
+  {
+    "index": 12,
+    "name": "Scott A. Cole",
+    "position": "Principal",
+    "email": "scole@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/scott-a-cole/",
+    "slug": "scott-a-cole",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTglMkYwNyUyRlNjb3R0LUEuLUNvbGUtZTE2NzA5NTc1Mjg2MTEtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Scott A. Cole Principal scole@dority-manning.com"
+  },
+  {
+    "index": 13,
+    "name": "Warren W. Conway",
+    "position": "Associate",
+    "email": "wconway@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/warren-w-conway/",
+    "slug": "warren-w-conway",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYwNyUyRldDX1Jlc2l6ZWQtZm9yLVdlYnNpdGUtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Warren W. Conway Associate wconway@dority-manning.com"
+  },
+  {
+    "index": 14,
+    "name": "Gillian C. Cox",
+    "position": "Associate",
+    "email": "gcox@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/gillian-c-cox/",
+    "slug": "gillian-c-cox",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYxMCUyRkdpbGxpYW4tQ294LTI2MHgzOTAucG5nIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Gillian C. Cox Associate gcox@dority-manning.com"
+  },
+  {
+    "index": 15,
+    "name": "Jordan M. Cox",
+    "position": "Of Counsel",
+    "email": "jcox@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/jordan-m-cox/",
+    "slug": "jordan-m-cox",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYwNSUyRkRvcml0eS0yLmpwZyIgZGF0YS13PSI1NjciIGRhdGEtaD0iODUwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Jordan M. Cox Of Counsel jcox@dority-manning.com"
+  },
+  {
+    "index": 16,
+    "name": "David E. Cromer",
+    "position": "Principal",
+    "email": "dcromer@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/david-e-cromer/",
+    "slug": "david-e-cromer",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTclMkYwOCUyRkRhdmlkLUUuLUNyb21lci1lMTY3MDk1NzU3MDYyMy0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "David E. Cromer Principal dcromer@dority-manning.com"
+  },
+  {
+    "index": 17,
+    "name": "Noah M. Crosswhite",
+    "position": "Associate",
+    "email": "ncrosswhite@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/noah-m-crosswhite/",
+    "slug": "noah-m-crosswhite",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjUlMkYxMCUyRk5vYWgtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Noah M. Crosswhite Associate ncrosswhite@dority-manning.com"
+  },
+  {
+    "index": 18,
+    "name": "Matthew I. DeIulio",
+    "position": "Principal",
+    "email": "mdeiulio@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/matthew-i-deiulio/",
+    "slug": "matthew-i-deiulio",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTklMkYxMCUyRk1hdHRoZXctSS4tRGVJdWxpby1lMTY3MDk1NzYxMjMzMS0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Matthew I. DeIulio Principal mdeiulio@dority-manning.com"
+  },
+  {
+    "index": 19,
+    "name": "Nicholas T. DeSetto",
+    "position": "Associate",
+    "email": "ndesetto@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/nicholas-t-desetto/",
+    "slug": "nicholas-t-desetto",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjAlMkYwMSUyRjgtZTE2NzA5NTc0NTg3MzktMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Nicholas T. DeSetto Associate ndesetto@dority-manning.com"
+  },
+  {
+    "index": 20,
+    "name": "Lillian G. Fant",
+    "position": "Associate",
+    "email": "lfant@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/lillian-fant/",
+    "slug": "lillian-fant",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjElMkYxMCUyRkxpbGxpYW4tRy4tRmFudC1lMTY3MDk1NzM0NjM0Mi0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Lillian G. Fant Associate lfant@dority-manning.com"
+  },
+  {
+    "index": 21,
+    "name": "Justen D. Fauth",
+    "position": "Of Counsel",
+    "email": "jfauth@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/justen-d-fauth/",
+    "slug": "justen-d-fauth",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjUlMkYwMSUyRkp1c3Rlbi1GYXV0aC1lMTczNTg0NTEwNzg3Mi0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Justen D. Fauth Of Counsel jfauth@dority-manning.com"
+  },
+  {
+    "index": 22,
+    "name": "Michael D. Gagliano",
+    "position": "Associate",
+    "email": "mgagliano@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/michael-d-gagliano/",
+    "slug": "michael-d-gagliano",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTklMkYwMyUyRk1pY2hhZWwtRC4tR2FnbGlhbm8tZTE2NzA5NTczMDMxNjEtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Michael D. Gagliano Associate mgagliano@dority-manning.com"
+  },
+  {
+    "index": 23,
+    "name": "Bryson M. Glenn",
+    "position": "Patent Agent",
+    "email": "bglenn@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/bryson-m-glenn/",
+    "slug": "bryson-m-glenn",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYwNSUyRkRvcml0eS0zLnBuZyIgZGF0YS13PSI1NjciIGRhdGEtaD0iODUwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Bryson M. Glenn Patent Agent bglenn@dority-manning.com"
+  },
+  {
+    "index": 24,
+    "name": "Wesley D. Greenwell",
+    "position": "Principal",
+    "email": "wgreenwell@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/wesley-greenwell/",
+    "slug": "wesley-greenwell",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTUlMkYxMSUyRldlc2xleS1ELi1HcmVlbndlbGwtZTE2NzA5NTcxNjU5NjAtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Wesley D. Greenwell Principal wgreenwell@dority-manning.com"
+  },
+  {
+    "index": 25,
+    "name": "D. Wes Griffith, III",
+    "position": "Associate",
+    "email": "wgriffith@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/d-wes-griffith-iii/",
+    "slug": "d-wes-griffith-iii",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OTMgNzM5IiB3aWR0aD0iNDkzIiBoZWlnaHQ9IjczOSIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjElMkYxMCUyRkQuLVdlcy1HcmlmZml0aC1JSUktZTE2NjYxMjA0NzAzNjcuanBnIiBkYXRhLXc9IjQ5MyIgZGF0YS1oPSI3MzkiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "D. Wes Griffith, III Associate wgriffith@dority-manning.com"
+  },
+  {
+    "index": 26,
+    "name": "Sarah M. Guichard",
+    "position": "Of Counsel",
+    "email": "sguichard@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/sarah-m-guichard/",
+    "slug": "sarah-m-guichard",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjYlMkYwMyUyRkhlYWRzaG90LVJlc2l6aW5nLTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Sarah M. Guichard Of Counsel sguichard@dority-manning.com"
+  },
+  {
+    "index": 27,
+    "name": "Jonathan A. Gundana",
+    "position": "Patent Agent",
+    "email": "jgundana@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/jonathan-a-gundana/",
+    "slug": "jonathan-a-gundana",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjElMkYxMSUyRkpvbmF0aGFuLUEuLUd1bmRhbmEtZTE2NzA5NTY4NjYyNzktMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Jonathan A. Gundana Patent Agent jgundana@dority-manning.com"
+  },
+  {
+    "index": 28,
+    "name": "Hong Jun Ha",
+    "position": "Principal",
+    "email": "jha@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/hong-jun-us-korea-patent-attorney/",
+    "slug": "hong-jun-us-korea-patent-attorney",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjYlMkYwMyUyRkp1bl9XZWJzaXRlLTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Hong Jun Ha Principal jha@dority-manning.com"
+  },
+  {
+    "index": 29,
+    "name": "J. Crockett Hailey, III",
+    "position": "Principal",
+    "email": "chailey@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/j-crockett-hailey-iii/",
+    "slug": "j-crockett-hailey-iii",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OTUgNzQzIiB3aWR0aD0iNDk1IiBoZWlnaHQ9Ijc0MyIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRkouLUNyb2NrZXR0LUhhaWxleS1JSUktZTE2NjYxMjA0MDc1MzguanBnIiBkYXRhLXc9IjQ5NSIgZGF0YS1oPSI3NDMiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "J. Crockett Hailey, III Principal chailey@dority-manning.com"
+  },
+  {
+    "index": 30,
+    "name": "Joseph P. Harvey",
+    "position": "Associate",
+    "email": "jharvey@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/joseph-p-harvey/",
+    "slug": "joseph-p-harvey",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjYlMkYxMSUyRkhlYWRzaG90LVJlc2l6aW5nLTMtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Joseph P. Harvey Associate jharvey@dority-manning.com"
+  },
+  {
+    "index": 31,
+    "name": "Heidi C. Hood",
+    "position": "Associate",
+    "email": "hhood@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/heidi-c-hood/",
+    "slug": "heidi-c-hood",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRkhlaWRpLUMuLUhvb2QtZTE2NzA5NTY4MDk5NzQtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Heidi C. Hood Associate hhood@dority-manning.com"
+  },
+  {
+    "index": 32,
+    "name": "Thomas D. Huycke",
+    "position": "Principal",
+    "email": "thuycke@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/thomas-d-huycke/",
+    "slug": "thomas-d-huycke",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRlRob21hcy1ELi1IdXlja2UtZTE2NTg3NTI2OTUzNjktMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Thomas D. Huycke Principal thuycke@dority-manning.com"
+  },
+  {
+    "index": 33,
+    "name": "Nadia A. Iacoletti",
+    "position": "Patent Agent",
+    "email": "niacoletti@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/nadia-a-iacoletti/",
+    "slug": "nadia-a-iacoletti",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjYlMkYwOSUyRkhlYWRzaG90LVJlc2l6aW5nLTItMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Nadia A. Iacoletti Patent Agent niacoletti@dority-manning.com"
+  },
+  {
+    "index": 34,
+    "name": "Andrea M. Idler",
+    "position": "Associate",
+    "email": "aidler@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/andrea-m-idler/",
+    "slug": "andrea-m-idler",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYxMCUyRkFuZGllLUlkbGVyLTI2MHgzOTAucG5nIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Andrea M. Idler Associate aidler@dority-manning.com"
+  },
+  {
+    "index": 35,
+    "name": "Daniel J. Jaeger",
+    "position": "Patent Agent",
+    "email": "djaeger@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/daniel-j-jaeger/",
+    "slug": "daniel-j-jaeger",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjYlMkYxMSUyRkhlYWRzaG90LVJlc2l6aW5nLTQtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Daniel J. Jaeger Patent Agent djaeger@dority-manning.com"
+  },
+  {
+    "index": 36,
+    "name": "Jason A. Jennings",
+    "position": "Principal",
+    "email": "jjennings@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/jason-a-jennings/",
+    "slug": "jason-a-jennings",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRjc2XzIxM180Mzc0OTZfOTQ3NjcwMzYxXzQtZTE2NzA5NTY2ODEzOTItMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Jason A. Jennings Principal jjennings@dority-manning.com"
+  },
+  {
+    "index": 37,
+    "name": "Eric P. Jensen",
+    "position": "Principal",
+    "email": "ejensen@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/eric-p-jensen/",
+    "slug": "eric-p-jensen",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODkgNTg0IiB3aWR0aD0iMzg5IiBoZWlnaHQ9IjU4NCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjIlMkYwNSUyRklNR18wMTIyLTEtZTE2NTg3NTI1MjA5NzMuanBnIiBkYXRhLXc9IjM4OSIgZGF0YS1oPSI1ODQiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Eric P. Jensen Principal ejensen@dority-manning.com"
+  },
+  {
+    "index": 38,
+    "name": "Luke R. Jensen",
+    "position": "Associate",
+    "email": "ljensen@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/luke-jensen/",
+    "slug": "luke-jensen",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjIlMkYwNSUyRklNR18wMTk0LTItZTE2NTg3NTI4NTkzODgtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Luke R. Jensen Associate ljensen@dority-manning.com"
+  },
+  {
+    "index": 39,
+    "name": "Jason W. Johnston",
+    "position": "Principal",
+    "email": "jwj@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/jason-w-johnston/",
+    "slug": "jason-w-johnston",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRkphc29uLVcuLUpvaG5zdG9uLWUxNjcwOTU2NjM2NjcxLTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Jason W. Johnston Principal jwj@dority-manning.com"
+  },
+  {
+    "index": 40,
+    "name": "Mark H. Johnson",
+    "position": "Associate",
+    "email": "mjohnson@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/mark-h-johnson/",
+    "slug": "mark-h-johnson",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjMlMkYwMyUyRkRvcml0eS5wbmciIGRhdGEtdz0iNTY3IiBkYXRhLWg9Ijg1MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Mark H. Johnson Associate mjohnson@dority-manning.com"
+  },
+  {
+    "index": 41,
+    "name": "Seth E. Jones",
+    "position": "Principal",
+    "email": "sjones@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/seth-e-jones/",
+    "slug": "seth-e-jones",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRlNldGgtRS4tSm9uZXMtZTE2NzA5NTY1ODg1NDMtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Seth E. Jones Principal sjones@dority-manning.com"
+  },
+  {
+    "index": 42,
+    "name": "Peter E. Keros",
+    "position": "Associate",
+    "email": "pkeros@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/peter-e-keros/",
+    "slug": "peter-e-keros",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjMlMkYwNSUyRlBldGVyLnBuZyIgZGF0YS13PSI1NjciIGRhdGEtaD0iODUwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Peter E. Keros Associate pkeros@dority-manning.com"
+  },
+  {
+    "index": 43,
+    "name": "Rebecca E. Kahn",
+    "position": "Associate",
+    "email": "rkahn@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/rebecca-e-kahn/",
+    "slug": "rebecca-e-kahn",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjUlMkYxMCUyRlJlYmVjY2EtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Rebecca E. Kahn Associate rkahn@dority-manning.com"
+  },
+  {
+    "index": 44,
+    "name": "Dominic L. Knisely",
+    "position": "Associate",
+    "email": "dknisely@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/dominic-l-knisely/",
+    "slug": "dominic-l-knisely",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MjEgMTM4MSIgd2lkdGg9IjkyMSIgaGVpZ2h0PSIxMzgxIiBkYXRhLXU9Imh0dHBzJTNBJTJGJTJGd3d3LmRvcml0eS1tYW5uaW5nLmNvbSUyRndwLWNvbnRlbnQlMkZ1cGxvYWRzJTJGMjAyNCUyRjA1JTJGRG9yaXR5LTEuanBnIiBkYXRhLXc9IjkyMSIgZGF0YS1oPSIxMzgxIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Dominic L. Knisely Associate dknisely@dority-manning.com"
+  },
+  {
+    "index": 45,
+    "name": "Tanner Long",
+    "position": "Patent Agent",
+    "email": "tlong@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/tanner-long/",
+    "slug": "tanner-long",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYwNSUyRkRvcml0eS0yLnBuZyIgZGF0YS13PSI1NjciIGRhdGEtaD0iODUwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Tanner Long Patent Agent tlong@dority-manning.com"
+  },
+  {
+    "index": 46,
+    "name": "Kathrynn M. Lyddane",
+    "position": "Principal",
+    "email": "klyddane@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/kathrynn-m-lyddane/",
+    "slug": "kathrynn-m-lyddane",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTglMkYwOSUyRjE4MV8zOTRfNDM3NDk2XzcxMjAyNDY1MF80LWUxNjcwOTU2MjE3ODUxLTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Kathrynn M. Lyddane Principal klyddane@dority-manning.com"
+  },
+  {
+    "index": 47,
+    "name": "W. Duncan MacIlwinen",
+    "position": "Associate",
+    "email": "dmacilwinen@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/w-duncan-macilwinen/",
+    "slug": "w-duncan-macilwinen",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYxMCUyRkR1bmNhbi1NYWNJbFdpbmVuLTI2MHgzOTAucG5nIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "W. Duncan MacIlwinen Associate dmacilwinen@dority-manning.com"
+  },
+  {
+    "index": 48,
+    "name": "Seth D. Mancuso",
+    "position": "Patent Agent",
+    "email": "smancuso@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/seth-d-mancuso/",
+    "slug": "seth-d-mancuso",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgNDUwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjQ1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjIlMkYwMyUyRjE1Q18xNUVfNDM3NDk2XzU2NTQ3MzIxMl8zLmpwZyIgZGF0YS13PSIzMDAiIGRhdGEtaD0iNDUwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Seth D. Mancuso Patent Agent smancuso@dority-manning.com"
+  },
+  {
+    "index": 49,
+    "name": "Alan R. Marshall",
+    "position": "Principal",
+    "email": "amarshall@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/alan-r-marshall/",
+    "slug": "alan-r-marshall",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRkFsYW4tUi4tTWFyc2hhbGwtZTE2NzA5NTA2NjQ3NTQtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Alan R. Marshall Principal amarshall@dority-manning.com"
+  },
+  {
+    "index": 50,
+    "name": "Evan M. Martin",
+    "position": "Associate",
+    "email": "emartin@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/evan-m-martin/",
+    "slug": "evan-m-martin",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjUlMkYwNCUyRkV2YW4tTS0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Evan M. Martin Associate emartin@dority-manning.com"
+  },
+  {
+    "index": 51,
+    "name": "Nicholas S. McDonald",
+    "position": "Patent Agent",
+    "email": "nmcdonald@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/nicholas-s-mcdonald/",
+    "slug": "nicholas-s-mcdonald",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTklMkYwOCUyRjNERV8yREVfNDM3NDk2Xzc0NTU5ODQwOF81LWUxNjcwOTU2MTY5NTI3LTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Nicholas S. McDonald Patent Agent nmcdonald@dority-manning.com"
+  },
+  {
+    "index": 52,
+    "name": "Richard M. Moose",
+    "position": "Principal",
+    "email": "rmm@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/richard-m-moose/",
+    "slug": "richard-m-moose",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRlJpY2hhcmQtTS4tTW9vc2UtZTE2NzA5NTcyMTIxOTgtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Richard M. Moose Principal rmm@dority-manning.com"
+  },
+  {
+    "index": 53,
+    "name": "Yama D. Nezam",
+    "position": "Principal",
+    "email": "ynezam@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/yama-d-nezam/",
+    "slug": "yama-d-nezam",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjElMkYwNyUyRkdIMTA5MTMxLWdsb3ctZTE2NTA1NDc0MDM3OTgtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Yama D. Nezam Principal ynezam@dority-manning.com"
+  },
+  {
+    "index": 54,
+    "name": "James H. Noel",
+    "position": "Associate",
+    "email": "jnoel@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/james-h-noel/",
+    "slug": "james-h-noel",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjAlMkYwNiUyRkphbWVzLUguLU5vZWwtZTE2NzA5NTA0Mjc1MjctMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "James H. Noel Associate jnoel@dority-manning.com"
+  },
+  {
+    "index": 55,
+    "name": "Brooke M. Northup",
+    "position": "Patent Agent",
+    "email": "bnorthup@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/brooke-m-northup/",
+    "slug": "brooke-m-northup",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjUlMkYxMCUyRkJyb29rZS0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Brooke M. Northup Patent Agent bnorthup@dority-manning.com"
+  },
+  {
+    "index": 56,
+    "name": "Lawrence Nwaesei",
+    "position": "Of Counsel",
+    "email": "lnwaesei@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/lawrence-nwaesei/",
+    "slug": "lawrence-nwaesei",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYwMyUyRlByb2Zlc3Npb25hbHMtMi5qcGciIGRhdGEtdz0iNTY3IiBkYXRhLWg9Ijg1MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Lawrence Nwaesei Of Counsel lnwaesei@dority-manning.com"
+  },
+  {
+    "index": 57,
+    "name": "Anand K. Patel",
+    "position": "Principal",
+    "email": "apatel@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/anand-k-patel/",
+    "slug": "anand-k-patel",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRkFuYW5kLUsuLVBhdGVsLWUxNjcwOTUwMzczOTI1LTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Anand K. Patel Principal apatel@dority-manning.com"
+  },
+  {
+    "index": 58,
+    "name": "Jeffrey D. Patterson, Ph.D.",
+    "position": "Of Counsel",
+    "email": "jpatterson@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/jeffrey-d-patterson-ph-d/",
+    "slug": "jeffrey-d-patterson-ph-d",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjIlMkYwNyUyRkdIMTAwMDY5LXNjYWxlZC1lMTY2MDgzMzQzODYwNy0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Jeffrey D. Patterson, Ph.D. Of Counsel jpatterson@dority-manning.com"
+  },
+  {
+    "index": 59,
+    "name": "Jason A. Pittman",
+    "position": "Principal",
+    "email": "jpittman@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/jason-a-pittman/",
+    "slug": "jason-a-pittman",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRkphc29uLUEuLVBpdHRtYW4tMS1lMTY3MDk1MDIyMDcwMS0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Jason A. Pittman Principal jpittman@dority-manning.com"
+  },
+  {
+    "index": 60,
+    "name": "Joseph J. Probst",
+    "position": "Principal",
+    "email": "jprobst@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/joseph-j-probst/",
+    "slug": "joseph-j-probst",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRkpvc2VwaC1KLi1Qcm9ic3QtZTE2NzA5NTAxNjQxNzItMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Joseph J. Probst Principal jprobst@dority-manning.com"
+  },
+  {
+    "index": 61,
+    "name": "Derion F. Reid, Ph.D.",
+    "position": "Associate",
+    "email": "dreid@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/derion-f-reid-ph-d/",
+    "slug": "derion-f-reid-ph-d",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjElMkYwOSUyRkRlcmlvbi1GLi1SZWlkLWUxNjcwOTUwMTE2MjAzLTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Derion F. Reid, Ph.D. Associate dreid@dority-manning.com"
+  },
+  {
+    "index": 62,
+    "name": "Logan J.T. Riley",
+    "position": "Associate",
+    "email": "lriley@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/logan-j-t-riley/",
+    "slug": "logan-j-t-riley",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYxMCUyRkxvZ2FuLVJpbGV5LTI2MHgzOTAucG5nIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Logan J.T. Riley Associate lriley@dority-manning.com"
+  },
+  {
+    "index": 63,
+    "name": "Connor T. Roche",
+    "position": "Associate",
+    "email": "croche@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/connor-t-roche/",
+    "slug": "connor-t-roche",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjUlMkYxMCUyRkNvbm5vci0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Connor T. Roche Associate croche@dority-manning.com"
+  },
+  {
+    "index": 64,
+    "name": "Sarah E. Schlager",
+    "position": "Associate",
+    "email": "sschlager@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/sarah-e-schlager/",
+    "slug": "sarah-e-schlager",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjUlMkYxMCUyRlNhcmFoLTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Sarah E. Schlager Associate sschlager@dority-manning.com"
+  },
+  {
+    "index": 65,
+    "name": "Spenser E. Schwabe",
+    "position": "Associate",
+    "email": "sschwabe@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/spenser-e-schwabe/",
+    "slug": "spenser-e-schwabe",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjMlMkYxMCUyRlNwZW5zZXItU2Nod2FiZS5wbmciIGRhdGEtdz0iNTY3IiBkYXRhLWg9Ijg1MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Spenser E. Schwabe Associate sschwabe@dority-manning.com"
+  },
+  {
+    "index": 66,
+    "name": "Erik K. Sivertson",
+    "position": "Principal",
+    "email": "esivertson@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/erik-k-sivertson/",
+    "slug": "erik-k-sivertson",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRkVyaWstSy4tU2l2ZXJ0c29uLWUxNjcwOTQ5OTkxOTM1LTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Erik K. Sivertson Principal esivertson@dority-manning.com"
+  },
+  {
+    "index": 67,
+    "name": "Caroline L. Smith",
+    "position": "Associate",
+    "email": "cleadmon@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/caroline-l-smith/",
+    "slug": "caroline-l-smith",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjMlMkYxMSUyRlByb2Zlc3Npb25hbHMtMjMucG5nIiBkYXRhLXc9IjU2NyIgZGF0YS1oPSI4NTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Caroline L. Smith Associate cleadmon@dority-manning.com"
+  },
+  {
+    "index": 68,
+    "name": "Nathan A. Smith",
+    "position": "Associate",
+    "email": "nsmith@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/nathan-a-smith/",
+    "slug": "nathan-a-smith",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjQlMkYxMCUyRk5hdGhhbi1TbWl0aC0yNjB4MzkwLnBuZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Nathan A. Smith Associate nsmith@dority-manning.com"
+  },
+  {
+    "index": 69,
+    "name": "Aynsley E. Stier",
+    "position": "Associate",
+    "email": "astier@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/aynsley-e-stier/",
+    "slug": "aynsley-e-stier",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjYlMkYwNSUyRldlYnNpdGUtUmVzaXplLTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Aynsley E. Stier Associate astier@dority-manning.com"
+  },
+  {
+    "index": 70,
+    "name": "Maegen W. Stokes",
+    "position": "Principal",
+    "email": "mstokes@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/maegen-w-stokes/",
+    "slug": "maegen-w-stokes",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRk1hZWdlbi1TdG9rZXNfU2NhbGVkLWZvci1XZWItMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Maegen W. Stokes Principal mstokes@dority-manning.com"
+  },
+  {
+    "index": 71,
+    "name": "Aaron J. Stonehocker",
+    "position": "Associate",
+    "email": "astonehocker@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/aaron-j-stonehocker/",
+    "slug": "aaron-j-stonehocker",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTklMkYwNCUyRkFhcm9uLUouLVN0b25laG9ja2VyLWUxNjcwOTQ5ODc0NzU1LTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Aaron J. Stonehocker Associate astonehocker@dority-manning.com"
+  },
+  {
+    "index": 72,
+    "name": "Jeremy M. Stroh",
+    "position": "Of Counsel",
+    "email": "jstroh@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/jeremy-m-stroh/",
+    "slug": "jeremy-m-stroh",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjIlMkYwNCUyRkplcmVteS1NLi1TdHJvaC1lMTY3MDk0OTc5ODM1NC0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Jeremy M. Stroh Of Counsel jstroh@dority-manning.com"
+  },
+  {
+    "index": 73,
+    "name": "Samuel J. Sturman",
+    "position": "Associate",
+    "email": "ssturman@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/samuel-j-sturman/",
+    "slug": "samuel-j-sturman",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjIlMkYxMSUyRlByb2Zlc3Npb25hbHMtMTUucG5nIiBkYXRhLXc9IjU2NyIgZGF0YS1oPSI4NTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Samuel J. Sturman Associate ssturman@dority-manning.com"
+  },
+  {
+    "index": 74,
+    "name": "Matthew J. Sutch",
+    "position": "Principal",
+    "email": "msutch@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/matthew-j-sutch/",
+    "slug": "matthew-j-sutch",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRk1hdHRoZXctSi4tU3V0Y2gtZTE2NzA5NDk3MTExMzYtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Matthew J. Sutch Principal msutch@dority-manning.com"
+  },
+  {
+    "index": 75,
+    "name": "Michael D. Templeton",
+    "position": "Principal",
+    "email": "mtempleton@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/michael-d-templeton/",
+    "slug": "michael-d-templeton",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTklMkYxMSUyRk1pY2hhZWwtRC4tVGVtcGxldG9uLWUxNjcwOTQ5NjUxMjA3LTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Michael D. Templeton Principal mtempleton@dority-manning.com"
+  },
+  {
+    "index": 76,
+    "name": "David M. Terry",
+    "position": "Associate",
+    "email": "dterry@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/david-m-terry/",
+    "slug": "david-m-terry",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjYlMkYxMSUyRkhlYWRzaG90LVJlc2l6aW5nLTItMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "David M. Terry Associate dterry@dority-manning.com"
+  },
+  {
+    "index": 77,
+    "name": "Kristen R. Tuiletufuga",
+    "position": "Patent Agent",
+    "email": "ktuiletufuga@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/kristen-r-tuiletufuga/",
+    "slug": "kristen-r-tuiletufuga",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTclMkYxMCUyRktyaXN0ZW4tUi4tVHVpbGV0dWZ1Z2EtZTE2NzA5NDk1NDQ3MjEtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Kristen R. Tuiletufuga Patent Agent ktuiletufuga@dority-manning.com"
+  },
+  {
+    "index": 78,
+    "name": "Jennifer L. Ulsh",
+    "position": "Principal",
+    "email": "julsh@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/jennifer-l-ulsh/",
+    "slug": "jennifer-l-ulsh",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRkplbm5pZmVyLUwuLVVsc2gtZTE2NzA5NDk0ODgyNDktMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Jennifer L. Ulsh Principal julsh@dority-manning.com"
+  },
+  {
+    "index": 79,
+    "name": "Bill R. Waite",
+    "position": "Associate",
+    "email": "bwaite@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/bill-r-waite/",
+    "slug": "bill-r-waite",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjMlMkYxMSUyRlByb2Zlc3Npb25hbHMtMjQucG5nIiBkYXRhLXc9IjU2NyIgZGF0YS1oPSI4NTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Bill R. Waite Associate bwaite@dority-manning.com"
+  },
+  {
+    "index": 80,
+    "name": "Michael S. Walters",
+    "position": "Associate",
+    "email": "mwalters@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/michael-s-walters-2/",
+    "slug": "michael-s-walters-2",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjAlMkYxMSUyRk1pY2hhZWwtUy4tV2FsdGVycy1lMTY3MDk0OTE3NTM1NC0yNjB4MzkwLmpwZyIgZGF0YS13PSIyNjAiIGRhdGEtaD0iMzkwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Michael S. Walters Associate mwalters@dority-manning.com"
+  },
+  {
+    "index": 81,
+    "name": "Bethany J. Whelan",
+    "position": "Principal",
+    "email": "bwhelan@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/bethany-j-whelan/",
+    "slug": "bethany-j-whelan",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTklMkYwNyUyRjE2MF8yMDdfNDM3NDk2XzU3MTQxNTQ0Nl81LWUxNjcwOTQ5MTIwNjgyLTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Bethany J. Whelan Principal bwhelan@dority-manning.com"
+  },
+  {
+    "index": 82,
+    "name": "J. Rhoades White, Jr.",
+    "position": "Principal",
+    "email": "rwhite@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/rhoades-white/",
+    "slug": "rhoades-white",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTUlMkYxMSUyRkouLVJob2FkZXMtV2hpdGUtSnIuLWUxNjcwOTQ5MDY5NDM0LTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "J. Rhoades White, Jr. Principal rwhite@dority-manning.com"
+  },
+  {
+    "index": 83,
+    "name": "Robert H. Williams",
+    "position": "Associate",
+    "email": "rwilliams@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/robert-h-williams/",
+    "slug": "robert-h-williams",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRjJBMF8yRTlfNDM3NDk2XzcxNzk5MDgzOF80LWUxNjcwOTQ5MDAyODg3LTI2MHgzOTAuanBnIiBkYXRhLXc9IjI2MCIgZGF0YS1oPSIzOTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Robert H. Williams Associate rwilliams@dority-manning.com"
+  },
+  {
+    "index": 84,
+    "name": "Tim F. Williams",
+    "position": "Principal | Litigation Chair",
+    "email": "timw@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/tim-f-williams/",
+    "slug": "tim-f-williams",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRlRpbS1GLi1XaWxsaWFtcy0xLmpwZyIgZGF0YS13PSI1NjciIGRhdGEtaD0iODUwIiBkYXRhLWJpcD0iIj48L3N2Zz4=",
+    "cardText": "Tim F. Williams Principal | Litigation Chair timw@dority-manning.com"
+  },
+  {
+    "index": 85,
+    "name": "Andrew T. Wood",
+    "position": "Associate",
+    "email": "awood@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/andrew-t-wood/",
+    "slug": "andrew-t-wood",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjYlMkYwNiUyRkFuZHJld19SZXNpemVkLWZvci1XZWItMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "Andrew T. Wood Associate awood@dority-manning.com"
+  },
+  {
+    "index": 86,
+    "name": "J. Parks Workman",
+    "position": "Principal",
+    "email": "pworkman@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/j-parks-workman/",
+    "slug": "j-parks-workman",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMzkwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjM5MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMTYlMkYwMiUyRjgzXzJBRV80Mzc0OTZfOTEwOTMwMTY0XzUtZTE2NzA5NDg5MzgzMzUtMjYweDM5MC5qcGciIGRhdGEtdz0iMjYwIiBkYXRhLWg9IjM5MCIgZGF0YS1iaXA9IiI+PC9zdmc+",
+    "cardText": "J. Parks Workman Principal pworkman@dority-manning.com"
+  },
+  {
+    "index": 87,
+    "name": "Helen Zhang",
+    "position": "Associate",
+    "email": "hzhang@dority-manning.com",
+    "profileUrl": "https://www.dority-manning.com/our-team/helen-zhang/",
+    "slug": "helen-zhang",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjcgODUwIiB3aWR0aD0iNTY3IiBoZWlnaHQ9Ijg1MCIgZGF0YS11PSJodHRwcyUzQSUyRiUyRnd3dy5kb3JpdHktbWFubmluZy5jb20lMkZ3cC1jb250ZW50JTJGdXBsb2FkcyUyRjIwMjMlMkYwNCUyRlByb2Zlc3Npb25hbHMtMjEucG5nIiBkYXRhLXc9IjU2NyIgZGF0YS1oPSI4NTAiIGRhdGEtYmlwPSIiPjwvc3ZnPg==",
+    "cardText": "Helen Zhang Associate hzhang@dority-manning.com"
+  }
+]
