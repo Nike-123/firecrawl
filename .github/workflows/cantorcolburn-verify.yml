@@ -7,7 +7,7 @@ on:
       - .github/scripts/cantorcolburn_verify.py
       - cantorcolburn_export/records.tsv
 permissions:
-  contents: read
+  contents: write
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -25,3 +25,13 @@ jobs:
           name: cantorcolburn-verification
           path: cantorcolburn_ci/
           retention-days: 7
+      - name: Save verification evidence to this branch
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -f cantorcolburn_ci/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Save Cantor Colburn verification evidence [skip ci]'
+            git push origin HEAD:${GITHUB_REF_NAME}
+          fi
