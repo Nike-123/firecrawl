@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/oblon-verify.yml
       - .github/scripts/oblon_verify.mjs
+      - .github/scripts/oblon_vcards.mjs
 permissions:
   contents: write
 jobs:
@@ -28,6 +29,7 @@ jobs:
           set -euo pipefail
           mkdir -p oblon/profiles
           node .github/scripts/oblon_verify.mjs 2>&1 | tee oblon/verification-run.log
+          node .github/scripts/oblon_vcards.mjs 2>&1 | tee oblon/vcard-run.log
       - name: Commit Oblon evidence
         if: always()
         run: |
