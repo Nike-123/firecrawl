@@ -1,0 +1,14 @@
+{
+  "source": "https://slwip.com/our-people/?_service=patents",
+  "showAll": {
+    "tag": "SELECT",
+    "value": "-1",
+    "text": "Show All"
+  },
+  "listingCount": 111,
+  "uniqueProfiles": 111,
+  "uniqueEmails": 111,
+  "profilesFetched": 111,
+  "profileEmailsMatched": 111,
+  "generatedAt": "2026-12-03T06:41:17.016Z"
+}
