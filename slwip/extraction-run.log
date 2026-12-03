@@ -1,0 +1,10 @@
+show all clicked null
+listing people 20
+file:///home/runner/work/firecrawl/firecrawl/.github/scripts/slwip_ip_extract.mjs:48
+if (people.length < 50) throw new Error(`Expected all patents people, only found ${people.length}`);
+                              ^
+
+Error: Expected all patents people, only found 20
+    at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/slwip_ip_extract.mjs:48:31
+
+Node.js v22.23.5
