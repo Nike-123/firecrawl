@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/slwip-ip-extract.yml
       - .github/scripts/slwip_ip_extract.mjs
+      - .github/scripts/slwip_vcards.mjs
 permissions:
   contents: write
 jobs:
@@ -28,6 +29,7 @@ jobs:
           set -euo pipefail
           mkdir -p slwip/profiles
           node .github/scripts/slwip_ip_extract.mjs 2>&1 | tee slwip/extraction-run.log
+          node .github/scripts/slwip_vcards.mjs 2>&1 | tee slwip/vcard-run.log
       - name: Commit SLW evidence
         if: always()
         run: |
