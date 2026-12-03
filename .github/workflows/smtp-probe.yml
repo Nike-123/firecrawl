@@ -1,0 +1,17 @@
+name: SMTP probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/db4c6ab3-firecrawl]
+    paths:
+      - .github/workflows/smtp-probe.yml
+      - .github/scripts/smtp_probe.mjs
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node .github/scripts/smtp_probe.mjs
