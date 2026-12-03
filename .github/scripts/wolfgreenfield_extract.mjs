@@ -83,22 +83,6 @@ console.log('TOTAL_UNIQUE', allListings.length);
 const listing = allListings;
 const html = await page.content();
 fs.writeFileSync('wolfgreenfield/listing.html', html);
-const listing = await page.evaluate(() => {
-  const out = [];
-  for (const a of document.querySelectorAll('a[href*="/professionals/"]')) {
-    let url;
-    try { url = new URL(a.href); } catch { continue; }
-    const m = url.pathname.match(/^\/professionals\/([^/]+)\/?$/);
-    if (!m) continue;
-    const heading = a.querySelector('h1,h2,h3,h4,h5') || a.closest('div')?.querySelector('h1,h2,h3,h4,h5');
-    const name = (heading?.textContent || a.getAttribute('aria-label') || a.getAttribute('title') || a.textContent || '').replace(/\s+/g, ' ').trim();
-    if (!name) continue;
-    const href = url.origin + url.pathname;
-    if (out.some(x => x.profileUrl === href)) continue;
-    out.push({ name, profileUrl: href, slug: m[1] });
-  }
-  return out;
-});
 console.log('LISTING', listing.length);
 fs.writeFileSync('wolfgreenfield/listing.json', JSON.stringify(listing, null, 2) + '\n');
 
