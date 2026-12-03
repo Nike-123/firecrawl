@@ -1,0 +1,1418 @@
+[
+  {
+    "first_name": "Derek",
+    "last_name": "Abeyta",
+    "email": "dabeyta@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/derek-abeyta/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Andre",
+    "last_name": "Adkins",
+    "email": "aadkins@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/andre-adkins/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Gabriella",
+    "last_name": "Alfano",
+    "email": "galfano@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Associate",
+    "profileUrl": "https://harrityllp.com/team/gabriella-alfano/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jafar",
+    "last_name": "Ali",
+    "email": "jali@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/jafar-ali/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Matthew",
+    "last_name": "Allen",
+    "email": "mallen@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/matthew-allen/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Ferrell",
+    "last_name": "Alman",
+    "email": "falman@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/ferrell-alman/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Robert",
+    "last_name": "Aragona",
+    "email": "raragona@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/robert-aragona/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Malika",
+    "last_name": "Ash Shakur",
+    "email": "mashshakur@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist - Team Lead",
+    "profileUrl": "https://harrityllp.com/team/malika-ash-shakur/",
+    "archivePublishedEmails": [
+      "mashshakur@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Kim",
+    "last_name": "Ashwell",
+    "email": "kashwell@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/kim-ashwell/",
+    "archivePublishedEmails": [
+      "kashwell@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Rebecca",
+    "last_name": "Bachner",
+    "email": "rbachner@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/rebecca-bachner/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Robert",
+    "last_name": "Bean",
+    "email": "rbean@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/robert-bean/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Rocky",
+    "last_name": "Berndsen",
+    "email": "rberndsen@harrityllp.com",
+    "method": "published+smtp",
+    "source": "rberndsen@harrityllp.com",
+    "position": "Director of Analytics & AI",
+    "profileUrl": "https://harrityllp.com/team/rocky-berndsen/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jeffrey",
+    "last_name": "Boomer",
+    "email": "jboomer@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Innovation Specialist",
+    "profileUrl": "https://harrityllp.com/team/jeffrey-boomer/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Steven",
+    "last_name": "Bouknight",
+    "email": "sbouknight@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/steven-bouknight/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Christian",
+    "last_name": "Bowersox",
+    "email": "cbowersox@harrityllp.com",
+    "method": "published+smtp",
+    "source": "cbowersox@harrityllp.com",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/christian-bowersox/",
+    "archivePublishedEmails": [
+      "cbowersox@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Clarissa",
+    "last_name": "Brandt",
+    "email": "cbrandt@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist - Team Lead",
+    "profileUrl": "https://harrityllp.com/team/clarissa-brandt/",
+    "archivePublishedEmails": [
+      "cbrandt@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Yolanda",
+    "last_name": "Brewington",
+    "email": "ybrewington@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/yolanda-brewington/",
+    "archivePublishedEmails": [
+      "ybrewington@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Walli",
+    "last_name": "Butt",
+    "email": "wbutt@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/walli-butt/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Yuanmin",
+    "last_name": "Cai",
+    "email": "ycai@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/yuanmin-cai/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jake",
+    "last_name": "Christensen",
+    "email": "jchristensen@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/jake-christensen/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Ho",
+    "last_name": "Chung",
+    "email": "hchung@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/ho-chung/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jesse",
+    "last_name": "Coulson",
+    "email": "jcoulson@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Innovation Specialist",
+    "profileUrl": "https://harrityllp.com/team/jesse-coulson/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Anthony",
+    "last_name": "Curro",
+    "email": "acurro@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/anthony-curro/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Chris",
+    "last_name": "Dawson",
+    "email": "cdawson@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/chris-dawson/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Lucas",
+    "last_name": "Dibelius",
+    "email": "ldibelius@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/lucas-dibelius/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Steven",
+    "last_name": "DiPasquo",
+    "email": "sdipasquo@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/steven-dipasquo/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Scott",
+    "last_name": "Dobson",
+    "email": "sdobson@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/scott-dobson/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Sara",
+    "last_name": "Dodge",
+    "email": "sdodge@harrityllp.com",
+    "method": "published+smtp",
+    "source": "sdodge@harrityllp.com",
+    "position": "Director of Patent Operations",
+    "profileUrl": "https://harrityllp.com/team/sara-dodge/",
+    "archivePublishedEmails": [
+      "sdodge@harrityllp.com",
+      "sstesney@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Flo",
+    "last_name": "Doval",
+    "email": "fdoval@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/flo-doval/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Meggan",
+    "last_name": "Duffy",
+    "email": "mduffy@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/meggan-duffy/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Patricia",
+    "last_name": "Feighan",
+    "email": "tfeighan@harrityllp.com",
+    "method": "published+smtp",
+    "source": "tfeighan@harrityllp.com",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/patricia-feighan/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Bethany",
+    "last_name": "Fitzpatrick",
+    "email": "bfitzpatrick@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Docketing Specialist",
+    "profileUrl": "https://harrityllp.com/team/bethany-fitzpatrick/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Erika",
+    "last_name": "Flores",
+    "email": "eflores@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/erika-flores/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Robin",
+    "last_name": "Galusha",
+    "email": "rgalusha@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/robin-galusha/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Gavin",
+    "last_name": "Giraud",
+    "email": "ggiraud@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/gavin-giraud/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Peter",
+    "last_name": "Glaser",
+    "email": "pglaser@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/peter-glaser/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Ashley",
+    "last_name": "Greco",
+    "email": "agreco@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/ashley-greco/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Nathan",
+    "last_name": "Gundlach",
+    "email": "ngundlach@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/nathan-gundlach/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Paul",
+    "last_name": "Gurzo",
+    "email": "pgurzo@harrityllp.com",
+    "method": "published+smtp",
+    "source": "pgurzo@harrityllp.com",
+    "position": "Co-Managing Partner",
+    "profileUrl": "https://harrityllp.com/team/paul-gurzo/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Patrick",
+    "last_name": "Hansen",
+    "email": "phansen@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/patrick-hansen/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Ethan",
+    "last_name": "Harris",
+    "email": "eharris@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/ethan-harris/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "John",
+    "last_name": "Harrity",
+    "email": "jharrity@harrityllp.com",
+    "method": "published+smtp",
+    "source": "jharrity@harrityllp.com",
+    "position": "Co-Managing Partner",
+    "profileUrl": "https://harrityllp.com/team/john-harrity/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Paul",
+    "last_name": "Harrity",
+    "email": "pharrity@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Founding Partner",
+    "profileUrl": "https://harrityllp.com/team/paul-harrity/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Joshua",
+    "last_name": "Hauser",
+    "email": "jhauser@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Professional Service Coordinator",
+    "profileUrl": "https://harrityllp.com/team/joshua-hauser/",
+    "archivePublishedEmails": [
+      "jhauser@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Ryan",
+    "last_name": "Heavener",
+    "email": "rheavener@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/ryan-heavener/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "George",
+    "last_name": "Howarah",
+    "email": "ghowarah@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/george-howarah/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Allison",
+    "last_name": "Howard",
+    "email": "ahoward@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/allison-howard/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jeffrey",
+    "last_name": "Ingalls",
+    "email": "jingalls@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/jeff-ingalls/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Julie",
+    "last_name": "Kapp",
+    "email": "jkapp@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/julie-kapp/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Neil",
+    "last_name": "Kardos",
+    "email": "nkardos@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/neil-kardos/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jeff",
+    "last_name": "Kelly",
+    "email": "jkelly@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/jeff-kelly/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Edward",
+    "last_name": "Kim",
+    "email": "ekim@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/edward-kim/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "LaTia",
+    "last_name": "Kimmel Brand",
+    "email": "tbrand@harrityllp.com",
+    "method": "published+smtp",
+    "source": "tbrand@harrityllp.com",
+    "position": "Patent Data Analyst",
+    "profileUrl": "https://harrityllp.com/team/latia-brand/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Stephen",
+    "last_name": "Kontos",
+    "email": "skontos@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/stephen-kontos/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "James",
+    "last_name": "L. Olsen",
+    "email": "jlolsen@harrityllp.com",
+    "method": "published+smtp",
+    "source": "jlolsen@harrityllp.com",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/james-l-olsen/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Lauren",
+    "last_name": "Larson",
+    "email": "llarson@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist - Team Lead",
+    "profileUrl": "https://harrityllp.com/team/lauren-larson/",
+    "archivePublishedEmails": [
+      "llarson@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Joseph",
+    "last_name": "Lentivech",
+    "email": "jlentivech@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/joseph-lentivech/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Shawn",
+    "last_name": "Lillemo",
+    "email": "slillemo@harrityllp.com",
+    "method": "published+smtp",
+    "source": "slillemo@harrityllp.com",
+    "position": "Director of Software Development",
+    "profileUrl": "https://harrityllp.com/team/shawn-lillemo/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Suzanne",
+    "last_name": "Lombardo",
+    "email": "slombardo@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/suzanne-lombardo/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Marisa",
+    "last_name": "Lucchesi",
+    "email": "mlucchesi@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/marisa-lucchesi/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "James",
+    "last_name": "M. Olsen",
+    "email": "jolsen@harrityllp.com",
+    "method": "published+smtp",
+    "source": "jolsen@harrityllp.com",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/james-olsen/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Anna",
+    "last_name": "Maddalena",
+    "email": "amaddalena@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/anna-maddalena/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Teddi",
+    "last_name": "Maranzano",
+    "email": "tmaranzano@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/teddi-maranzano/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "David",
+    "last_name": "Mattheis",
+    "email": "dmattheis@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/david-mattheis/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Pattilyn",
+    "last_name": "McLaughlin",
+    "email": "pmclaughlin@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/pattilyn-mclaughlin/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Gregory",
+    "last_name": "Melnick",
+    "email": "gmelnick@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/gregory-melnick/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Liz",
+    "last_name": "Montano",
+    "email": "lmontano@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/liz-montano/",
+    "archivePublishedEmails": [
+      "lmontano@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Randy",
+    "last_name": "Montgomery",
+    "email": "rmontgomery@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/randy-montgomery/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Matthew",
+    "last_name": "Morales",
+    "email": "mmorales@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Associate",
+    "profileUrl": "https://harrityllp.com/team/matthew-morales/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "Morano",
+    "email": "mmorano@harrityllp.com",
+    "method": "published+smtp",
+    "source": "mmorano@harrityllp.com",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/michael-morano/",
+    "archivePublishedEmails": [
+      "mmorano@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Lily",
+    "last_name": "Neff",
+    "email": "lneff@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/lily-neff/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Ted",
+    "last_name": "Nissly",
+    "email": "tnissly@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/ted-nissly/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Nelson",
+    "last_name": "Nolte",
+    "email": "nnolte@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/nelson-nolte/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Maria",
+    "last_name": "Ortiz",
+    "email": "mortiz@harrityllp.com",
+    "method": "published+smtp",
+    "source": "mortiz@harrityllp.com",
+    "position": "Docketing Specialist",
+    "profileUrl": "https://harrityllp.com/team/maria-ortiz/",
+    "archivePublishedEmails": [
+      "mortiz@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Jan",
+    "last_name": "Owen",
+    "email": "jowen@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/jan-owen/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "O’Keefe",
+    "email": "mokeefe@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/michael-okeefe/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Nancy",
+    "last_name": "Padilla-Valles",
+    "email": "npadillavalles@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Docketing Specialist",
+    "profileUrl": "https://harrityllp.com/team/nancy-padilla-valles/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Anthony",
+    "last_name": "Pallone",
+    "email": "apallone@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/anthony-pallone/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Rachel",
+    "last_name": "Palmerini",
+    "email": "rpalmerini@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/rachel-palmerini/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Shyam",
+    "last_name": "Pandula",
+    "email": "spandula@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": null,
+    "profileUrl": null,
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Feny",
+    "last_name": "Pandya",
+    "email": "fpandya@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Technical Specialist",
+    "profileUrl": "https://harrityllp.com/team/feny-pandya/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Natalie",
+    "last_name": "Parcell",
+    "email": "nparcell@harrityllp.com",
+    "method": "published+smtp",
+    "source": "nparcell@harrityllp.com",
+    "position": "Manager of Patent Operations",
+    "profileUrl": "https://harrityllp.com/team/natalie-parcell/",
+    "archivePublishedEmails": [
+      "nparcell@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Keyur",
+    "last_name": "Parikh",
+    "email": "kparikh@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/keyur-parikh/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Ram",
+    "last_name": "Patel",
+    "email": "rpatel@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/ram-patel/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Bryce",
+    "last_name": "Persichetti",
+    "email": "bpersichetti@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/bryce-persichetti/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "Petrocelli",
+    "email": "mpetrocelli@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/michael-petrocelli/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Dan",
+    "last_name": "Petrykowski",
+    "email": "dpetrykowski@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/dan-petrykowski/",
+    "archivePublishedEmails": [
+      "dpetrykowski@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Mike",
+    "last_name": "Pick",
+    "email": "mpick@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Docketing Manager",
+    "profileUrl": "https://harrityllp.com/team/mike-pick/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Aaron",
+    "last_name": "Pontikos",
+    "email": "apontikos@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/aaron-pontikos/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Madhu",
+    "last_name": "Ramanujam",
+    "email": "mramanujam@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/madhu-ramanujam/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Alberto",
+    "last_name": "Ramirez",
+    "email": "aramirez@harrityllp.com",
+    "method": "published+smtp",
+    "source": "aramirez@harrityllp.com",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/alberto-ramirez/",
+    "archivePublishedEmails": [
+      "aramirez@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Kris",
+    "last_name": "Rhu",
+    "email": "krhu@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/kris-rhu/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Kimberly",
+    "last_name": "Robinson",
+    "email": "krobinson@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/kimberly-robinson/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jenny",
+    "last_name": "Rosenfeld",
+    "email": "jrosenfeld@harrityllp.com",
+    "method": "published+smtp",
+    "source": "jrosenfeld@harrityllp.com",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/jenny-rosenfeld/",
+    "archivePublishedEmails": [
+      "jrosenfeld@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Stosch",
+    "last_name": "Sabo",
+    "email": "ssabo@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/stosch-sabo/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jordan",
+    "last_name": "Schiller",
+    "email": "jschiller@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/jordan-schiller/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Lee",
+    "last_name": "Schmelzel",
+    "email": "lschmelzel@harrityllp.com",
+    "method": "published+smtp",
+    "source": "lschmelzel@harrityllp.com",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/lee-schmelzel/",
+    "archivePublishedEmails": [
+      "lschmelzel@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Jessica",
+    "last_name": "Schulze",
+    "email": "jschulze@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Attorney",
+    "profileUrl": "https://harrityllp.com/team/jessica-schulze/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jazmine",
+    "last_name": "Settle",
+    "email": "jsettle@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/jazmine-settle/",
+    "archivePublishedEmails": [
+      "jsettle@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Tiffany",
+    "last_name": "Shelton",
+    "email": "tshelton@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/tiffany-shelton/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Elliott",
+    "last_name": "Shine",
+    "email": "eshine@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/elliott-shine/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Alex",
+    "last_name": "Skripnikov",
+    "email": "askripnikov@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Senior Patent Agent",
+    "profileUrl": "https://harrityllp.com/team/alex-skripnikov/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Elaine",
+    "last_name": "Spector",
+    "email": "espector@harrityllp.com",
+    "method": "published+smtp",
+    "source": "espector@harrityllp.com",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/elaine-spector/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Nicholas",
+    "last_name": "Stango",
+    "email": "nstango@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/nick-stango/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "N’Dea",
+    "last_name": "Stewart-Coltrane",
+    "email": "nstewart-coltrane@harrityllp.com",
+    "method": "published+smtp",
+    "source": "nstewart-coltrane@harrityllp.com",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/ndea-stewart-coltrane/",
+    "archivePublishedEmails": [
+      "nstewart-coltrane@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Erin",
+    "last_name": "Swagler",
+    "email": "eswagler@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/erin-swagler/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Julie",
+    "last_name": "Swartz",
+    "email": "jswartz@harrityllp.com",
+    "method": "published+smtp",
+    "source": "jswartz@harrityllp.com",
+    "position": "Docketing Specialist",
+    "profileUrl": "https://harrityllp.com/team/julie-swartz/",
+    "archivePublishedEmails": [
+      "jswartz@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Jacqueline",
+    "last_name": "Tapia Duenas",
+    "email": "jtapia@harrityllp.com",
+    "method": "published+smtp",
+    "source": "jtapia@harrityllp.com",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/jacqueline-tapia-duenas/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Ryan",
+    "last_name": "Thelen",
+    "email": "rthelen@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/ryan-thelen/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jeffrey",
+    "last_name": "Tom",
+    "email": "jtom@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Innovation Specialist",
+    "profileUrl": "https://harrityllp.com/team/jeffrey-tom/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Mike",
+    "last_name": "Tonkinson",
+    "email": "mtonkinson@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/mike-tonkinson/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Steven",
+    "last_name": "Underwood",
+    "email": "sunderwood@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/steven-underwood/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Autumn",
+    "last_name": "Vanatta",
+    "email": "avanatta@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Patent Prosecution Specialist",
+    "profileUrl": "https://harrityllp.com/team/autumn-vanatta/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Joy",
+    "last_name": "Waters",
+    "email": "jwaters@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/joy-waters/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Joshua",
+    "last_name": "Watkins",
+    "email": "jwatkins@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": null,
+    "profileUrl": null,
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Jim",
+    "last_name": "Weixel",
+    "email": "jweixel@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/jim-weixel/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Brittany",
+    "last_name": "Wells",
+    "email": "bwells@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "New Applications Specialist",
+    "profileUrl": "https://harrityllp.com/team/brittany-wells/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Chris",
+    "last_name": "Wen",
+    "email": "cwen@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/christopher-wen/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Stephanie",
+    "last_name": "Whelpley",
+    "email": "swhelpley@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/stephanie-whelpley/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Rachel",
+    "last_name": "Wideman Allen",
+    "email": "rallen@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Director of Practice Management",
+    "profileUrl": "https://harrityllp.com/team/rachel-allen/",
+    "archivePublishedEmails": [
+      "rallen@harrityllp.com"
+    ],
+    "verified": true
+  },
+  {
+    "first_name": "Caleb",
+    "last_name": "Wilkes",
+    "email": "cwilkes@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/caleb-wilkes/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "Woodward",
+    "email": "mwoodward@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Partner",
+    "profileUrl": "https://harrityllp.com/team/michael-woodward/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Stephen",
+    "last_name": "Yoder",
+    "email": "syoder@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/stephen-yoder/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "Alexander",
+    "last_name": "Zajac",
+    "email": "azajac@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/alexander-zajac/",
+    "archivePublishedEmails": [],
+    "verified": true
+  },
+  {
+    "first_name": "David",
+    "last_name": "Zuckerman",
+    "email": "dzuckerman@harrityllp.com",
+    "method": "smtp",
+    "source": "SMTP RCPT 250 (firm mail server)",
+    "position": "Counsel",
+    "profileUrl": "https://harrityllp.com/team/david-zuckerman/",
+    "archivePublishedEmails": [],
+    "verified": true
+  }
+]
