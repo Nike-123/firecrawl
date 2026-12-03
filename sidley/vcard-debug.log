@@ -21,8 +21,8 @@ VCARD 46 0 200 https://www.sidley.com/api/vcard?id=6bc34ffb-e600-4f54-b2af-a8885
 PROFILE 47 200 161846 vcard hrefs [
   '/api/vcard?id=583c2070-c8eb-4009-876b-120367c8bb7c&amp;slug=clark-dusan&amp;site=main'
 ]
-VCARD 47 0 429 https://www.sidley.com/api/vcard?id=583c2070-c8eb-4009-876b-120367c8bb7c&slug=clark-dusan&site=main text/html; charset=UTF-8 7097 "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+VCARD 47 0 200 https://www.sidley.com/api/vcard?id=583c2070-c8eb-4009-876b-120367c8bb7c&slug=clark-dusan&site=main text/x-vcard; name="clark-dusan.vcf" 89184 "BEGIN:VCARD\r\nVERSION:3.0\r\nFN;;CHARSET=utf-8:Dusan Clark\r\nN;CHARSET=utf-8:;;;;\r\nADR;CHARSET=utf-8;ENCODING=QUOTED-PRINTAB"
 PROFILE 48 200 156018 vcard hrefs [
   '/api/vcard?id=641471ff-be34-4bf0-9cb9-e97c1eb815d9&amp;slug=pomeroycarter-cassidy-a&amp;site=main'
 ]
-VCARD 48 0 429 https://www.sidley.com/api/vcard?id=641471ff-be34-4bf0-9cb9-e97c1eb815d9&slug=pomeroycarter-cassidy-a&site=main text/html; charset=UTF-8 7097 "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+VCARD 48 0 429 https://www.sidley.com/api/vcard?id=641471ff-be34-4bf0-9cb9-e97c1eb815d9&slug=pomeroycarter-cassidy-a&site=main text/html; charset=UTF-8 7092 "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
