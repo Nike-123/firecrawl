@@ -22,7 +22,7 @@ const listing=await page.evaluate(()=>{
     const href=a.href;
     const m=href.match(/\/professional\/([^/]+)\/?$/);
     if(!m)continue;
-    const name=a.textContent.replace(/\s+/g,' ').trim();
+    const name=(a.getAttribute('title')||a.closest('.bio-card')?.querySelector('.bio-name')?.textContent||a.textContent||'').replace(/\s+/g,' ').trim();
     if(!name)continue;
     if(out.some(x=>x.profileUrl===href))continue;
     out.push({name,profileUrl:href,slug:m[1]});
