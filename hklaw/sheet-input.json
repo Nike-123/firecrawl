@@ -6,542 +6,452 @@
       [
         "first_name",
         "last_name",
-        "email",
-        "practice"
+        "email"
       ],
       [
         "Shannon",
         "Armstrong",
-        "Shannon.Armstrong@hklaw.com",
-        "Neither"
+        "Shannon.Armstrong@hklaw.com"
       ],
       [
         "Danny",
         "Athenour",
-        "Danny.Athenour@hklaw.com",
-        "Both"
+        "Danny.Athenour@hklaw.com"
       ],
       [
-        "Jacob K.",
+        "Jacob",
         "Baron",
-        "Jacob.Baron@hklaw.com",
-        "Patent"
+        "Jacob.Baron@hklaw.com"
       ],
       [
-        "Daniel J.",
+        "Daniel",
         "Barsky",
-        "Daniel.Barsky@hklaw.com",
-        "Both"
+        "Daniel.Barsky@hklaw.com"
       ],
       [
-        "Courtney L.",
+        "Courtney",
         "Batliner",
-        "Courtney.Batliner@hklaw.com",
-        "Both"
+        "Courtney.Batliner@hklaw.com"
       ],
       [
-        "Neal N.",
+        "Neal",
         "Beaton",
-        "Neal.Beaton@hklaw.com",
-        "Neither"
+        "Neal.Beaton@hklaw.com"
       ],
       [
-        "Julian L.",
-        "Bibb IV",
-        "Julian.Bibb@hklaw.com",
-        "Trademark"
+        "Julian",
+        "Bibb",
+        "Julian.Bibb@hklaw.com"
       ],
       [
         "Paul",
         "Bond",
-        "Paul.Bond@hklaw.com",
-        "Neither"
+        "Paul.Bond@hklaw.com"
       ],
       [
         "Nick",
         "Boyd",
-        "Nicholas.Boyd@hklaw.com",
-        "Neither"
+        "Nicholas.Boyd@hklaw.com"
       ],
       [
-        "Thomas W.",
+        "Thomas",
         "Brooke",
-        "thomas.brooke@hklaw.com",
-        "Trademark"
+        "thomas.brooke@hklaw.com"
       ],
       [
         "Lauren",
         "Caverly",
-        "Lauren.Caverly@hklaw.com",
-        "Both"
+        "Lauren.Caverly@hklaw.com"
       ],
       [
         "Ken",
         "Chang",
-        "Ken.Chang@hklaw.com",
-        "Patent"
+        "Ken.Chang@hklaw.com"
       ],
       [
-        "Brian J.",
+        "Brian",
         "Colandreo",
-        "brian.colandreo@hklaw.com",
-        "Both"
+        "brian.colandreo@hklaw.com"
       ],
       [
-        "John David",
+        "John",
         "Colter Garza",
-        "John.Colter@hklaw.com",
-        "Neither"
+        "John.Colter@hklaw.com"
       ],
       [
-        "Vito A.",
+        "Vito",
         "Costanzo",
-        "Vito.Costanzo@hklaw.com",
-        "Neither"
+        "Vito.Costanzo@hklaw.com"
       ],
       [
-        "Matthew C.",
+        "Matthew",
         "Cox",
-        "Matt.Cox@hklaw.com",
-        "Both"
+        "Matt.Cox@hklaw.com"
       ],
       [
-        "Morgan J.",
+        "Morgan",
         "Delabar",
-        "Morgan.Delabar@hklaw.com",
-        "Neither"
+        "Morgan.Delabar@hklaw.com"
       ],
       [
         "Shardul",
         "Desai",
-        "Shardul.Desai@hklaw.com",
-        "Neither"
+        "Shardul.Desai@hklaw.com"
       ],
       [
-        "Adrienne E.",
+        "Adrienne",
         "Dominguez",
-        "Adrienne.Dominguez@hklaw.com",
-        "Both"
+        "Adrienne.Dominguez@hklaw.com"
       ],
       [
         "Kirsten",
         "Donaldson",
-        "Kirsten.Donaldson@hklaw.com",
-        "Trademark"
+        "Kirsten.Donaldson@hklaw.com"
       ],
       [
-        "R. David",
+        "David",
         "Donoghue",
-        "David.Donoghue@hklaw.com",
-        "Both"
+        "David.Donoghue@hklaw.com"
       ],
       [
-        "Robert P.",
-        "Felber Jr.",
-        "Robert.Felber@hklaw.com",
-        "Trademark"
+        "Robert",
+        "Felber",
+        "Robert.Felber@hklaw.com"
       ],
       [
-        "Mark H.",
+        "Mark",
         "Francis",
-        "Mark.Francis@hklaw.com",
-        "Neither"
+        "Mark.Francis@hklaw.com"
       ],
       [
-        "Anthony J.",
+        "Anthony",
         "Fuga",
-        "Anthony.Fuga@hklaw.com",
-        "Both"
+        "Anthony.Fuga@hklaw.com"
       ],
       [
-        "Mark T.",
+        "Mark",
         "Goracke",
-        "Mark.Goracke@hklaw.com",
-        "Both"
+        "Mark.Goracke@hklaw.com"
       ],
       [
         "Ted",
         "Habermann",
-        "Ted.Habermann@hklaw.com",
-        "Neither"
+        "Ted.Habermann@hklaw.com"
       ],
       [
-        "Theodore F.",
+        "Theodore",
         "Hanselman",
-        "Theodore.Hanselman@hklaw.com",
-        "Neither"
+        "Theodore.Hanselman@hklaw.com"
       ],
       [
-        "Nicholas M.",
+        "Nicholas",
         "Hasenfus",
-        "Nicholas.Hasenfus@hklaw.com",
-        "Neither"
+        "Nicholas.Hasenfus@hklaw.com"
       ],
       [
-        "Robert S.",
+        "Robert",
         "Hill",
-        "Robert.Hill@hklaw.com",
-        "Both"
+        "Robert.Hill@hklaw.com"
       ],
       [
         "Allia",
         "Howard",
-        "Allia.Howard@hklaw.com",
-        "Trademark"
+        "Allia.Howard@hklaw.com"
       ],
       [
         "Lisa",
         "Howley",
-        "Lisa.Howley@hklaw.com",
-        "Neither"
+        "Lisa.Howley@hklaw.com"
       ],
       [
         "Bart",
         "Huffman",
-        "Bart.Huffman@hklaw.com",
-        "Neither"
+        "Bart.Huffman@hklaw.com"
       ],
       [
-        "Stephen J.",
+        "Stephen",
         "Jeffries",
-        "Stephen.Jeffries@hklaw.com",
-        "Trademark"
+        "Stephen.Jeffries@hklaw.com"
       ],
       [
-        "Robert J.",
+        "Robert",
         "Kaler",
-        "Robert.Kaler@hklaw.com",
-        "Neither"
+        "Robert.Kaler@hklaw.com"
       ],
       [
-        "Gordon P.",
+        "Gordon",
         "Katz",
-        "gordon.katz@hklaw.com",
-        "Neither"
+        "gordon.katz@hklaw.com"
       ],
       [
-        "Joshua C.",
+        "Joshua",
         "Krumholz",
-        "joshua.krumholz@hklaw.com",
-        "Both"
+        "joshua.krumholz@hklaw.com"
       ],
       [
         "Ezra",
         "Laemmle",
-        "Ezra.Laemmle@hklaw.com",
-        "Trademark"
+        "Ezra.Laemmle@hklaw.com"
       ],
       [
-        "Ruth L.",
+        "Ruth",
         "Lansner",
-        "Ruth.Lansner@hklaw.com",
-        "Trademark"
+        "Ruth.Lansner@hklaw.com"
       ],
       [
-        "H. Harold",
+        "Harold",
         "Lee",
-        "Harold.Lee@hklaw.com",
-        "Neither"
+        "Harold.Lee@hklaw.com"
       ],
       [
         "Ryan",
         "Letson",
-        "Ryan.Letson@hklaw.com",
-        "Both"
+        "Ryan.Letson@hklaw.com"
       ],
       [
         "Camila",
         "Lopez",
-        "Camila.Lopez@hklaw.com",
-        "Neither"
+        "Camila.Lopez@hklaw.com"
       ],
       [
-        "Sam J.",
+        "Sam",
         "Louis",
-        "Samuel.Louis@hklaw.com",
-        "Neither"
+        "Samuel.Louis@hklaw.com"
       ],
       [
-        "Allison M.",
+        "Allison",
         "Lucier",
-        "Allison.Lucier@hklaw.com",
-        "Patent"
+        "Allison.Lucier@hklaw.com"
       ],
       [
-        "Ieuan G.",
+        "Ieuan",
         "Mahony",
-        "ieuan.mahony@hklaw.com",
-        "Neither"
+        "ieuan.mahony@hklaw.com"
       ],
       [
-        "J. Allen",
+        "Allen",
         "Maines",
-        "Allen.Maines@hklaw.com",
-        "Neither"
+        "Allen.Maines@hklaw.com"
       ],
       [
         "Ji",
         "Mao",
-        "Ji.Mao@hklaw.com",
-        "Neither"
+        "Ji.Mao@hklaw.com"
       ],
       [
         "Christie",
         "Masanka",
-        "Christie.Masanka@hklaw.com",
-        "Neither"
+        "Christie.Masanka@hklaw.com"
       ],
       [
         "Mark",
         "Masutani",
-        "Mark.Masutani@hklaw.com",
-        "Both"
+        "Mark.Masutani@hklaw.com"
       ],
       [
-        "Farris Suhail",
+        "Farris",
         "Matariyeh",
-        "Farris.Matariyeh@hklaw.com",
-        "Patent"
+        "Farris.Matariyeh@hklaw.com"
       ],
       [
-        "Adam D.",
+        "Adam",
         "Matherly",
-        "Adam.Matherly@hklaw.com",
-        "Trademark"
+        "Adam.Matherly@hklaw.com"
       ],
       [
         "Ted",
         "Mayle",
-        "Edward.Mayle@hklaw.com",
-        "Patent"
+        "Edward.Mayle@hklaw.com"
       ],
       [
         "Dina",
         "McKenney",
-        "Dina.McKenney@hklaw.com",
-        "Trademark"
+        "Dina.McKenney@hklaw.com"
       ],
       [
-        "Mark S.",
+        "Mark",
         "Melodia",
-        "Mark.Melodia@hklaw.com",
-        "Neither"
+        "Mark.Melodia@hklaw.com"
       ],
       [
-        "Judith M.",
+        "Judith",
         "Mercier",
-        "Judy.Mercier@hklaw.com",
-        "Trademark"
+        "Judy.Mercier@hklaw.com"
       ],
       [
         "Dan",
         "Neustadt",
-        "Dan.Neustadt@hklaw.com",
-        "Trademark"
+        "Dan.Neustadt@hklaw.com"
       ],
       [
-        "John C.",
+        "John",
         "Nix",
-        "John.Nix@hklaw.com",
-        "Trademark"
+        "John.Nix@hklaw.com"
       ],
       [
-        "William Howard",
-        "Oliver III",
-        "William.Oliver@hklaw.com",
-        "Both"
+        "William",
+        "Oliver",
+        "William.Oliver@hklaw.com"
       ],
       [
-        "Nathan T.",
+        "Nathan",
         "Paine",
-        "Nathan.Paine@hklaw.com",
-        "Neither"
+        "Nathan.Paine@hklaw.com"
       ],
       [
-        "Sarah E.",
+        "Sarah",
         "Parker",
-        "Sarah.Parker@hklaw.com",
-        "Neither"
+        "Sarah.Parker@hklaw.com"
       ],
       [
         "Tanisha",
         "Pinkins",
-        "Tanisha.Pinkins@hklaw.com",
-        "Neither"
+        "Tanisha.Pinkins@hklaw.com"
       ],
       [
         "Jeffrey",
         "Placker",
-        "jeffrey.placker@hklaw.com",
-        "Patent"
+        "jeffrey.placker@hklaw.com"
       ],
       [
-        "Scott D.",
+        "Scott",
         "Ponce",
-        "Scott.Ponce@hklaw.com",
-        "Trademark"
+        "Scott.Ponce@hklaw.com"
       ],
       [
         "Melissa",
         "Pregasen",
-        "Melissa.Pregasen@hklaw.com",
-        "Neither"
+        "Melissa.Pregasen@hklaw.com"
       ],
       [
-        "Juan Esteban",
+        "Juan",
         "Quiroz",
-        "Juan.Quiroz@hklaw.com",
-        "Trademark"
+        "Juan.Quiroz@hklaw.com"
       ],
       [
-        "Eduardo A.",
+        "Eduardo",
         "Ramos",
-        "ed.ramos@hklaw.com",
-        "Neither"
+        "ed.ramos@hklaw.com"
       ],
       [
         "Kris",
         "Reed",
-        "Kris.Reed@hklaw.com",
-        "Patent"
+        "Kris.Reed@hklaw.com"
       ],
       [
-        "David A.",
+        "David",
         "Robinson",
-        "David.Robinson@hklaw.com",
-        "Neither"
+        "David.Robinson@hklaw.com"
       ],
       [
         "Danilo",
         "Romero Raad",
-        "danilo.romero@hklaw.com",
-        "Both"
+        "danilo.romero@hklaw.com"
       ],
       [
         "Dawn",
         "Rudenko Albert",
-        "Dawn.Rudenko@hklaw.com",
-        "Both"
+        "Dawn.Rudenko@hklaw.com"
       ],
       [
-        "Heath M.",
+        "Heath",
         "Sargeant",
-        "Heath.Sargeant@hklaw.com",
-        "Patent"
+        "Heath.Sargeant@hklaw.com"
       ],
       [
-        "Allysan P.",
+        "Allysan",
         "Scatterday",
-        "Allysan.Scatterday@hklaw.com",
-        "Trademark"
+        "Allysan.Scatterday@hklaw.com"
       ],
       [
-        "Jacob W. S.",
+        "Jacob",
         "Schneider",
-        "Jacob.Schneider@hklaw.com",
-        "Both"
+        "Jacob.Schneider@hklaw.com"
       ],
       [
-        "David C.",
+        "David",
         "Schulte",
-        "David.Schulte@hklaw.com",
-        "Patent"
+        "David.Schulte@hklaw.com"
       ],
       [
-        "Jeffrey R.",
+        "Jeffrey",
         "Seul",
-        "jeff.seul@hklaw.com",
-        "Neither"
+        "jeff.seul@hklaw.com"
       ],
       [
-        "Amy E.",
+        "Amy",
         "Simpson",
-        "Amy.Simpson@hklaw.com",
-        "Patent"
+        "Amy.Simpson@hklaw.com"
       ],
       [
         "Sara",
         "Schretenthaler Staha",
-        "Sara.Staha@hklaw.com",
-        "Neither"
+        "Sara.Staha@hklaw.com"
       ],
       [
         "Leigh",
         "Stanfield",
-        "Leigh.Stanfield@hklaw.com",
-        "Trademark"
+        "Leigh.Stanfield@hklaw.com"
       ],
       [
         "Will",
         "Sterling",
-        "will.sterling@hklaw.com",
-        "Patent"
+        "will.sterling@hklaw.com"
       ],
       [
-        "Kyle Bryce",
+        "Kyle",
         "Straughan",
-        "Kyle.Straughan@hklaw.com",
-        "Both"
+        "Kyle.Straughan@hklaw.com"
       ],
       [
-        "Albert J.",
+        "Albert",
         "Sueiras",
-        "Albert.Sueiras@hklaw.com",
-        "Patent"
+        "Albert.Sueiras@hklaw.com"
       ],
       [
-        "Caroline J.",
+        "Caroline",
         "Tanner",
-        "caroline.tanner@hklaw.com",
-        "Neither"
+        "caroline.tanner@hklaw.com"
       ],
       [
-        "Forrest Sunderman",
+        "Forrest",
         "Tinnin",
-        "Forrest.Tinnin@hklaw.com",
-        "Patent"
+        "Forrest.Tinnin@hklaw.com"
       ],
       [
-        "Jose Luis",
+        "Jose",
         "Villareal",
-        "JoseLuis.Villareal@hklaw.com",
-        "Both"
+        "JoseLuis.Villareal@hklaw.com"
       ],
       [
-        "Stacey H.",
+        "Stacey",
         "Wang",
-        "stacey.wang@hklaw.com",
-        "Neither"
+        "stacey.wang@hklaw.com"
       ],
       [
         "Emmett",
         "Weindruch",
-        "Emmett.Weindruch@hklaw.com",
-        "Trademark"
+        "Emmett.Weindruch@hklaw.com"
       ],
       [
-        "Charles A.",
+        "Charles",
         "Weiss",
-        "Charles.Weiss@hklaw.com",
-        "Patent"
+        "Charles.Weiss@hklaw.com"
       ],
       [
-        "Mark H.",
+        "Mark",
         "Whittenberger",
-        "mark.whittenberger@hklaw.com",
-        "Patent"
+        "mark.whittenberger@hklaw.com"
       ],
       [
-        "Terry J.",
+        "Terry",
         "Wikberg",
-        "Terry.Wikberg@hklaw.com",
-        "Patent"
+        "Terry.Wikberg@hklaw.com"
       ],
       [
         "Collins",
         "Yawe",
-        "Collins.Yawe@hklaw.com",
-        "Neither"
+        "Collins.Yawe@hklaw.com"
       ]
     ],
     "value_input_option": "RAW",

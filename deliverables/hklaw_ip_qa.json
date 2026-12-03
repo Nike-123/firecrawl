@@ -2,6 +2,12 @@
   "source": "https://www.hklaw.com/en/professionals?practice=97a32dbc-170e-4ef8-ad6d-2cc94a6450ef",
   "scope": "All 89 people in the supplied filtered Holland & Knight Intellectual Property result set, across five listing pages.",
   "classificationRule": "Patent = Patent Litigation and/or Patent Protection and Prosecution on the profile Practices list; Trademark = Trademark on that list; Both = at least one from each; Neither = neither requested label. Biography keywords do not override the list.",
+  "nameRule": "One-word first name and one-word last name only; middle names, middle initials, and suffixes omitted.",
+  "deliverableFields": [
+    "first_name",
+    "last_name",
+    "email"
+  ],
   "listingCount": 89,
   "includedPeople": 89,
   "uniqueProfileUrls": 89,
@@ -34,8 +40,8 @@
   "googleSheet": {
     "spreadsheetId": "1cpwcLJ-IRYRXiCLhOhsUtRFKu_9Fv0IzJlOSY3GNvyg",
     "url": "https://docs.google.com/spreadsheets/d/1cpwcLJ-IRYRXiCLhOhsUtRFKu_9Fv0IzJlOSY3GNvyg/edit",
-    "range": "People!A1:D90",
-    "readBackCells": 360,
+    "range": "People!A1:C90",
+    "readBackCells": 267,
     "readBackMatchesCsv": true,
     "filterRange": "People!A1:D90"
   },
@@ -73,7 +79,7 @@
     },
     {
       "index": 3,
-      "first_name": "Jacob K.",
+      "first_name": "Jacob",
       "last_name": "Baron",
       "email": "Jacob.Baron@hklaw.com",
       "title": "Partner",
@@ -88,7 +94,7 @@
     },
     {
       "index": 4,
-      "first_name": "Daniel J.",
+      "first_name": "Daniel",
       "last_name": "Barsky",
       "email": "Daniel.Barsky@hklaw.com",
       "title": "Partner",
@@ -105,7 +111,7 @@
     },
     {
       "index": 5,
-      "first_name": "Courtney L.",
+      "first_name": "Courtney",
       "last_name": "Batliner",
       "email": "Courtney.Batliner@hklaw.com",
       "title": "Partner",
@@ -121,7 +127,7 @@
     },
     {
       "index": 6,
-      "first_name": "Neal N.",
+      "first_name": "Neal",
       "last_name": "Beaton",
       "email": "Neal.Beaton@hklaw.com",
       "title": "Partner",
@@ -135,8 +141,8 @@
     },
     {
       "index": 7,
-      "first_name": "Julian L.",
-      "last_name": "Bibb IV",
+      "first_name": "Julian",
+      "last_name": "Bibb",
       "email": "Julian.Bibb@hklaw.com",
       "title": "Partner",
       "office": "Nashville",
@@ -178,7 +184,7 @@
     },
     {
       "index": 10,
-      "first_name": "Thomas W.",
+      "first_name": "Thomas",
       "last_name": "Brooke",
       "email": "thomas.brooke@hklaw.com",
       "title": "Partner",
@@ -225,7 +231,7 @@
     },
     {
       "index": 13,
-      "first_name": "Brian J.",
+      "first_name": "Brian",
       "last_name": "Colandreo",
       "email": "brian.colandreo@hklaw.com",
       "title": "Partner",
@@ -242,7 +248,7 @@
     },
     {
       "index": 14,
-      "first_name": "John David",
+      "first_name": "John",
       "last_name": "Colter Garza",
       "email": "John.Colter@hklaw.com",
       "title": "Associate",
@@ -256,7 +262,7 @@
     },
     {
       "index": 15,
-      "first_name": "Vito A.",
+      "first_name": "Vito",
       "last_name": "Costanzo",
       "email": "Vito.Costanzo@hklaw.com",
       "title": "Partner",
@@ -270,7 +276,7 @@
     },
     {
       "index": 16,
-      "first_name": "Matthew C.",
+      "first_name": "Matthew",
       "last_name": "Cox",
       "email": "Matt.Cox@hklaw.com",
       "title": "Partner",
@@ -287,7 +293,7 @@
     },
     {
       "index": 17,
-      "first_name": "Morgan J.",
+      "first_name": "Morgan",
       "last_name": "Delabar",
       "email": "Morgan.Delabar@hklaw.com",
       "title": "Associate",
@@ -316,7 +322,7 @@
     },
     {
       "index": 19,
-      "first_name": "Adrienne E.",
+      "first_name": "Adrienne",
       "last_name": "Dominguez",
       "email": "Adrienne.Dominguez@hklaw.com",
       "title": "Partner",
@@ -347,7 +353,7 @@
     },
     {
       "index": 21,
-      "first_name": "R. David",
+      "first_name": "David",
       "last_name": "Donoghue",
       "email": "David.Donoghue@hklaw.com",
       "title": "Partner",
@@ -364,8 +370,8 @@
     },
     {
       "index": 22,
-      "first_name": "Robert P.",
-      "last_name": "Felber Jr.",
+      "first_name": "Robert",
+      "last_name": "Felber",
       "email": "Robert.Felber@hklaw.com",
       "title": "Partner",
       "office": "Nashville",
@@ -379,7 +385,7 @@
     },
     {
       "index": 23,
-      "first_name": "Mark H.",
+      "first_name": "Mark",
       "last_name": "Francis",
       "email": "Mark.Francis@hklaw.com",
       "title": "Partner",
@@ -393,7 +399,7 @@
     },
     {
       "index": 24,
-      "first_name": "Anthony J.",
+      "first_name": "Anthony",
       "last_name": "Fuga",
       "email": "Anthony.Fuga@hklaw.com",
       "title": "Partner",
@@ -409,7 +415,7 @@
     },
     {
       "index": 25,
-      "first_name": "Mark T.",
+      "first_name": "Mark",
       "last_name": "Goracke",
       "email": "Mark.Goracke@hklaw.com",
       "title": "Partner",
@@ -439,7 +445,7 @@
     },
     {
       "index": 27,
-      "first_name": "Theodore F.",
+      "first_name": "Theodore",
       "last_name": "Hanselman",
       "email": "Theodore.Hanselman@hklaw.com",
       "title": "Partner",
@@ -453,7 +459,7 @@
     },
     {
       "index": 28,
-      "first_name": "Nicholas M.",
+      "first_name": "Nicholas",
       "last_name": "Hasenfus",
       "email": "Nicholas.Hasenfus@hklaw.com",
       "title": "Partner",
@@ -467,7 +473,7 @@
     },
     {
       "index": 29,
-      "first_name": "Robert S.",
+      "first_name": "Robert",
       "last_name": "Hill",
       "email": "Robert.Hill@hklaw.com",
       "title": "Partner",
@@ -526,7 +532,7 @@
     },
     {
       "index": 33,
-      "first_name": "Stephen J.",
+      "first_name": "Stephen",
       "last_name": "Jeffries",
       "email": "Stephen.Jeffries@hklaw.com",
       "title": "Partner",
@@ -541,7 +547,7 @@
     },
     {
       "index": 34,
-      "first_name": "Robert J.",
+      "first_name": "Robert",
       "last_name": "Kaler",
       "email": "Robert.Kaler@hklaw.com",
       "title": "Partner",
@@ -555,7 +561,7 @@
     },
     {
       "index": 35,
-      "first_name": "Gordon P.",
+      "first_name": "Gordon",
       "last_name": "Katz",
       "email": "gordon.katz@hklaw.com",
       "title": "Partner",
@@ -569,7 +575,7 @@
     },
     {
       "index": 36,
-      "first_name": "Joshua C.",
+      "first_name": "Joshua",
       "last_name": "Krumholz",
       "email": "joshua.krumholz@hklaw.com",
       "title": "Partner",
@@ -600,7 +606,7 @@
     },
     {
       "index": 38,
-      "first_name": "Ruth L.",
+      "first_name": "Ruth",
       "last_name": "Lansner",
       "email": "Ruth.Lansner@hklaw.com",
       "title": "Partner",
@@ -615,7 +621,7 @@
     },
     {
       "index": 39,
-      "first_name": "H. Harold",
+      "first_name": "Harold",
       "last_name": "Lee",
       "email": "Harold.Lee@hklaw.com",
       "title": "Partner",
@@ -660,7 +666,7 @@
     },
     {
       "index": 42,
-      "first_name": "Sam J.",
+      "first_name": "Sam",
       "last_name": "Louis",
       "email": "Samuel.Louis@hklaw.com",
       "title": "Partner",
@@ -674,7 +680,7 @@
     },
     {
       "index": 43,
-      "first_name": "Allison M.",
+      "first_name": "Allison",
       "last_name": "Lucier",
       "email": "Allison.Lucier@hklaw.com",
       "title": "Partner",
@@ -689,7 +695,7 @@
     },
     {
       "index": 44,
-      "first_name": "Ieuan G.",
+      "first_name": "Ieuan",
       "last_name": "Mahony",
       "email": "ieuan.mahony@hklaw.com",
       "title": "Partner",
@@ -703,7 +709,7 @@
     },
     {
       "index": 45,
-      "first_name": "J. Allen",
+      "first_name": "Allen",
       "last_name": "Maines",
       "email": "Allen.Maines@hklaw.com",
       "title": "Partner",
@@ -763,7 +769,7 @@
     },
     {
       "index": 49,
-      "first_name": "Farris Suhail",
+      "first_name": "Farris",
       "last_name": "Matariyeh",
       "email": "Farris.Matariyeh@hklaw.com",
       "title": "Associate",
@@ -778,7 +784,7 @@
     },
     {
       "index": 50,
-      "first_name": "Adam D.",
+      "first_name": "Adam",
       "last_name": "Matherly",
       "email": "Adam.Matherly@hklaw.com",
       "title": "Partner",
@@ -823,7 +829,7 @@
     },
     {
       "index": 53,
-      "first_name": "Mark S.",
+      "first_name": "Mark",
       "last_name": "Melodia",
       "email": "Mark.Melodia@hklaw.com",
       "title": "Partner",
@@ -837,7 +843,7 @@
     },
     {
       "index": 54,
-      "first_name": "Judith M.",
+      "first_name": "Judith",
       "last_name": "Mercier",
       "email": "Judy.Mercier@hklaw.com",
       "title": "Partner",
@@ -867,7 +873,7 @@
     },
     {
       "index": 56,
-      "first_name": "John C.",
+      "first_name": "John",
       "last_name": "Nix",
       "email": "John.Nix@hklaw.com",
       "title": "Associate",
@@ -882,8 +888,8 @@
     },
     {
       "index": 57,
-      "first_name": "William Howard",
-      "last_name": "Oliver III",
+      "first_name": "William",
+      "last_name": "Oliver",
       "email": "William.Oliver@hklaw.com",
       "title": "Associate",
       "office": "Boston",
@@ -899,7 +905,7 @@
     },
     {
       "index": 58,
-      "first_name": "Nathan T.",
+      "first_name": "Nathan",
       "last_name": "Paine",
       "email": "Nathan.Paine@hklaw.com",
       "title": "Partner",
@@ -913,7 +919,7 @@
     },
     {
       "index": 59,
-      "first_name": "Sarah E.",
+      "first_name": "Sarah",
       "last_name": "Parker",
       "email": "Sarah.Parker@hklaw.com",
       "title": "Partner",
@@ -956,7 +962,7 @@
     },
     {
       "index": 62,
-      "first_name": "Scott D.",
+      "first_name": "Scott",
       "last_name": "Ponce",
       "email": "Scott.Ponce@hklaw.com",
       "title": "Partner",
@@ -985,7 +991,7 @@
     },
     {
       "index": 64,
-      "first_name": "Juan Esteban",
+      "first_name": "Juan",
       "last_name": "Quiroz",
       "email": "Juan.Quiroz@hklaw.com",
       "title": "Associate",
@@ -1000,7 +1006,7 @@
     },
     {
       "index": 65,
-      "first_name": "Eduardo A.",
+      "first_name": "Eduardo",
       "last_name": "Ramos",
       "email": "ed.ramos@hklaw.com",
       "title": "Partner",
@@ -1029,7 +1035,7 @@
     },
     {
       "index": 67,
-      "first_name": "David A.",
+      "first_name": "David",
       "last_name": "Robinson",
       "email": "David.Robinson@hklaw.com",
       "title": "Partner",
@@ -1076,7 +1082,7 @@
     },
     {
       "index": 70,
-      "first_name": "Heath M.",
+      "first_name": "Heath",
       "last_name": "Sargeant",
       "email": "Heath.Sargeant@hklaw.com",
       "title": "Partner",
@@ -1092,7 +1098,7 @@
     },
     {
       "index": 71,
-      "first_name": "Allysan P.",
+      "first_name": "Allysan",
       "last_name": "Scatterday",
       "email": "Allysan.Scatterday@hklaw.com",
       "title": "Associate",
@@ -1107,7 +1113,7 @@
     },
     {
       "index": 72,
-      "first_name": "Jacob W. S.",
+      "first_name": "Jacob",
       "last_name": "Schneider",
       "email": "Jacob.Schneider@hklaw.com",
       "title": "Partner",
@@ -1123,7 +1129,7 @@
     },
     {
       "index": 73,
-      "first_name": "David C.",
+      "first_name": "David",
       "last_name": "Schulte",
       "email": "David.Schulte@hklaw.com",
       "title": "Partner",
@@ -1138,7 +1144,7 @@
     },
     {
       "index": 74,
-      "first_name": "Jeffrey R.",
+      "first_name": "Jeffrey",
       "last_name": "Seul",
       "email": "jeff.seul@hklaw.com",
       "title": "Partner",
@@ -1152,7 +1158,7 @@
     },
     {
       "index": 75,
-      "first_name": "Amy E.",
+      "first_name": "Amy",
       "last_name": "Simpson",
       "email": "Amy.Simpson@hklaw.com",
       "title": "Partner",
@@ -1212,7 +1218,7 @@
     },
     {
       "index": 79,
-      "first_name": "Kyle Bryce",
+      "first_name": "Kyle",
       "last_name": "Straughan",
       "email": "Kyle.Straughan@hklaw.com",
       "title": "Partner",
@@ -1229,7 +1235,7 @@
     },
     {
       "index": 80,
-      "first_name": "Albert J.",
+      "first_name": "Albert",
       "last_name": "Sueiras",
       "email": "Albert.Sueiras@hklaw.com",
       "title": "Senior Counsel",
@@ -1245,7 +1251,7 @@
     },
     {
       "index": 81,
-      "first_name": "Caroline J.",
+      "first_name": "Caroline",
       "last_name": "Tanner",
       "email": "caroline.tanner@hklaw.com",
       "title": "Partner",
@@ -1259,7 +1265,7 @@
     },
     {
       "index": 82,
-      "first_name": "Forrest Sunderman",
+      "first_name": "Forrest",
       "last_name": "Tinnin",
       "email": "Forrest.Tinnin@hklaw.com",
       "title": "Associate",
@@ -1274,7 +1280,7 @@
     },
     {
       "index": 83,
-      "first_name": "Jose Luis",
+      "first_name": "Jose",
       "last_name": "Villareal",
       "email": "JoseLuis.Villareal@hklaw.com",
       "title": "Senior Counsel",
@@ -1291,7 +1297,7 @@
     },
     {
       "index": 84,
-      "first_name": "Stacey H.",
+      "first_name": "Stacey",
       "last_name": "Wang",
       "email": "stacey.wang@hklaw.com",
       "title": "Partner",
@@ -1320,7 +1326,7 @@
     },
     {
       "index": 86,
-      "first_name": "Charles A.",
+      "first_name": "Charles",
       "last_name": "Weiss",
       "email": "Charles.Weiss@hklaw.com",
       "title": "Partner",
@@ -1335,7 +1341,7 @@
     },
     {
       "index": 87,
-      "first_name": "Mark H.",
+      "first_name": "Mark",
       "last_name": "Whittenberger",
       "email": "mark.whittenberger@hklaw.com",
       "title": "Partner",
@@ -1350,7 +1356,7 @@
     },
     {
       "index": 88,
-      "first_name": "Terry J.",
+      "first_name": "Terry",
       "last_name": "Wikberg",
       "email": "Terry.Wikberg@hklaw.com",
       "title": "Partner",

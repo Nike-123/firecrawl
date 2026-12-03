@@ -10,6 +10,7 @@ treated as one of the two requested patent-specific practice labels.
 """
 import csv
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -71,6 +72,22 @@ PATENT_PROSECUTION = {
 }
 ITC_ONLY = {"delabar-morgan", "mao-ji", "masanka-christie"}
 
+def simple_name(first_raw, last_raw):
+    """Given name and family name only; omit middle names/initials and suffixes.
+
+    Hyphen/space compound surnames stay intact. Profile display names are the
+    source of truth: e.g. John David Colter Garza -> John Colter Garza.
+    """
+    first_tokens = first_raw.split()
+    suffixes = {"jr", "jr.", "sr", "sr.", "ii", "iii", "iv", "v"}
+    last_tokens = [t for t in last_raw.split() if t.lower() not in suffixes]
+    first = first_tokens[0] if first_tokens else ""
+    if len(first_tokens) > 1 and re.fullmatch(r"[A-Z]\.?", first_tokens[0]):
+        first = first_tokens[1]
+    last = " ".join(last_tokens)
+    return first, last
+
+
 def main():
     listing = json.loads((ROOT / "hklaw/listing.json").read_text())
     assert len(listing) == 89
@@ -79,9 +96,10 @@ def main():
     records, evidence = [], []
     for i, (first, last, email, title, office, url) in enumerate(listing, 1):
         slug = url.rstrip("/").rsplit("/", 1)[-1]
+        first, last = simple_name(first, last)
         patent, trademark = slug in P, slug in T
         practice = BOTH if patent and trademark else PATENT if patent else TRADEMARK if trademark else NEITHER
-        rec = {"first_name": first, "last_name": last, "email": email, "practice": practice}
+        rec = {"first_name": first, "last_name": last, "email": email}
         records.append(rec)
         labels = ["Intellectual Property"]
         if slug in PATENT_LITIGATION:
@@ -100,16 +118,18 @@ def main():
                             "Patent Protection and Prosecution is displayed; classified Neither under "
                             "the explicit-practice rule.") if slug in ITC_ONLY else None,
         })
-    fields = ["first_name", "last_name", "email", "practice"]
+    fields = ["first_name", "last_name", "email"]
     with (OUT / "hklaw_ip_people.csv").open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader(); w.writerows(records)
     (OUT / "hklaw_ip_people.json").write_text(json.dumps(records, indent=2) + "\n")
-    counts = Counter(r["practice"] for r in records)
+    counts = Counter(e["classification"] for e in evidence)
     qa = {
         "source": SOURCE,
         "scope": "All 89 people in the supplied filtered Holland & Knight Intellectual Property result set, across five listing pages.",
         "classificationRule": "Patent = Patent Litigation and/or Patent Protection and Prosecution on the profile Practices list; Trademark = Trademark on that list; Both = at least one from each; Neither = neither requested label. Biography keywords do not override the list.",
+        "nameRule": "One-word first name and one-word last name only; middle names, middle initials, and suffixes omitted.",
+        "deliverableFields": ["first_name", "last_name", "email"],
         "listingCount": len(listing), "includedPeople": len(records),
         "uniqueProfileUrls": len({r[5] for r in listing}),
         "uniqueEmails": len({r[2].lower() for r in listing}),
@@ -127,8 +147,8 @@ def main():
         "googleSheet": {
             "spreadsheetId": "1cpwcLJ-IRYRXiCLhOhsUtRFKu_9Fv0IzJlOSY3GNvyg",
             "url": "https://docs.google.com/spreadsheets/d/1cpwcLJ-IRYRXiCLhOhsUtRFKu_9Fv0IzJlOSY3GNvyg/edit",
-            "range": "People!A1:D90",
-            "readBackCells": 360,
+            "range": "People!A1:C90",
+            "readBackCells": 267,
             "readBackMatchesCsv": True,
             "filterRange": "People!A1:D90",
         },

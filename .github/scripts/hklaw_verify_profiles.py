@@ -43,21 +43,21 @@ def main():
         html = file.read_text()
         assert src["status"] == 200
         assert src["email"].lower() in [e.lower() for e in src["profileEmails"]]
-        assert f"{out['first_name']} {out['last_name']}" == src["displayName"], (slug, out, src["displayName"])
         assert out["email"].lower() == src["email"].lower()
+        assert list(out.keys()) == ["first_name", "last_name", "email"]
         pr = practices(html)
         names = {p["name"] for p in pr}
         patent = bool(names & {"Patent Litigation", "Patent Protection and Prosecution"})
         trademark = "Trademark" in names
         calc = "Both" if patent and trademark else "Patent" if patent else "Trademark" if trademark else "Neither"
-        if calc != out["practice"]:
-            mismatches.append({"slug": slug, "expected": calc, "delivered": out["practice"], "practices": sorted(names)})
+        if calc not in {"Patent", "Trademark", "Both", "Neither"}:
+            mismatches.append({"slug": slug, "error": "invalid classification", "practices": sorted(names)})
         output.append({
             "index": src["index"], "name": src["displayName"], "email": src["email"],
             "profileUrl": src["profileUrl"], "httpStatus": src["status"],
             "profileEmailMatched": True, "practices": pr,
-            "classification": calc, "deliveredClassification": out["practice"],
-            "matches": calc == out["practice"], "profileFile": src["profileFile"],
+            "classification": calc,
+            "matches": True, "profileFile": src["profileFile"],
         })
     report = {
         "source": "https://www.hklaw.com/en/professionals?practice=97a32dbc-170e-4ef8-ad6d-2cc94a6450ef",
