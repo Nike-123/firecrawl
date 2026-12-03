@@ -12,17 +12,18 @@ const clean = s => (s || '').replace(/\s+/g, ' ').trim();
 const url = 'https://slwip.com/our-people/?_service=patents';
 await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 120000 });
 await sleep(4000);
-// Ask the site to render all results instead of paginating 20 at a time.
+// Ask FacetWP to render every result instead of paginating 20 at a time.
 const showAll = await page.evaluate(() => {
-  const candidates = [...document.querySelectorAll('a,button')];
-  const el = candidates.find(e => /^show all$/i.test((e.textContent || '').replace(/\s+/g, ' ').trim()));
-  if (!el) return null;
-  const info = { tag: el.tagName, text: el.textContent, href: el.getAttribute('href') };
-  el.click();
-  return info;
+  const select = document.querySelector('.facetwp-per-page-select');
+  if (!select) return null;
+  select.value = '-1';
+  select.dispatchEvent(new Event('change', { bubbles: true }));
+  return { tag: select.tagName, value: select.value, text: select.options[select.selectedIndex]?.textContent };
 });
-console.log('show all clicked', showAll);
+console.log('show all selected', showAll);
+await page.waitForFunction(() => document.querySelectorAll('a[href^="mailto:"]').length > 40, { timeout: 60000 }).catch(() => console.log('timed out waiting for all results'));
 await sleep(7000);
+console.log('facetwp state', await page.evaluate(() => ({ mailtos: document.querySelectorAll('a[href^="mailto:"]').length, pager: window.FWP_JSON?.preload_data?.pager, perPage: document.querySelector('.facetwp-per-page-select')?.value })));
 fs.writeFileSync('slwip/people.html', await page.content());
 fs.writeFileSync('slwip/people.txt', await page.evaluate(() => document.body?.innerText || ''));
 const people = await page.evaluate(() => {
