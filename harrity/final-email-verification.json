@@ -1,275 +1,110 @@
 {
   "host": "mx1-us1.ppe-hosted.com",
-  "checkedAt": "2026-12-03T09:12:09.410Z",
+  "checkedAt": "2026-12-03T09:13:17.983Z",
   "controls": [
     {
       "email": "zzzzz-not-a-user-91827@harrityllp.com",
       "code": 550,
-      "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+      "line": "550 5.1.1 <zzzzz-not-a-user-91827@harrityllp.com>: Recipient address rejected: User unknown"
     },
     {
       "email": "qqqqq-nonexistent-77231@harrityllp.com",
       "code": 550,
-      "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+      "line": "550 5.1.1 <qqqqq-nonexistent-77231@harrityllp.com>: Recipient address rejected: User unknown"
     },
     {
       "email": "xj-no-such-mailbox-5531@harrityllp.com",
       "code": 550,
-      "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+      "line": "550 5.1.1 <xj-no-such-mailbox-5531@harrityllp.com>: Recipient address rejected: User unknown"
     }
   ],
   "results": [
     {
       "first_name": "Derek",
       "last_name": "Abeyta",
-      "email": "dabeyta@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "dabeyta@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:55.651Z",
-        "email": "dabeyta@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Andre",
       "last_name": "Adkins",
-      "email": "aadkins@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "aadkins@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:56.067Z",
-        "email": "aadkins@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Gabriella",
       "last_name": "Alfano",
-      "email": "galfano@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "galfano@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:56.482Z",
-        "email": "galfano@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Jafar",
       "last_name": "Ali",
-      "email": "jali@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jali@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:56.898Z",
-        "email": "jali@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Matthew",
       "last_name": "Allen",
-      "email": "mallen@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mallen@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:57.313Z",
-        "email": "mallen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Rachel",
       "last_name": "Wideman Allen",
-      "email": "rallen@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rallen@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:57.728Z",
-        "email": "rallen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Ferrell",
       "last_name": "Alman",
-      "email": "falman@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "falman@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:58.144Z",
-        "email": "falman@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Robert",
       "last_name": "Aragona",
-      "email": "raragona@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "raragona@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:58.559Z",
-        "email": "raragona@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Kim",
       "last_name": "Ashwell",
-      "email": "kashwell@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "kashwell@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:58.975Z",
-        "email": "kashwell@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Rebecca",
       "last_name": "Bachner",
-      "email": "rbachner@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rbachner@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:59.391Z",
-        "email": "rbachner@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Robert",
       "last_name": "Bean",
-      "email": "rbean@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rbean@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:10:59.806Z",
-        "email": "rbean@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -277,68 +112,33 @@
       "last_name": "Berndsen",
       "email": "rberndsen@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rberndsen@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "rberndsen@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:00.222Z",
+        "checkedAt": "2026-12-03T09:13:01.794Z",
         "email": "rberndsen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Jeffrey",
       "last_name": "Boomer",
-      "email": "jboomer@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jboomer@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:00.637Z",
-        "email": "jboomer@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Steven",
       "last_name": "Bouknight",
-      "email": "sbouknight@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "sbouknight@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:01.054Z",
-        "email": "sbouknight@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -346,321 +146,131 @@
       "last_name": "Bowersox",
       "email": "cbowersox@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "cbowersox@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "cbowersox@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:01.469Z",
+        "checkedAt": "2026-12-03T09:13:02.229Z",
         "email": "cbowersox@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "LaTia",
       "last_name": "Kimmel Brand",
       "email": "tbrand@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "tbrand@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "tbrand@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:01.884Z",
+        "checkedAt": "2026-12-03T09:13:02.681Z",
         "email": "tbrand@harrityllp.com",
-        "code": 421,
-        "line": "421 mx1-us1.ppe-hosted.com Service unavailable - try again later. Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Clarissa",
       "last_name": "Brandt",
-      "email": "cbrandt@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "cbrandt@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:04.205Z",
-        "email": "cbrandt@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Yolanda",
       "last_name": "Brewington",
-      "email": "ybrewington@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "ybrewington@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:04.606Z",
-        "email": "ybrewington@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Walli",
       "last_name": "Butt",
-      "email": "wbutt@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "wbutt@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:05.008Z",
-        "email": "wbutt@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Yuanmin",
       "last_name": "Cai",
-      "email": "ycai@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "ycai@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:05.410Z",
-        "email": "ycai@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Jake",
       "last_name": "Christensen",
-      "email": "jchristensen@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jchristensen@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:05.812Z",
-        "email": "jchristensen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Ho",
       "last_name": "Chung",
-      "email": "hchung@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "hchung@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:06.213Z",
-        "email": "hchung@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Jesse",
       "last_name": "Coulson",
-      "email": "jcoulson@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jcoulson@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:06.615Z",
-        "email": "jcoulson@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Anthony",
       "last_name": "Curro",
-      "email": "acurro@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "acurro@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:07.017Z",
-        "email": "acurro@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Chris",
       "last_name": "Dawson",
-      "email": "cdawson@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "cdawson@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:07.420Z",
-        "email": "cdawson@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Lucas",
       "last_name": "Dibelius",
-      "email": "ldibelius@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "ldibelius@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:11.651Z",
-        "email": "ldibelius@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Steven",
       "last_name": "DiPasquo",
-      "email": "sdipasquo@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "sdipasquo@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:12.070Z",
-        "email": "sdipasquo@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Scott",
       "last_name": "Dobson",
-      "email": "sdobson@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "sdobson@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:12.488Z",
-        "email": "sdobson@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -668,45 +278,25 @@
       "last_name": "Dodge",
       "email": "sdodge@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "sdodge@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "sdodge@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:12.907Z",
+        "checkedAt": "2026-12-03T09:13:03.112Z",
         "email": "sdodge@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Flo",
       "last_name": "Doval",
-      "email": "fdoval@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "fdoval@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:13.326Z",
-        "email": "fdoval@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -720,38 +310,24 @@
           "code": 250,
           "line": "250 2.1.5 Ok"
         },
-        "from": "variant-verification"
+        "from": "published-verified"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:13.744Z",
+        "checkedAt": "2026-12-03T09:13:03.547Z",
         "email": "jtapia@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Meggan",
       "last_name": "Duffy",
-      "email": "mduffy@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mduffy@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:14.164Z",
-        "email": "mduffy@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -765,176 +341,72 @@
           "code": 250,
           "line": "250 2.1.5 Ok"
         },
-        "from": "variant-verification"
+        "from": "published-verified"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:14.582Z",
+        "checkedAt": "2026-12-03T09:13:03.982Z",
         "email": "tfeighan@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Bethany",
       "last_name": "Fitzpatrick",
-      "email": "bfitzpatrick@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "bfitzpatrick@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:15.000Z",
-        "email": "bfitzpatrick@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Erika",
       "last_name": "Flores",
-      "email": "eflores@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "eflores@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:15.418Z",
-        "email": "eflores@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Robin",
       "last_name": "Galusha",
-      "email": "rgalusha@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rgalusha@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:15.836Z",
-        "email": "rgalusha@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Gavin",
       "last_name": "Giraud",
-      "email": "ggiraud@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "ggiraud@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:16.255Z",
-        "email": "ggiraud@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Peter",
       "last_name": "Glaser",
-      "email": "pglaser@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "pglaser@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:16.673Z",
-        "email": "pglaser@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Ashley",
       "last_name": "Greco",
-      "email": "agreco@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "agreco@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:17.091Z",
-        "email": "agreco@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Nathan",
       "last_name": "Gundlach",
-      "email": "ngundlach@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "ngundlach@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:17.509Z",
-        "email": "ngundlach@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -942,68 +414,33 @@
       "last_name": "Gurzo",
       "email": "pgurzo@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "pgurzo@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "pgurzo@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:17.927Z",
+        "checkedAt": "2026-12-03T09:13:04.418Z",
         "email": "pgurzo@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Patrick",
       "last_name": "Hansen",
-      "email": "phansen@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "phansen@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:18.344Z",
-        "email": "phansen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Ethan",
       "last_name": "Harris",
-      "email": "eharris@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "eharris@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:18.763Z",
-        "email": "eharris@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -1011,551 +448,201 @@
       "last_name": "Harrity",
       "email": "jharrity@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jharrity@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "jharrity@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:19.181Z",
+        "checkedAt": "2026-12-03T09:13:04.850Z",
         "email": "jharrity@harrityllp.com",
-        "code": 421,
-        "line": "421 mx1-us1.ppe-hosted.com Service unavailable - try again later. Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Paul",
       "last_name": "Harrity",
-      "email": "pharrity@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "pharrity@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:21.099Z",
-        "email": "pharrity@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Joshua",
       "last_name": "Hauser",
-      "email": "jhauser@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jhauser@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:21.467Z",
-        "email": "jhauser@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Ryan",
       "last_name": "Heavener",
-      "email": "rheavener@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rheavener@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:21.833Z",
-        "email": "rheavener@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "George",
       "last_name": "Howarah",
-      "email": "ghowarah@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "ghowarah@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:22.199Z",
-        "email": "ghowarah@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Allison",
       "last_name": "Howard",
-      "email": "ahoward@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "ahoward@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:22.564Z",
-        "email": "ahoward@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Jeffrey",
       "last_name": "Ingalls",
-      "email": "jingalls@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jingalls@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:22.930Z",
-        "email": "jingalls@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Julie",
       "last_name": "Kapp",
-      "email": "jkapp@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jkapp@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:26.651Z",
-        "email": "jkapp@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Neil",
       "last_name": "Kardos",
-      "email": "nkardos@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "nkardos@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:27.067Z",
-        "email": "nkardos@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Jeff",
       "last_name": "Kelly",
-      "email": "jkelly@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jkelly@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:27.484Z",
-        "email": "jkelly@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Edward",
       "last_name": "Kim",
-      "email": "ekim@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "ekim@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:27.901Z",
-        "email": "ekim@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Stephen",
       "last_name": "Kontos",
-      "email": "skontos@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "skontos@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:28.318Z",
-        "email": "skontos@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Lauren",
       "last_name": "Larson",
-      "email": "llarson@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "llarson@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:28.734Z",
-        "email": "llarson@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Joseph",
       "last_name": "Lentivech",
-      "email": "jlentivech@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jlentivech@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:29.150Z",
-        "email": "jlentivech@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Suzanne",
       "last_name": "Lombardo",
-      "email": "slombardo@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "slombardo@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:29.566Z",
-        "email": "slombardo@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Marisa",
       "last_name": "Lucchesi",
-      "email": "mlucchesi@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mlucchesi@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:29.982Z",
-        "email": "mlucchesi@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Anna",
       "last_name": "Maddalena",
-      "email": "amaddalena@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "amaddalena@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:30.399Z",
-        "email": "amaddalena@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Teddi",
       "last_name": "Maranzano",
-      "email": "tmaranzano@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "tmaranzano@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:30.815Z",
-        "email": "tmaranzano@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "David",
       "last_name": "Mattheis",
-      "email": "dmattheis@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "dmattheis@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:31.241Z",
-        "email": "dmattheis@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Pattilyn",
       "last_name": "McLaughlin",
-      "email": "pmclaughlin@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "pmclaughlin@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:31.658Z",
-        "email": "pmclaughlin@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Gregory",
       "last_name": "Melnick",
-      "email": "gmelnick@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "gmelnick@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:32.075Z",
-        "email": "gmelnick@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Liz",
       "last_name": "Montano",
-      "email": "lmontano@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "lmontano@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:32.491Z",
-        "email": "lmontano@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Randy",
       "last_name": "Montgomery",
-      "email": "rmontgomery@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rmontgomery@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:32.908Z",
-        "email": "rmontgomery@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Matthew",
       "last_name": "Morales",
-      "email": "mmorales@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mmorales@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:33.323Z",
-        "email": "mmorales@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -1563,138 +650,73 @@
       "last_name": "Morano",
       "email": "mmorano@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mmorano@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "mmorano@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:33.739Z",
+        "checkedAt": "2026-12-03T09:13:05.281Z",
         "email": "mmorano@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Lily",
       "last_name": "Neff",
-      "email": "lneff@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "lneff@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:34.155Z",
-        "email": "lneff@harrityllp.com",
-        "code": 421,
-        "line": "421 mx1-us1.ppe-hosted.com Service unavailable - try again later. Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Ted",
       "last_name": "Nissly",
-      "email": "tnissly@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "tnissly@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:36.056Z",
-        "email": "tnissly@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Nelson",
       "last_name": "Nolte",
-      "email": "nnolte@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "nnolte@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:36.422Z",
-        "email": "nnolte@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Michael",
       "last_name": "O’Keefe",
-      "email": "mokeefe@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mokeefe@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:36.788Z",
-        "email": "mokeefe@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "James",
       "last_name": "L. Olsen",
-      "email": "jolsen@harrityllp.com",
+      "email": "jlolsen@harrityllp.com",
       "evidence": {
         "type": "smtp",
         "source": {
-          "email": "jolsen@harrityllp.com",
+          "email": "jlolsen@harrityllp.com",
           "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
+          "line": "250 2.1.5 Ok"
         },
-        "from": "initial-verification"
+        "from": "published-verified"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:37.154Z",
-        "email": "jolsen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "checkedAt": "2026-12-03T09:13:05.712Z",
+        "email": "jlolsen@harrityllp.com",
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "James",
@@ -1705,179 +727,84 @@
         "source": {
           "email": "jolsen@harrityllp.com",
           "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
+          "line": "250 2.1.5 Ok"
         },
-        "from": "initial-verification"
+        "from": "published-verified"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:37.519Z",
+        "checkedAt": "2026-12-03T09:13:06.144Z",
         "email": "jolsen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Maria",
       "last_name": "Ortiz",
       "email": "mortiz@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mortiz@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "mortiz@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:37.884Z",
+        "checkedAt": "2026-12-03T09:13:06.575Z",
         "email": "mortiz@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Jan",
       "last_name": "Owen",
-      "email": "jowen@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jowen@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:41.476Z",
-        "email": "jowen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Nancy",
       "last_name": "Padilla-Valles",
-      "email": "npadillavalles@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "npadillavalles@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:41.842Z",
-        "email": "npadillavalles@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Anthony",
       "last_name": "Pallone",
-      "email": "apallone@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "apallone@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:42.208Z",
-        "email": "apallone@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Rachel",
       "last_name": "Palmerini",
-      "email": "rpalmerini@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rpalmerini@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:42.574Z",
-        "email": "rpalmerini@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Shyam",
       "last_name": "Pandula",
-      "email": "spandula@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "spandula@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:42.940Z",
-        "email": "spandula@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Feny",
       "last_name": "Pandya",
-      "email": "fpandya@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "fpandya@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:43.306Z",
-        "email": "fpandya@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -1885,206 +812,81 @@
       "last_name": "Parcell",
       "email": "nparcell@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "nparcell@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "nparcell@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:43.673Z",
+        "checkedAt": "2026-12-03T09:13:10.534Z",
         "email": "nparcell@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Keyur",
       "last_name": "Parikh",
-      "email": "kparikh@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "kparikh@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:44.042Z",
-        "email": "kparikh@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Ram",
       "last_name": "Patel",
-      "email": "rpatel@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rpatel@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:44.409Z",
-        "email": "rpatel@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Bryce",
       "last_name": "Persichetti",
-      "email": "bpersichetti@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "bpersichetti@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:44.775Z",
-        "email": "bpersichetti@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Michael",
       "last_name": "Petrocelli",
-      "email": "mpetrocelli@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mpetrocelli@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:45.146Z",
-        "email": "mpetrocelli@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Dan",
       "last_name": "Petrykowski",
-      "email": "dpetrykowski@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "dpetrykowski@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:45.512Z",
-        "email": "dpetrykowski@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Mike",
       "last_name": "Pick",
-      "email": "mpick@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mpick@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:45.878Z",
-        "email": "mpick@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Aaron",
       "last_name": "Pontikos",
-      "email": "apontikos@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "apontikos@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:46.245Z",
-        "email": "apontikos@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Madhu",
       "last_name": "Ramanujam",
-      "email": "mramanujam@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mramanujam@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:46.611Z",
-        "email": "mramanujam@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -2092,68 +894,33 @@
       "last_name": "Ramirez",
       "email": "aramirez@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "aramirez@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "aramirez@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:46.979Z",
+        "checkedAt": "2026-12-03T09:13:10.957Z",
         "email": "aramirez@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Kris",
       "last_name": "Rhu",
-      "email": "krhu@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "krhu@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:47.346Z",
-        "email": "krhu@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Kimberly",
       "last_name": "Robinson",
-      "email": "krobinson@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "krobinson@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:47.713Z",
-        "email": "krobinson@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -2161,68 +928,33 @@
       "last_name": "Rosenfeld",
       "email": "jrosenfeld@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jrosenfeld@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "jrosenfeld@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:48.080Z",
+        "checkedAt": "2026-12-03T09:13:11.383Z",
         "email": "jrosenfeld@harrityllp.com",
-        "code": 421,
-        "line": "421 mx1-us1.ppe-hosted.com Service unavailable - try again later. Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Stosch",
       "last_name": "Sabo",
-      "email": "ssabo@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "ssabo@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:50.069Z",
-        "email": "ssabo@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Jordan",
       "last_name": "Schiller",
-      "email": "jschiller@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jschiller@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:50.436Z",
-        "email": "jschiller@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -2230,160 +962,65 @@
       "last_name": "Schmelzel",
       "email": "lschmelzel@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "lschmelzel@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "lschmelzel@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:50.803Z",
+        "checkedAt": "2026-12-03T09:13:11.807Z",
         "email": "lschmelzel@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Jessica",
       "last_name": "Schulze",
-      "email": "jschulze@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jschulze@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:51.169Z",
-        "email": "jschulze@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Jazmine",
       "last_name": "Settle",
-      "email": "jsettle@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jsettle@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:51.537Z",
-        "email": "jsettle@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Malika",
       "last_name": "Ash Shakur",
-      "email": "mashshakur@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mashshakur@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:51.904Z",
-        "email": "mashshakur@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Tiffany",
       "last_name": "Shelton",
-      "email": "tshelton@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "tshelton@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:55.426Z",
-        "email": "tshelton@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Elliott",
       "last_name": "Shine",
-      "email": "eshine@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "eshine@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:55.791Z",
-        "email": "eshine@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Alex",
       "last_name": "Skripnikov",
-      "email": "askripnikov@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "askripnikov@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:56.157Z",
-        "email": "askripnikov@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -2391,45 +1028,25 @@
       "last_name": "Spector",
       "email": "espector@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "espector@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "espector@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:56.523Z",
+        "checkedAt": "2026-12-03T09:13:12.231Z",
         "email": "espector@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Nicholas",
       "last_name": "Stango",
-      "email": "nstango@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "nstango@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:56.889Z",
-        "email": "nstango@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -2437,45 +1054,25 @@
       "last_name": "Stewart-Coltrane",
       "email": "nstewart-coltrane@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "nstewart-coltrane@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "nstewart-coltrane@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:57.256Z",
+        "checkedAt": "2026-12-03T09:13:12.656Z",
         "email": "nstewart-coltrane@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Erin",
       "last_name": "Swagler",
-      "email": "eswagler@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "eswagler@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:57.622Z",
-        "email": "eswagler@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -2483,390 +1080,145 @@
       "last_name": "Swartz",
       "email": "jswartz@harrityllp.com",
       "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jswartz@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": true
-        },
-        "from": "initial-verification"
+        "type": "published",
+        "source": "jswartz@harrityllp.com"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:57.988Z",
+        "checkedAt": "2026-12-03T09:13:13.078Z",
         "email": "jswartz@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     },
     {
       "first_name": "Ryan",
       "last_name": "Thelen",
-      "email": "rthelen@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "rthelen@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:58.354Z",
-        "email": "rthelen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Jeffrey",
       "last_name": "Tom",
-      "email": "jtom@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jtom@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:58.720Z",
-        "email": "jtom@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Mike",
       "last_name": "Tonkinson",
-      "email": "mtonkinson@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mtonkinson@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:59.088Z",
-        "email": "mtonkinson@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Steven",
       "last_name": "Underwood",
-      "email": "sunderwood@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "sunderwood@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:59.454Z",
-        "email": "sunderwood@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Autumn",
       "last_name": "Vanatta",
-      "email": "avanatta@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "avanatta@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:11:59.821Z",
-        "email": "avanatta@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Joy",
       "last_name": "Waters",
-      "email": "jwaters@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jwaters@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:00.187Z",
-        "email": "jwaters@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Joshua",
       "last_name": "Watkins",
-      "email": "jwatkins@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jwatkins@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:00.554Z",
-        "email": "jwatkins@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Jim",
       "last_name": "Weixel",
-      "email": "jweixel@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "jweixel@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:00.921Z",
-        "email": "jweixel@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Brittany",
       "last_name": "Wells",
-      "email": "bwells@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "bwells@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:01.288Z",
-        "email": "bwells@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Chris",
       "last_name": "Wen",
-      "email": "cwen@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "cwen@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:01.654Z",
-        "email": "cwen@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Stephanie",
       "last_name": "Whelpley",
-      "email": "swhelpley@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "swhelpley@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:02.021Z",
-        "email": "swhelpley@harrityllp.com",
-        "code": 421,
-        "line": "421 mx1-us1.ppe-hosted.com Service unavailable - try again later. Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Caleb",
       "last_name": "Wilkes",
-      "email": "cwilkes@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "cwilkes@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:04.125Z",
-        "email": "cwilkes@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Michael",
       "last_name": "Woodward",
-      "email": "mwoodward@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "mwoodward@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:04.491Z",
-        "email": "mwoodward@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Stephen",
       "last_name": "Yoder",
-      "email": "syoder@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "syoder@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:04.857Z",
-        "email": "syoder@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "Alexander",
       "last_name": "Zajac",
-      "email": "azajac@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "azajac@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:05.223Z",
-        "email": "azajac@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
       "first_name": "David",
       "last_name": "Zuckerman",
-      "email": "dzuckerman@harrityllp.com",
-      "evidence": {
-        "type": "smtp",
-        "source": {
-          "email": "dzuckerman@harrityllp.com",
-          "code": 250,
-          "line": "250 2.1.5 Ok",
-          "published": false
-        },
-        "from": "initial-verification"
-      },
-      "verification": {
-        "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:05.591Z",
-        "email": "dzuckerman@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
-      },
+      "email": null,
+      "evidence": null,
+      "verification": null,
       "verified": false
     },
     {
@@ -2880,16 +1232,17 @@
           "code": 250,
           "line": "250 2.1.5 Ok"
         },
-        "from": "variant-verification"
+        "from": "published-verified"
       },
       "verification": {
         "host": "mx1-us1.ppe-hosted.com",
-        "checkedAt": "2026-12-03T09:12:05.963Z",
+        "checkedAt": "2026-12-03T09:13:13.508Z",
         "email": "slillemo@harrityllp.com",
-        "code": 550,
-        "line": "550 5.7.1 Service unavailable; client [20.119.41.202] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 20.119.41.202"
+        "code": 250,
+        "line": "250 2.1.5 Ok",
+        "transient": false
       },
-      "verified": false
+      "verified": true
     }
   ]
 }

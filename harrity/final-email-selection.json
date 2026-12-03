@@ -2,226 +2,97 @@
   {
     "first_name": "Derek",
     "last_name": "Abeyta",
-    "email": "dabeyta@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "dabeyta@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Andre",
     "last_name": "Adkins",
-    "email": "aadkins@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "aadkins@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Gabriella",
     "last_name": "Alfano",
-    "email": "galfano@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "galfano@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jafar",
     "last_name": "Ali",
-    "email": "jali@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jali@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Matthew",
     "last_name": "Allen",
-    "email": "mallen@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mallen@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Rachel",
     "last_name": "Wideman Allen",
-    "email": "rallen@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rallen@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Ferrell",
     "last_name": "Alman",
-    "email": "falman@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "falman@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Robert",
     "last_name": "Aragona",
-    "email": "raragona@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "raragona@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Kim",
     "last_name": "Ashwell",
-    "email": "kashwell@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "kashwell@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Rebecca",
     "last_name": "Bachner",
-    "email": "rbachner@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rbachner@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Robert",
     "last_name": "Bean",
-    "email": "rbean@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rbean@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Rocky",
     "last_name": "Berndsen",
     "email": "rberndsen@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rberndsen@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "rberndsen@harrityllp.com"
     }
   },
   {
     "first_name": "Jeffrey",
     "last_name": "Boomer",
-    "email": "jboomer@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jboomer@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Steven",
     "last_name": "Bouknight",
-    "email": "sbouknight@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "sbouknight@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Christian",
     "last_name": "Bowersox",
     "email": "cbowersox@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "cbowersox@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "cbowersox@harrityllp.com"
     }
   },
   {
@@ -229,225 +100,96 @@
     "last_name": "Kimmel Brand",
     "email": "tbrand@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "tbrand@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "tbrand@harrityllp.com"
     }
   },
   {
     "first_name": "Clarissa",
     "last_name": "Brandt",
-    "email": "cbrandt@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "cbrandt@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Yolanda",
     "last_name": "Brewington",
-    "email": "ybrewington@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "ybrewington@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Walli",
     "last_name": "Butt",
-    "email": "wbutt@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "wbutt@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Yuanmin",
     "last_name": "Cai",
-    "email": "ycai@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "ycai@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jake",
     "last_name": "Christensen",
-    "email": "jchristensen@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jchristensen@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Ho",
     "last_name": "Chung",
-    "email": "hchung@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "hchung@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jesse",
     "last_name": "Coulson",
-    "email": "jcoulson@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jcoulson@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Anthony",
     "last_name": "Curro",
-    "email": "acurro@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "acurro@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Chris",
     "last_name": "Dawson",
-    "email": "cdawson@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "cdawson@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Lucas",
     "last_name": "Dibelius",
-    "email": "ldibelius@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "ldibelius@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Steven",
     "last_name": "DiPasquo",
-    "email": "sdipasquo@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "sdipasquo@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Scott",
     "last_name": "Dobson",
-    "email": "sdobson@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "sdobson@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Sara",
     "last_name": "Dodge",
     "email": "sdodge@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "sdodge@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "sdodge@harrityllp.com"
     }
   },
   {
     "first_name": "Flo",
     "last_name": "Doval",
-    "email": "fdoval@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "fdoval@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jacqueline",
@@ -460,23 +202,14 @@
         "code": 250,
         "line": "250 2.1.5 Ok"
       },
-      "from": "variant-verification"
+      "from": "published-verified"
     }
   },
   {
     "first_name": "Meggan",
     "last_name": "Duffy",
-    "email": "mduffy@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mduffy@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Patricia",
@@ -489,607 +222,264 @@
         "code": 250,
         "line": "250 2.1.5 Ok"
       },
-      "from": "variant-verification"
+      "from": "published-verified"
     }
   },
   {
     "first_name": "Bethany",
     "last_name": "Fitzpatrick",
-    "email": "bfitzpatrick@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "bfitzpatrick@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Erika",
     "last_name": "Flores",
-    "email": "eflores@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "eflores@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Robin",
     "last_name": "Galusha",
-    "email": "rgalusha@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rgalusha@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Gavin",
     "last_name": "Giraud",
-    "email": "ggiraud@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "ggiraud@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Peter",
     "last_name": "Glaser",
-    "email": "pglaser@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "pglaser@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Ashley",
     "last_name": "Greco",
-    "email": "agreco@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "agreco@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Nathan",
     "last_name": "Gundlach",
-    "email": "ngundlach@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "ngundlach@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Paul",
     "last_name": "Gurzo",
     "email": "pgurzo@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "pgurzo@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "pgurzo@harrityllp.com"
     }
   },
   {
     "first_name": "Patrick",
     "last_name": "Hansen",
-    "email": "phansen@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "phansen@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Ethan",
     "last_name": "Harris",
-    "email": "eharris@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "eharris@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "John",
     "last_name": "Harrity",
     "email": "jharrity@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jharrity@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "jharrity@harrityllp.com"
     }
   },
   {
     "first_name": "Paul",
     "last_name": "Harrity",
-    "email": "pharrity@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "pharrity@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Joshua",
     "last_name": "Hauser",
-    "email": "jhauser@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jhauser@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Ryan",
     "last_name": "Heavener",
-    "email": "rheavener@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rheavener@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "George",
     "last_name": "Howarah",
-    "email": "ghowarah@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "ghowarah@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Allison",
     "last_name": "Howard",
-    "email": "ahoward@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "ahoward@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jeffrey",
     "last_name": "Ingalls",
-    "email": "jingalls@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jingalls@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Julie",
     "last_name": "Kapp",
-    "email": "jkapp@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jkapp@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Neil",
     "last_name": "Kardos",
-    "email": "nkardos@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "nkardos@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jeff",
     "last_name": "Kelly",
-    "email": "jkelly@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jkelly@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Edward",
     "last_name": "Kim",
-    "email": "ekim@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "ekim@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Stephen",
     "last_name": "Kontos",
-    "email": "skontos@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "skontos@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Lauren",
     "last_name": "Larson",
-    "email": "llarson@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "llarson@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Joseph",
     "last_name": "Lentivech",
-    "email": "jlentivech@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jlentivech@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Suzanne",
     "last_name": "Lombardo",
-    "email": "slombardo@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "slombardo@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Marisa",
     "last_name": "Lucchesi",
-    "email": "mlucchesi@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mlucchesi@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Anna",
     "last_name": "Maddalena",
-    "email": "amaddalena@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "amaddalena@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Teddi",
     "last_name": "Maranzano",
-    "email": "tmaranzano@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "tmaranzano@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "David",
     "last_name": "Mattheis",
-    "email": "dmattheis@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "dmattheis@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Pattilyn",
     "last_name": "McLaughlin",
-    "email": "pmclaughlin@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "pmclaughlin@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Gregory",
     "last_name": "Melnick",
-    "email": "gmelnick@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "gmelnick@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Liz",
     "last_name": "Montano",
-    "email": "lmontano@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "lmontano@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Randy",
     "last_name": "Montgomery",
-    "email": "rmontgomery@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rmontgomery@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Matthew",
     "last_name": "Morales",
-    "email": "mmorales@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mmorales@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Michael",
     "last_name": "Morano",
     "email": "mmorano@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mmorano@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "mmorano@harrityllp.com"
     }
   },
   {
     "first_name": "Lily",
     "last_name": "Neff",
-    "email": "lneff@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "lneff@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Ted",
     "last_name": "Nissly",
-    "email": "tnissly@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "tnissly@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Nelson",
     "last_name": "Nolte",
-    "email": "nnolte@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "nnolte@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Michael",
     "last_name": "O’Keefe",
-    "email": "mokeefe@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mokeefe@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "James",
     "last_name": "L. Olsen",
-    "email": "jolsen@harrityllp.com",
+    "email": "jlolsen@harrityllp.com",
     "evidence": {
       "type": "smtp",
       "source": {
-        "email": "jolsen@harrityllp.com",
+        "email": "jlolsen@harrityllp.com",
         "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
+        "line": "250 2.1.5 Ok"
       },
-      "from": "initial-verification"
+      "from": "published-verified"
     }
   },
   {
@@ -1101,10 +491,9 @@
       "source": {
         "email": "jolsen@harrityllp.com",
         "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
+        "line": "250 2.1.5 Ok"
       },
-      "from": "initial-verification"
+      "from": "published-verified"
     }
   },
   {
@@ -1112,750 +501,324 @@
     "last_name": "Ortiz",
     "email": "mortiz@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mortiz@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "mortiz@harrityllp.com"
     }
   },
   {
     "first_name": "Jan",
     "last_name": "Owen",
-    "email": "jowen@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jowen@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Nancy",
     "last_name": "Padilla-Valles",
-    "email": "npadillavalles@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "npadillavalles@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Anthony",
     "last_name": "Pallone",
-    "email": "apallone@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "apallone@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Rachel",
     "last_name": "Palmerini",
-    "email": "rpalmerini@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rpalmerini@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Shyam",
     "last_name": "Pandula",
-    "email": "spandula@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "spandula@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Feny",
     "last_name": "Pandya",
-    "email": "fpandya@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "fpandya@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Natalie",
     "last_name": "Parcell",
     "email": "nparcell@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "nparcell@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "nparcell@harrityllp.com"
     }
   },
   {
     "first_name": "Keyur",
     "last_name": "Parikh",
-    "email": "kparikh@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "kparikh@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Ram",
     "last_name": "Patel",
-    "email": "rpatel@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rpatel@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Bryce",
     "last_name": "Persichetti",
-    "email": "bpersichetti@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "bpersichetti@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Michael",
     "last_name": "Petrocelli",
-    "email": "mpetrocelli@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mpetrocelli@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Dan",
     "last_name": "Petrykowski",
-    "email": "dpetrykowski@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "dpetrykowski@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Mike",
     "last_name": "Pick",
-    "email": "mpick@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mpick@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Aaron",
     "last_name": "Pontikos",
-    "email": "apontikos@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "apontikos@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Madhu",
     "last_name": "Ramanujam",
-    "email": "mramanujam@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mramanujam@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Alberto",
     "last_name": "Ramirez",
     "email": "aramirez@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "aramirez@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "aramirez@harrityllp.com"
     }
   },
   {
     "first_name": "Kris",
     "last_name": "Rhu",
-    "email": "krhu@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "krhu@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Kimberly",
     "last_name": "Robinson",
-    "email": "krobinson@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "krobinson@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jenny",
     "last_name": "Rosenfeld",
     "email": "jrosenfeld@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jrosenfeld@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "jrosenfeld@harrityllp.com"
     }
   },
   {
     "first_name": "Stosch",
     "last_name": "Sabo",
-    "email": "ssabo@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "ssabo@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jordan",
     "last_name": "Schiller",
-    "email": "jschiller@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jschiller@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Lee",
     "last_name": "Schmelzel",
     "email": "lschmelzel@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "lschmelzel@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "lschmelzel@harrityllp.com"
     }
   },
   {
     "first_name": "Jessica",
     "last_name": "Schulze",
-    "email": "jschulze@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jschulze@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jazmine",
     "last_name": "Settle",
-    "email": "jsettle@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jsettle@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Malika",
     "last_name": "Ash Shakur",
-    "email": "mashshakur@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mashshakur@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Tiffany",
     "last_name": "Shelton",
-    "email": "tshelton@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "tshelton@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Elliott",
     "last_name": "Shine",
-    "email": "eshine@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "eshine@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Alex",
     "last_name": "Skripnikov",
-    "email": "askripnikov@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "askripnikov@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Elaine",
     "last_name": "Spector",
     "email": "espector@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "espector@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "espector@harrityllp.com"
     }
   },
   {
     "first_name": "Nicholas",
     "last_name": "Stango",
-    "email": "nstango@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "nstango@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "N’Dea",
     "last_name": "Stewart-Coltrane",
     "email": "nstewart-coltrane@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "nstewart-coltrane@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "nstewart-coltrane@harrityllp.com"
     }
   },
   {
     "first_name": "Erin",
     "last_name": "Swagler",
-    "email": "eswagler@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "eswagler@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Julie",
     "last_name": "Swartz",
     "email": "jswartz@harrityllp.com",
     "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jswartz@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": true
-      },
-      "from": "initial-verification"
+      "type": "published",
+      "source": "jswartz@harrityllp.com"
     }
   },
   {
     "first_name": "Ryan",
     "last_name": "Thelen",
-    "email": "rthelen@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "rthelen@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jeffrey",
     "last_name": "Tom",
-    "email": "jtom@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jtom@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Mike",
     "last_name": "Tonkinson",
-    "email": "mtonkinson@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mtonkinson@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Steven",
     "last_name": "Underwood",
-    "email": "sunderwood@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "sunderwood@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Autumn",
     "last_name": "Vanatta",
-    "email": "avanatta@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "avanatta@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Joy",
     "last_name": "Waters",
-    "email": "jwaters@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jwaters@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Joshua",
     "last_name": "Watkins",
-    "email": "jwatkins@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jwatkins@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Jim",
     "last_name": "Weixel",
-    "email": "jweixel@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "jweixel@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Brittany",
     "last_name": "Wells",
-    "email": "bwells@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "bwells@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Chris",
     "last_name": "Wen",
-    "email": "cwen@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "cwen@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Stephanie",
     "last_name": "Whelpley",
-    "email": "swhelpley@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "swhelpley@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Caleb",
     "last_name": "Wilkes",
-    "email": "cwilkes@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "cwilkes@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Michael",
     "last_name": "Woodward",
-    "email": "mwoodward@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "mwoodward@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Stephen",
     "last_name": "Yoder",
-    "email": "syoder@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "syoder@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Alexander",
     "last_name": "Zajac",
-    "email": "azajac@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "azajac@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "David",
     "last_name": "Zuckerman",
-    "email": "dzuckerman@harrityllp.com",
-    "evidence": {
-      "type": "smtp",
-      "source": {
-        "email": "dzuckerman@harrityllp.com",
-        "code": 250,
-        "line": "250 2.1.5 Ok",
-        "published": false
-      },
-      "from": "initial-verification"
-    }
+    "email": null,
+    "evidence": null
   },
   {
     "first_name": "Shawn",
@@ -1868,7 +831,7 @@
         "code": 250,
         "line": "250 2.1.5 Ok"
       },
-      "from": "variant-verification"
+      "from": "published-verified"
     }
   }
 ]
