@@ -1,0 +1,10 @@
+listing 0 sourceStatus 200
+
+file:///home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_extract.mjs:48
+if(people.length<120) throw new Error('Unexpectedly small Harrity listing: '+people.length);
+                            ^
+
+Error: Unexpectedly small Harrity listing: 0
+    at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_extract.mjs:48:29
+
+Node.js v22.23.5
