@@ -1,72 +1,439 @@
 MX mx1-us1.ppe-hosted.com
 S: 220-mx1-us1.ppe-hosted.com - Please wait... | 220 mx1-us1.ppe-hosted.com - Welcome to PPE Hosted ESMTP Server
-C: EHLO [10.1.1.43]
-S: 250-mx1-us1.ppe-hosted.com | 250-SIZE 157286400 | 250-ETRN | 250-STARTTLS | 250-ENHANCEDSTATUSCODES | 250-8BITMIME | 250 DSN
+C: EHLO [10.1.0.120]
+S: 250-mx1-us1.ppe-hosted.com | 250-PIPELINING | 250-SIZE 157286400 | 250-ETRN | 250-STARTTLS | 250-ENHANCEDSTATUSCODES | 250-8BITMIME | 250 DSN
 C: MAIL FROM:<verify@gmail.com>
 S: 250 2.1.0 Ok
 C: RCPT TO:<dabeyta@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Derek Abeyta [["dabeyta@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Derek Abeyta [["dabeyta@harrityllp.com",250,false]] => dabeyta@harrityllp.com
 C: RCPT TO:<aadkins@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Andre Adkins [["aadkins@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Andre Adkins [["aadkins@harrityllp.com",250,false]] => aadkins@harrityllp.com
 C: RCPT TO:<galfano@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Gabriella Alfano [["galfano@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Gabriella Alfano [["galfano@harrityllp.com",250,false]] => galfano@harrityllp.com
 C: RCPT TO:<jali@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Jafar Ali [["jali@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Jafar Ali [["jali@harrityllp.com",250,false]] => jali@harrityllp.com
 C: RCPT TO:<mallen@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Matthew Allen [["mallen@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Matthew Allen [["mallen@harrityllp.com",250,false]] => mallen@harrityllp.com
 C: RCPT TO:<rallen@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
+S: 250 2.1.5 Ok
 C: RCPT TO:<rwidemanallen@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Rachel Wideman Allen [["rallen@harrityllp.com",550,false],["rwidemanallen@harrityllp.com",550,false]] => null
+S: 550 5.1.1 <rwidemanallen@harrityllp.com>: Recipient address rejected: User unknown
+PERSON Rachel Wideman Allen [["rallen@harrityllp.com",250,false],["rwidemanallen@harrityllp.com",550,false]] => rallen@harrityllp.com
 C: RCPT TO:<falman@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Ferrell Alman [["falman@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Ferrell Alman [["falman@harrityllp.com",250,false]] => falman@harrityllp.com
 C: RCPT TO:<raragona@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Robert Aragona [["raragona@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Robert Aragona [["raragona@harrityllp.com",250,false]] => raragona@harrityllp.com
 C: RCPT TO:<kashwell@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Kim Ashwell [["kashwell@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Kim Ashwell [["kashwell@harrityllp.com",250,false]] => kashwell@harrityllp.com
 C: RCPT TO:<rbachner@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Rebecca Bachner [["rbachner@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Rebecca Bachner [["rbachner@harrityllp.com",250,false]] => rbachner@harrityllp.com
 C: RCPT TO:<rbean@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Robert Bean [["rbean@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Robert Bean [["rbean@harrityllp.com",250,false]] => rbean@harrityllp.com
 C: RCPT TO:<rberndsen@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Rocky Berndsen [["rberndsen@harrityllp.com",550,true]] => null
+S: 250 2.1.5 Ok
+PERSON Rocky Berndsen [["rberndsen@harrityllp.com",250,true]] => rberndsen@harrityllp.com
 C: RCPT TO:<jboomer@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Jeffrey Boomer [["jboomer@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Jeffrey Boomer [["jboomer@harrityllp.com",250,false]] => jboomer@harrityllp.com
 C: RCPT TO:<sbouknight@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Steven Bouknight [["sbouknight@harrityllp.com",550,false]] => null
+S: 250 2.1.5 Ok
+PERSON Steven Bouknight [["sbouknight@harrityllp.com",250,false]] => sbouknight@harrityllp.com
 C: RCPT TO:<cbowersox@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
-PERSON Christian Bowersox [["cbowersox@harrityllp.com",550,true]] => null
+S: 250 2.1.5 Ok
+PERSON Christian Bowersox [["cbowersox@harrityllp.com",250,true]] => cbowersox@harrityllp.com
 C: RCPT TO:<tbrand@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
+S: 250 2.1.5 Ok
 C: RCPT TO:<lbrand@harrityllp.com>
-S: 550 5.7.1 Service unavailable; client [135.119.239.133] blocked using Proofpoint Dynamic Reputation (Visit https://ipcheck.proofpoint.com/ if you feel this is in error.). Please provide the following IP address when reporting problems: 135.119.239.133
+S: 550 5.1.1 <lbrand@harrityllp.com>: Recipient address rejected: User unknown
 C: RCPT TO:<lkimmelbrand@harrityllp.com>
-S: 421 mx1-us1.ppe-hosted.com Service unavailable - try again later. Please provide the following IP address when reporting problems: 135.119.239.133
-UNEXPECTED {
-  email: 'lkimmelbrand@harrityllp.com',
-  code: 421,
-  line: '421 mx1-us1.ppe-hosted.com Service unavailable - try again later. Please provide the following IP address when reporting problems: 135.119.239.133'
-}
-PERSON LaTia Kimmel Brand [["tbrand@harrityllp.com",550,true],["lbrand@harrityllp.com",550,false],["lkimmelbrand@harrityllp.com",421,false]] => null
+S: 550 5.1.1 <lkimmelbrand@harrityllp.com>: Recipient address rejected: User unknown
+PERSON LaTia Kimmel Brand [["tbrand@harrityllp.com",250,true],["lbrand@harrityllp.com",550,false],["lkimmelbrand@harrityllp.com",550,false]] => tbrand@harrityllp.com
+C: RCPT TO:<cbrandt@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Clarissa Brandt [["cbrandt@harrityllp.com",250,false]] => cbrandt@harrityllp.com
+C: RCPT TO:<ybrewington@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Yolanda Brewington [["ybrewington@harrityllp.com",250,false]] => ybrewington@harrityllp.com
+C: RCPT TO:<wbutt@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Walli Butt [["wbutt@harrityllp.com",250,false]] => wbutt@harrityllp.com
+C: RCPT TO:<ycai@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Yuanmin Cai [["ycai@harrityllp.com",250,false]] => ycai@harrityllp.com
+C: RCPT TO:<jchristensen@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jake Christensen [["jchristensen@harrityllp.com",250,false]] => jchristensen@harrityllp.com
+C: RCPT TO:<hchung@harrityllp.com>
+S: 250 2.1.5 Ok
 C: QUIT
-Warning: Detected unsettled top-level await at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/harrity_verify_emails.mjs:63
-    if(smtp.closed)await reconnect();
-                   ^
-
-
-
+S: 221 2.0.0 Bye
+S: 220-mx1-us1.ppe-hosted.com - Please wait... | 220 mx1-us1.ppe-hosted.com - Welcome to PPE Hosted ESMTP Server
+C: EHLO [10.1.0.120]
+S: 250-mx1-us1.ppe-hosted.com | 250-PIPELINING | 250-SIZE 157286400 | 250-ETRN | 250-STARTTLS | 250-ENHANCEDSTATUSCODES | 250-8BITMIME | 250 DSN
+C: MAIL FROM:<verify@gmail.com>
+S: 250 2.1.0 Ok
+PERSON Ho Chung [["hchung@harrityllp.com",250,false]] => hchung@harrityllp.com
+C: RCPT TO:<jcoulson@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jesse Coulson [["jcoulson@harrityllp.com",250,false]] => jcoulson@harrityllp.com
+C: RCPT TO:<acurro@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Anthony Curro [["acurro@harrityllp.com",250,false]] => acurro@harrityllp.com
+C: RCPT TO:<cdawson@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Chris Dawson [["cdawson@harrityllp.com",250,false]] => cdawson@harrityllp.com
+C: RCPT TO:<ldibelius@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Lucas Dibelius [["ldibelius@harrityllp.com",250,false]] => ldibelius@harrityllp.com
+C: RCPT TO:<sdipasquo@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Steven DiPasquo [["sdipasquo@harrityllp.com",250,false]] => sdipasquo@harrityllp.com
+C: RCPT TO:<sdobson@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Scott Dobson [["sdobson@harrityllp.com",250,false]] => sdobson@harrityllp.com
+C: RCPT TO:<sdodge@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Sara Dodge [["sdodge@harrityllp.com",250,true]] => sdodge@harrityllp.com
+C: RCPT TO:<fdoval@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Flo Doval [["fdoval@harrityllp.com",250,false]] => fdoval@harrityllp.com
+C: RCPT TO:<jtapia@harrityllp.com>
+S: 250 2.1.5 Ok
+C: RCPT TO:<jduenas@harrityllp.com>
+S: 550 5.1.1 <jduenas@harrityllp.com>: Recipient address rejected: User unknown
+C: RCPT TO:<jtapiaduenas@harrityllp.com>
+S: 550 5.1.1 <jtapiaduenas@harrityllp.com>: Recipient address rejected: User unknown
+PERSON Jacqueline Tapia Duenas [["jtapia@harrityllp.com",250,true],["jduenas@harrityllp.com",550,false],["jtapiaduenas@harrityllp.com",550,false]] => jtapia@harrityllp.com
+C: RCPT TO:<mduffy@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Meggan Duffy [["mduffy@harrityllp.com",250,false]] => mduffy@harrityllp.com
+C: RCPT TO:<tfeighan@harrityllp.com>
+S: 250 2.1.5 Ok
+C: RCPT TO:<pfeighan@harrityllp.com>
+S: 550 5.1.1 <pfeighan@harrityllp.com>: Recipient address rejected: User unknown
+PERSON Patricia Feighan [["tfeighan@harrityllp.com",250,true],["pfeighan@harrityllp.com",550,false]] => tfeighan@harrityllp.com
+C: RCPT TO:<bfitzpatrick@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Bethany Fitzpatrick [["bfitzpatrick@harrityllp.com",250,false]] => bfitzpatrick@harrityllp.com
+C: RCPT TO:<eflores@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Erika Flores [["eflores@harrityllp.com",250,false]] => eflores@harrityllp.com
+C: RCPT TO:<rgalusha@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Robin Galusha [["rgalusha@harrityllp.com",250,false]] => rgalusha@harrityllp.com
+C: RCPT TO:<ggiraud@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Gavin Giraud [["ggiraud@harrityllp.com",250,false]] => ggiraud@harrityllp.com
+C: RCPT TO:<pglaser@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Peter Glaser [["pglaser@harrityllp.com",250,false]] => pglaser@harrityllp.com
+C: RCPT TO:<agreco@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Ashley Greco [["agreco@harrityllp.com",250,false]] => agreco@harrityllp.com
+C: RCPT TO:<ngundlach@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Nathan Gundlach [["ngundlach@harrityllp.com",250,false]] => ngundlach@harrityllp.com
+C: RCPT TO:<pgurzo@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Paul Gurzo [["pgurzo@harrityllp.com",250,true]] => pgurzo@harrityllp.com
+C: RCPT TO:<phansen@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Patrick Hansen [["phansen@harrityllp.com",250,false]] => phansen@harrityllp.com
+C: RCPT TO:<eharris@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Ethan Harris [["eharris@harrityllp.com",250,false]] => eharris@harrityllp.com
+C: RCPT TO:<jharrity@harrityllp.com>
+S: 250 2.1.5 Ok
+C: QUIT
+S: 221 2.0.0 Bye
+S: 220-mx1-us1.ppe-hosted.com - Please wait... | 220 mx1-us1.ppe-hosted.com - Welcome to PPE Hosted ESMTP Server
+C: EHLO [10.1.0.120]
+S: 250-mx1-us1.ppe-hosted.com | 250-PIPELINING | 250-SIZE 157286400 | 250-ETRN | 250-STARTTLS | 250-ENHANCEDSTATUSCODES | 250-8BITMIME | 250 DSN
+C: MAIL FROM:<verify@gmail.com>
+S: 250 2.1.0 Ok
+PERSON John Harrity [["jharrity@harrityllp.com",250,true]] => jharrity@harrityllp.com
+C: RCPT TO:<pharrity@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Paul Harrity [["pharrity@harrityllp.com",250,false]] => pharrity@harrityllp.com
+C: RCPT TO:<jhauser@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Joshua Hauser [["jhauser@harrityllp.com",250,false]] => jhauser@harrityllp.com
+C: RCPT TO:<rheavener@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Ryan Heavener [["rheavener@harrityllp.com",250,false]] => rheavener@harrityllp.com
+C: RCPT TO:<ghowarah@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON George Howarah [["ghowarah@harrityllp.com",250,false]] => ghowarah@harrityllp.com
+C: RCPT TO:<ahoward@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Allison Howard [["ahoward@harrityllp.com",250,false]] => ahoward@harrityllp.com
+C: RCPT TO:<jingalls@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jeffrey Ingalls [["jingalls@harrityllp.com",250,false]] => jingalls@harrityllp.com
+C: RCPT TO:<jkapp@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Julie Kapp [["jkapp@harrityllp.com",250,false]] => jkapp@harrityllp.com
+C: RCPT TO:<nkardos@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Neil Kardos [["nkardos@harrityllp.com",250,false]] => nkardos@harrityllp.com
+C: RCPT TO:<jkelly@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jeff Kelly [["jkelly@harrityllp.com",250,false]] => jkelly@harrityllp.com
+C: RCPT TO:<ekim@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Edward Kim [["ekim@harrityllp.com",250,false]] => ekim@harrityllp.com
+C: RCPT TO:<skontos@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Stephen Kontos [["skontos@harrityllp.com",250,false]] => skontos@harrityllp.com
+C: RCPT TO:<llarson@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Lauren Larson [["llarson@harrityllp.com",250,false]] => llarson@harrityllp.com
+C: RCPT TO:<jlentivech@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Joseph Lentivech [["jlentivech@harrityllp.com",250,false]] => jlentivech@harrityllp.com
+C: RCPT TO:<slombardo@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Suzanne Lombardo [["slombardo@harrityllp.com",250,false]] => slombardo@harrityllp.com
+C: RCPT TO:<mlucchesi@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Marisa Lucchesi [["mlucchesi@harrityllp.com",250,false]] => mlucchesi@harrityllp.com
+C: RCPT TO:<amaddalena@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Anna Maddalena [["amaddalena@harrityllp.com",250,false]] => amaddalena@harrityllp.com
+C: RCPT TO:<tmaranzano@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Teddi Maranzano [["tmaranzano@harrityllp.com",250,false]] => tmaranzano@harrityllp.com
+C: RCPT TO:<dmattheis@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON David Mattheis [["dmattheis@harrityllp.com",250,false]] => dmattheis@harrityllp.com
+C: RCPT TO:<pmclaughlin@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Pattilyn McLaughlin [["pmclaughlin@harrityllp.com",250,false]] => pmclaughlin@harrityllp.com
+C: RCPT TO:<gmelnick@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Gregory Melnick [["gmelnick@harrityllp.com",250,false]] => gmelnick@harrityllp.com
+C: RCPT TO:<lmontano@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Liz Montano [["lmontano@harrityllp.com",250,false]] => lmontano@harrityllp.com
+C: RCPT TO:<rmontgomery@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Randy Montgomery [["rmontgomery@harrityllp.com",250,false]] => rmontgomery@harrityllp.com
+C: RCPT TO:<mmorales@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Matthew Morales [["mmorales@harrityllp.com",250,false]] => mmorales@harrityllp.com
+C: RCPT TO:<mmorano@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Michael Morano [["mmorano@harrityllp.com",250,true]] => mmorano@harrityllp.com
+C: RCPT TO:<lneff@harrityllp.com>
+S: 250 2.1.5 Ok
+C: QUIT
+S: 221 2.0.0 Bye
+S: 220 mx1-us1.ppe-hosted.com - Welcome to PPE Hosted ESMTP Server
+C: EHLO [10.1.0.120]
+S: 250-mx1-us1.ppe-hosted.com | 250-PIPELINING | 250-SIZE 157286400 | 250-ETRN | 250-STARTTLS | 250-ENHANCEDSTATUSCODES | 250-8BITMIME | 250 DSN
+C: MAIL FROM:<verify@gmail.com>
+S: 250 2.1.0 Ok
+PERSON Lily Neff [["lneff@harrityllp.com",250,false]] => lneff@harrityllp.com
+C: RCPT TO:<tnissly@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Ted Nissly [["tnissly@harrityllp.com",250,false]] => tnissly@harrityllp.com
+C: RCPT TO:<nnolte@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Nelson Nolte [["nnolte@harrityllp.com",250,false]] => nnolte@harrityllp.com
+C: RCPT TO:<mokeefe@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Michael O’Keefe [["mokeefe@harrityllp.com",250,false]] => mokeefe@harrityllp.com
+C: RCPT TO:<jlolsen@harrityllp.com>
+S: 250 2.1.5 Ok
+C: RCPT TO:<jolsen@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON James L. Olsen [["jlolsen@harrityllp.com",250,true],["jolsen@harrityllp.com",250,false]] => jlolsen@harrityllp.com
+C: RCPT TO:<jolsen@harrityllp.com>
+S: 250 2.1.5 Ok
+C: RCPT TO:<jmolsen@harrityllp.com>
+S: 550 5.1.1 <jmolsen@harrityllp.com>: Recipient address rejected: User unknown
+PERSON James M. Olsen [["jolsen@harrityllp.com",250,true],["jmolsen@harrityllp.com",550,false]] => jolsen@harrityllp.com
+C: RCPT TO:<mortiz@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Maria Ortiz [["mortiz@harrityllp.com",250,true]] => mortiz@harrityllp.com
+C: RCPT TO:<jowen@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jan Owen [["jowen@harrityllp.com",250,false]] => jowen@harrityllp.com
+C: RCPT TO:<npadillavalles@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Nancy Padilla-Valles [["npadillavalles@harrityllp.com",250,false]] => npadillavalles@harrityllp.com
+C: RCPT TO:<apallone@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Anthony Pallone [["apallone@harrityllp.com",250,false]] => apallone@harrityllp.com
+C: RCPT TO:<rpalmerini@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Rachel Palmerini [["rpalmerini@harrityllp.com",250,false]] => rpalmerini@harrityllp.com
+C: RCPT TO:<spandula@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Shyam Pandula [["spandula@harrityllp.com",250,false]] => spandula@harrityllp.com
+C: RCPT TO:<fpandya@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Feny Pandya [["fpandya@harrityllp.com",250,false]] => fpandya@harrityllp.com
+C: RCPT TO:<nparcell@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Natalie Parcell [["nparcell@harrityllp.com",250,true]] => nparcell@harrityllp.com
+C: RCPT TO:<kparikh@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Keyur Parikh [["kparikh@harrityllp.com",250,false]] => kparikh@harrityllp.com
+C: RCPT TO:<rpatel@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Ram Patel [["rpatel@harrityllp.com",250,false]] => rpatel@harrityllp.com
+C: RCPT TO:<bpersichetti@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Bryce Persichetti [["bpersichetti@harrityllp.com",250,false]] => bpersichetti@harrityllp.com
+C: RCPT TO:<mpetrocelli@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Michael Petrocelli [["mpetrocelli@harrityllp.com",250,false]] => mpetrocelli@harrityllp.com
+C: RCPT TO:<dpetrykowski@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Dan Petrykowski [["dpetrykowski@harrityllp.com",250,false]] => dpetrykowski@harrityllp.com
+C: RCPT TO:<mpick@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Mike Pick [["mpick@harrityllp.com",250,false]] => mpick@harrityllp.com
+C: RCPT TO:<apontikos@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Aaron Pontikos [["apontikos@harrityllp.com",250,false]] => apontikos@harrityllp.com
+C: RCPT TO:<mramanujam@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Madhu Ramanujam [["mramanujam@harrityllp.com",250,false]] => mramanujam@harrityllp.com
+C: RCPT TO:<aramirez@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Alberto Ramirez [["aramirez@harrityllp.com",250,true]] => aramirez@harrityllp.com
+C: RCPT TO:<krhu@harrityllp.com>
+S: 250 2.1.5 Ok
+C: QUIT
+S: 221 2.0.0 Bye
+S: 220-mx1-us1.ppe-hosted.com - Please wait... | 220 mx1-us1.ppe-hosted.com - Welcome to PPE Hosted ESMTP Server
+C: EHLO [10.1.0.120]
+S: 250-mx1-us1.ppe-hosted.com | 250-PIPELINING | 250-SIZE 157286400 | 250-ETRN | 250-STARTTLS | 250-ENHANCEDSTATUSCODES | 250-8BITMIME | 250 DSN
+C: MAIL FROM:<verify@gmail.com>
+S: 250 2.1.0 Ok
+PERSON Kris Rhu [["krhu@harrityllp.com",250,false]] => krhu@harrityllp.com
+C: RCPT TO:<krobinson@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Kimberly Robinson [["krobinson@harrityllp.com",250,false]] => krobinson@harrityllp.com
+C: RCPT TO:<jrosenfeld@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jenny Rosenfeld [["jrosenfeld@harrityllp.com",250,true]] => jrosenfeld@harrityllp.com
+C: RCPT TO:<ssabo@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Stosch Sabo [["ssabo@harrityllp.com",250,false]] => ssabo@harrityllp.com
+C: RCPT TO:<jschiller@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jordan Schiller [["jschiller@harrityllp.com",250,false]] => jschiller@harrityllp.com
+C: RCPT TO:<lschmelzel@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Lee Schmelzel [["lschmelzel@harrityllp.com",250,true]] => lschmelzel@harrityllp.com
+C: RCPT TO:<jschulze@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jessica Schulze [["jschulze@harrityllp.com",250,false]] => jschulze@harrityllp.com
+C: RCPT TO:<jsettle@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jazmine Settle [["jsettle@harrityllp.com",250,false]] => jsettle@harrityllp.com
+C: RCPT TO:<mshakur@harrityllp.com>
+S: 550 5.1.1 <mshakur@harrityllp.com>: Recipient address rejected: User unknown
+C: RCPT TO:<mashshakur@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Malika Ash Shakur [["mshakur@harrityllp.com",550,false],["mashshakur@harrityllp.com",250,false]] => mashshakur@harrityllp.com
+C: RCPT TO:<tshelton@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Tiffany Shelton [["tshelton@harrityllp.com",250,false]] => tshelton@harrityllp.com
+C: RCPT TO:<eshine@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Elliott Shine [["eshine@harrityllp.com",250,false]] => eshine@harrityllp.com
+C: RCPT TO:<askripnikov@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Alex Skripnikov [["askripnikov@harrityllp.com",250,false]] => askripnikov@harrityllp.com
+C: RCPT TO:<espector@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Elaine Spector [["espector@harrityllp.com",250,true]] => espector@harrityllp.com
+C: RCPT TO:<nstango@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Nicholas Stango [["nstango@harrityllp.com",250,false]] => nstango@harrityllp.com
+C: RCPT TO:<nstewart-coltrane@harrityllp.com>
+S: 250 2.1.5 Ok
+C: RCPT TO:<nstewartcoltrane@harrityllp.com>
+S: 550 5.1.1 <nstewartcoltrane@harrityllp.com>: Recipient address rejected: User unknown
+PERSON N’Dea Stewart-Coltrane [["nstewart-coltrane@harrityllp.com",250,true],["nstewartcoltrane@harrityllp.com",550,false]] => nstewart-coltrane@harrityllp.com
+C: RCPT TO:<eswagler@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Erin Swagler [["eswagler@harrityllp.com",250,false]] => eswagler@harrityllp.com
+C: RCPT TO:<jswartz@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Julie Swartz [["jswartz@harrityllp.com",250,true]] => jswartz@harrityllp.com
+C: RCPT TO:<rthelen@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Ryan Thelen [["rthelen@harrityllp.com",250,false]] => rthelen@harrityllp.com
+C: RCPT TO:<jtom@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jeffrey Tom [["jtom@harrityllp.com",250,false]] => jtom@harrityllp.com
+C: RCPT TO:<mtonkinson@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Mike Tonkinson [["mtonkinson@harrityllp.com",250,false]] => mtonkinson@harrityllp.com
+C: RCPT TO:<sunderwood@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Steven Underwood [["sunderwood@harrityllp.com",250,false]] => sunderwood@harrityllp.com
+C: RCPT TO:<avanatta@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Autumn Vanatta [["avanatta@harrityllp.com",250,false]] => avanatta@harrityllp.com
+C: RCPT TO:<jwaters@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Joy Waters [["jwaters@harrityllp.com",250,false]] => jwaters@harrityllp.com
+C: RCPT TO:<jwatkins@harrityllp.com>
+S: 250 2.1.5 Ok
+C: QUIT
+S: 221 2.0.0 Bye
+S: 220-mx1-us1.ppe-hosted.com - Please wait... | 220 mx1-us1.ppe-hosted.com - Welcome to PPE Hosted ESMTP Server
+C: EHLO [10.1.0.120]
+S: 250-mx1-us1.ppe-hosted.com | 250-PIPELINING | 250-SIZE 157286400 | 250-ETRN | 250-STARTTLS | 250-ENHANCEDSTATUSCODES | 250-8BITMIME | 250 DSN
+C: MAIL FROM:<verify@gmail.com>
+S: 250 2.1.0 Ok
+PERSON Joshua Watkins [["jwatkins@harrityllp.com",250,false]] => jwatkins@harrityllp.com
+C: RCPT TO:<jweixel@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Jim Weixel [["jweixel@harrityllp.com",250,false]] => jweixel@harrityllp.com
+C: RCPT TO:<bwells@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Brittany Wells [["bwells@harrityllp.com",250,false]] => bwells@harrityllp.com
+C: RCPT TO:<cwen@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Chris Wen [["cwen@harrityllp.com",250,false]] => cwen@harrityllp.com
+C: RCPT TO:<swhelpley@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Stephanie Whelpley [["swhelpley@harrityllp.com",250,false]] => swhelpley@harrityllp.com
+C: RCPT TO:<cwilkes@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Caleb Wilkes [["cwilkes@harrityllp.com",250,false]] => cwilkes@harrityllp.com
+C: RCPT TO:<mwoodward@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Michael Woodward [["mwoodward@harrityllp.com",250,false]] => mwoodward@harrityllp.com
+C: RCPT TO:<syoder@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Stephen Yoder [["syoder@harrityllp.com",250,false]] => syoder@harrityllp.com
+C: RCPT TO:<azajac@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Alexander Zajac [["azajac@harrityllp.com",250,false]] => azajac@harrityllp.com
+C: RCPT TO:<dzuckerman@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON David Zuckerman [["dzuckerman@harrityllp.com",250,false]] => dzuckerman@harrityllp.com
+C: RCPT TO:<slillemo@harrityllp.com>
+S: 250 2.1.5 Ok
+PERSON Shawn Lillemo [["slillemo@harrityllp.com",250,true]] => slillemo@harrityllp.com
+C: QUIT
+S: 221 2.0.0 Bye
+VERIFIED 125 OF 125
