@@ -26,7 +26,7 @@ m=re.search(r'window\.professional_search_data\s*=\s*(\[.*?\]);',html,re.S)
 assert m, 'Missing directory data'
 data=json.loads(m.group(1)); data.sort(key=lambda x:x['sort_name'].lower())
 (out/'directory_all.json').write_text(json.dumps(data,indent=2))
-links=[{'name':x['name'],'url':x['permalink'],'id':x['ID'],'sort_name':x['sort_name'],'position':x['position'],'listing_email':x['email']} for x in data if not ({238,334} & set(x['position_ids']))]
+links=[{'name':x['name'],'url':x['permalink'],'id':x['ID'],'sort_name':x['sort_name'],'position':x['position'],'listing_email':x['email']} for x in data]
 assert len(links)>0
 (out/'directory.json').write_text(json.dumps(links,indent=2)); print('links',len(links),flush=True)
 def work(x):
