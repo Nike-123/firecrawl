@@ -2,75 +2,140 @@ import fs from 'node:fs';
 
 const outDir = 'sidley';
 fs.mkdirSync(outDir, { recursive: true });
-const query = new URL('https://www.sidley.com/en/people');
-query.searchParams.set('q', 'intellectual property');
-query.searchParams.set('cq', '@alltemplates==(768E5951B28C42C2B2B944EEADE23F38)');
-query.searchParams.set('numberOfResults', '250');
-const url = query.toString();
 const ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const listingUrl = 'https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96';
 
-const res = await fetch(url, {
-  headers: {
-    'user-agent': ua,
-    accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-    'accept-language': 'en-US,en;q=0.9',
-  },
+const pageRes = await fetch(listingUrl, {
+  headers: { 'user-agent': ua, accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'accept-language': 'en-US,en;q=0.9' },
   redirect: 'follow',
   signal: AbortSignal.timeout(120000),
 });
-const html = await res.text();
-console.log('HTTP', res.status, 'final URL', res.url, 'bytes', html.length);
+const html = await pageRes.text();
 fs.writeFileSync(`${outDir}/people.html`, html);
-if (!res.ok) throw new Error(`Sidley request failed: HTTP ${res.status}`);
+console.log('page', pageRes.status, html.length);
+if (!pageRes.ok) throw new Error(`Sidley page failed: HTTP ${pageRes.status}`);
+const token = html.match(/"coveoAccessToken":"([^"]+)"/)?.[1];
+const org = html.match(/"coveoOrgId":"([^"]+)"/)?.[1] || 'sidleyaustincloud';
+if (!token) throw new Error('Coveo access token not found in public page');
+const endpoint = `https://${org}.org.coveo.com/rest/search/v2?organizationId=${org}`;
+console.log('Coveo org', org, 'token found', token.length);
 
-function decode(s) {
-  return s
-    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(parseInt(d, 10)))
-    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'").replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+// Reproduce the rendered search request captured in sidley/browser/requests.json.
+const base = {
+  locale: 'en-US',
+  debug: false,
+  tab: 'default',
+  referrer: null,
+  timezone: 'UTC',
+  cq: '@alltemplates==(768E5951B28C42C2B2B944EEADE23F38)',
+  dq: '@titlecf=\\"intellectual property\\"*',
+  context: { language: 'en', source: 'Coveo_web_index - SIDLEYAUST_SC103U0_LB' },
+  fieldsToInclude: [
+    'author', 'language', 'urihash', 'objecttype', 'collection', 'source', 'permanentid',
+    'alltemplates', 'titlecf', 'searchimage', 'imageurl', 'displayz32xdate', 'date', 'datesort',
+    'formatteddate', 'imagealt', 'contenttag', 'contenttype', 'shortz32xdescription', 'abstract',
+    'desc', 'urllink', 'z95xid', 'firstz32xname', 'officeslinks', 'email', 'phone',
+    'phonez32x2', 'phonez32x3', 'phonez32x4', 'officesz32xlinks', 'photoz32xconsent',
+    'spokenz32xlanguages', 'prefiz120x', 'middlez32xname', 'lastz32xname', 'suffiz120x',
+    'maidenz32xname', 'notz32xadmittedz32xtoz32xpracticez32xdisclaimer', 'titlename',
+    'levelz32xoverride', 'hidez32xlevel', 'attachmentredirecturl', 'translatedprofessionalname',
+    'associationstitles', 'servicestitles', 'officestitles', 'educationtitles', 'admissiontitles',
+    'sectiontitle',
+  ],
+  q: 'intellectual property',
+  enableQuerySyntax: false,
+  searchHub: 'PeopleLanding jss',
+  sortCriteria: 'relevancy',
+  enableDidYouMean: false,
+};
+
+async function search(firstResult, numberOfResults) {
+  const body = { ...base, numberOfResults, firstResult };
+  let lastError;
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          authorization: `Bearer ${token}`,
+          'content-type': 'application/json',
+          accept: 'application/json',
+          origin: 'https://www.sidley.com',
+          referer: listingUrl,
+          'user-agent': ua,
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(120000),
+      });
+      const text = await res.text();
+      if (!res.ok) throw new Error(`HTTP ${res.status}: ${text.slice(0, 500)}`);
+      const json = JSON.parse(text);
+      if (typeof json.totalCount !== 'number' || !Array.isArray(json.results)) throw new Error('Malformed Coveo response');
+      return json;
+    } catch (e) {
+      lastError = e;
+      console.log(`attempt ${attempt} firstResult=${firstResult}:`, e.message);
+      await new Promise(r => setTimeout(r, attempt * 1500));
+    }
+  }
+  throw lastError;
 }
-function text(s) { return decode(s.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim(); }
 
-const showing = text(html.match(/Showing[\s\S]{0,100}?results?/i)?.[0] || '');
-console.log('Showing text:', showing);
-
-const people = [];
-const anchors = [...html.matchAll(/<a\b[^>]*href=["']([^"']*\/en\/people\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
-for (const m of anchors) {
-  const profileUrl = new URL(decode(m[1]), res.url).href;
-  const fullName = text(m[2]);
-  if (!fullName || /people/i.test(fullName) && fullName.length < 10) continue;
-  const start = Math.max(0, m.index - 1200);
-  const end = Math.min(html.length, m.index + m[0].length + 1800);
-  const context = html.slice(start, end);
-  const emailMatches = [...context.matchAll(/mailto:([^"'<>?\s]+)/gi)].map(x => decode(x[1]).toLowerCase());
-  const email = emailMatches.find(e => e.endsWith('@sidley.com')) || '';
-  const before = html.slice(start, m.index);
-  const titleMatches = [...before.matchAll(/<(?:div|span|p)[^>]*>([\s\S]*?)<\/(?:div|span|p)>/gi)].map(x => text(x[1])).filter(Boolean);
-  const title = titleMatches.filter(x => /^(Partner|Senior Counsel|Counsel|Senior Managing Associate|Managing Associate|Associate|Staff Attorney|Registered Foreign Lawyer)$/i.test(x)).at(-1) || '';
-  people.push({ fullName, email, title, profileUrl });
+const first = await search(0, 100);
+console.log('totalCount', first.totalCount, 'first page', first.results.length);
+const all = [...first.results];
+for (let firstResult = 100; firstResult < first.totalCount; firstResult += 100) {
+  const page = await search(firstResult, Math.min(100, first.totalCount - firstResult));
+  console.log('page', firstResult, page.results.length);
+  all.push(...page.results);
 }
-const unique = [...new Map(people.map(p => [p.profileUrl, p])).values()];
-console.log('anchors', anchors.length, 'unique people', unique.length);
-const emails = unique.map(p => p.email).filter(Boolean);
-const dupEmails = emails.filter((e, i) => emails.indexOf(e) !== i);
-const names = unique.map(p => p.fullName.toLowerCase());
-const dupNames = names.filter((n, i) => names.indexOf(n) !== i);
-const missing = unique.filter(p => !p.email || !p.fullName);
-console.log('missing', missing.length, 'duplicate emails', [...new Set(dupEmails)], 'duplicate names', [...new Set(dupNames)]);
+console.log('retrieved', all.length);
+fs.writeFileSync(`${outDir}/coveo-all.json`, JSON.stringify(all, null, 2) + '\n');
+
+const rows = all.map((r, i) => {
+  const raw = r.raw || {};
+  return {
+    index: i + 1,
+    fullName: raw.titlecf || r.title?.replace(/\s*\|\s*People\s*\|\s*Sidley Austin LLP\s*$/i, '').trim() || '',
+    firstRaw: raw.firstz32xname || '',
+    middleRaw: raw.middlez32xname || '',
+    lastRaw: raw.lastz32xname || '',
+    prefixRaw: raw.prefiz120x || '',
+    suffixRaw: raw.suffiz120x || '',
+    email: (raw.email || '').trim().toLowerCase(),
+    title: raw.titlename || '',
+    offices: raw.officestitles || [],
+    services: raw.servicestitles || [],
+    profileUrl: r.clickUri || '',
+    permanentId: raw.permanentid || '',
+    siteName: raw.z95xid || '',
+  };
+});
+const unique = [...new Map(rows.map(r => [r.permanentId || r.profileUrl, r])).values()];
+const emails = unique.map(r => r.email).filter(Boolean);
+const duplicates = values => [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
+const summary = {
+  listingUrl,
+  endpoint,
+  sourceTotalCount: first.totalCount,
+  retrievedCount: all.length,
+  uniquePeople: unique.length,
+  withEmail: emails.length,
+  missingEmails: unique.filter(r => !r.email).map(r => ({ index: r.index, fullName: r.fullName, profileUrl: r.profileUrl })),
+  nonSidleyEmails: unique.filter(r => r.email && !r.email.endsWith('@sidley.com')).map(r => ({ index: r.index, email: r.email })),
+  duplicateEmails: duplicates(emails),
+  duplicateNames: duplicates(unique.map(r => r.fullName.toLowerCase())),
+  nameFields: {
+    withMiddle: unique.filter(r => r.middleRaw).length,
+    withPrefix: unique.filter(r => r.prefixRaw).length,
+    withSuffix: unique.filter(r => r.suffixRaw).length,
+    missingFirst: unique.filter(r => !r.firstRaw).length,
+    missingLast: unique.filter(r => !r.lastRaw).length,
+  },
+  generatedAt: new Date().toISOString(),
+};
+fs.writeFileSync(`${outDir}/rows.json`, JSON.stringify(unique, null, 2) + '\n');
+fs.writeFileSync(`${outDir}/summary.json`, JSON.stringify(summary, null, 2) + '\n');
+console.log(JSON.stringify(summary, null, 2));
 console.log('sample', unique.slice(0, 5));
 console.log('last', unique.slice(-5));
-fs.writeFileSync(`${outDir}/rows.json`, JSON.stringify(unique, null, 2) + '\n');
-fs.writeFileSync(`${outDir}/summary.json`, JSON.stringify({
-  url,
-  httpStatus: res.status,
-  finalUrl: res.url,
-  showing,
-  totalUnique: unique.length,
-  withEmail: emails.length,
-  missing: missing.length,
-  duplicateEmails: [...new Set(dupEmails)],
-  duplicateNames: [...new Set(dupNames)],
-  generatedAt: new Date().toISOString(),
-}, null, 2) + '\n');
