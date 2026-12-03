@@ -6,6 +6,8 @@ on:
     paths:
       - .github/workflows/smtp-probe.yml
       - .github/scripts/smtp_probe.mjs
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
