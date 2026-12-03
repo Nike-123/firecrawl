@@ -1,10 +1,10 @@
 {
   "total": 187,
   "fetched": 187,
-  "vcardFetched": 31,
-  "emailVerified": 31,
-  "emailMismatch": 156,
+  "vcardFetched": 0,
+  "emailVerified": 0,
+  "emailMismatch": 187,
   "fetchFailed": 0,
   "nameDifferencesFromCoveo": [],
-  "generatedAt": "2026-12-03T04:49:24.338Z"
+  "generatedAt": "2026-12-03T04:55:40.252Z"
 }

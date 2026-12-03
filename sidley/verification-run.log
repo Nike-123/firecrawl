@@ -1,19 +1,19 @@
-1/187 OK VCARD_OK EMAIL_OK aremis@sidley.com Anna Remis
-2/187 OK VCARD_OK EMAIL_OK jessica.fishfeld@sidley.com Jessica Johnson Fishfeld
-4/187 OK VCARD_OK EMAIL_OK mark.elinski@sidley.com Mark Elinski
-3/187 OK VCARD_OK EMAIL_OK zjohnston@sidley.com Zach Johnston
-6/187 OK VCARD_OK EMAIL_OK maxwell.terry@sidley.com Maxwell H. Terry
-5/187 OK VCARD_OK EMAIL_OK tnguyen@sidley.com Tung T. Nguyen
+4/187 OK VCARD_FAIL EMAIL_MISMATCH mark.elinski@sidley.com 
+2/187 OK VCARD_FAIL EMAIL_MISMATCH jessica.fishfeld@sidley.com 
+3/187 OK VCARD_FAIL EMAIL_MISMATCH zjohnston@sidley.com 
+1/187 OK VCARD_FAIL EMAIL_MISMATCH aremis@sidley.com 
+5/187 OK VCARD_FAIL EMAIL_MISMATCH tnguyen@sidley.com 
 8/187 OK VCARD_FAIL EMAIL_MISMATCH joanna.wu@sidley.com 
 7/187 OK VCARD_FAIL EMAIL_MISMATCH bin.wang@sidley.com 
-9/187 OK VCARD_FAIL EMAIL_MISMATCH clive.gringras@sidley.com 
+6/187 OK VCARD_FAIL EMAIL_MISMATCH maxwell.terry@sidley.com 
 10/187 OK VCARD_FAIL EMAIL_MISMATCH mhannon@sidley.com 
-12/187 OK VCARD_FAIL EMAIL_MISMATCH taylor.ishida@sidley.com 
 11/187 OK VCARD_FAIL EMAIL_MISMATCH kailey.fairchild@sidley.com 
+9/187 OK VCARD_FAIL EMAIL_MISMATCH clive.gringras@sidley.com 
+12/187 OK VCARD_FAIL EMAIL_MISMATCH taylor.ishida@sidley.com 
 13/187 OK VCARD_FAIL EMAIL_MISMATCH stiu@sidley.com 
+16/187 OK VCARD_FAIL EMAIL_MISMATCH charlie.wright@sidley.com 
 14/187 OK VCARD_FAIL EMAIL_MISMATCH jmendenhall@sidley.com 
 15/187 OK VCARD_FAIL EMAIL_MISMATCH brett.hostert@sidley.com 
-16/187 OK VCARD_FAIL EMAIL_MISMATCH charlie.wright@sidley.com 
 17/187 OK VCARD_FAIL EMAIL_MISMATCH nima.mohebbi@sidley.com 
 18/187 OK VCARD_FAIL EMAIL_MISMATCH ed.roper@sidley.com 
 19/187 OK VCARD_FAIL EMAIL_MISMATCH gbeier@sidley.com 
@@ -26,17 +26,17 @@
 26/187 OK VCARD_FAIL EMAIL_MISMATCH chomsher@sidley.com 
 27/187 OK VCARD_FAIL EMAIL_MISMATCH lkatzeff@sidley.com 
 28/187 OK VCARD_FAIL EMAIL_MISMATCH jkushan@sidley.com 
-29/187 OK VCARD_FAIL EMAIL_MISMATCH irene.yang@sidley.com 
 30/187 OK VCARD_FAIL EMAIL_MISMATCH malioto@sidley.com 
 31/187 OK VCARD_FAIL EMAIL_MISMATCH greg.lantier@sidley.com 
+29/187 OK VCARD_FAIL EMAIL_MISMATCH irene.yang@sidley.com 
 32/187 OK VCARD_FAIL EMAIL_MISMATCH cpriest@sidley.com 
 33/187 OK VCARD_FAIL EMAIL_MISMATCH david.vidalkaufman@sidley.com 
-34/187 OK VCARD_FAIL EMAIL_MISMATCH mlroberts@sidley.com 
 35/187 OK VCARD_FAIL EMAIL_MISMATCH horace.qiao@sidley.com 
-38/187 OK VCARD_FAIL EMAIL_MISMATCH ncrawford@sidley.com 
+34/187 OK VCARD_FAIL EMAIL_MISMATCH mlroberts@sidley.com 
 36/187 OK VCARD_FAIL EMAIL_MISMATCH katie.percz@sidley.com 
-37/187 OK VCARD_FAIL EMAIL_MISMATCH liv.herriot@sidley.com 
 39/187 OK VCARD_FAIL EMAIL_MISMATCH sfronk@sidley.com 
+37/187 OK VCARD_FAIL EMAIL_MISMATCH liv.herriot@sidley.com 
+38/187 OK VCARD_FAIL EMAIL_MISMATCH ncrawford@sidley.com 
 40/187 OK VCARD_FAIL EMAIL_MISMATCH rsoderstrom@sidley.com 
 41/187 OK VCARD_FAIL EMAIL_MISMATCH adykstra@sidley.com 
 42/187 OK VCARD_FAIL EMAIL_MISMATCH gilbert.smolenski@sidley.com 
@@ -44,27 +44,27 @@
 44/187 OK VCARD_FAIL EMAIL_MISMATCH rweiss@sidley.com 
 45/187 OK VCARD_FAIL EMAIL_MISMATCH rzingg@sidley.com 
 46/187 OK VCARD_FAIL EMAIL_MISMATCH tdomino@sidley.com 
-48/187 OK VCARD_OK EMAIL_OK cpomeroycarter@sidley.com Cassidy A. Pomeroy-Carter
-49/187 OK VCARD_OK EMAIL_OK jennifer.brant@sidley.com Jennifer Brant
-51/187 OK VCARD_OK EMAIL_OK scott.lindberg@sidley.com Scott T. Lindberg
-50/187 OK VCARD_OK EMAIL_OK randi.singer@sidley.com Randi W. Singer
-52/187 OK VCARD_OK EMAIL_OK zachary.brusewitz@sidley.com Zachary Brusewitz
-54/187 OK VCARD_OK EMAIL_OK jean.qiu@sidley.com Jean Qiu
-53/187 OK VCARD_OK EMAIL_OK emma.wilfong@sidley.com Emma Wilfong
-47/187 OK VCARD_OK EMAIL_OK dclark@sidley.com Dusan Clark
+47/187 OK VCARD_FAIL EMAIL_MISMATCH dclark@sidley.com 
+48/187 OK VCARD_FAIL EMAIL_MISMATCH cpomeroycarter@sidley.com 
+51/187 OK VCARD_FAIL EMAIL_MISMATCH scott.lindberg@sidley.com 
+50/187 OK VCARD_FAIL EMAIL_MISMATCH randi.singer@sidley.com 
+49/187 OK VCARD_FAIL EMAIL_MISMATCH jennifer.brant@sidley.com 
+52/187 OK VCARD_FAIL EMAIL_MISMATCH zachary.brusewitz@sidley.com 
+53/187 OK VCARD_FAIL EMAIL_MISMATCH emma.wilfong@sidley.com 
 55/187 OK VCARD_FAIL EMAIL_MISMATCH jessica.martinez@sidley.com 
+54/187 OK VCARD_FAIL EMAIL_MISMATCH jean.qiu@sidley.com 
 56/187 OK VCARD_FAIL EMAIL_MISMATCH jkuster@sidley.com 
 57/187 OK VCARD_FAIL EMAIL_MISMATCH mbettinger@sidley.com 
-58/187 OK VCARD_FAIL EMAIL_MISMATCH sue.wang@sidley.com 
 59/187 OK VCARD_FAIL EMAIL_MISMATCH ebarnett@sidley.com 
+58/187 OK VCARD_FAIL EMAIL_MISMATCH sue.wang@sidley.com 
 60/187 OK VCARD_FAIL EMAIL_MISMATCH tishiara@sidley.com 
 61/187 OK VCARD_FAIL EMAIL_MISMATCH victoria.ciudin@sidley.com 
 62/187 OK VCARD_FAIL EMAIL_MISMATCH jennifer.clark@sidley.com 
 63/187 OK VCARD_FAIL EMAIL_MISMATCH neven.abdo@sidley.com 
 64/187 OK VCARD_FAIL EMAIL_MISMATCH mike.ortega@sidley.com 
 65/187 OK VCARD_FAIL EMAIL_MISMATCH yuhan.wu@sidley.com 
-66/187 OK VCARD_FAIL EMAIL_MISMATCH jq.lin@sidley.com 
 67/187 OK VCARD_FAIL EMAIL_MISMATCH leif.peterson@sidley.com 
+66/187 OK VCARD_FAIL EMAIL_MISMATCH jq.lin@sidley.com 
 68/187 OK VCARD_FAIL EMAIL_MISMATCH adam.welland@sidley.com 
 69/187 OK VCARD_FAIL EMAIL_MISMATCH mwillian@sidley.com 
 70/187 OK VCARD_FAIL EMAIL_MISMATCH averyn.lee@sidley.com 
@@ -78,97 +78,97 @@
 78/187 OK VCARD_FAIL EMAIL_MISMATCH fatima.butt@sidley.com 
 79/187 OK VCARD_FAIL EMAIL_MISMATCH kcottle@sidley.com 
 80/187 OK VCARD_FAIL EMAIL_MISMATCH allie.goldman@sidley.com 
-81/187 OK VCARD_FAIL EMAIL_MISMATCH jstonecipher@sidley.com 
 82/187 OK VCARD_FAIL EMAIL_MISMATCH david.ryan@sidley.com 
+81/187 OK VCARD_FAIL EMAIL_MISMATCH jstonecipher@sidley.com 
 83/187 OK VCARD_FAIL EMAIL_MISMATCH cwedel@sidley.com 
 84/187 OK VCARD_FAIL EMAIL_MISMATCH tfriedbacher@sidley.com 
 85/187 OK VCARD_FAIL EMAIL_MISMATCH martin.feng@sidley.com 
 86/187 OK VCARD_FAIL EMAIL_MISMATCH rransom@sidley.com 
 87/187 OK VCARD_FAIL EMAIL_MISMATCH kbelysheva@sidley.com 
 88/187 OK VCARD_FAIL EMAIL_MISMATCH judith.sidkoff@sidley.com 
-89/187 OK VCARD_FAIL EMAIL_MISMATCH brooke.boll@sidley.com 
-90/187 OK VCARD_FAIL EMAIL_MISMATCH sam.hamilton@sidley.com 
 91/187 OK VCARD_FAIL EMAIL_MISMATCH pkariyawasam@sidley.com 
-95/187 OK VCARD_OK EMAIL_OK rochelle.mulondo@sidley.com Rochelle C. Mulondo
+89/187 OK VCARD_FAIL EMAIL_MISMATCH brooke.boll@sidley.com 
 92/187 OK VCARD_FAIL EMAIL_MISMATCH cluster@sidley.com 
-97/187 OK VCARD_OK EMAIL_OK nicholas.salas@sidley.com Nicholas L. Salas
+90/187 OK VCARD_FAIL EMAIL_MISMATCH sam.hamilton@sidley.com 
 93/187 OK VCARD_FAIL EMAIL_MISMATCH pbruland@sidley.com 
 94/187 OK VCARD_FAIL EMAIL_MISMATCH takeshi.funaki@sidley.com 
-100/187 OK VCARD_OK EMAIL_OK jessica.kowalski@sidley.com Jessica Kowalski
-101/187 OK VCARD_OK EMAIL_OK hyeisoo.kim@sidley.com Hyeisoo Kim
-102/187 OK VCARD_OK EMAIL_OK elizabeth.mclean@sidley.com Elizabeth K. McLean
-96/187 OK VCARD_OK EMAIL_OK chimes@sidley.com Chelsea M. Himes
-99/187 OK VCARD_OK EMAIL_OK reter@sidley.com Raneem Eter
-98/187 OK VCARD_OK EMAIL_OK jim.albrecht@sidley.com Jim Albrecht
+95/187 OK VCARD_FAIL EMAIL_MISMATCH rochelle.mulondo@sidley.com 
+96/187 OK VCARD_FAIL EMAIL_MISMATCH chimes@sidley.com 
+98/187 OK VCARD_FAIL EMAIL_MISMATCH jim.albrecht@sidley.com 
+97/187 OK VCARD_FAIL EMAIL_MISMATCH nicholas.salas@sidley.com 
+99/187 OK VCARD_FAIL EMAIL_MISMATCH reter@sidley.com 
+100/187 OK VCARD_FAIL EMAIL_MISMATCH jessica.kowalski@sidley.com 
+101/187 OK VCARD_FAIL EMAIL_MISMATCH hyeisoo.kim@sidley.com 
+102/187 OK VCARD_FAIL EMAIL_MISMATCH elizabeth.mclean@sidley.com 
 103/187 OK VCARD_FAIL EMAIL_MISMATCH kalen.sullivan@sidley.com 
-105/187 OK VCARD_FAIL EMAIL_MISMATCH alexandra.piarino@sidley.com 
 104/187 OK VCARD_FAIL EMAIL_MISMATCH kpolite@sidley.com 
+105/187 OK VCARD_FAIL EMAIL_MISMATCH alexandra.piarino@sidley.com 
 106/187 OK VCARD_FAIL EMAIL_MISMATCH shelby.pierce@sidley.com 
-107/187 OK VCARD_FAIL EMAIL_MISMATCH sharon.lee@sidley.com 
 108/187 OK VCARD_FAIL EMAIL_MISMATCH katie.clemmons@sidley.com 
-109/187 OK VCARD_FAIL EMAIL_MISMATCH andi.greco@sidley.com 
+107/187 OK VCARD_FAIL EMAIL_MISMATCH sharon.lee@sidley.com 
 110/187 OK VCARD_FAIL EMAIL_MISMATCH collin.marshall@sidley.com 
-111/187 OK VCARD_FAIL EMAIL_MISMATCH mguerrera@sidley.com 
+109/187 OK VCARD_FAIL EMAIL_MISMATCH andi.greco@sidley.com 
 112/187 OK VCARD_FAIL EMAIL_MISMATCH jeri.miller@sidley.com 
-113/187 OK VCARD_FAIL EMAIL_MISMATCH lila.hope@sidley.com 
+111/187 OK VCARD_FAIL EMAIL_MISMATCH mguerrera@sidley.com 
 114/187 OK VCARD_FAIL EMAIL_MISMATCH alexander.koster@sidley.com 
-115/187 OK VCARD_FAIL EMAIL_MISMATCH bazcuy@sidley.com 
+113/187 OK VCARD_FAIL EMAIL_MISMATCH lila.hope@sidley.com 
 116/187 OK VCARD_FAIL EMAIL_MISMATCH jhofheimer@sidley.com 
-117/187 OK VCARD_FAIL EMAIL_MISMATCH rwsmith@sidley.com 
+115/187 OK VCARD_FAIL EMAIL_MISMATCH bazcuy@sidley.com 
 118/187 OK VCARD_FAIL EMAIL_MISMATCH jen.raab@sidley.com 
+117/187 OK VCARD_FAIL EMAIL_MISMATCH rwsmith@sidley.com 
 119/187 OK VCARD_FAIL EMAIL_MISMATCH ashoyer@sidley.com 
 120/187 OK VCARD_FAIL EMAIL_MISMATCH sde@sidley.com 
-121/187 OK VCARD_FAIL EMAIL_MISMATCH gwaller@sidley.com 
 122/187 OK VCARD_FAIL EMAIL_MISMATCH ldelilly@sidley.com 
+121/187 OK VCARD_FAIL EMAIL_MISMATCH gwaller@sidley.com 
 123/187 OK VCARD_FAIL EMAIL_MISMATCH mkaufmann@sidley.com 
 124/187 OK VCARD_FAIL EMAIL_MISMATCH rchen@sidley.com 
 125/187 OK VCARD_FAIL EMAIL_MISMATCH ahasbrouck@sidley.com 
 126/187 OK VCARD_FAIL EMAIL_MISMATCH jlafferty@sidley.com 
-127/187 OK VCARD_FAIL EMAIL_MISMATCH rwood@sidley.com 
 128/187 OK VCARD_FAIL EMAIL_MISMATCH vspencer@sidley.com 
+127/187 OK VCARD_FAIL EMAIL_MISMATCH rwood@sidley.com 
 129/187 OK VCARD_FAIL EMAIL_MISMATCH bbraun@sidley.com 
 130/187 OK VCARD_FAIL EMAIL_MISMATCH erighini@sidley.com 
-131/187 OK VCARD_FAIL EMAIL_MISMATCH aweinstein@sidley.com 
 132/187 OK VCARD_FAIL EMAIL_MISMATCH tcheng@sidley.com 
+131/187 OK VCARD_FAIL EMAIL_MISMATCH aweinstein@sidley.com 
 133/187 OK VCARD_FAIL EMAIL_MISMATCH gjudd@sidley.com 
 134/187 OK VCARD_FAIL EMAIL_MISMATCH glance@sidley.com 
-135/187 OK VCARD_FAIL EMAIL_MISMATCH slassar@sidley.com 
 136/187 OK VCARD_FAIL EMAIL_MISMATCH rmcleod@sidley.com 
+135/187 OK VCARD_FAIL EMAIL_MISMATCH slassar@sidley.com 
 137/187 OK VCARD_FAIL EMAIL_MISMATCH shorowitz@sidley.com 
 138/187 OK VCARD_FAIL EMAIL_MISMATCH mkatz@sidley.com 
 139/187 OK VCARD_FAIL EMAIL_MISMATCH mevelyn.ong@sidley.com 
-143/187 OK VCARD_OK EMAIL_OK gsciortino@sidley.com Garrett Sciortino
-144/187 OK VCARD_OK EMAIL_OK rji@sidley.com Ruchun Ji
 140/187 OK VCARD_FAIL EMAIL_MISMATCH jon.olsen@sidley.com 
 141/187 OK VCARD_FAIL EMAIL_MISMATCH josie.welland@sidley.com 
 142/187 OK VCARD_FAIL EMAIL_MISMATCH skoh@sidley.com 
-147/187 OK VCARD_OK EMAIL_OK amy.mahan@sidley.com Dr. Amy L. Mahan
-149/187 OK VCARD_OK EMAIL_OK cgleason@sidley.com Christopher Gleason
-150/187 OK VCARD_OK EMAIL_OK mkhodadad@sidley.com Mehdi Khodadad
-151/187 OK VCARD_OK EMAIL_OK deepak.raju@sidley.com Deepak Raju
-148/187 OK VCARD_OK EMAIL_OK eric.kauffman@sidley.com Eric Kauffman
-146/187 OK VCARD_OK EMAIL_OK jgarvey@sidley.com Jackson T. Garvey
-145/187 OK VCARD_OK EMAIL_OK mmendicino@sidley.com Morgan R. Mendicino
+144/187 OK VCARD_FAIL EMAIL_MISMATCH rji@sidley.com 
+143/187 OK VCARD_FAIL EMAIL_MISMATCH gsciortino@sidley.com 
+145/187 OK VCARD_FAIL EMAIL_MISMATCH mmendicino@sidley.com 
+146/187 OK VCARD_FAIL EMAIL_MISMATCH jgarvey@sidley.com 
+147/187 OK VCARD_FAIL EMAIL_MISMATCH amy.mahan@sidley.com 
+148/187 OK VCARD_FAIL EMAIL_MISMATCH eric.kauffman@sidley.com 
+149/187 OK VCARD_FAIL EMAIL_MISMATCH cgleason@sidley.com 
+150/187 OK VCARD_FAIL EMAIL_MISMATCH mkhodadad@sidley.com 
+151/187 OK VCARD_FAIL EMAIL_MISMATCH deepak.raju@sidley.com 
+152/187 OK VCARD_FAIL EMAIL_MISMATCH nlove@sidley.com 
 154/187 OK VCARD_FAIL EMAIL_MISMATCH mcolon-bosolet@sidley.com 
 155/187 OK VCARD_FAIL EMAIL_MISMATCH lggrau@sidley.com 
-152/187 OK VCARD_FAIL EMAIL_MISMATCH nlove@sidley.com 
-153/187 OK VCARD_FAIL EMAIL_MISMATCH fergus.odomhnaill@sidley.com 
 156/187 OK VCARD_FAIL EMAIL_MISMATCH bhowell@sidley.com 
+153/187 OK VCARD_FAIL EMAIL_MISMATCH fergus.odomhnaill@sidley.com 
 157/187 OK VCARD_FAIL EMAIL_MISMATCH zchatzidimitriadou@sidley.com 
 158/187 OK VCARD_FAIL EMAIL_MISMATCH mjoseph@sidley.com 
-159/187 OK VCARD_FAIL EMAIL_MISMATCH mthompson@sidley.com 
 160/187 OK VCARD_FAIL EMAIL_MISMATCH mcastiglia@sidley.com 
+159/187 OK VCARD_FAIL EMAIL_MISMATCH mthompson@sidley.com 
 161/187 OK VCARD_FAIL EMAIL_MISMATCH dphilion@sidley.com 
-163/187 OK VCARD_FAIL EMAIL_MISMATCH ezipperstein@sidley.com 
-162/187 OK VCARD_FAIL EMAIL_MISMATCH ltessler@sidley.com 
 164/187 OK VCARD_FAIL EMAIL_MISMATCH aabdulwakeel@sidley.com 
+162/187 OK VCARD_FAIL EMAIL_MISMATCH ltessler@sidley.com 
+163/187 OK VCARD_FAIL EMAIL_MISMATCH ezipperstein@sidley.com 
 165/187 OK VCARD_FAIL EMAIL_MISMATCH drubinstein@sidley.com 
 166/187 OK VCARD_FAIL EMAIL_MISMATCH hcallcott@sidley.com 
 167/187 OK VCARD_FAIL EMAIL_MISMATCH rlewis@sidley.com 
 168/187 OK VCARD_FAIL EMAIL_MISMATCH shawn.higgins@sidley.com 
 169/187 OK VCARD_FAIL EMAIL_MISMATCH flynn.madden@sidley.com 
-171/187 OK VCARD_FAIL EMAIL_MISMATCH spandey@sidley.com 
 170/187 OK VCARD_FAIL EMAIL_MISMATCH scrosnicker@sidley.com 
+171/187 OK VCARD_FAIL EMAIL_MISMATCH spandey@sidley.com 
 172/187 OK VCARD_FAIL EMAIL_MISMATCH katherine.connolly@sidley.com 
 173/187 OK VCARD_FAIL EMAIL_MISMATCH lshapiro@sidley.com 
 174/187 OK VCARD_FAIL EMAIL_MISMATCH droney@sidley.com 
@@ -179,19 +179,19 @@
 179/187 OK VCARD_FAIL EMAIL_MISMATCH cphillips@sidley.com 
 180/187 OK VCARD_FAIL EMAIL_MISMATCH kdaly@sidley.com 
 181/187 OK VCARD_FAIL EMAIL_MISMATCH rweiner@sidley.com 
-183/187 OK VCARD_FAIL EMAIL_MISMATCH dhay@sidley.com 
 182/187 OK VCARD_FAIL EMAIL_MISMATCH mkamau@sidley.com 
+183/187 OK VCARD_FAIL EMAIL_MISMATCH dhay@sidley.com 
 184/187 OK VCARD_FAIL EMAIL_MISMATCH sdeknop@sidley.com 
 185/187 OK VCARD_FAIL EMAIL_MISMATCH barmbruster@sidley.com 
-187/187 OK VCARD_FAIL EMAIL_MISMATCH rwall@sidley.com 
 186/187 OK VCARD_FAIL EMAIL_MISMATCH yvette.ostolaza@sidley.com 
+187/187 OK VCARD_FAIL EMAIL_MISMATCH rwall@sidley.com 
 {
   "total": 187,
   "fetched": 187,
-  "vcardFetched": 31,
-  "emailVerified": 31,
-  "emailMismatch": 156,
+  "vcardFetched": 0,
+  "emailVerified": 0,
+  "emailMismatch": 187,
   "fetchFailed": 0,
   "nameDifferencesFromCoveo": [],
-  "generatedAt": "2026-12-03T04:49:24.338Z"
+  "generatedAt": "2026-12-03T04:55:40.252Z"
 }
