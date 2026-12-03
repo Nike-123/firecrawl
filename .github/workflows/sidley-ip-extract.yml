@@ -1,0 +1,32 @@
+name: sidley-ip-extract
+
+on:
+  push:
+    branches:
+      - arena/db4c6ab3-firecrawl
+    paths:
+      - '.github/scripts/sidley_ip_extract.mjs'
+      - '.github/workflows/sidley-ip-extract.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Extract Sidley IP people
+        run: node .github/scripts/sidley_ip_extract.mjs 2>&1 | tee sidley-extract.log
+      - name: Commit Sidley output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sidley sidley-extract.log
+          git commit -m "Add extracted Sidley IP people data" || echo "No changes"
+          git pull --rebase origin arena/db4c6ab3-firecrawl
+          git push origin HEAD:arena/db4c6ab3-firecrawl
