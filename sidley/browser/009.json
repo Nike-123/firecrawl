@@ -1,0 +1,3791 @@
+{
+  "pageProps": {
+    "site": {
+      "name": "main",
+      "language": "en",
+      "hostName": "*"
+    },
+    "locale": "en",
+    "layoutData": {
+      "sitecore": {
+        "context": {
+          "pageEditing": false,
+          "site": {
+            "name": "main"
+          },
+          "pageState": "normal",
+          "language": "en",
+          "itemPath": "/people/j/johnston-zach",
+          "oneTrustDomainScript": {
+            "value": "0198e705-c1dd-7b6e-a0ae-6d2e72948beb"
+          },
+          "oneTrustSDKStubHash": {
+            "value": null
+          },
+          "globalLanguage": "en",
+          "renderedLanguage": "en",
+          "ldJson": {
+            "structuredData": {
+              "@context": "https://schema.org",
+              "@type": "Person",
+              "name": "Zach Johnston",
+              "url": "https://www.sidley.com/en/people/j/johnston-zach",
+              "image": "https://www.sidley.com/-/media/images/people/j/johnston-zach/lowresolutionimage/zjohnston.jpg?rev=1723e09ee03b450c98d236f39432c94f&sc_lang=en",
+              "sameAs": [],
+              "jobTitle": "Managing Associate",
+              "knowsAbout": "Emerging Companies and Venture Capital;M&A;Technology and Life Sciences Transactions;Digital Health and AI Technologies;Digital Media and Entertainment;Emerging Health Technology and Products;Life Sciences Partnering and Licensing Transactions;Life Sciences Transactions;Pre-Commercial Life Sciences Companies;Private Equity and Joint Ventures",
+              "worksFor": {
+                "@type": "Corporation",
+                "@id": "https://www.sidley.com/en",
+                "name": "Sidley Austin LLP"
+              }
+            }
+          }
+        },
+        "route": {
+          "name": "Johnston Zach",
+          "displayName": "Johnston, Zach",
+          "fields": {
+            "admissionsOverride": {
+              "value": ""
+            },
+            "customOrderCourts": {
+              "value": false
+            },
+            "admissionsHeader": {
+              "value": "Admissions & Certifications"
+            },
+            "backgroundImage": {
+              "value": {}
+            },
+            "clerkshipsHeader": {
+              "value": "Clerkships"
+            },
+            "clerkshipsOverride": {
+              "value": ""
+            },
+            "customOrderClerkships": {
+              "value": false
+            },
+            "hideClerkshipsFromBio": {
+              "value": false
+            },
+            "customOrderEducation": {
+              "value": false
+            },
+            "educationHeader": {
+              "value": "Education"
+            },
+            "educationOverride": {
+              "value": ""
+            },
+            "hideLevel": {
+              "value": false
+            },
+            "level": {
+              "id": "5da0a7e4-b64e-493f-883c-301e078540de",
+              "url": "/en/sitecore/content/global-content/lawyer-levels/managing-associate",
+              "name": "Managing Associate",
+              "displayName": "Managing Associate",
+              "fields": {
+                "name": {
+                  "value": "Managing Associate"
+                }
+              }
+            },
+            "customOrderLanguages": {
+              "value": false
+            },
+            "hideLanguagesFromBio": {
+              "value": false
+            },
+            "spokenLanguagesHeader": {
+              "value": "Languages"
+            },
+            "spokenLanguagesOverride": {
+              "value": ""
+            },
+            "services": [
+              {
+                "id": "67ba48f9-2833-4d80-b337-30b443a248a6",
+                "url": "/en/services/emerging-companies-and-venture-capital",
+                "name": "Emerging Companies and Venture Capital",
+                "displayName": "Emerging Companies and Venture Capital",
+                "fields": {
+                  "name": {
+                    "value": "Emerging Companies and Venture Capital"
+                  }
+                }
+              },
+              {
+                "id": "271c6106-454b-4938-afc8-57601d7ab9f6",
+                "url": "/en/services/ma",
+                "name": "MA",
+                "displayName": "MA",
+                "fields": {
+                  "name": {
+                    "value": "M&A"
+                  }
+                }
+              },
+              {
+                "id": "fef2e4b8-28a8-4878-b95a-0384c092b30f",
+                "url": "/en/services/technology-and-life-sciences-transactions",
+                "name": "Technology and Life Sciences Transactions",
+                "displayName": "Technology and Life Sciences Transactions",
+                "fields": {
+                  "name": {
+                    "value": "Technology and Life Sciences Transactions"
+                  }
+                }
+              },
+              {
+                "id": "76eb9fb8-7c92-4f2b-9d0c-f0677893ce67",
+                "url": "/en/services/healthcare/digital-health-and-ai-technologies",
+                "name": "Digital Health and AI Technologies",
+                "displayName": "Digital Health and AI Technologies",
+                "fields": {
+                  "name": {
+                    "value": "Digital Health and AI Technologies"
+                  }
+                }
+              },
+              {
+                "id": "229e047d-6604-4fe2-8274-7efb99941cee",
+                "url": "/en/services/technology-and-life-sciences-transactions/digital-media-and-entertainment",
+                "name": "Digital Media and Entertainment",
+                "displayName": "Digital Media and Entertainment",
+                "fields": {
+                  "name": {
+                    "value": "Digital Media and Entertainment"
+                  }
+                }
+              },
+              {
+                "id": "e38d8a95-9c9e-4276-8437-9b75a79ca83f",
+                "url": "/en/services/product-liability-and-mass-torts/emerging-health-technology-and-products",
+                "name": "Emerging Health Technology and Products",
+                "displayName": "Emerging Health Technology and Products",
+                "fields": {
+                  "name": {
+                    "value": "Emerging Health Technology and Products"
+                  }
+                }
+              },
+              {
+                "id": "925e9057-ce68-453a-931d-0e934a9f0577",
+                "url": "/en/services/technology-and-life-sciences-transactions/life-sciences-partnering-and-licensing-transactions",
+                "name": "Life Sciences Partnering and Licensing Transactions",
+                "displayName": "Life Sciences Partnering and Licensing Transactions",
+                "fields": {
+                  "name": {
+                    "value": "Life Sciences Partnering and Licensing Transactions"
+                  }
+                }
+              },
+              {
+                "id": "b19cb69d-1826-4523-a52d-2e009d0d50c6",
+                "url": "/en/services/healthcare/life-sciences-transactions",
+                "name": "Life Sciences Transactions",
+                "displayName": "Life Sciences Transactions",
+                "fields": {
+                  "name": {
+                    "value": "Life Sciences Transactions"
+                  }
+                }
+              },
+              {
+                "id": "367b3430-8e71-4230-a172-aaeef16b4a4b",
+                "url": "/en/services/healthcare/pre-commercial-life-sciences-companies",
+                "name": "Pre Commercial Life Sciences Companies",
+                "displayName": "Pre Commercial Life Sciences Companies",
+                "fields": {
+                  "name": {
+                    "value": "Pre-Commercial Life Sciences Companies"
+                  }
+                }
+              },
+              {
+                "id": "09c3e628-86b9-48b5-882e-1515504e6c3f",
+                "url": "/en/services/real-estate/private-equity-and-joint-ventures",
+                "name": "Private Equity and Joint Ventures",
+                "displayName": "Private Equity and Joint Ventures",
+                "fields": {
+                  "name": {
+                    "value": "Private Equity and Joint Ventures"
+                  }
+                }
+              }
+            ],
+            "customOrderServices": {
+              "value": false
+            },
+            "ignorePeopleSoftServicesLoad": {
+              "value": false
+            },
+            "practicesPreviewOverride": {
+              "value": ""
+            },
+            "practicesPreview": [
+              {
+                "id": "67ba48f9-2833-4d80-b337-30b443a248a6",
+                "url": "/en/services/emerging-companies-and-venture-capital",
+                "name": "Emerging Companies and Venture Capital",
+                "displayName": "Emerging Companies and Venture Capital",
+                "fields": {
+                  "name": {
+                    "value": "Emerging Companies and Venture Capital"
+                  }
+                }
+              },
+              {
+                "id": "271c6106-454b-4938-afc8-57601d7ab9f6",
+                "url": "/en/services/ma",
+                "name": "MA",
+                "displayName": "MA",
+                "fields": {
+                  "name": {
+                    "value": "M&A"
+                  }
+                }
+              },
+              {
+                "id": "fef2e4b8-28a8-4878-b95a-0384c092b30f",
+                "url": "/en/services/technology-and-life-sciences-transactions",
+                "name": "Technology and Life Sciences Transactions",
+                "displayName": "Technology and Life Sciences Transactions",
+                "fields": {
+                  "name": {
+                    "value": "Technology and Life Sciences Transactions"
+                  }
+                }
+              },
+              {
+                "id": "e71371cc-59b0-4d90-bc9c-64344d3abc00",
+                "url": "/en/services/commercial-litigation-and-disputes/art-law",
+                "name": "Art Law",
+                "displayName": "Art Law",
+                "fields": {
+                  "name": {
+                    "value": "Art Law"
+                  }
+                }
+              }
+            ],
+            "blogs": [],
+            "resources": [],
+            "spokenLanguages": [],
+            "bioBannerContent": {
+              "value": ""
+            },
+            "bioBannerHeader": {
+              "value": ""
+            },
+            "phone2": {
+              "value": ""
+            },
+            "phone3": {
+              "value": ""
+            },
+            "phone4": {
+              "value": ""
+            },
+            "phone": {
+              "value": "+1 214 969 3596"
+            },
+            "vCardShowMultipleOffices": {
+              "value": false
+            },
+            "email": {
+              "value": "zjohnston@sidley.com"
+            },
+            "mobilePhone": {
+              "value": ""
+            },
+            "notAdmittedToPracticeDisclaimer": {
+              "value": ""
+            },
+            "levelOverride": {
+              "value": ""
+            },
+            "employeeId": {
+              "value": "26348"
+            },
+            "englishNameForSearch": {
+              "value": ""
+            },
+            "firstName": {
+              "value": "Zach"
+            },
+            "suffix": {
+              "value": ""
+            },
+            "lastName": {
+              "value": "Johnston"
+            },
+            "maidenName": {
+              "value": ""
+            },
+            "middleName": {
+              "value": ""
+            },
+            "nameSynonyms": {
+              "value": ""
+            },
+            "nickName": {
+              "value": ""
+            },
+            "prefix": {
+              "value": ""
+            },
+            "pronouns": {
+              "value": ""
+            },
+            "photoConsent": {
+              "value": true
+            },
+            "photo": {
+              "value": {
+                "src": "/-/media/images/people/j/johnston-zach/lowresolutionimage/zjohnston.jpg?h=525&iar=0&w=375&rev=1723e09ee03b450c98d236f39432c94f&sc_lang=en&hash=FC09808969B661C6898BAAE534B50002",
+                "alt": "Johnston, Zach",
+                "width": "375",
+                "height": "525"
+              }
+            },
+            "offices": [
+              {
+                "id": "b89ee15f-c914-4e09-b3bc-07afd7c875d3",
+                "url": "/en/locations/offices/dallas",
+                "name": "Dallas",
+                "displayName": "Dallas",
+                "fields": {
+                  "postalCode": {
+                    "value": "75201"
+                  },
+                  "name": {
+                    "value": "Dallas"
+                  },
+                  "stateorProvince": {
+                    "id": "d53d8180-c45f-4027-92c9-9555afd4be1c",
+                    "url": "/en/sitecore/content/global-content/states-and-provinces/texas",
+                    "name": "Texas",
+                    "displayName": "Texas",
+                    "fields": {
+                      "abbreviation": {
+                        "value": "TX"
+                      },
+                      "name": {
+                        "value": "Texas"
+                      }
+                    }
+                  },
+                  "phantomOffice": {
+                    "value": false
+                  },
+                  "mapURL": {
+                    "value": "https://www.google.com/maps/place/2323+Cedar+Springs+Rd,+Dallas,+TX+75201/@32.7964204,-96.8083374,748m/data=!3m2!1e3!4b1!4m6!3m5!1s0x864e9931092107a9:0xa207117235911799!8m2!3d32.7964204!4d-96.8057625!16s%2Fg%2F11sn_3p789?entry=ttu&g_ep=EgoyMDI2MDIyNS4wIKXMDSoASAFQAw%3D%3D"
+                  },
+                  "country": null,
+                  "phoneNumber": {
+                    "value": "+1 214 981 3300"
+                  },
+                  "city": {
+                    "value": "Dallas"
+                  },
+                  "street": {
+                    "value": "2323 Cedar Springs\r\nSuite 2600"
+                  },
+                  "photo": {
+                    "value": {
+                      "src": "/-/media/locations/office-top-images/mn5817_office_image_dallas.jpg?h=2160&iar=0&w=3840&rev=cc947208d3684748ae633c469e711388&sc_lang=en&hash=E5873FE8A35EF4DE966C9A1E72C7931E",
+                      "alt": "Dallas",
+                      "width": "3840",
+                      "height": "2160"
+                    }
+                  }
+                }
+              }
+            ],
+            "suppressedOffices": [],
+            "vanityUrl": {
+              "value": ""
+            },
+            "showPerpetualGraphic": {
+              "value": true
+            },
+            "metaDescription": {
+              "value": ""
+            },
+            "metaKeywords": {
+              "value": ""
+            },
+            "metaSocialDescriptionOverride": {
+              "value": ""
+            },
+            "metaSocialImageOverride": {
+              "value": {}
+            },
+            "metaTitleTagOverride": {
+              "value": ""
+            },
+            "noFollow": {
+              "value": false
+            },
+            "noIndex": {
+              "value": false
+            },
+            "priority": {
+              "value": ""
+            }
+          },
+          "databaseName": "web",
+          "deviceId": "fe5d7fdf-89c0-4d99-9aa3-b5fbd009c9f3",
+          "itemId": "913f7c60-d441-44af-9ee9-8d43112f4cfd",
+          "itemLanguage": "en",
+          "itemVersion": 17,
+          "layoutId": "4277f965-9b8e-45ca-a75f-ba2d9d09af79",
+          "templateId": "768e5951-b28c-42c2-b2b9-44eeade23f38",
+          "templateName": "Lawyer",
+          "placeholders": {
+            "head": [
+              {
+                "uid": "b02dd896-9523-4d96-984c-008f898b85e3",
+                "componentName": "MetadataMetadata",
+                "dataSource": "",
+                "params": {},
+                "fields": {
+                  "title": "Zach Johnston | People | Sidley Austin LLP",
+                  "description": "",
+                  "keywords": "",
+                  "sectionTitle": "People",
+                  "pageTitle": "Zach Johnston",
+                  "openGraphUrl": "https://www.sidley.com/en/people/j/johnston-zach",
+                  "openGraphType": "website",
+                  "openGraphTitle": "Zach Johnston | People | Sidley Austin LLP",
+                  "openGraphImage": "https://www.sidley.com/-/media/images/people/j/johnston-zach/lowresolutionimage/zjohnston.jpg?rev=1723e09ee03b450c98d236f39432c94f&sc_lang=en&hash=939EE5B905A0F0613B655E703FE2660C",
+                  "twitterCard": "summary_large_image",
+                  "twitterSite": "",
+                  "twitterTitle": "Zach Johnston | People | Sidley Austin LLP",
+                  "twitterImage": "https://www.sidley.com/-/media/images/people/j/johnston-zach/lowresolutionimage/zjohnston.jpg?rev=1723e09ee03b450c98d236f39432c94f&sc_lang=en&hash=939EE5B905A0F0613B655E703FE2660C",
+                  "canonicalUrl": "https://www.sidley.com/en/people/j/johnston-zach",
+                  "alternateLinks": [
+                    {
+                      "url": "https://www.sidley.com/en/people/j/johnston-zach",
+                      "hrefLang": "en"
+                    },
+                    {
+                      "url": "https://www.sidley.com/ja/people/j/johnston-zach",
+                      "hrefLang": "ja"
+                    },
+                    {
+                      "url": "https://www.sidley.com/zh-hans/people/j/johnston-zach",
+                      "hrefLang": "zh-Hans"
+                    },
+                    {
+                      "url": "https://www.sidley.com/en/people/j/johnston-zach",
+                      "hrefLang": "x-default"
+                    }
+                  ]
+                }
+              },
+              {
+                "uid": "b006cc01-731e-4851-ae1c-fa715fa826c1",
+                "componentName": "RobotsMetadata",
+                "dataSource": "",
+                "params": {},
+                "fields": {
+                  "robotsMeta": "index,follow"
+                }
+              }
+            ],
+            "header": [
+              {
+                "uid": "b51aa059-7e43-4d94-b30e-95e250341424",
+                "componentName": "NavigationHeader",
+                "dataSource": "{547CC815-97B2-4E43-8B8F-7F64C69F3B36}",
+                "params": {},
+                "fields": {
+                  "logo": {
+                    "value": {
+                      "src": "/-/media/images/logo/sidley-logo-white.svg?iar=0&rev=37d47eaad4f843ce8e6de37431740847&hash=ED7EE9A724F5E8E96DB7B045443F7E8F",
+                      "alt": "Sidley"
+                    }
+                  },
+                  "printFriendlyLogo": {
+                    "value": {
+                      "src": "/-/media/images/logo/sidley.svg?iar=0&rev=452882c21df04985b454e4f39f141e68&hash=45678C18D96E37DD378D7F682BF01EE0",
+                      "alt": ""
+                    }
+                  },
+                  "siteSearchOverlayTitle": {
+                    "value": "Explore Sidley"
+                  },
+                  "siteSearchPlaceholderText": {
+                    "value": "Search"
+                  },
+                  "siteSearchTypeahead": {
+                    "value": "Suggested searches"
+                  },
+                  "primaryLinks": [
+                    {
+                      "id": "e8d0b9db-0743-4258-9620-436305a4e228",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/people",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{EFDDA7BB-8F9E-4CF5-8C2B-74F127CDD9E0}"
+                          }
+                        },
+                        "text": {
+                          "value": "People"
+                        }
+                      }
+                    },
+                    {
+                      "id": "1b6738f1-aa52-4269-a14c-43b5f3478faa",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/services",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{0C592775-A604-44D1-91D5-9DE6A2308AD6}"
+                          }
+                        },
+                        "text": {
+                          "value": "Services & Industries"
+                        }
+                      }
+                    },
+                    {
+                      "id": "02f6b3b0-2aeb-4658-9d28-b2571ca38e0b",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/insights",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{2DC7CADE-E3CD-4C08-94B1-B0DE73259B12}"
+                          }
+                        },
+                        "text": {
+                          "value": "Insights"
+                        }
+                      }
+                    },
+                    {
+                      "id": "f441d369-b0c8-4916-9c7c-46994e3c4b09",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/about-sidley",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{460513CB-336D-4CC1-89A9-C9CEB898170E}"
+                          }
+                        },
+                        "text": {
+                          "value": "About"
+                        }
+                      }
+                    },
+                    {
+                      "id": "aaa35a90-74de-4903-bc7d-22e155154305",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/careers",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{C7E4ABE1-8E5F-4AE8-A8CF-38997B10F8DA}"
+                          }
+                        },
+                        "text": {
+                          "value": "Careers"
+                        }
+                      }
+                    }
+                  ],
+                  "secondaryLinks": [
+                    {
+                      "id": "d1ea2d92-5985-4899-913f-a9f7e2da43fa",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/newslanding",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "querystring": "",
+                            "id": "{AF84E63F-CEFF-476D-B2B9-BB211421C94F}"
+                          }
+                        },
+                        "text": {
+                          "value": "News"
+                        }
+                      }
+                    },
+                    {
+                      "id": "f5cded4e-20c7-4456-b2bb-6718ad415f66",
+                      "fields": {
+                        "dropdownText": {
+                          "value": "Community"
+                        }
+                      },
+                      "children": [
+                        {
+                          "id": "97d886cb-7147-441d-aea2-5476107eff95",
+                          "fields": {
+                            "targetURL": {
+                              "value": {
+                                "href": "/en/inclusion",
+                                "text": "",
+                                "anchor": "",
+                                "linktype": "internal",
+                                "class": "",
+                                "title": "",
+                                "target": "",
+                                "querystring": "",
+                                "id": "{7BDF7351-4EEA-47CE-AC49-6FD06535FBDD}"
+                              }
+                            },
+                            "text": {
+                              "value": "Inclusion"
+                            }
+                          }
+                        },
+                        {
+                          "id": "bb792709-c004-48ef-9a0c-a35e90c038be",
+                          "fields": {
+                            "targetURL": {
+                              "value": {
+                                "href": "/en/probonolanding",
+                                "text": "",
+                                "anchor": "",
+                                "linktype": "internal",
+                                "class": "",
+                                "title": "",
+                                "target": "",
+                                "querystring": "",
+                                "id": "{6346BD6F-EC68-4EAA-B33C-62F915D1E063}"
+                              }
+                            },
+                            "text": {
+                              "value": "Pro Bono"
+                            }
+                          }
+                        },
+                        {
+                          "id": "ac51d41f-5993-48a3-8985-6aab1daab898",
+                          "fields": {
+                            "targetURL": {
+                              "value": {
+                                "href": "/en/sidleygives",
+                                "class": "",
+                                "querystring": "",
+                                "id": "{196EB48B-EE5C-4880-B8FF-A86A1945865A}",
+                                "anchor": "",
+                                "target": "",
+                                "title": "",
+                                "linktype": "internal",
+                                "text": "",
+                                "url": "/Sites/Main/Home/SidleyGives"
+                              }
+                            },
+                            "text": {
+                              "value": "SidleyGives"
+                            }
+                          }
+                        },
+                        {
+                          "id": "6d58614d-1692-4db8-96e0-50290a9520c9",
+                          "fields": {
+                            "targetURL": {
+                              "value": {
+                                "href": "/en/sustainability",
+                                "text": "",
+                                "anchor": "",
+                                "linktype": "internal",
+                                "class": "",
+                                "title": "",
+                                "target": "",
+                                "querystring": "",
+                                "id": "{E4FC589B-7261-4C2D-A4B2-58FC7A8C59CE}"
+                              }
+                            },
+                            "text": {
+                              "value": "Sustainability"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "ee387430-8ad8-4d9e-89dd-28939867f274",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/alumni",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{A0C50AE9-DF69-4975-82A3-BC4C4E2BC7C7}"
+                          }
+                        },
+                        "text": {
+                          "value": "Alumni"
+                        }
+                      }
+                    },
+                    {
+                      "id": "fa2b5584-d8dd-4f95-b510-7b94f4e00608",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/locations/offices",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{420087BC-717C-4178-B5ED-4C652153E75A}"
+                          }
+                        },
+                        "text": {
+                          "value": "Locations"
+                        }
+                      }
+                    }
+                  ],
+                  "languages": [
+                    {
+                      "label": "English",
+                      "languageCode": "en"
+                    },
+                    {
+                      "label": "日本語",
+                      "languageCode": "ja"
+                    },
+                    {
+                      "label": "中文",
+                      "languageCode": "zh-hans"
+                    }
+                  ]
+                }
+              },
+              {
+                "uid": "edbe4409-d149-43b7-98f8-40fb6f5b8e02",
+                "componentName": "NavigationBreadcrumbs",
+                "dataSource": "",
+                "params": {},
+                "fields": {
+                  "breadcrumbs": [
+                    {
+                      "text": "Home",
+                      "url": "/en",
+                      "href": "/en"
+                    },
+                    {
+                      "text": "People",
+                      "url": "/en/people",
+                      "href": "/en/people"
+                    },
+                    {
+                      "text": "Zach Johnston"
+                    }
+                  ],
+                  "pageTranslations": []
+                }
+              }
+            ],
+            "page-header": [
+              {
+                "uid": "951fefdf-04f0-4496-855f-e440179ba735",
+                "componentName": "PeopleProfessionalHeader",
+                "dataSource": "",
+                "params": {},
+                "fields": {},
+                "placeholders": {
+                  "social-icons": []
+                }
+              },
+              {
+                "uid": "4f8634ac-292a-43a4-bfd4-76afae7dedb1",
+                "componentName": "NavigationJumpLinks",
+                "dataSource": "",
+                "params": {}
+              },
+              {
+                "uid": "76db163a-b42b-424e-8b0e-894d4bd5da62",
+                "componentName": "PeopleBackgroundImage",
+                "dataSource": "",
+                "params": {}
+              }
+            ],
+            "content": [
+              {
+                "uid": "54905275-2ff5-466a-a966-3ad1633e7c2b",
+                "componentName": "BasicContentPageSection",
+                "dataSource": "{456A489C-4E3F-4ACA-900A-03A404DE4333}",
+                "params": {},
+                "fields": {
+                  "header": {
+                    "value": "Biography"
+                  },
+                  "jumpLinkLabel": {
+                    "value": "Biography"
+                  }
+                },
+                "placeholders": {
+                  "page-section": [
+                    {
+                      "uid": "54045115-8d50-4d0b-a8bf-8ac208ee5d5c",
+                      "componentName": "BasicContentRichTextWithReadMore",
+                      "dataSource": "{5C30D631-2215-4108-BC94-B39974FD6450}",
+                      "params": {
+                        "role": "biography"
+                      },
+                      "fields": {
+                        "ctaButton": {
+                          "value": {
+                            "href": ""
+                          }
+                        },
+                        "header": {
+                          "value": ""
+                        },
+                        "readLessLabel": {
+                          "value": "Less"
+                        },
+                        "readMoreLabel": {
+                          "value": "More"
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "text": {
+                          "value": "<p>ZACH JOHNSTON counsels institutional investors and strategic acquirers on complex transactions, involving technology, intellectual property, and other core business assets, primarily in connection with mergers and acquisitions, licensing and other strategic transactions.<br />\n<br />\nZach earned his J.D., <em>cum laude</em>, and LL.M. in Intellectual Property Law from DePaul University College of Law, where he served as editor-in-chief of the <em>DePaul Journal of Art, Technology &amp; Intellectual Property Law</em> and received multiple CALI Awards for the highest grade in courses including Intellectual Property Licensing and Trademark and Unfair Competition Law. During law school, he served as a judicial extern to the Honorable Thomas M. Durkin of the U.S. District Court for the Northern District of Illinois and as a research assistant to Professors Anthony G. Volini (Data Privacy and Cybersecurity) and Michael Grynberg (Trademark and Unfair Competition).<br />\n<br />\nZach also served as an in-house legal intern for high-growth technology companies and a global financial services corporation, advising on intellectual property, marketing, data privacy, and data protection matters.<br />\n<br />\nPrior to law school, Zach worked in corporate finance and risk for a multinational software company, gaining experience in capital financing, corporate governance, and mergers and acquisitions. He earned his B.B.A. in finance, with an international emphasis and a minor in energy technology and management, from the Neeley School of Business at Texas Christian University.\n</p>\n<br />"
+                        }
+                      },
+                      "hasContent": true
+                    },
+                    {
+                      "uid": "b0303b6a-cfea-409f-a514-e35314a0ec8e",
+                      "componentName": "PeopleProfessionalDisclaimer",
+                      "dataSource": "",
+                      "params": {},
+                      "fields": {
+                        "admissionsOverride": {
+                          "value": ""
+                        },
+                        "customOrderCourts": {
+                          "value": false
+                        },
+                        "admissionsHeader": {
+                          "value": "Admissions & Certifications"
+                        },
+                        "backgroundImage": {
+                          "value": {}
+                        },
+                        "clerkshipsHeader": {
+                          "value": "Clerkships"
+                        },
+                        "clerkshipsOverride": {
+                          "value": ""
+                        },
+                        "customOrderClerkships": {
+                          "value": false
+                        },
+                        "hideClerkshipsFromBio": {
+                          "value": false
+                        },
+                        "customOrderEducation": {
+                          "value": false
+                        },
+                        "educationHeader": {
+                          "value": "Education"
+                        },
+                        "educationOverride": {
+                          "value": ""
+                        },
+                        "hideLevel": {
+                          "value": false
+                        },
+                        "level": {
+                          "id": "5da0a7e4-b64e-493f-883c-301e078540de",
+                          "url": "/en/sitecore/content/global-content/lawyer-levels/managing-associate",
+                          "name": "Managing Associate",
+                          "displayName": "Managing Associate",
+                          "fields": {
+                            "name": {
+                              "value": "Managing Associate"
+                            }
+                          }
+                        },
+                        "customOrderLanguages": {
+                          "value": false
+                        },
+                        "hideLanguagesFromBio": {
+                          "value": false
+                        },
+                        "spokenLanguagesHeader": {
+                          "value": "Languages"
+                        },
+                        "spokenLanguagesOverride": {
+                          "value": ""
+                        },
+                        "services": [
+                          {
+                            "id": "67ba48f9-2833-4d80-b337-30b443a248a6",
+                            "url": "/en/services/emerging-companies-and-venture-capital",
+                            "name": "Emerging Companies and Venture Capital",
+                            "displayName": "Emerging Companies and Venture Capital",
+                            "fields": {
+                              "name": {
+                                "value": "Emerging Companies and Venture Capital"
+                              }
+                            }
+                          },
+                          {
+                            "id": "271c6106-454b-4938-afc8-57601d7ab9f6",
+                            "url": "/en/services/ma",
+                            "name": "MA",
+                            "displayName": "MA",
+                            "fields": {
+                              "name": {
+                                "value": "M&A"
+                              }
+                            }
+                          },
+                          {
+                            "id": "fef2e4b8-28a8-4878-b95a-0384c092b30f",
+                            "url": "/en/services/technology-and-life-sciences-transactions",
+                            "name": "Technology and Life Sciences Transactions",
+                            "displayName": "Technology and Life Sciences Transactions",
+                            "fields": {
+                              "name": {
+                                "value": "Technology and Life Sciences Transactions"
+                              }
+                            }
+                          },
+                          {
+                            "id": "76eb9fb8-7c92-4f2b-9d0c-f0677893ce67",
+                            "url": "/en/services/healthcare/digital-health-and-ai-technologies",
+                            "name": "Digital Health and AI Technologies",
+                            "displayName": "Digital Health and AI Technologies",
+                            "fields": {
+                              "name": {
+                                "value": "Digital Health and AI Technologies"
+                              }
+                            }
+                          },
+                          {
+                            "id": "229e047d-6604-4fe2-8274-7efb99941cee",
+                            "url": "/en/services/technology-and-life-sciences-transactions/digital-media-and-entertainment",
+                            "name": "Digital Media and Entertainment",
+                            "displayName": "Digital Media and Entertainment",
+                            "fields": {
+                              "name": {
+                                "value": "Digital Media and Entertainment"
+                              }
+                            }
+                          },
+                          {
+                            "id": "e38d8a95-9c9e-4276-8437-9b75a79ca83f",
+                            "url": "/en/services/product-liability-and-mass-torts/emerging-health-technology-and-products",
+                            "name": "Emerging Health Technology and Products",
+                            "displayName": "Emerging Health Technology and Products",
+                            "fields": {
+                              "name": {
+                                "value": "Emerging Health Technology and Products"
+                              }
+                            }
+                          },
+                          {
+                            "id": "925e9057-ce68-453a-931d-0e934a9f0577",
+                            "url": "/en/services/technology-and-life-sciences-transactions/life-sciences-partnering-and-licensing-transactions",
+                            "name": "Life Sciences Partnering and Licensing Transactions",
+                            "displayName": "Life Sciences Partnering and Licensing Transactions",
+                            "fields": {
+                              "name": {
+                                "value": "Life Sciences Partnering and Licensing Transactions"
+                              }
+                            }
+                          },
+                          {
+                            "id": "b19cb69d-1826-4523-a52d-2e009d0d50c6",
+                            "url": "/en/services/healthcare/life-sciences-transactions",
+                            "name": "Life Sciences Transactions",
+                            "displayName": "Life Sciences Transactions",
+                            "fields": {
+                              "name": {
+                                "value": "Life Sciences Transactions"
+                              }
+                            }
+                          },
+                          {
+                            "id": "367b3430-8e71-4230-a172-aaeef16b4a4b",
+                            "url": "/en/services/healthcare/pre-commercial-life-sciences-companies",
+                            "name": "Pre Commercial Life Sciences Companies",
+                            "displayName": "Pre Commercial Life Sciences Companies",
+                            "fields": {
+                              "name": {
+                                "value": "Pre-Commercial Life Sciences Companies"
+                              }
+                            }
+                          },
+                          {
+                            "id": "09c3e628-86b9-48b5-882e-1515504e6c3f",
+                            "url": "/en/services/real-estate/private-equity-and-joint-ventures",
+                            "name": "Private Equity and Joint Ventures",
+                            "displayName": "Private Equity and Joint Ventures",
+                            "fields": {
+                              "name": {
+                                "value": "Private Equity and Joint Ventures"
+                              }
+                            }
+                          }
+                        ],
+                        "customOrderServices": {
+                          "value": false
+                        },
+                        "ignorePeopleSoftServicesLoad": {
+                          "value": false
+                        },
+                        "practicesPreviewOverride": {
+                          "value": ""
+                        },
+                        "practicesPreview": [
+                          {
+                            "id": "67ba48f9-2833-4d80-b337-30b443a248a6",
+                            "url": "/en/services/emerging-companies-and-venture-capital",
+                            "name": "Emerging Companies and Venture Capital",
+                            "displayName": "Emerging Companies and Venture Capital",
+                            "fields": {
+                              "name": {
+                                "value": "Emerging Companies and Venture Capital"
+                              }
+                            }
+                          },
+                          {
+                            "id": "271c6106-454b-4938-afc8-57601d7ab9f6",
+                            "url": "/en/services/ma",
+                            "name": "MA",
+                            "displayName": "MA",
+                            "fields": {
+                              "name": {
+                                "value": "M&A"
+                              }
+                            }
+                          },
+                          {
+                            "id": "fef2e4b8-28a8-4878-b95a-0384c092b30f",
+                            "url": "/en/services/technology-and-life-sciences-transactions",
+                            "name": "Technology and Life Sciences Transactions",
+                            "displayName": "Technology and Life Sciences Transactions",
+                            "fields": {
+                              "name": {
+                                "value": "Technology and Life Sciences Transactions"
+                              }
+                            }
+                          },
+                          {
+                            "id": "e71371cc-59b0-4d90-bc9c-64344d3abc00",
+                            "url": "/en/services/commercial-litigation-and-disputes/art-law",
+                            "name": "Art Law",
+                            "displayName": "Art Law",
+                            "fields": {
+                              "name": {
+                                "value": "Art Law"
+                              }
+                            }
+                          }
+                        ],
+                        "blogs": [],
+                        "resources": [],
+                        "spokenLanguages": [],
+                        "bioBannerContent": {
+                          "value": ""
+                        },
+                        "bioBannerHeader": {
+                          "value": ""
+                        },
+                        "phone2": {
+                          "value": ""
+                        },
+                        "phone3": {
+                          "value": ""
+                        },
+                        "phone4": {
+                          "value": ""
+                        },
+                        "phone": {
+                          "value": "+1 214 969 3596"
+                        },
+                        "vCardShowMultipleOffices": {
+                          "value": false
+                        },
+                        "email": {
+                          "value": "zjohnston@sidley.com"
+                        },
+                        "mobilePhone": {
+                          "value": ""
+                        },
+                        "notAdmittedToPracticeDisclaimer": {
+                          "value": ""
+                        },
+                        "levelOverride": {
+                          "value": ""
+                        },
+                        "employeeId": {
+                          "value": "26348"
+                        },
+                        "englishNameForSearch": {
+                          "value": ""
+                        },
+                        "firstName": {
+                          "value": "Zach"
+                        },
+                        "suffix": {
+                          "value": ""
+                        },
+                        "lastName": {
+                          "value": "Johnston"
+                        },
+                        "maidenName": {
+                          "value": ""
+                        },
+                        "middleName": {
+                          "value": ""
+                        },
+                        "nameSynonyms": {
+                          "value": ""
+                        },
+                        "nickName": {
+                          "value": ""
+                        },
+                        "prefix": {
+                          "value": ""
+                        },
+                        "pronouns": {
+                          "value": ""
+                        },
+                        "photoConsent": {
+                          "value": true
+                        },
+                        "photo": {
+                          "value": {
+                            "src": "/-/media/images/people/j/johnston-zach/lowresolutionimage/zjohnston.jpg?h=525&iar=0&w=375&rev=1723e09ee03b450c98d236f39432c94f&sc_lang=en&hash=FC09808969B661C6898BAAE534B50002",
+                            "alt": "Johnston, Zach",
+                            "width": "375",
+                            "height": "525"
+                          }
+                        },
+                        "offices": [
+                          {
+                            "id": "b89ee15f-c914-4e09-b3bc-07afd7c875d3",
+                            "url": "/en/locations/offices/dallas",
+                            "name": "Dallas",
+                            "displayName": "Dallas",
+                            "fields": {
+                              "postalCode": {
+                                "value": "75201"
+                              },
+                              "name": {
+                                "value": "Dallas"
+                              },
+                              "stateorProvince": {
+                                "id": "d53d8180-c45f-4027-92c9-9555afd4be1c",
+                                "url": "/en/sitecore/content/global-content/states-and-provinces/texas",
+                                "name": "Texas",
+                                "displayName": "Texas",
+                                "fields": {
+                                  "abbreviation": {
+                                    "value": "TX"
+                                  },
+                                  "name": {
+                                    "value": "Texas"
+                                  }
+                                }
+                              },
+                              "phantomOffice": {
+                                "value": false
+                              },
+                              "mapURL": {
+                                "value": "https://www.google.com/maps/place/2323+Cedar+Springs+Rd,+Dallas,+TX+75201/@32.7964204,-96.8083374,748m/data=!3m2!1e3!4b1!4m6!3m5!1s0x864e9931092107a9:0xa207117235911799!8m2!3d32.7964204!4d-96.8057625!16s%2Fg%2F11sn_3p789?entry=ttu&g_ep=EgoyMDI2MDIyNS4wIKXMDSoASAFQAw%3D%3D"
+                              },
+                              "country": null,
+                              "phoneNumber": {
+                                "value": "+1 214 981 3300"
+                              },
+                              "city": {
+                                "value": "Dallas"
+                              },
+                              "street": {
+                                "value": "2323 Cedar Springs\r\nSuite 2600"
+                              },
+                              "photo": {
+                                "value": {
+                                  "src": "/-/media/locations/office-top-images/mn5817_office_image_dallas.jpg?h=2160&iar=0&w=3840&rev=cc947208d3684748ae633c469e711388&sc_lang=en&hash=E5873FE8A35EF4DE966C9A1E72C7931E",
+                                  "alt": "Dallas",
+                                  "width": "3840",
+                                  "height": "2160"
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "suppressedOffices": [],
+                        "vanityUrl": {
+                          "value": ""
+                        },
+                        "showPerpetualGraphic": {
+                          "value": true
+                        },
+                        "metaDescription": {
+                          "value": ""
+                        },
+                        "metaKeywords": {
+                          "value": ""
+                        },
+                        "metaSocialDescriptionOverride": {
+                          "value": ""
+                        },
+                        "metaSocialImageOverride": {
+                          "value": {}
+                        },
+                        "metaTitleTagOverride": {
+                          "value": ""
+                        },
+                        "noFollow": {
+                          "value": false
+                        },
+                        "noIndex": {
+                          "value": false
+                        },
+                        "priority": {
+                          "value": ""
+                        }
+                      },
+                      "hasContent": false
+                    }
+                  ],
+                  "page-section-nav": []
+                },
+                "hasContent": true
+              },
+              {
+                "uid": "ed041f18-78d7-4402-be93-9e0b6ae0b4d4",
+                "componentName": "BasicContentPageSection",
+                "dataSource": "{7C966D77-CFCA-4106-89D3-418AFCE838B1}",
+                "params": {},
+                "fields": {
+                  "header": {
+                    "value": "Experience"
+                  },
+                  "jumpLinkLabel": {
+                    "value": "Experience"
+                  }
+                },
+                "placeholders": {
+                  "page-section": [
+                    {
+                      "uid": "a29031d4-db0b-42e8-8065-5b817096c094",
+                      "componentName": "BasicContentRichTextWithReadMore",
+                      "dataSource": "{6D541181-DC20-4E15-B282-F06DD63E5111}",
+                      "params": {
+                        "role": "experience"
+                      },
+                      "fields": {
+                        "ctaButton": {
+                          "value": {
+                            "href": ""
+                          }
+                        },
+                        "header": {
+                          "value": "Representative Matters"
+                        },
+                        "readLessLabel": {
+                          "value": "Read Less"
+                        },
+                        "readMoreLabel": {
+                          "value": "Read More"
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "text": {
+                          "value": "<p>Zach&rsquo;s representative experience includes:</p>\n<p><span style=\"text-decoration: underline;\">Technology, Data, &amp; Digital Infrastructure</span></p>\n<ul>\n    <li>Mastercard in its US$2.65 billion acquisition of Recorded Future, a leading global threat intelligence company.  </li>\n    <li>United Airlines in connection with its strategic consumer collaboration with JetBlue Airways, including integrated loyalty and digital distribution platform arrangements. </li>\n    <li>Siris Capital Group, LLC and Stratus Technologies in the sale of Stratus to SMART Global Holdings, Inc., a provider of protected and autonomous computing solutions.</li>\n    <li>Northlane Capital Partners in the sale of PAR Excellence Systems, a provider of healthcare supply chain automation software and analytics solutions. </li>\n    <li>ZMC in its strategic investment in Resonate, a provider of AI-powered consumer data and intelligence platform technology.</li>\n    <li>ZMC in its strategic investment in Wpromote, an independent digital marketing agency. </li>\n    <li>MarketTime, LLC, a B2B commerce platform serving wholesale brands and retailers, in its majority investment by Hudson Hill Capital.</li>\n    <li>CASA Systems, Inc., a provider of broadband access and cloud software solutions, in its Chapter 11 restructuring proceedings and related sale process. </li>\n    <li>ICON Aircraft, Inc., a manufacturer of light-sport amphibious aircraft, in its Chapter 11 restructuring and related sale process. </li>\n</ul>\n<p><span style=\"text-decoration: underline;\">Media, Entertainment, &amp; Digital Content</span></p>\n<ul>\n    <li>Sponsor consortium comprised of DWS Group and Cutting Edge Group in the creation of a landmark joint venture with Warner Bros. Discovery covering nearly a century of music copyrights &mdash; one of the largest and highest-valued music rights transactions ever executed. </li>\n    <li>Audeze LLC, a designer and manufacturer of high-performance audio equipment and headphones, in its acquisition by Sony Interactive Entertainment LLC. </li>\n    <li>Immutable X in connection with the commercial arrangements for its partnership with Turner Sports, a subsidiary of WarnerMedia, relating to NFT-based digital collectibles and gaming integrations. </li>\n    <li>CTM Group, Inc., a portfolio company of Z Capital Group, in its acquisition of ScooterBug Best Lockers, a provider of mobility and locker solutions across major leisure and entertainment destinations.</li>\n</ul>\n<p><span style=\"text-decoration: underline;\">Life Science, Healthcare, &amp; Insurance</span></p>\n<ul>\n    <li>Radiology Partners and its subsidiary Mosaic Clinical Technologies in the acquisition of Cognita Imaging Inc., a developer of radiology-focused artificial intelligence and vision-language diagnostic models.</li>\n    <li>Incyte (NASDAQ: INCY) in its agreement to acquire Villaris Therapeutics, a biopharmaceutical company focused on novel antibody therapeutics. </li>\n    <li>Novant Health, Inc. in its approximately US$2.4 billion acquisition of three Tenet Healthcare hospitals and affiliated operations in South Carolina. </li>\n    <li>H.I.G. Growth Partners in the sale of Eruptr LLC, a healthcare-focused digital marketing company, to Amulet Capital Partners.</li>\n    <li>Zinnia in its strategic acquisition of Policygenius, a digital insurance marketplace. </li>\n    <li>Fleming Insurance Holdings (a portfolio company of Altamont Capital Partners) in its US$277 million acquisition of JRG Reinsurance Company, a specialty reinsurance platform.</li>\n    <li>BRP Group in its acquisition of Westwood Insurance Agency from QBE, a residential property insurance distribution business.</li>\n</ul>\n<p><span style=\"text-decoration: underline;\">Industrials, Advanced Manufacturing, &amp; Agriculture</span></p>\n<ul>\n    <li>IDEX Corporation in its US$1 billion acquisition of Mott Corporation, a manufacturer of precision filtration and flow control products. </li>\n    <li>IDEX Corporation in its definitive agreement to acquire Muon Group from Rivean Capital for EUR&euro;700 million, a micro-precision components manufacturer serving semiconductor and medical end markets. </li>\n    <li>Darling Ingredients Inc. in its US$1.1 billion acquisition of Valley Proteins, a renderer and recycler of animal by-products into sustainable ingredients and fuels. </li>\n</ul>"
+                        }
+                      },
+                      "hasContent": true
+                    }
+                  ],
+                  "page-section-nav": []
+                },
+                "hasContent": true
+              },
+              {
+                "uid": "6901f32e-6eda-483e-812e-6ae669c7e171",
+                "componentName": "BasicContentPageSection",
+                "dataSource": "{D1D5C15C-86AE-4C14-AC52-D833A73BED8C}",
+                "params": {},
+                "fields": {
+                  "header": {
+                    "value": "Community Involvement"
+                  },
+                  "jumpLinkLabel": {
+                    "value": "Community Involvement"
+                  }
+                },
+                "placeholders": {
+                  "page-section": [
+                    {
+                      "uid": "7f022fad-ecc0-4f78-94a6-2d38d08d8d6e",
+                      "componentName": "BasicContentRichTextWithReadMore",
+                      "dataSource": "{3D64306D-6A5D-4B8E-9816-80072B462EDF}",
+                      "params": {
+                        "role": "memberships"
+                      },
+                      "fields": {
+                        "ctaButton": {
+                          "value": {
+                            "href": ""
+                          }
+                        },
+                        "header": {
+                          "value": "Membership & Activities"
+                        },
+                        "readLessLabel": {
+                          "value": "Read Less"
+                        },
+                        "readMoreLabel": {
+                          "value": "Read More"
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "text": {
+                          "value": "<ul>\n    <li>American Bar Association</li>\n    <li>American Bar Association - Intellectual Property Law Section </li>\n    <li>Dallas Bar Association</li>\n</ul>"
+                        }
+                      },
+                      "hasContent": true
+                    },
+                    {
+                      "uid": "9130c058-4af6-4012-8a16-37dc31ff95ab",
+                      "componentName": "BasicContentRichTextWithReadMore",
+                      "dataSource": "{65178EA0-45E2-490C-913B-4FD2A9C11146}",
+                      "params": {
+                        "role": "pro-bono"
+                      },
+                      "fields": {
+                        "ctaButton": {
+                          "value": {
+                            "href": ""
+                          }
+                        },
+                        "header": {
+                          "value": "Pro Bono"
+                        },
+                        "readLessLabel": {
+                          "value": "Read Less"
+                        },
+                        "readMoreLabel": {
+                          "value": "Read More"
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "text": {
+                          "value": "<ul>\n    <li>Veterans Advocacy Project</li>\n</ul>"
+                        }
+                      },
+                      "hasContent": true
+                    }
+                  ],
+                  "page-section-nav": []
+                },
+                "hasContent": true
+              },
+              {
+                "uid": "03dddafe-b292-4d97-a974-e2edc9ac7db8",
+                "componentName": "BasicContentPageSection",
+                "dataSource": "{7417124D-8B6F-4679-A7E9-DB0441F5E0D0}",
+                "params": {},
+                "fields": {
+                  "header": {
+                    "value": "Credentials"
+                  },
+                  "jumpLinkLabel": {
+                    "value": "Credentials"
+                  }
+                },
+                "placeholders": {
+                  "page-section": [
+                    {
+                      "uid": "f0aa0b06-273e-4989-b64b-64f816557f7b",
+                      "componentName": "PeopleCourtAdmissions",
+                      "dataSource": "",
+                      "params": {},
+                      "placeholders": {
+                        "court-admissions": [
+                          {
+                            "uid": "0719c750-f6da-4618-bf67-b70e28dc907e",
+                            "componentName": "PeopleCourtAdmissionItem",
+                            "dataSource": "{8B23C414-F0F0-455B-B33B-62D6D04E6B98}",
+                            "params": {},
+                            "fields": {
+                              "court": {
+                                "id": "01b37172-208e-476e-bc09-243047d21440",
+                                "url": "/en/sitecore/content/global-content/courts/texas",
+                                "name": "Texas",
+                                "displayName": "Texas",
+                                "fields": {
+                                  "femaleAlternativeName": {
+                                    "value": ""
+                                  },
+                                  "name": {
+                                    "value": "Texas"
+                                  }
+                                }
+                              },
+                              "jurisdictionException": {
+                                "value": ""
+                              },
+                              "year": {
+                                "value": null
+                              },
+                              "courtName": "Texas"
+                            },
+                            "hasContent": true
+                          }
+                        ],
+                        "court-admissions-disclaimer": [
+                          {
+                            "uid": "1708c240-c235-4fe5-a24c-179af1cb371f",
+                            "componentName": "PeopleProfessionalDisclaimer",
+                            "dataSource": "",
+                            "params": {},
+                            "fields": {
+                              "admissionsOverride": {
+                                "value": ""
+                              },
+                              "customOrderCourts": {
+                                "value": false
+                              },
+                              "admissionsHeader": {
+                                "value": "Admissions & Certifications"
+                              },
+                              "backgroundImage": {
+                                "value": {}
+                              },
+                              "clerkshipsHeader": {
+                                "value": "Clerkships"
+                              },
+                              "clerkshipsOverride": {
+                                "value": ""
+                              },
+                              "customOrderClerkships": {
+                                "value": false
+                              },
+                              "hideClerkshipsFromBio": {
+                                "value": false
+                              },
+                              "customOrderEducation": {
+                                "value": false
+                              },
+                              "educationHeader": {
+                                "value": "Education"
+                              },
+                              "educationOverride": {
+                                "value": ""
+                              },
+                              "hideLevel": {
+                                "value": false
+                              },
+                              "level": {
+                                "id": "5da0a7e4-b64e-493f-883c-301e078540de",
+                                "url": "/en/sitecore/content/global-content/lawyer-levels/managing-associate",
+                                "name": "Managing Associate",
+                                "displayName": "Managing Associate",
+                                "fields": {
+                                  "name": {
+                                    "value": "Managing Associate"
+                                  }
+                                }
+                              },
+                              "customOrderLanguages": {
+                                "value": false
+                              },
+                              "hideLanguagesFromBio": {
+                                "value": false
+                              },
+                              "spokenLanguagesHeader": {
+                                "value": "Languages"
+                              },
+                              "spokenLanguagesOverride": {
+                                "value": ""
+                              },
+                              "services": [
+                                {
+                                  "id": "67ba48f9-2833-4d80-b337-30b443a248a6",
+                                  "url": "/en/services/emerging-companies-and-venture-capital",
+                                  "name": "Emerging Companies and Venture Capital",
+                                  "displayName": "Emerging Companies and Venture Capital",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Emerging Companies and Venture Capital"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "271c6106-454b-4938-afc8-57601d7ab9f6",
+                                  "url": "/en/services/ma",
+                                  "name": "MA",
+                                  "displayName": "MA",
+                                  "fields": {
+                                    "name": {
+                                      "value": "M&A"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "fef2e4b8-28a8-4878-b95a-0384c092b30f",
+                                  "url": "/en/services/technology-and-life-sciences-transactions",
+                                  "name": "Technology and Life Sciences Transactions",
+                                  "displayName": "Technology and Life Sciences Transactions",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Technology and Life Sciences Transactions"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "76eb9fb8-7c92-4f2b-9d0c-f0677893ce67",
+                                  "url": "/en/services/healthcare/digital-health-and-ai-technologies",
+                                  "name": "Digital Health and AI Technologies",
+                                  "displayName": "Digital Health and AI Technologies",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Digital Health and AI Technologies"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "229e047d-6604-4fe2-8274-7efb99941cee",
+                                  "url": "/en/services/technology-and-life-sciences-transactions/digital-media-and-entertainment",
+                                  "name": "Digital Media and Entertainment",
+                                  "displayName": "Digital Media and Entertainment",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Digital Media and Entertainment"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "e38d8a95-9c9e-4276-8437-9b75a79ca83f",
+                                  "url": "/en/services/product-liability-and-mass-torts/emerging-health-technology-and-products",
+                                  "name": "Emerging Health Technology and Products",
+                                  "displayName": "Emerging Health Technology and Products",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Emerging Health Technology and Products"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "925e9057-ce68-453a-931d-0e934a9f0577",
+                                  "url": "/en/services/technology-and-life-sciences-transactions/life-sciences-partnering-and-licensing-transactions",
+                                  "name": "Life Sciences Partnering and Licensing Transactions",
+                                  "displayName": "Life Sciences Partnering and Licensing Transactions",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Life Sciences Partnering and Licensing Transactions"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "b19cb69d-1826-4523-a52d-2e009d0d50c6",
+                                  "url": "/en/services/healthcare/life-sciences-transactions",
+                                  "name": "Life Sciences Transactions",
+                                  "displayName": "Life Sciences Transactions",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Life Sciences Transactions"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "367b3430-8e71-4230-a172-aaeef16b4a4b",
+                                  "url": "/en/services/healthcare/pre-commercial-life-sciences-companies",
+                                  "name": "Pre Commercial Life Sciences Companies",
+                                  "displayName": "Pre Commercial Life Sciences Companies",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Pre-Commercial Life Sciences Companies"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "09c3e628-86b9-48b5-882e-1515504e6c3f",
+                                  "url": "/en/services/real-estate/private-equity-and-joint-ventures",
+                                  "name": "Private Equity and Joint Ventures",
+                                  "displayName": "Private Equity and Joint Ventures",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Private Equity and Joint Ventures"
+                                    }
+                                  }
+                                }
+                              ],
+                              "customOrderServices": {
+                                "value": false
+                              },
+                              "ignorePeopleSoftServicesLoad": {
+                                "value": false
+                              },
+                              "practicesPreviewOverride": {
+                                "value": ""
+                              },
+                              "practicesPreview": [
+                                {
+                                  "id": "67ba48f9-2833-4d80-b337-30b443a248a6",
+                                  "url": "/en/services/emerging-companies-and-venture-capital",
+                                  "name": "Emerging Companies and Venture Capital",
+                                  "displayName": "Emerging Companies and Venture Capital",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Emerging Companies and Venture Capital"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "271c6106-454b-4938-afc8-57601d7ab9f6",
+                                  "url": "/en/services/ma",
+                                  "name": "MA",
+                                  "displayName": "MA",
+                                  "fields": {
+                                    "name": {
+                                      "value": "M&A"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "fef2e4b8-28a8-4878-b95a-0384c092b30f",
+                                  "url": "/en/services/technology-and-life-sciences-transactions",
+                                  "name": "Technology and Life Sciences Transactions",
+                                  "displayName": "Technology and Life Sciences Transactions",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Technology and Life Sciences Transactions"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "e71371cc-59b0-4d90-bc9c-64344d3abc00",
+                                  "url": "/en/services/commercial-litigation-and-disputes/art-law",
+                                  "name": "Art Law",
+                                  "displayName": "Art Law",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Art Law"
+                                    }
+                                  }
+                                }
+                              ],
+                              "blogs": [],
+                              "resources": [],
+                              "spokenLanguages": [],
+                              "bioBannerContent": {
+                                "value": ""
+                              },
+                              "bioBannerHeader": {
+                                "value": ""
+                              },
+                              "phone2": {
+                                "value": ""
+                              },
+                              "phone3": {
+                                "value": ""
+                              },
+                              "phone4": {
+                                "value": ""
+                              },
+                              "phone": {
+                                "value": "+1 214 969 3596"
+                              },
+                              "vCardShowMultipleOffices": {
+                                "value": false
+                              },
+                              "email": {
+                                "value": "zjohnston@sidley.com"
+                              },
+                              "mobilePhone": {
+                                "value": ""
+                              },
+                              "notAdmittedToPracticeDisclaimer": {
+                                "value": ""
+                              },
+                              "levelOverride": {
+                                "value": ""
+                              },
+                              "employeeId": {
+                                "value": "26348"
+                              },
+                              "englishNameForSearch": {
+                                "value": ""
+                              },
+                              "firstName": {
+                                "value": "Zach"
+                              },
+                              "suffix": {
+                                "value": ""
+                              },
+                              "lastName": {
+                                "value": "Johnston"
+                              },
+                              "maidenName": {
+                                "value": ""
+                              },
+                              "middleName": {
+                                "value": ""
+                              },
+                              "nameSynonyms": {
+                                "value": ""
+                              },
+                              "nickName": {
+                                "value": ""
+                              },
+                              "prefix": {
+                                "value": ""
+                              },
+                              "pronouns": {
+                                "value": ""
+                              },
+                              "photoConsent": {
+                                "value": true
+                              },
+                              "photo": {
+                                "value": {
+                                  "src": "/-/media/images/people/j/johnston-zach/lowresolutionimage/zjohnston.jpg?h=525&iar=0&w=375&rev=1723e09ee03b450c98d236f39432c94f&sc_lang=en&hash=FC09808969B661C6898BAAE534B50002",
+                                  "alt": "Johnston, Zach",
+                                  "width": "375",
+                                  "height": "525"
+                                }
+                              },
+                              "offices": [
+                                {
+                                  "id": "b89ee15f-c914-4e09-b3bc-07afd7c875d3",
+                                  "url": "/en/locations/offices/dallas",
+                                  "name": "Dallas",
+                                  "displayName": "Dallas",
+                                  "fields": {
+                                    "postalCode": {
+                                      "value": "75201"
+                                    },
+                                    "name": {
+                                      "value": "Dallas"
+                                    },
+                                    "stateorProvince": {
+                                      "id": "d53d8180-c45f-4027-92c9-9555afd4be1c",
+                                      "url": "/en/sitecore/content/global-content/states-and-provinces/texas",
+                                      "name": "Texas",
+                                      "displayName": "Texas",
+                                      "fields": {
+                                        "abbreviation": {
+                                          "value": "TX"
+                                        },
+                                        "name": {
+                                          "value": "Texas"
+                                        }
+                                      }
+                                    },
+                                    "phantomOffice": {
+                                      "value": false
+                                    },
+                                    "mapURL": {
+                                      "value": "https://www.google.com/maps/place/2323+Cedar+Springs+Rd,+Dallas,+TX+75201/@32.7964204,-96.8083374,748m/data=!3m2!1e3!4b1!4m6!3m5!1s0x864e9931092107a9:0xa207117235911799!8m2!3d32.7964204!4d-96.8057625!16s%2Fg%2F11sn_3p789?entry=ttu&g_ep=EgoyMDI2MDIyNS4wIKXMDSoASAFQAw%3D%3D"
+                                    },
+                                    "country": null,
+                                    "phoneNumber": {
+                                      "value": "+1 214 981 3300"
+                                    },
+                                    "city": {
+                                      "value": "Dallas"
+                                    },
+                                    "street": {
+                                      "value": "2323 Cedar Springs\r\nSuite 2600"
+                                    },
+                                    "photo": {
+                                      "value": {
+                                        "src": "/-/media/locations/office-top-images/mn5817_office_image_dallas.jpg?h=2160&iar=0&w=3840&rev=cc947208d3684748ae633c469e711388&sc_lang=en&hash=E5873FE8A35EF4DE966C9A1E72C7931E",
+                                        "alt": "Dallas",
+                                        "width": "3840",
+                                        "height": "2160"
+                                      }
+                                    }
+                                  }
+                                }
+                              ],
+                              "suppressedOffices": [],
+                              "vanityUrl": {
+                                "value": ""
+                              },
+                              "showPerpetualGraphic": {
+                                "value": true
+                              },
+                              "metaDescription": {
+                                "value": ""
+                              },
+                              "metaKeywords": {
+                                "value": ""
+                              },
+                              "metaSocialDescriptionOverride": {
+                                "value": ""
+                              },
+                              "metaSocialImageOverride": {
+                                "value": {}
+                              },
+                              "metaTitleTagOverride": {
+                                "value": ""
+                              },
+                              "noFollow": {
+                                "value": false
+                              },
+                              "noIndex": {
+                                "value": false
+                              },
+                              "priority": {
+                                "value": ""
+                              }
+                            },
+                            "hasContent": false
+                          }
+                        ]
+                      },
+                      "hasContent": true
+                    },
+                    {
+                      "uid": "b93ad72d-3288-4a3d-80c6-0610c6c1a856",
+                      "componentName": "PeopleEducation",
+                      "dataSource": "",
+                      "params": {},
+                      "placeholders": {
+                        "education": [
+                          {
+                            "uid": "da21f7f8-28b8-4f82-a54d-fb035008029d",
+                            "componentName": "PeopleEducationItem",
+                            "dataSource": "{3FBBEF4F-7D6C-4C97-9F8A-1602868668A7}",
+                            "params": {},
+                            "fields": {
+                              "concentration": {
+                                "value": ""
+                              },
+                              "degree": {
+                                "id": "b0afa82c-2ad5-48a8-88c4-4edfad9bf1ec",
+                                "url": "/en/sitecore/content/global-content/degrees/jd",
+                                "name": "JD",
+                                "displayName": "JD",
+                                "fields": {
+                                  "name": {
+                                    "value": "J.D."
+                                  }
+                                }
+                              },
+                              "educationType": {
+                                "id": "73b79682-3414-4e74-af72-57a45ea8d31c",
+                                "url": "/en/sitecore/content/global-content/education-types/legal-education",
+                                "name": "Legal Education",
+                                "displayName": "Legal Education",
+                                "fields": {
+                                  "name": {
+                                    "value": "Legal Education"
+                                  }
+                                }
+                              },
+                              "honorsText": {
+                                "value": "<i>cum laude</i>"
+                              },
+                              "honors": [
+                                {
+                                  "id": "d2f2daeb-933d-4410-a7c3-5423cf28731e",
+                                  "url": "/en/sitecore/content/global-content/honors/cum-laude",
+                                  "name": "cum laude",
+                                  "displayName": "cum laude",
+                                  "fields": {
+                                    "name": {
+                                      "value": "<i>cum laude</i>"
+                                    }
+                                  }
+                                }
+                              ],
+                              "school": {
+                                "id": "1a214d8a-f7c7-4586-b3c1-35d8d4521a4f",
+                                "url": "/en/sitecore/content/global-content/schools/depaul-university-college-of-law",
+                                "name": "DePaul University College of Law",
+                                "displayName": "DePaul University College of Law",
+                                "fields": {
+                                  "name": {
+                                    "value": "DePaul University College of Law"
+                                  }
+                                }
+                              },
+                              "showYear": {
+                                "value": true
+                              },
+                              "year": {
+                                "value": 2020
+                              }
+                            },
+                            "hasContent": true
+                          },
+                          {
+                            "uid": "8adc4fef-3f31-418f-9e67-0669ce5616d4",
+                            "componentName": "PeopleEducationItem",
+                            "dataSource": "{BD43908E-57A1-4568-8116-C7F0E0C6476D}",
+                            "params": {},
+                            "fields": {
+                              "concentration": {
+                                "value": ""
+                              },
+                              "degree": {
+                                "id": "cf86205c-2889-42ea-a29f-94538e1c884a",
+                                "url": "/en/sitecore/content/global-content/degrees/llm",
+                                "name": "LLM",
+                                "displayName": "LLM",
+                                "fields": {
+                                  "name": {
+                                    "value": "LL.M."
+                                  }
+                                }
+                              },
+                              "educationType": {
+                                "id": "73b79682-3414-4e74-af72-57a45ea8d31c",
+                                "url": "/en/sitecore/content/global-content/education-types/legal-education",
+                                "name": "Legal Education",
+                                "displayName": "Legal Education",
+                                "fields": {
+                                  "name": {
+                                    "value": "Legal Education"
+                                  }
+                                }
+                              },
+                              "honorsText": {
+                                "value": ""
+                              },
+                              "honors": [],
+                              "school": {
+                                "id": "1a214d8a-f7c7-4586-b3c1-35d8d4521a4f",
+                                "url": "/en/sitecore/content/global-content/schools/depaul-university-college-of-law",
+                                "name": "DePaul University College of Law",
+                                "displayName": "DePaul University College of Law",
+                                "fields": {
+                                  "name": {
+                                    "value": "DePaul University College of Law"
+                                  }
+                                }
+                              },
+                              "showYear": {
+                                "value": true
+                              },
+                              "year": {
+                                "value": 2020
+                              }
+                            },
+                            "hasContent": true
+                          },
+                          {
+                            "uid": "f84e46c2-ad2a-401f-a4ca-f14af545479b",
+                            "componentName": "PeopleEducationItem",
+                            "dataSource": "{D7E349E0-82EF-4B5B-BABE-8AB388909462}",
+                            "params": {},
+                            "fields": {
+                              "concentration": {
+                                "value": ""
+                              },
+                              "degree": {
+                                "id": "1d8e5e0c-fbce-4713-9f71-02de82c19889",
+                                "url": "/en/sitecore/content/global-content/degrees/bba",
+                                "name": "BBA",
+                                "displayName": "BBA",
+                                "fields": {
+                                  "name": {
+                                    "value": "B.B.A."
+                                  }
+                                }
+                              },
+                              "educationType": {
+                                "id": "b9b4a335-eba8-4fd7-8c3f-58981477ad52",
+                                "url": "/en/sitecore/content/global-content/education-types/undergraduate-education",
+                                "name": "Undergraduate Education",
+                                "displayName": "Undergraduate Education",
+                                "fields": {
+                                  "name": {
+                                    "value": "Undergraduate Education"
+                                  }
+                                }
+                              },
+                              "honorsText": {
+                                "value": ""
+                              },
+                              "honors": [],
+                              "school": {
+                                "id": "cb103e46-075a-4403-af7d-14f8a6428849",
+                                "url": "/en/sitecore/content/global-content/schools/texas-christian-university",
+                                "name": "Texas Christian University",
+                                "displayName": "Texas Christian University",
+                                "fields": {
+                                  "name": {
+                                    "value": "Texas Christian University"
+                                  }
+                                }
+                              },
+                              "showYear": {
+                                "value": true
+                              },
+                              "year": {
+                                "value": 2015
+                              }
+                            },
+                            "hasContent": true
+                          }
+                        ]
+                      },
+                      "hasContent": true
+                    },
+                    {
+                      "uid": "23df76eb-061c-4949-8c77-647c8d74b458",
+                      "componentName": "PeopleClerkships",
+                      "dataSource": "",
+                      "params": {},
+                      "placeholders": {
+                        "clerkships": []
+                      },
+                      "hasContent": false
+                    },
+                    {
+                      "uid": "c32921e1-21fe-4f29-9e7c-8af9bb684dcb",
+                      "componentName": "PeopleSpokenLanguages",
+                      "dataSource": "",
+                      "params": {},
+                      "fields": {
+                        "admissionsOverride": {
+                          "value": ""
+                        },
+                        "customOrderCourts": {
+                          "value": false
+                        },
+                        "admissionsHeader": {
+                          "value": "Admissions & Certifications"
+                        },
+                        "backgroundImage": {
+                          "value": {}
+                        },
+                        "clerkshipsHeader": {
+                          "value": "Clerkships"
+                        },
+                        "clerkshipsOverride": {
+                          "value": ""
+                        },
+                        "customOrderClerkships": {
+                          "value": false
+                        },
+                        "hideClerkshipsFromBio": {
+                          "value": false
+                        },
+                        "customOrderEducation": {
+                          "value": false
+                        },
+                        "educationHeader": {
+                          "value": "Education"
+                        },
+                        "educationOverride": {
+                          "value": ""
+                        },
+                        "hideLevel": {
+                          "value": false
+                        },
+                        "level": {
+                          "id": "5da0a7e4-b64e-493f-883c-301e078540de",
+                          "url": "/en/sitecore/content/global-content/lawyer-levels/managing-associate",
+                          "name": "Managing Associate",
+                          "displayName": "Managing Associate",
+                          "fields": {
+                            "name": {
+                              "value": "Managing Associate"
+                            }
+                          }
+                        },
+                        "customOrderLanguages": {
+                          "value": false
+                        },
+                        "hideLanguagesFromBio": {
+                          "value": false
+                        },
+                        "spokenLanguagesHeader": {
+                          "value": "Languages"
+                        },
+                        "spokenLanguagesOverride": {
+                          "value": ""
+                        },
+                        "services": [
+                          {
+                            "id": "67ba48f9-2833-4d80-b337-30b443a248a6",
+                            "url": "/en/services/emerging-companies-and-venture-capital",
+                            "name": "Emerging Companies and Venture Capital",
+                            "displayName": "Emerging Companies and Venture Capital",
+                            "fields": {
+                              "name": {
+                                "value": "Emerging Companies and Venture Capital"
+                              }
+                            }
+                          },
+                          {
+                            "id": "271c6106-454b-4938-afc8-57601d7ab9f6",
+                            "url": "/en/services/ma",
+                            "name": "MA",
+                            "displayName": "MA",
+                            "fields": {
+                              "name": {
+                                "value": "M&A"
+                              }
+                            }
+                          },
+                          {
+                            "id": "fef2e4b8-28a8-4878-b95a-0384c092b30f",
+                            "url": "/en/services/technology-and-life-sciences-transactions",
+                            "name": "Technology and Life Sciences Transactions",
+                            "displayName": "Technology and Life Sciences Transactions",
+                            "fields": {
+                              "name": {
+                                "value": "Technology and Life Sciences Transactions"
+                              }
+                            }
+                          },
+                          {
+                            "id": "76eb9fb8-7c92-4f2b-9d0c-f0677893ce67",
+                            "url": "/en/services/healthcare/digital-health-and-ai-technologies",
+                            "name": "Digital Health and AI Technologies",
+                            "displayName": "Digital Health and AI Technologies",
+                            "fields": {
+                              "name": {
+                                "value": "Digital Health and AI Technologies"
+                              }
+                            }
+                          },
+                          {
+                            "id": "229e047d-6604-4fe2-8274-7efb99941cee",
+                            "url": "/en/services/technology-and-life-sciences-transactions/digital-media-and-entertainment",
+                            "name": "Digital Media and Entertainment",
+                            "displayName": "Digital Media and Entertainment",
+                            "fields": {
+                              "name": {
+                                "value": "Digital Media and Entertainment"
+                              }
+                            }
+                          },
+                          {
+                            "id": "e38d8a95-9c9e-4276-8437-9b75a79ca83f",
+                            "url": "/en/services/product-liability-and-mass-torts/emerging-health-technology-and-products",
+                            "name": "Emerging Health Technology and Products",
+                            "displayName": "Emerging Health Technology and Products",
+                            "fields": {
+                              "name": {
+                                "value": "Emerging Health Technology and Products"
+                              }
+                            }
+                          },
+                          {
+                            "id": "925e9057-ce68-453a-931d-0e934a9f0577",
+                            "url": "/en/services/technology-and-life-sciences-transactions/life-sciences-partnering-and-licensing-transactions",
+                            "name": "Life Sciences Partnering and Licensing Transactions",
+                            "displayName": "Life Sciences Partnering and Licensing Transactions",
+                            "fields": {
+                              "name": {
+                                "value": "Life Sciences Partnering and Licensing Transactions"
+                              }
+                            }
+                          },
+                          {
+                            "id": "b19cb69d-1826-4523-a52d-2e009d0d50c6",
+                            "url": "/en/services/healthcare/life-sciences-transactions",
+                            "name": "Life Sciences Transactions",
+                            "displayName": "Life Sciences Transactions",
+                            "fields": {
+                              "name": {
+                                "value": "Life Sciences Transactions"
+                              }
+                            }
+                          },
+                          {
+                            "id": "367b3430-8e71-4230-a172-aaeef16b4a4b",
+                            "url": "/en/services/healthcare/pre-commercial-life-sciences-companies",
+                            "name": "Pre Commercial Life Sciences Companies",
+                            "displayName": "Pre Commercial Life Sciences Companies",
+                            "fields": {
+                              "name": {
+                                "value": "Pre-Commercial Life Sciences Companies"
+                              }
+                            }
+                          },
+                          {
+                            "id": "09c3e628-86b9-48b5-882e-1515504e6c3f",
+                            "url": "/en/services/real-estate/private-equity-and-joint-ventures",
+                            "name": "Private Equity and Joint Ventures",
+                            "displayName": "Private Equity and Joint Ventures",
+                            "fields": {
+                              "name": {
+                                "value": "Private Equity and Joint Ventures"
+                              }
+                            }
+                          }
+                        ],
+                        "customOrderServices": {
+                          "value": false
+                        },
+                        "ignorePeopleSoftServicesLoad": {
+                          "value": false
+                        },
+                        "practicesPreviewOverride": {
+                          "value": ""
+                        },
+                        "practicesPreview": [
+                          {
+                            "id": "67ba48f9-2833-4d80-b337-30b443a248a6",
+                            "url": "/en/services/emerging-companies-and-venture-capital",
+                            "name": "Emerging Companies and Venture Capital",
+                            "displayName": "Emerging Companies and Venture Capital",
+                            "fields": {
+                              "name": {
+                                "value": "Emerging Companies and Venture Capital"
+                              }
+                            }
+                          },
+                          {
+                            "id": "271c6106-454b-4938-afc8-57601d7ab9f6",
+                            "url": "/en/services/ma",
+                            "name": "MA",
+                            "displayName": "MA",
+                            "fields": {
+                              "name": {
+                                "value": "M&A"
+                              }
+                            }
+                          },
+                          {
+                            "id": "fef2e4b8-28a8-4878-b95a-0384c092b30f",
+                            "url": "/en/services/technology-and-life-sciences-transactions",
+                            "name": "Technology and Life Sciences Transactions",
+                            "displayName": "Technology and Life Sciences Transactions",
+                            "fields": {
+                              "name": {
+                                "value": "Technology and Life Sciences Transactions"
+                              }
+                            }
+                          },
+                          {
+                            "id": "e71371cc-59b0-4d90-bc9c-64344d3abc00",
+                            "url": "/en/services/commercial-litigation-and-disputes/art-law",
+                            "name": "Art Law",
+                            "displayName": "Art Law",
+                            "fields": {
+                              "name": {
+                                "value": "Art Law"
+                              }
+                            }
+                          }
+                        ],
+                        "blogs": [],
+                        "resources": [],
+                        "spokenLanguages": [],
+                        "bioBannerContent": {
+                          "value": ""
+                        },
+                        "bioBannerHeader": {
+                          "value": ""
+                        },
+                        "phone2": {
+                          "value": ""
+                        },
+                        "phone3": {
+                          "value": ""
+                        },
+                        "phone4": {
+                          "value": ""
+                        },
+                        "phone": {
+                          "value": "+1 214 969 3596"
+                        },
+                        "vCardShowMultipleOffices": {
+                          "value": false
+                        },
+                        "email": {
+                          "value": "zjohnston@sidley.com"
+                        },
+                        "mobilePhone": {
+                          "value": ""
+                        },
+                        "notAdmittedToPracticeDisclaimer": {
+                          "value": ""
+                        },
+                        "levelOverride": {
+                          "value": ""
+                        },
+                        "employeeId": {
+                          "value": "26348"
+                        },
+                        "englishNameForSearch": {
+                          "value": ""
+                        },
+                        "firstName": {
+                          "value": "Zach"
+                        },
+                        "suffix": {
+                          "value": ""
+                        },
+                        "lastName": {
+                          "value": "Johnston"
+                        },
+                        "maidenName": {
+                          "value": ""
+                        },
+                        "middleName": {
+                          "value": ""
+                        },
+                        "nameSynonyms": {
+                          "value": ""
+                        },
+                        "nickName": {
+                          "value": ""
+                        },
+                        "prefix": {
+                          "value": ""
+                        },
+                        "pronouns": {
+                          "value": ""
+                        },
+                        "photoConsent": {
+                          "value": true
+                        },
+                        "photo": {
+                          "value": {
+                            "src": "/-/media/images/people/j/johnston-zach/lowresolutionimage/zjohnston.jpg?h=525&iar=0&w=375&rev=1723e09ee03b450c98d236f39432c94f&sc_lang=en&hash=FC09808969B661C6898BAAE534B50002",
+                            "alt": "Johnston, Zach",
+                            "width": "375",
+                            "height": "525"
+                          }
+                        },
+                        "offices": [
+                          {
+                            "id": "b89ee15f-c914-4e09-b3bc-07afd7c875d3",
+                            "url": "/en/locations/offices/dallas",
+                            "name": "Dallas",
+                            "displayName": "Dallas",
+                            "fields": {
+                              "postalCode": {
+                                "value": "75201"
+                              },
+                              "name": {
+                                "value": "Dallas"
+                              },
+                              "stateorProvince": {
+                                "id": "d53d8180-c45f-4027-92c9-9555afd4be1c",
+                                "url": "/en/sitecore/content/global-content/states-and-provinces/texas",
+                                "name": "Texas",
+                                "displayName": "Texas",
+                                "fields": {
+                                  "abbreviation": {
+                                    "value": "TX"
+                                  },
+                                  "name": {
+                                    "value": "Texas"
+                                  }
+                                }
+                              },
+                              "phantomOffice": {
+                                "value": false
+                              },
+                              "mapURL": {
+                                "value": "https://www.google.com/maps/place/2323+Cedar+Springs+Rd,+Dallas,+TX+75201/@32.7964204,-96.8083374,748m/data=!3m2!1e3!4b1!4m6!3m5!1s0x864e9931092107a9:0xa207117235911799!8m2!3d32.7964204!4d-96.8057625!16s%2Fg%2F11sn_3p789?entry=ttu&g_ep=EgoyMDI2MDIyNS4wIKXMDSoASAFQAw%3D%3D"
+                              },
+                              "country": null,
+                              "phoneNumber": {
+                                "value": "+1 214 981 3300"
+                              },
+                              "city": {
+                                "value": "Dallas"
+                              },
+                              "street": {
+                                "value": "2323 Cedar Springs\r\nSuite 2600"
+                              },
+                              "photo": {
+                                "value": {
+                                  "src": "/-/media/locations/office-top-images/mn5817_office_image_dallas.jpg?h=2160&iar=0&w=3840&rev=cc947208d3684748ae633c469e711388&sc_lang=en&hash=E5873FE8A35EF4DE966C9A1E72C7931E",
+                                  "alt": "Dallas",
+                                  "width": "3840",
+                                  "height": "2160"
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "suppressedOffices": [],
+                        "vanityUrl": {
+                          "value": ""
+                        },
+                        "showPerpetualGraphic": {
+                          "value": true
+                        },
+                        "metaDescription": {
+                          "value": ""
+                        },
+                        "metaKeywords": {
+                          "value": ""
+                        },
+                        "metaSocialDescriptionOverride": {
+                          "value": ""
+                        },
+                        "metaSocialImageOverride": {
+                          "value": {}
+                        },
+                        "metaTitleTagOverride": {
+                          "value": ""
+                        },
+                        "noFollow": {
+                          "value": false
+                        },
+                        "noIndex": {
+                          "value": false
+                        },
+                        "priority": {
+                          "value": ""
+                        }
+                      },
+                      "hasContent": false
+                    }
+                  ],
+                  "page-section-nav": []
+                },
+                "hasContent": true
+              },
+              {
+                "uid": "f72eda6d-3ebd-4f8d-b5eb-ff18a192f294",
+                "componentName": "InsightsRelatedResources",
+                "dataSource": "{B179BD39-1ED9-43F1-A424-8B0E565D9BEC}",
+                "params": {},
+                "fields": {
+                  "readMoreThreshold": {
+                    "value": 6
+                  },
+                  "jumpLinkLabel": {
+                    "value": ""
+                  },
+                  "header": {
+                    "value": "Related Resources"
+                  },
+                  "resources": []
+                }
+              },
+              {
+                "uid": "2445f461-f860-4ee0-bec0-a06b941912c4",
+                "componentName": "InsightsRelatedBlogs",
+                "dataSource": "{3B3EB39C-5FCA-4843-8003-667B4C8DE62C}",
+                "params": {},
+                "fields": {
+                  "readMoreThreshold": {
+                    "value": 6
+                  },
+                  "jumpLinkLabel": {
+                    "value": ""
+                  },
+                  "header": {
+                    "value": "Related Blogs"
+                  }
+                }
+              },
+              {
+                "uid": "66fdff91-eb6e-4f38-bfbe-e75080170de1",
+                "componentName": "ServicesRelatedServices",
+                "dataSource": "{70BF1DB6-1CCB-4BCB-9861-199A411861C6}",
+                "params": {},
+                "fields": {
+                  "jumpLinkLabel": {
+                    "value": "Related Capabilities"
+                  },
+                  "readMoreThreshold": {
+                    "value": 100
+                  },
+                  "header": {
+                    "value": "Capabilities"
+                  }
+                }
+              },
+              {
+                "uid": "8a02d72a-42e0-4b40-a76d-26367a4f1c31",
+                "componentName": "InsightsLeftNavigationNewsInsights",
+                "dataSource": "{526F49D9-B9F8-48E0-9CA3-5DB6625E63A1}",
+                "params": {},
+                "fields": {
+                  "jumpLinkLabel": {
+                    "value": "News & Insights"
+                  },
+                  "header": {
+                    "value": "News & Insights"
+                  }
+                },
+                "placeholders": {
+                  "left-navigation-news-insights-tabs": [
+                    {
+                      "uid": "011a92b5-97cf-4d15-8873-f38fa15eb5ff",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{84C73D33-330F-4D3D-84B4-EF711736A3A2}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "a1490a5f-7dfd-42d0-aa83-0cefcc2337f1",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/blogs",
+                          "name": "Blogs",
+                          "displayName": "Blogs",
+                          "fields": {
+                            "name": {
+                              "value": "Blogs"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "templateIds": [
+                            "5dbc7257-7cca-433c-a643-3fcdc90c18db"
+                          ],
+                          "associations": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "take": 4,
+                          "excludedItemIds": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [
+                                {
+                                  "text": "Biotechnology",
+                                  "value": "{7646AB5F-F49D-44BC-B331-54DE5201F95D}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Digital Health and AI Technologies",
+                                  "value": "{76EB9FB8-7C92-4F2B-9D0C-F0677893CE67}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Global Life Sciences",
+                                  "value": "{A7218D56-40DC-4EFC-BFE5-D1501ED3CF45}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Healthcare Transactions",
+                                  "value": "{F2D2C557-8760-4802-9390-8CE9141A76B1}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Life Sciences Transactions",
+                                  "value": "{B19CB69D-1826-4523-A52D-2E009D0D50C6}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Medtech and Medical Devices: Healthcare, Patent Litigation, and Product Liability",
+                                  "value": "{CB69DF2D-A91E-4491-BD82-0364264A041E}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Pharmaceuticals",
+                                  "value": "{1F13FFD6-AED5-477E-9C6E-4A0735763F6F}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Pre-Commercial Life Sciences Companies",
+                                  "value": "{367B3430-8E71-4230-A172-AAEEF16B4A4B}",
+                                  "count": 1
+                                }
+                              ],
+                              "types": [
+                                {
+                                  "text": "Blogs",
+                                  "value": "{B90DEE1A-3018-477F-B281-BA2CC45161CD}",
+                                  "count": 1
+                                }
+                              ]
+                            },
+                            "totalFound": 1,
+                            "results": [
+                              {
+                                "title": "AI Collaborations – From Strategic License to Strategic Acquisition",
+                                "tag": "GoodLifeSci",
+                                "contentType": "Blogs",
+                                "shortDescription": "",
+                                "date": "June 15, 2026",
+                                "displayDate": "",
+                                "image": "/-/media/images/random-images/blogs/mn-27801_22_cardbackground_1100x1020.jpg?rev=9f012ab7a47d488b8428d005557c5d43&hash=E2AE20C4F4DD9C5649DE42F07159ADCA",
+                                "url": "https://goodlifesci.sidley.com/2026/06/15/ai-collaborations-from-strategic-license-to-strategic-acquisition/",
+                                "isExternal": true,
+                                "hasAttachment": false
+                              }
+                            ]
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "fddc25fb-2d2d-45c9-a6cb-230c6f4b92a9",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{3AF9F18D-52C5-4704-B7CE-C358C03D1874}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "79d17545-d78d-484f-b37f-fa3c0b52033b",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/publications",
+                          "name": "Publications",
+                          "displayName": "Publications",
+                          "fields": {
+                            "name": {
+                              "value": "Publications"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": "<ul>\n    <li><a rel=\"noopener noreferrer\" href=\"https://www.sidley.com/en/insights/newsupdates/2026/07/legal-implications-in-ai-development-and-deployment-training-data-and-grounding-data\" target=\"_blank\">Co-author, &ldquo;Legal Implications in AI Development and Deployment: Training Data and Grounding Data,&rdquo; Sidley Update, July 9, 2026.</a></li>\n    <li><a rel=\"noopener noreferrer\" href=\"https://www.sidley.com/en/insights/newsupdates/2026/06/ai-collaborations-from-strategic-license-to-strategic-acquisition\" target=\"_blank\">Co-author, &ldquo;AI Collaborations &ndash; From Strategic License to Strategic Acquisition,&rdquo; Sidley Update, June 10, 2026.</a></li>\n    <li>Author, &ldquo;Commodity Futures Trading Comm&rsquo;n v. McDonnell, 287 F. Supp. 3d 213 (E.D.N.Y. 2018),&rdquo; <em>DePaul Journal of Art, Technology &amp; Intellectual Property Law</em>, Volume 29, Issue 1, Fall 2018.</li>\n</ul>"
+                        },
+                        "pinnedNewsandInsights": [],
+                        "search": {
+                          "label": "",
+                          "textOverride": "<ul>\n    <li><a rel=\"noopener noreferrer\" href=\"https://www.sidley.com/en/insights/newsupdates/2026/07/legal-implications-in-ai-development-and-deployment-training-data-and-grounding-data\" target=\"_blank\">Co-author, &ldquo;Legal Implications in AI Development and Deployment: Training Data and Grounding Data,&rdquo; Sidley Update, July 9, 2026.</a></li>\n    <li><a rel=\"noopener noreferrer\" href=\"https://www.sidley.com/en/insights/newsupdates/2026/06/ai-collaborations-from-strategic-license-to-strategic-acquisition\" target=\"_blank\">Co-author, &ldquo;AI Collaborations &ndash; From Strategic License to Strategic Acquisition,&rdquo; Sidley Update, June 10, 2026.</a></li>\n    <li>Author, &ldquo;Commodity Futures Trading Comm&rsquo;n v. McDonnell, 287 F. Supp. 3d 213 (E.D.N.Y. 2018),&rdquo; <em>DePaul Journal of Art, Technology &amp; Intellectual Property Law</em>, Volume 29, Issue 1, Fall 2018.</li>\n</ul>"
+                        }
+                      }
+                    },
+                    {
+                      "uid": "7baa1c42-1aee-4795-a6aa-5d725fbd9763",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{4653694E-D9C0-4500-868F-39C91C91E82C}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "1f5d98ad-b624-48b0-8ff8-7c6658ac0726",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/events",
+                          "name": "Events",
+                          "displayName": "Events",
+                          "fields": {
+                            "name": {
+                              "value": "Events"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "758707cc-118c-466a-9250-96953f45fa64"
+                          ],
+                          "take": 4,
+                          "excludedItemIds": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": []
+                            },
+                            "totalFound": 0,
+                            "results": []
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "2c41656a-9817-41c1-b903-11fe24931c87",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{86F9D4F0-5EE8-41F4-B562-6B345EEEF94F}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "9a7cabf9-2295-4b4f-8b78-e98ec00682b4",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/news",
+                          "name": "News",
+                          "displayName": "News",
+                          "fields": {
+                            "name": {
+                              "value": "News"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "294731d4-1034-4ac5-a33b-de8fc58d6711",
+                            "18b15b25-0b54-4b6f-8f78-88dd225cebe2"
+                          ],
+                          "take": 4,
+                          "excludedItemIds": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [
+                                {
+                                  "text": "Antitrust and Competition",
+                                  "value": "{CEEA6AAD-D42F-48B4-8564-F77BE70CF8E5}",
+                                  "count": 8
+                                },
+                                {
+                                  "text": "Aviation and Airlines",
+                                  "value": "{7DDA2132-21F6-4CE6-BCA4-426ABB9AD594}",
+                                  "count": 2
+                                },
+                                {
+                                  "text": "Banking, Payments and Fintech",
+                                  "value": "{A49BC775-6804-427C-8B58-1B369D4B44E0}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Beauty & Wellness",
+                                  "value": "{D6061D65-89F8-4C53-BC02-DB5186FFF50F}",
+                                  "count": 2
+                                },
+                                {
+                                  "text": "Capital Markets",
+                                  "value": "{0F7F5309-72BA-4744-A174-E6ABEFDB7471}",
+                                  "count": 6
+                                },
+                                {
+                                  "text": "Commercial Litigation and Disputes",
+                                  "value": "{02D8D898-8960-481D-B3B6-3CDF7C027742}",
+                                  "count": 6
+                                },
+                                {
+                                  "text": "Consumer Class Actions",
+                                  "value": "{16E7763C-61EB-460D-A6FC-1A4F886A84A4}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Employee Benefits and Executive Compensation",
+                                  "value": "{D60D78C7-F8C3-4A0D-B87C-0730F452D142}",
+                                  "count": 11
+                                },
+                                {
+                                  "text": "Energy",
+                                  "value": "{259EB520-23C9-4E6E-B04A-98544695AABA}",
+                                  "count": 2
+                                },
+                                {
+                                  "text": "Entertainment, Sports and Media",
+                                  "value": "{1623A04F-03BC-4EF6-BF95-2F53FA507C90}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Environmental, Health, and Safety",
+                                  "value": "{A9A0FFE5-BA57-453A-8F50-E01C8C7F3D7C}",
+                                  "count": 5
+                                },
+                                {
+                                  "text": "ERISA Litigation",
+                                  "value": "{101801DC-ABB6-4675-B418-59FE33FC3314}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Financial Institutions",
+                                  "value": "{F97199A6-46C3-40E2-A216-EAD9FA9C73CD}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Food, Drug and Medical Device",
+                                  "value": "{C52691B2-6065-4625-9290-A1E38D43D3FD}",
+                                  "count": 6
+                                },
+                                {
+                                  "text": "Global Arbitration, Trade and Advocacy",
+                                  "value": "{D88C26D4-9F6C-4C44-908D-C941E1194E5D}",
+                                  "count": 5
+                                },
+                                {
+                                  "text": "Global Finance",
+                                  "value": "{EF6C6B5A-EDF3-4D53-980D-8277A119575F}",
+                                  "count": 10
+                                },
+                                {
+                                  "text": "Global Life Sciences",
+                                  "value": "{A7218D56-40DC-4EFC-BFE5-D1501ED3CF45}",
+                                  "count": 3
+                                },
+                                {
+                                  "text": "Healthcare",
+                                  "value": "{8B2A0A68-60B2-4BEB-86FC-0D1A56A75A08}",
+                                  "count": 4
+                                },
+                                {
+                                  "text": "Healthcare Transactions",
+                                  "value": "{F2D2C557-8760-4802-9390-8CE9141A76B1}",
+                                  "count": 2
+                                },
+                                {
+                                  "text": "Insurance",
+                                  "value": "{AD09778A-3811-4CDC-9078-017EB54CC8E5}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Investment Funds",
+                                  "value": "{91A128B8-81F4-424F-91E1-71A5C3849EC5}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "IP Litigation",
+                                  "value": "{636FCBB8-D3D4-4DBE-9C74-BBEF4D9736E3}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Labor, Employment and Immigration",
+                                  "value": "{F737B5AA-922F-47FC-8313-A9BDB2334E6E}",
+                                  "count": 10
+                                },
+                                {
+                                  "text": "M&A",
+                                  "value": "{271C6106-454B-4938-AFC8-57601D7AB9F6}",
+                                  "count": 16
+                                },
+                                {
+                                  "text": "Master Limited Partnerships",
+                                  "value": "{7BEF43B4-03A6-418F-85A0-75A9C3B9122C}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Midstream Oil and Natural Gas Pipelines",
+                                  "value": "{23B198CE-4A08-4756-9601-7C1316ACC661}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "Privacy and Cybersecurity",
+                                  "value": "{7D617F80-46AD-42DE-BAC7-0565D92C8122}",
+                                  "count": 8
+                                },
+                                {
+                                  "text": "Private Equity",
+                                  "value": "{1147AC4A-A3F1-4AF7-A26D-59FFAB2F430B}",
+                                  "count": 12
+                                },
+                                {
+                                  "text": "Real Estate",
+                                  "value": "{D464BF34-49CA-4DE7-918B-04BFECFDB772}",
+                                  "count": 4
+                                },
+                                {
+                                  "text": "Restructuring",
+                                  "value": "{6B8D556F-CE6B-4BB8-80A6-D229885BE8D6}",
+                                  "count": 3
+                                },
+                                {
+                                  "text": "Securities and Shareholder Litigation",
+                                  "value": "{395351E6-2B44-495D-93F4-09F5FF82B28F}",
+                                  "count": 2
+                                },
+                                {
+                                  "text": "Securities Enforcement and Regulatory",
+                                  "value": "{25DB196F-ECAF-42A1-BA6C-1F0408BA8BAF}",
+                                  "count": 2
+                                },
+                                {
+                                  "text": "Tax",
+                                  "value": "{AB13C57A-4138-4D8C-9448-95856B0B8B25}",
+                                  "count": 11
+                                },
+                                {
+                                  "text": "Technology",
+                                  "value": "{FCC01224-8D18-4E98-90D9-74785BF302BF}",
+                                  "count": 6
+                                },
+                                {
+                                  "text": "Technology and Life Sciences Transactions",
+                                  "value": "{FEF2E4B8-28A8-4878-B95A-0384C092B30F}",
+                                  "count": 11
+                                },
+                                {
+                                  "text": "Transportation",
+                                  "value": "{B439AAA7-4CEB-4337-82DD-4748616B8E75}",
+                                  "count": 1
+                                },
+                                {
+                                  "text": "White Collar Defense and Investigations",
+                                  "value": "{83C93A1D-07B8-4C81-BF10-2EF4FBA96941}",
+                                  "count": 3
+                                }
+                              ],
+                              "types": [
+                                {
+                                  "text": "Announcements",
+                                  "value": "{18B15B25-0B54-4B6F-8F78-88DD225CEBE2}",
+                                  "count": 17,
+                                  "selected": true
+                                }
+                              ]
+                            },
+                            "totalFound": 17,
+                            "results": [
+                              {
+                                "title": "Sidley Represents Electronics for Imaging in Its Combination With Agfa’s Digital Printing Solutions Business",
+                                "tag": "Announcements",
+                                "contentType": "Announcements",
+                                "shortDescription": "",
+                                "date": "September 28, 2026",
+                                "displayDate": "September 28, 2026",
+                                "image": "/-/media/images/random-images/news/mn-27801_23_cardbackground_1100x1020.jpg?rev=32ade86710084e7a93f357d584fea449&hash=DE0F9D2BBA563BA4D870ECA701264D7D",
+                                "url": "/en/newslanding/newsannouncements/2026/09/sidley-represents-electronics-for-imaging",
+                                "isExternal": false,
+                                "hasAttachment": false
+                              },
+                              {
+                                "title": "Sidley Represents Bio-Techne in Its US$11.3 Billion Acquisition by Merck KGaA",
+                                "tag": "Announcements",
+                                "contentType": "Announcements",
+                                "shortDescription": "",
+                                "date": "June 25, 2026",
+                                "displayDate": "June 25, 2026",
+                                "image": "/-/media/images/random-images/news/mn-27801_24_cardbackground_1100x1020.jpg?rev=955c9035a724401aa04cd7c1b4f975af&hash=8AA943A1B47F5E8C3834B9036A179B00",
+                                "url": "/en/newslanding/newsannouncements/2026/06/sidley-represents-bio-techne-in-its-acquisition-by-merck-kgaa",
+                                "isExternal": false,
+                                "hasAttachment": false
+                              },
+                              {
+                                "title": "Sidley Represents Tractor Supply Company in Acquisition of VIP Petcare",
+                                "tag": "Announcements",
+                                "contentType": "Announcements",
+                                "shortDescription": "",
+                                "date": "May 28, 2026",
+                                "displayDate": "May 28, 2026",
+                                "image": "/-/media/images/random-images/news/mn-27801_25_cardbackground_1100x1020.jpg?rev=1a2b4791b82d429bba6485cf5217a30e&hash=E1670BE7574ED117C0B65B4D03B0E50E",
+                                "url": "/en/newslanding/newsannouncements/2026/05/sidley-represents-tractor-supply-company-in-acquisition-of-vip-petcare",
+                                "isExternal": false,
+                                "hasAttachment": false
+                              },
+                              {
+                                "title": "Sidley Represents Salt & Stone in Majority Stake Acquisition by Advent",
+                                "tag": "Announcements",
+                                "contentType": "Announcements",
+                                "shortDescription": "",
+                                "date": "March 24, 2026",
+                                "displayDate": "March 24, 2026",
+                                "image": "/-/media/images/random-images/news/mn-27801_26_cardbackground_1100x1020.jpg?rev=1f55e73f03ef4035b94d7e8e9b25cdbd&hash=70F36C37AD01A12679EE80E1D6742B22",
+                                "url": "/en/newslanding/newsannouncements/2026/03/sidley-represents-salt-stone-in-majority-stake-acquisition-by-advent",
+                                "isExternal": false,
+                                "hasAttachment": false
+                              }
+                            ]
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "89e9452c-ca92-46f0-8034-159b4432698c",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{C7501A12-BBE0-4416-940D-59CD9202E22E}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "da8fd2b3-fdc2-4322-9910-56e85b310f3b",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/accolades",
+                          "name": "Accolades",
+                          "displayName": "Accolades",
+                          "fields": {
+                            "name": {
+                              "value": "Accolades"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "c4f89bec-eb3d-49a6-b32e-ff4460e33fe5"
+                          ],
+                          "take": 4,
+                          "includeIndividualAchievements": true,
+                          "excludedItemIds": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": []
+                            },
+                            "totalFound": 0,
+                            "results": []
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "21f68f22-db76-49fc-be87-a7f438dd992a",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{9237CCC8-1080-4350-BAE3-421C1E5086C4}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "7dcf768f-ea74-47e8-b776-cbbce60a61c8",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/stories",
+                          "name": "Stories",
+                          "displayName": "Stories",
+                          "fields": {
+                            "name": {
+                              "value": "Stories"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "d98c6d34-5a0e-47f4-a03b-59913650e73d"
+                          ],
+                          "take": 4,
+                          "excludedItemIds": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": [
+                                {
+                                  "text": "Stories",
+                                  "value": "{D98C6D34-5A0E-47F4-A03B-59913650E73D}",
+                                  "count": 1,
+                                  "selected": true
+                                }
+                              ]
+                            },
+                            "totalFound": 1,
+                            "results": [
+                              {
+                                "title": "Sidley’s Emerging Enterprises Pro Bono Program Helps Agribusiness Client Scale its Business Under the U.N. Global Environment Facility",
+                                "tag": "Stories",
+                                "contentType": "Stories",
+                                "shortDescription": "",
+                                "date": "January 25, 2023",
+                                "displayDate": "",
+                                "url": "/en/insights/ourstorieslanding/sidley-emerging-enterprises-pro-bono-program-helps-agribusiness-client-scale-its-business",
+                                "isExternal": false,
+                                "hasAttachment": false
+                              }
+                            ]
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "f02a4e6b-4ad3-43b8-b1cd-9fa39c14e885",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{458FD1B6-817A-4013-BB3F-12800202ED0A}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "1555e634-85c0-4493-a93d-a9605e7d1fdb",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/media",
+                          "name": "Media",
+                          "displayName": "Media",
+                          "fields": {
+                            "name": {
+                              "value": "Media"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "4ba34966-f1f0-4e25-a947-b767976e430d",
+                            "3bf1265d-e9e0-47ee-93da-c2ad9b2f72e6"
+                          ],
+                          "take": 4,
+                          "excludedItemIds": [
+                            "913f7c60-d441-44af-9ee9-8d43112f4cfd"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": []
+                            },
+                            "totalFound": 0,
+                            "results": []
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "page-footer": [
+              {
+                "uid": "48069469-fb5a-453e-a0f0-3087bacb93de",
+                "componentName": "NavigationPdfFooterDisclaimer",
+                "dataSource": "{253FB635-CB42-4558-A390-4F2CF91FDCA2}",
+                "params": {},
+                "fields": {
+                  "description": {
+                    "value": ""
+                  }
+                }
+              },
+              {
+                "uid": "d3c3d9bf-6241-432b-bf0d-fdfa38c1553a",
+                "componentName": "NavigationEmailDisclaimer",
+                "dataSource": "{55944DF0-F6F7-4CC4-9954-552CE2AFCEFE}",
+                "params": {},
+                "fields": {
+                  "acceptButtonLabel": {
+                    "value": "Accept"
+                  },
+                  "declineButtonLabel": {
+                    "value": "Cancel"
+                  },
+                  "description": {
+                    "value": "<p>No Legal Advice or Lawyer-Client Relationship: Please do not send us confidential information until you speak with one of our lawyers and receive our authorization to send that information to us. Providing information to the Firm via email links on this Web site or otherwise will not create a lawyer-client relationship in the absence of an express agreement by the Firm to create such a relationship, and will not prevent the Firm from representing someone else in connection with the matter in question or a related matter, and will not obligate us to keep such information confidential.</p>\n<p>By sending us an email, you confirm you read and understood this disclaimer.</p>\n<p>Please see our Privacy Policy for information on how we may use any personal information that you provide to us.</p>"
+                  },
+                  "headline": {
+                    "value": "Email Disclaimer"
+                  }
+                }
+              }
+            ],
+            "footer": [
+              {
+                "uid": "df8a1b32-c76e-4f05-a395-b54e3a18525b",
+                "componentName": "NavigationFooter",
+                "dataSource": "{9C5D669B-567C-4624-BF9D-1E8257C0D34A}",
+                "params": {},
+                "fields": {
+                  "copyrightText": {
+                    "value": "©2026 Sidley Austin LLP"
+                  },
+                  "logo": {
+                    "value": {
+                      "src": "/-/media/images/logo/sidley-logo-white.svg?iar=0&rev=37d47eaad4f843ce8e6de37431740847&hash=ED7EE9A724F5E8E96DB7B045443F7E8F",
+                      "alt": "Sidley"
+                    }
+                  },
+                  "description": {
+                    "value": ""
+                  },
+                  "headline": {
+                    "value": "Keep up to date with Sidley"
+                  },
+                  "signupLinkText": {
+                    "value": "Sign Up"
+                  },
+                  "signupLinkUrl": {
+                    "value": {
+                      "href": "https://sites-sidley.vuturevx.com/9/18/landing-pages/subscribe-form-website.asp",
+                      "linktype": "external",
+                      "url": "https://sites-sidley.vuturevx.com/9/18/landing-pages/subscribe-form-website.asp",
+                      "anchor": "",
+                      "target": "_blank",
+                      "rel": "noreferrer"
+                    }
+                  },
+                  "footerLinks": [
+                    {
+                      "id": "840db58a-ca5c-4ec7-aa3d-69a6134417b3",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/client-collaboration-tools",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{4C1D8A6F-F156-42BF-8D80-54BE018D485A}"
+                          }
+                        },
+                        "text": {
+                          "value": "Client Login"
+                        }
+                      }
+                    },
+                    {
+                      "id": "2ea40a8e-62b4-4409-a21f-702511feda6e",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/html-sitemap",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{3561C0BF-E676-4763-A2BE-28DAF0B21D6C}"
+                          }
+                        },
+                        "text": {
+                          "value": "Sitemap"
+                        }
+                      }
+                    },
+                    {
+                      "id": "e787d3aa-dcfd-4c31-b4ee-980221913a5e",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/attorney-advertising",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{FE4A14B7-7B6F-4F4D-9031-3FDFAEDE33AB}"
+                          }
+                        },
+                        "text": {
+                          "value": "Attorney Advertising"
+                        }
+                      }
+                    },
+                    {
+                      "id": "bf5a7c06-ceff-4ef8-bf70-c007d1611d82",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/privacy-policy",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{EFDF083E-B8CA-4BF9-A224-78FC46BA700D}"
+                          }
+                        },
+                        "text": {
+                          "value": "Privacy Policy"
+                        }
+                      }
+                    },
+                    {
+                      "id": "db57bbec-9c30-44fa-a5da-9ecfe37adbf5",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/terms-and-conditions",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{FF282452-45C5-414F-8CB6-141D627673D1}"
+                          }
+                        },
+                        "text": {
+                          "value": "Terms and Conditions"
+                        }
+                      }
+                    },
+                    {
+                      "id": "1001096d-12c7-4d9b-a764-cce13349a2c6",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/social-media-directory",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{E9447D41-C439-42A9-9B5A-BB6F2B03008A}"
+                          }
+                        },
+                        "text": {
+                          "value": "Social Media Directory"
+                        }
+                      }
+                    },
+                    {
+                      "id": "eaee1e7e-8552-44f9-aebe-7192a4df053d",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/contact-us",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{4CD18CFE-C047-490C-ACCD-C85FBE1A03E0}"
+                          }
+                        },
+                        "text": {
+                          "value": "Contact"
+                        }
+                      }
+                    },
+                    {
+                      "id": "df692da5-12df-4691-a935-4769092af5f9",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/award-methodologies",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{507E90AC-9A0C-4236-B720-378CE4571D71}"
+                          }
+                        },
+                        "text": {
+                          "value": "Award Methodologies"
+                        }
+                      }
+                    },
+                    {
+                      "id": "dcfb03dc-cab6-478f-9cab-dca2846c7dd0",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/transparency-in-coverage",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{662EDF96-DD1D-4185-A219-006F7941FE3F}"
+                          }
+                        },
+                        "text": {
+                          "value": "Medical Plan Transparency"
+                        }
+                      }
+                    },
+                    {
+                      "id": "a7b49a9f-d808-4177-accb-02d906b07d6c",
+                      "fields": {
+                        "text": {
+                          "value": "$name"
+                        }
+                      }
+                    }
+                  ],
+                  "socialLinks": [
+                    {
+                      "id": "45109958-9887-409f-904d-30f0b2f2c483",
+                      "fields": {
+                        "headline": {
+                          "value": "Stay Connected"
+                        }
+                      },
+                      "children": [
+                        {
+                          "id": "05e28821-8422-4d8c-ac6a-50790b53fa26",
+                          "fields": {
+                            "socialIcon": {
+                              "value": {
+                                "src": "/-/media/images/social-icons/linkedin.svg?iar=0&rev=0b5c3c12fdb24c7b93a3c7be1fa43c07&hash=6ABD5653826DD68F3664F93C8073A271",
+                                "alt": ""
+                              }
+                            },
+                            "socialLinkUrl": {
+                              "value": {
+                                "href": "https://www.linkedin.com/company/sidley-austin",
+                                "text": "LinkedIn",
+                                "linktype": "external",
+                                "url": "https://www.linkedin.com/company/sidley-austin",
+                                "anchor": "",
+                                "target": ""
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "c6e6e5e4-45c2-419f-97e4-c0c2b6be8abd",
+                          "fields": {
+                            "socialIcon": {
+                              "value": {
+                                "src": "/-/media/images/social-icons/twitter-x.svg?iar=0&rev=2a814afa94ad4e9995981cdc0345befe&hash=0A970B1BDE6F265F6829D2F032CED9DD",
+                                "alt": ""
+                              }
+                            },
+                            "socialLinkUrl": {
+                              "value": {
+                                "href": "https://twitter.com/SidleyLaw",
+                                "text": "X",
+                                "linktype": "external",
+                                "url": "https://twitter.com/SidleyLaw",
+                                "anchor": "",
+                                "target": ""
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "2ccb0e9e-b8cc-4318-a9c6-7ea44ddfceac",
+                          "fields": {
+                            "socialIcon": {
+                              "value": {
+                                "src": "/-/media/images/social-icons/facebook.svg?iar=0&rev=ccf96bafdad7480baeed3ecbc682e8ae&hash=998973AB47F97BACA3A22377F19D477A",
+                                "alt": ""
+                              }
+                            },
+                            "socialLinkUrl": {
+                              "value": {
+                                "href": "https://www.facebook.com/sidleyaustinllpofficial/",
+                                "text": "Facebook",
+                                "linktype": "external",
+                                "url": "https://www.facebook.com/sidleyaustinllpofficial/",
+                                "anchor": "",
+                                "target": ""
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "dc3a827d-9780-4ae4-9d28-4bb7125709e9",
+                          "fields": {
+                            "socialIcon": {
+                              "value": {
+                                "src": "/-/media/images/social-icons/instagram.svg?iar=0&rev=508a5b88ec4a4ca5ba9f01af45f81606&hash=4E5EC919FE9311EBEFF529890A602F66",
+                                "alt": ""
+                              }
+                            },
+                            "socialLinkUrl": {
+                              "value": {
+                                "href": "https://www.instagram.com/sidleyaustin/",
+                                "text": "Instagram",
+                                "linktype": "external",
+                                "url": "https://www.instagram.com/sidleyaustin/",
+                                "anchor": "",
+                                "target": ""
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "dictionary": {
+      "Accolades": "Accolade",
+      "Alpha Sort Ascending": "Name: A-Z",
+      "Alpha Sort Descending": "Name: Z-A",
+      "Announcements": "Announcement ",
+      "Back to insights": "Back to Insights",
+      "Beneficiaries": "Beneficiaries",
+      "Blogs": "Blogs",
+      "Chinese (Simplified)": "Chinese (Simplified)",
+      "Clear filters": "Clear filters",
+      "Close Menu": "Close Menu",
+      "Close modal": "Close modal",
+      "Close Search": "Close Search",
+      "Collapse": "Collapse",
+      "Content Type": "Content Type",
+      "Date": "Date",
+      "date (newest)": "Date (newest) ",
+      "date (oldest)": "Date (oldest)",
+      "12 - 24 Months": "12 - 24 Months",
+      "Last 12 months": "Last 12 months",
+      "Last 3 Months": "Last 3 Months",
+      "Last 6 Months": "Last 6 Months",
+      "Older than 2 years": "Older than 2 years",
+      "Past Month": "Past Month",
+      "Past Week": "Past Week",
+      "de": "\r\nDeutsch",
+      "View PDF": "View PDF",
+      "en": "English",
+      "English": "English",
+      "es": "Español",
+      "Event": "Event",
+      "Explore Insights": "Explore Insights",
+      "Explore Sidley": "Explore Sidley",
+      "Filter Search Placeholder": "Begin typing...",
+      "Filters": "Filters",
+      "fr": "Français",
+      "he": "עִבְרִית",
+      "Home": "Home",
+      "ja": "日本語",
+      "Japanese": "Japanese",
+      "jump to": "Jump To",
+      "Languages": "Languages",
+      "Load Less": "See Less",
+      "Load More": "Load More",
+      "Locations": "Locations",
+      "Maiden Name Pre Text": "Formerly",
+      "Main": "Main",
+      "Map": "Map",
+      "Mobile": "Mobile",
+      "More information": "More information",
+      "Next Slide": "Next Slide",
+      "nl-NL": "Nederlands",
+      "No Results!": "No professionals are related to this service.",
+      "of": "of",
+      "Open Menu": "Open Menu",
+      "Open Search": "Open Search",
+      "Page Translation Available": "Page Translations Available",
+      "Play Video": "Play Video",
+      "Press Releases": "Press Release",
+      "Previous Slide": "Previous Slide",
+      "Projects": "Projects",
+      "pt": "Português",
+      "Read Less": "Read Less",
+      "Read More": "Read More",
+      "relevancy": "relevancy",
+      "Relevancy Sort": "Relevancy",
+      "Resources": "Resources",
+      "Scroll": "Scroll",
+      "SEARCH": "SEARCH",
+      "Search Admissions": "Search Admissions",
+      "Search Education": "Search Education",
+      "Search Suggestions": "Search Suggestions",
+      "Section": "Filter By",
+      "See More": "See More",
+      "Select a Location": "Select a Location",
+      "Services": "Services & Industries",
+      "Share": "Share",
+      "SORT": "Sort",
+      "Title Sort": "Title",
+      "Titles": "Titles",
+      "Trending Topics": "Trending Topics",
+      "Download Vcard": "Download vCard",
+      "View Blog": "View Blog",
+      "View Blogs": "View Blogs",
+      "View More": "View More",
+      "You Searched For": "You searched for",
+      "zh-Hans": "中文",
+      "zh-hans": "中文"
+    },
+    "headLinks": [],
+    "componentProps": {},
+    "env": {
+      "coveoOrgId": "sidleyaustincloud",
+      "coveoAccessToken": "xxfd28b39d-9c5a-4ea6-9dd8-cd67c927699c",
+      "coveoSource": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+      "resizeImages": false,
+      "pdfPrintServerUrl": "https://1npdf11.onenorth.com/pdfrenderer.svc/v1/abcpdf11/GetRenderedPdfByUrl",
+      "localBaseUrl": "",
+      "turnstileSiteKey": "0x4AAAAAABfTU2_s9c7eq5wc",
+      "pdfBaseUrl": "https://www.sidley.com"
+    }
+  },
+  "__N_SSG": true
+}

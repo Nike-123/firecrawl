@@ -1,0 +1,2981 @@
+{
+  "pageProps": {
+    "site": {
+      "name": "main",
+      "language": "en",
+      "hostName": "*"
+    },
+    "locale": "en",
+    "layoutData": {
+      "sitecore": {
+        "context": {
+          "pageEditing": false,
+          "site": {
+            "name": "main"
+          },
+          "pageState": "normal",
+          "language": "en",
+          "itemPath": "/people/e/elinski-mark-aaron",
+          "oneTrustDomainScript": {
+            "value": "0198e705-c1dd-7b6e-a0ae-6d2e72948beb"
+          },
+          "oneTrustSDKStubHash": {
+            "value": null
+          },
+          "globalLanguage": "en",
+          "renderedLanguage": "en",
+          "ldJson": {
+            "structuredData": {
+              "@context": "https://schema.org",
+              "@type": "Person",
+              "name": "Mark Elinski",
+              "url": "https://www.sidley.com/en/people/e/elinski-mark-aaron",
+              "image": "",
+              "sameAs": [
+                "http://www.linkedin.com/in/mark-elinski/ "
+              ],
+              "jobTitle": "Associate",
+              "knowsAbout": "IP Litigation",
+              "worksFor": {
+                "@type": "Corporation",
+                "@id": "https://www.sidley.com/en",
+                "name": "Sidley Austin LLP"
+              }
+            }
+          }
+        },
+        "route": {
+          "name": "Elinski Mark Aaron",
+          "displayName": "Elinski, Mark Aaron",
+          "fields": {
+            "admissionsOverride": {
+              "value": ""
+            },
+            "customOrderCourts": {
+              "value": false
+            },
+            "admissionsHeader": {
+              "value": "Admissions & Certifications"
+            },
+            "backgroundImage": {
+              "value": {}
+            },
+            "clerkshipsHeader": {
+              "value": "Clerkships"
+            },
+            "clerkshipsOverride": {
+              "value": ""
+            },
+            "customOrderClerkships": {
+              "value": false
+            },
+            "hideClerkshipsFromBio": {
+              "value": false
+            },
+            "customOrderEducation": {
+              "value": false
+            },
+            "educationHeader": {
+              "value": "Education"
+            },
+            "educationOverride": {
+              "value": ""
+            },
+            "hideLevel": {
+              "value": false
+            },
+            "level": {
+              "id": "84c60710-deb5-4786-a816-1d7802788a59",
+              "url": "/en/sitecore/content/global-content/lawyer-levels/associate",
+              "name": "Associate",
+              "displayName": "Associate",
+              "fields": {
+                "name": {
+                  "value": "Associate"
+                }
+              }
+            },
+            "customOrderLanguages": {
+              "value": false
+            },
+            "hideLanguagesFromBio": {
+              "value": false
+            },
+            "spokenLanguagesHeader": {
+              "value": "Languages"
+            },
+            "spokenLanguagesOverride": {
+              "value": ""
+            },
+            "services": [
+              {
+                "id": "636fcbb8-d3d4-4dbe-9c74-bbef4d9736e3",
+                "url": "/en/services/intellectual-property-litigation",
+                "name": "Intellectual Property Litigation",
+                "displayName": "Intellectual Property Litigation",
+                "fields": {
+                  "name": {
+                    "value": "IP Litigation"
+                  }
+                }
+              }
+            ],
+            "customOrderServices": {
+              "value": false
+            },
+            "ignorePeopleSoftServicesLoad": {
+              "value": false
+            },
+            "practicesPreviewOverride": {
+              "value": ""
+            },
+            "blogs": [],
+            "resources": [],
+            "spokenLanguages": [],
+            "bioBannerContent": {
+              "value": ""
+            },
+            "bioBannerHeader": {
+              "value": ""
+            },
+            "phone2": {
+              "value": ""
+            },
+            "phone3": {
+              "value": ""
+            },
+            "phone4": {
+              "value": ""
+            },
+            "phone": {
+              "value": "+1 312 853 7081"
+            },
+            "vCardShowMultipleOffices": {
+              "value": false
+            },
+            "email": {
+              "value": "mark.elinski@sidley.com"
+            },
+            "mobilePhone": {
+              "value": ""
+            },
+            "notAdmittedToPracticeDisclaimer": {
+              "value": ""
+            },
+            "levelOverride": {
+              "value": ""
+            },
+            "employeeId": {
+              "value": "34129"
+            },
+            "englishNameForSearch": {
+              "value": ""
+            },
+            "firstName": {
+              "value": "Mark"
+            },
+            "suffix": {
+              "value": ""
+            },
+            "lastName": {
+              "value": "Elinski"
+            },
+            "maidenName": {
+              "value": ""
+            },
+            "middleName": {
+              "value": ""
+            },
+            "nameSynonyms": {
+              "value": ""
+            },
+            "nickName": {
+              "value": ""
+            },
+            "prefix": {
+              "value": ""
+            },
+            "pronouns": {
+              "value": ""
+            },
+            "photoConsent": {
+              "value": true
+            },
+            "photo": {
+              "value": {}
+            },
+            "offices": [
+              {
+                "id": "ca8c7916-0a81-43ce-b8fc-00372c6cfc24",
+                "url": "/en/locations/offices/chicago",
+                "name": "Chicago",
+                "displayName": "Chicago",
+                "fields": {
+                  "postalCode": {
+                    "value": "60603"
+                  },
+                  "name": {
+                    "value": "Chicago"
+                  },
+                  "stateorProvince": {
+                    "id": "54021802-2494-4de2-8a29-876bef14437e",
+                    "url": "/en/sitecore/content/global-content/states-and-provinces/illinois",
+                    "name": "Illinois",
+                    "displayName": "Illinois",
+                    "fields": {
+                      "abbreviation": {
+                        "value": "IL"
+                      },
+                      "name": {
+                        "value": "Illinois"
+                      }
+                    }
+                  },
+                  "phantomOffice": {
+                    "value": false
+                  },
+                  "mapURL": {
+                    "value": "http://maps.google.com/maps?q=One+South+Dearborn,+Chicago,+Illinois+60603++&hl=en&sll=40.76239,-73.978071&sspn=0.003543,0.002811&z=15"
+                  },
+                  "country": null,
+                  "phoneNumber": {
+                    "value": "+1 312 853 7000"
+                  },
+                  "city": {
+                    "value": "Chicago"
+                  },
+                  "street": {
+                    "value": "One South Dearborn"
+                  },
+                  "photo": {
+                    "value": {
+                      "src": "/-/media/locations/office-top-images/mn5817_office_image_chicago.jpg?h=2161&iar=0&w=3840&rev=b233ac6ac6c14e829135a83af4c697a1&sc_lang=en&hash=AE1AF7DED27C953BE74DE60581592D08",
+                      "alt": "Chicago",
+                      "width": "3840",
+                      "height": "2161"
+                    }
+                  }
+                }
+              }
+            ],
+            "suppressedOffices": [],
+            "vanityUrl": {
+              "value": ""
+            },
+            "showPerpetualGraphic": {
+              "value": true
+            },
+            "metaDescription": {
+              "value": ""
+            },
+            "metaKeywords": {
+              "value": ""
+            },
+            "metaSocialDescriptionOverride": {
+              "value": ""
+            },
+            "metaSocialImageOverride": {
+              "value": {}
+            },
+            "metaTitleTagOverride": {
+              "value": ""
+            },
+            "noFollow": {
+              "value": false
+            },
+            "noIndex": {
+              "value": false
+            },
+            "priority": {
+              "value": ""
+            },
+            "practicesPreview": [
+              {
+                "id": "636fcbb8-d3d4-4dbe-9c74-bbef4d9736e3",
+                "url": "/en/services/intellectual-property-litigation",
+                "fields": {
+                  "name": {
+                    "value": "IP Litigation"
+                  }
+                }
+              }
+            ]
+          },
+          "databaseName": "web",
+          "deviceId": "fe5d7fdf-89c0-4d99-9aa3-b5fbd009c9f3",
+          "itemId": "9e91cc93-47d1-49e0-9051-30a809e210e5",
+          "itemLanguage": "en",
+          "itemVersion": 7,
+          "layoutId": "4277f965-9b8e-45ca-a75f-ba2d9d09af79",
+          "templateId": "768e5951-b28c-42c2-b2b9-44eeade23f38",
+          "templateName": "Lawyer",
+          "placeholders": {
+            "head": [
+              {
+                "uid": "b02dd896-9523-4d96-984c-008f898b85e3",
+                "componentName": "MetadataMetadata",
+                "dataSource": "",
+                "params": {},
+                "fields": {
+                  "title": "Mark Elinski | People | Sidley Austin LLP",
+                  "description": "",
+                  "keywords": "",
+                  "sectionTitle": "People",
+                  "pageTitle": "Mark Elinski",
+                  "openGraphUrl": "https://www.sidley.com/en/people/e/elinski-mark-aaron",
+                  "openGraphType": "website",
+                  "openGraphTitle": "Mark Elinski | People | Sidley Austin LLP",
+                  "openGraphImage": "https://www.sidley.com/-/media/mn-16280-rush-update-to-opengraph.jpg?rev=f92602a2784c4618a02a8f498d8cd584",
+                  "twitterCard": "summary",
+                  "twitterSite": "",
+                  "twitterTitle": "Mark Elinski | People | Sidley Austin LLP",
+                  "canonicalUrl": "https://www.sidley.com/en/people/e/elinski-mark-aaron",
+                  "alternateLinks": [
+                    {
+                      "url": "https://www.sidley.com/en/people/e/elinski-mark-aaron",
+                      "hrefLang": "en"
+                    },
+                    {
+                      "url": "https://www.sidley.com/ja/people/e/elinski-mark-aaron",
+                      "hrefLang": "ja"
+                    },
+                    {
+                      "url": "https://www.sidley.com/zh-hans/people/e/elinski-mark-aaron",
+                      "hrefLang": "zh-Hans"
+                    },
+                    {
+                      "url": "https://www.sidley.com/en/people/e/elinski-mark-aaron",
+                      "hrefLang": "x-default"
+                    }
+                  ]
+                }
+              },
+              {
+                "uid": "b006cc01-731e-4851-ae1c-fa715fa826c1",
+                "componentName": "RobotsMetadata",
+                "dataSource": "",
+                "params": {},
+                "fields": {
+                  "robotsMeta": "index,follow"
+                }
+              }
+            ],
+            "header": [
+              {
+                "uid": "b51aa059-7e43-4d94-b30e-95e250341424",
+                "componentName": "NavigationHeader",
+                "dataSource": "{547CC815-97B2-4E43-8B8F-7F64C69F3B36}",
+                "params": {},
+                "fields": {
+                  "logo": {
+                    "value": {
+                      "src": "/-/media/images/logo/sidley-logo-white.svg?iar=0&rev=37d47eaad4f843ce8e6de37431740847&hash=ED7EE9A724F5E8E96DB7B045443F7E8F",
+                      "alt": "Sidley"
+                    }
+                  },
+                  "printFriendlyLogo": {
+                    "value": {
+                      "src": "/-/media/images/logo/sidley.svg?iar=0&rev=452882c21df04985b454e4f39f141e68&hash=45678C18D96E37DD378D7F682BF01EE0",
+                      "alt": ""
+                    }
+                  },
+                  "siteSearchOverlayTitle": {
+                    "value": "Explore Sidley"
+                  },
+                  "siteSearchPlaceholderText": {
+                    "value": "Search"
+                  },
+                  "siteSearchTypeahead": {
+                    "value": "Suggested searches"
+                  },
+                  "primaryLinks": [
+                    {
+                      "id": "e8d0b9db-0743-4258-9620-436305a4e228",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/people",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{EFDDA7BB-8F9E-4CF5-8C2B-74F127CDD9E0}"
+                          }
+                        },
+                        "text": {
+                          "value": "People"
+                        }
+                      }
+                    },
+                    {
+                      "id": "1b6738f1-aa52-4269-a14c-43b5f3478faa",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/services",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{0C592775-A604-44D1-91D5-9DE6A2308AD6}"
+                          }
+                        },
+                        "text": {
+                          "value": "Services & Industries"
+                        }
+                      }
+                    },
+                    {
+                      "id": "02f6b3b0-2aeb-4658-9d28-b2571ca38e0b",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/insights",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{2DC7CADE-E3CD-4C08-94B1-B0DE73259B12}"
+                          }
+                        },
+                        "text": {
+                          "value": "Insights"
+                        }
+                      }
+                    },
+                    {
+                      "id": "f441d369-b0c8-4916-9c7c-46994e3c4b09",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/about-sidley",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{460513CB-336D-4CC1-89A9-C9CEB898170E}"
+                          }
+                        },
+                        "text": {
+                          "value": "About"
+                        }
+                      }
+                    },
+                    {
+                      "id": "aaa35a90-74de-4903-bc7d-22e155154305",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/careers",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{C7E4ABE1-8E5F-4AE8-A8CF-38997B10F8DA}"
+                          }
+                        },
+                        "text": {
+                          "value": "Careers"
+                        }
+                      }
+                    }
+                  ],
+                  "secondaryLinks": [
+                    {
+                      "id": "d1ea2d92-5985-4899-913f-a9f7e2da43fa",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/newslanding",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "querystring": "",
+                            "id": "{AF84E63F-CEFF-476D-B2B9-BB211421C94F}"
+                          }
+                        },
+                        "text": {
+                          "value": "News"
+                        }
+                      }
+                    },
+                    {
+                      "id": "f5cded4e-20c7-4456-b2bb-6718ad415f66",
+                      "fields": {
+                        "dropdownText": {
+                          "value": "Community"
+                        }
+                      },
+                      "children": [
+                        {
+                          "id": "97d886cb-7147-441d-aea2-5476107eff95",
+                          "fields": {
+                            "targetURL": {
+                              "value": {
+                                "href": "/en/inclusion",
+                                "text": "",
+                                "anchor": "",
+                                "linktype": "internal",
+                                "class": "",
+                                "title": "",
+                                "target": "",
+                                "querystring": "",
+                                "id": "{7BDF7351-4EEA-47CE-AC49-6FD06535FBDD}"
+                              }
+                            },
+                            "text": {
+                              "value": "Inclusion"
+                            }
+                          }
+                        },
+                        {
+                          "id": "bb792709-c004-48ef-9a0c-a35e90c038be",
+                          "fields": {
+                            "targetURL": {
+                              "value": {
+                                "href": "/en/probonolanding",
+                                "text": "",
+                                "anchor": "",
+                                "linktype": "internal",
+                                "class": "",
+                                "title": "",
+                                "target": "",
+                                "querystring": "",
+                                "id": "{6346BD6F-EC68-4EAA-B33C-62F915D1E063}"
+                              }
+                            },
+                            "text": {
+                              "value": "Pro Bono"
+                            }
+                          }
+                        },
+                        {
+                          "id": "ac51d41f-5993-48a3-8985-6aab1daab898",
+                          "fields": {
+                            "targetURL": {
+                              "value": {
+                                "href": "/en/sidleygives",
+                                "class": "",
+                                "querystring": "",
+                                "id": "{196EB48B-EE5C-4880-B8FF-A86A1945865A}",
+                                "anchor": "",
+                                "target": "",
+                                "title": "",
+                                "linktype": "internal",
+                                "text": "",
+                                "url": "/Sites/Main/Home/SidleyGives"
+                              }
+                            },
+                            "text": {
+                              "value": "SidleyGives"
+                            }
+                          }
+                        },
+                        {
+                          "id": "6d58614d-1692-4db8-96e0-50290a9520c9",
+                          "fields": {
+                            "targetURL": {
+                              "value": {
+                                "href": "/en/sustainability",
+                                "text": "",
+                                "anchor": "",
+                                "linktype": "internal",
+                                "class": "",
+                                "title": "",
+                                "target": "",
+                                "querystring": "",
+                                "id": "{E4FC589B-7261-4C2D-A4B2-58FC7A8C59CE}"
+                              }
+                            },
+                            "text": {
+                              "value": "Sustainability"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "ee387430-8ad8-4d9e-89dd-28939867f274",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/alumni",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{A0C50AE9-DF69-4975-82A3-BC4C4E2BC7C7}"
+                          }
+                        },
+                        "text": {
+                          "value": "Alumni"
+                        }
+                      }
+                    },
+                    {
+                      "id": "fa2b5584-d8dd-4f95-b510-7b94f4e00608",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/locations/offices",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{420087BC-717C-4178-B5ED-4C652153E75A}"
+                          }
+                        },
+                        "text": {
+                          "value": "Locations"
+                        }
+                      }
+                    }
+                  ],
+                  "languages": [
+                    {
+                      "label": "English",
+                      "languageCode": "en"
+                    },
+                    {
+                      "label": "日本語",
+                      "languageCode": "ja"
+                    },
+                    {
+                      "label": "中文",
+                      "languageCode": "zh-hans"
+                    }
+                  ]
+                }
+              },
+              {
+                "uid": "edbe4409-d149-43b7-98f8-40fb6f5b8e02",
+                "componentName": "NavigationBreadcrumbs",
+                "dataSource": "",
+                "params": {},
+                "fields": {
+                  "breadcrumbs": [
+                    {
+                      "text": "Home",
+                      "url": "/en",
+                      "href": "/en"
+                    },
+                    {
+                      "text": "People",
+                      "url": "/en/people",
+                      "href": "/en/people"
+                    },
+                    {
+                      "text": "Mark Elinski"
+                    }
+                  ],
+                  "pageTranslations": []
+                }
+              }
+            ],
+            "page-header": [
+              {
+                "uid": "951fefdf-04f0-4496-855f-e440179ba735",
+                "componentName": "PeopleProfessionalHeader",
+                "dataSource": "",
+                "params": {},
+                "fields": {},
+                "placeholders": {
+                  "social-icons": [
+                    {
+                      "uid": "ae17ca46-9a4a-4a22-96ff-7c7db2290468",
+                      "componentName": "PeopleSocialIcon",
+                      "dataSource": "{556D7710-F66C-4F18-877E-ADF62D19A9B8}",
+                      "params": {},
+                      "fields": {
+                        "link": {
+                          "value": {
+                            "href": "http://www.linkedin.com/in/mark-elinski/ ",
+                            "text": "LinkedIn",
+                            "linktype": "external",
+                            "url": "http://www.linkedin.com/in/mark-elinski/ ",
+                            "anchor": "",
+                            "target": "_blank"
+                          }
+                        },
+                        "platform": {
+                          "value": "LinkedIn"
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "uid": "4f8634ac-292a-43a4-bfd4-76afae7dedb1",
+                "componentName": "NavigationJumpLinks",
+                "dataSource": "",
+                "params": {}
+              },
+              {
+                "uid": "76db163a-b42b-424e-8b0e-894d4bd5da62",
+                "componentName": "PeopleBackgroundImage",
+                "dataSource": "",
+                "params": {}
+              }
+            ],
+            "content": [
+              {
+                "uid": "54905275-2ff5-466a-a966-3ad1633e7c2b",
+                "componentName": "BasicContentPageSection",
+                "dataSource": "{456A489C-4E3F-4ACA-900A-03A404DE4333}",
+                "params": {},
+                "fields": {
+                  "header": {
+                    "value": "Biography"
+                  },
+                  "jumpLinkLabel": {
+                    "value": "Biography"
+                  }
+                },
+                "placeholders": {
+                  "page-section": [
+                    {
+                      "uid": "6a979df1-4cff-4f07-a439-b7e9f2b692f4",
+                      "componentName": "BasicContentRichTextWithReadMore",
+                      "dataSource": "{050E152B-F9B3-4359-9B52-4C3238907738}",
+                      "params": {
+                        "role": "biography"
+                      },
+                      "fields": {
+                        "ctaButton": {
+                          "value": {
+                            "href": ""
+                          }
+                        },
+                        "header": {
+                          "value": ""
+                        },
+                        "readLessLabel": {
+                          "value": "Read Less"
+                        },
+                        "readMoreLabel": {
+                          "value": "Read More"
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "text": {
+                          "value": "MARK ELINSKI focuses his practice on intellectual property litigation. <br />\n<br />\nMark received his law degree, <em>magna cum laude</em>, from Northwestern University Pritzker School of Law, achieving Order of the Coif honors. While in law school, Mark served as the editor-in-chief of the <em>Northwestern Journal of Technology &amp; Intellectual Property</em>, a co-president of the Intellectual Property Law Society, and a judicial extern for Judge Amy St. Eve of the U.S. Court of Appeals for the Seventh Circuit. Mark also won the &ldquo;Arlyn Miner Book Award&rdquo; for the best brief in his first-year writing course (2024), a &ldquo;best speaker&rdquo; award in the Julius H. Miner Moot Court Competition (2025), and the &ldquo;Lowden-Wigmore Prize&rdquo; for the best-written contribution to the <em>Journal of Technology &amp; Intellectual Property</em> (2026). <br />\n<br />\nBefore law school, Mark earned a B.S. in chemical engineering with a minor in computer science from Michigan State University, graduating with high honors and receiving the &ldquo;Board of Trustees&rsquo; Award&rdquo; for finishing first in his class. Mark then worked for a large CPG company, first in an engineering development program and later as an electrical and controls project engineer."
+                        }
+                      },
+                      "hasContent": true
+                    },
+                    {
+                      "uid": "b0303b6a-cfea-409f-a514-e35314a0ec8e",
+                      "componentName": "PeopleProfessionalDisclaimer",
+                      "dataSource": "",
+                      "params": {},
+                      "fields": {
+                        "admissionsOverride": {
+                          "value": ""
+                        },
+                        "customOrderCourts": {
+                          "value": false
+                        },
+                        "admissionsHeader": {
+                          "value": "Admissions & Certifications"
+                        },
+                        "backgroundImage": {
+                          "value": {}
+                        },
+                        "clerkshipsHeader": {
+                          "value": "Clerkships"
+                        },
+                        "clerkshipsOverride": {
+                          "value": ""
+                        },
+                        "customOrderClerkships": {
+                          "value": false
+                        },
+                        "hideClerkshipsFromBio": {
+                          "value": false
+                        },
+                        "customOrderEducation": {
+                          "value": false
+                        },
+                        "educationHeader": {
+                          "value": "Education"
+                        },
+                        "educationOverride": {
+                          "value": ""
+                        },
+                        "hideLevel": {
+                          "value": false
+                        },
+                        "level": {
+                          "id": "84c60710-deb5-4786-a816-1d7802788a59",
+                          "url": "/en/sitecore/content/global-content/lawyer-levels/associate",
+                          "name": "Associate",
+                          "displayName": "Associate",
+                          "fields": {
+                            "name": {
+                              "value": "Associate"
+                            }
+                          }
+                        },
+                        "customOrderLanguages": {
+                          "value": false
+                        },
+                        "hideLanguagesFromBio": {
+                          "value": false
+                        },
+                        "spokenLanguagesHeader": {
+                          "value": "Languages"
+                        },
+                        "spokenLanguagesOverride": {
+                          "value": ""
+                        },
+                        "services": [
+                          {
+                            "id": "636fcbb8-d3d4-4dbe-9c74-bbef4d9736e3",
+                            "url": "/en/services/intellectual-property-litigation",
+                            "name": "Intellectual Property Litigation",
+                            "displayName": "Intellectual Property Litigation",
+                            "fields": {
+                              "name": {
+                                "value": "IP Litigation"
+                              }
+                            }
+                          }
+                        ],
+                        "customOrderServices": {
+                          "value": false
+                        },
+                        "ignorePeopleSoftServicesLoad": {
+                          "value": false
+                        },
+                        "practicesPreviewOverride": {
+                          "value": ""
+                        },
+                        "practicesPreview": [],
+                        "blogs": [],
+                        "resources": [],
+                        "spokenLanguages": [],
+                        "bioBannerContent": {
+                          "value": ""
+                        },
+                        "bioBannerHeader": {
+                          "value": ""
+                        },
+                        "phone2": {
+                          "value": ""
+                        },
+                        "phone3": {
+                          "value": ""
+                        },
+                        "phone4": {
+                          "value": ""
+                        },
+                        "phone": {
+                          "value": "+1 312 853 7081"
+                        },
+                        "vCardShowMultipleOffices": {
+                          "value": false
+                        },
+                        "email": {
+                          "value": "mark.elinski@sidley.com"
+                        },
+                        "mobilePhone": {
+                          "value": ""
+                        },
+                        "notAdmittedToPracticeDisclaimer": {
+                          "value": ""
+                        },
+                        "levelOverride": {
+                          "value": ""
+                        },
+                        "employeeId": {
+                          "value": "34129"
+                        },
+                        "englishNameForSearch": {
+                          "value": ""
+                        },
+                        "firstName": {
+                          "value": "Mark"
+                        },
+                        "suffix": {
+                          "value": ""
+                        },
+                        "lastName": {
+                          "value": "Elinski"
+                        },
+                        "maidenName": {
+                          "value": ""
+                        },
+                        "middleName": {
+                          "value": ""
+                        },
+                        "nameSynonyms": {
+                          "value": ""
+                        },
+                        "nickName": {
+                          "value": ""
+                        },
+                        "prefix": {
+                          "value": ""
+                        },
+                        "pronouns": {
+                          "value": ""
+                        },
+                        "photoConsent": {
+                          "value": true
+                        },
+                        "photo": {
+                          "value": {}
+                        },
+                        "offices": [
+                          {
+                            "id": "ca8c7916-0a81-43ce-b8fc-00372c6cfc24",
+                            "url": "/en/locations/offices/chicago",
+                            "name": "Chicago",
+                            "displayName": "Chicago",
+                            "fields": {
+                              "postalCode": {
+                                "value": "60603"
+                              },
+                              "name": {
+                                "value": "Chicago"
+                              },
+                              "stateorProvince": {
+                                "id": "54021802-2494-4de2-8a29-876bef14437e",
+                                "url": "/en/sitecore/content/global-content/states-and-provinces/illinois",
+                                "name": "Illinois",
+                                "displayName": "Illinois",
+                                "fields": {
+                                  "abbreviation": {
+                                    "value": "IL"
+                                  },
+                                  "name": {
+                                    "value": "Illinois"
+                                  }
+                                }
+                              },
+                              "phantomOffice": {
+                                "value": false
+                              },
+                              "mapURL": {
+                                "value": "http://maps.google.com/maps?q=One+South+Dearborn,+Chicago,+Illinois+60603++&hl=en&sll=40.76239,-73.978071&sspn=0.003543,0.002811&z=15"
+                              },
+                              "country": null,
+                              "phoneNumber": {
+                                "value": "+1 312 853 7000"
+                              },
+                              "city": {
+                                "value": "Chicago"
+                              },
+                              "street": {
+                                "value": "One South Dearborn"
+                              },
+                              "photo": {
+                                "value": {
+                                  "src": "/-/media/locations/office-top-images/mn5817_office_image_chicago.jpg?h=2161&iar=0&w=3840&rev=b233ac6ac6c14e829135a83af4c697a1&sc_lang=en&hash=AE1AF7DED27C953BE74DE60581592D08",
+                                  "alt": "Chicago",
+                                  "width": "3840",
+                                  "height": "2161"
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "suppressedOffices": [],
+                        "vanityUrl": {
+                          "value": ""
+                        },
+                        "showPerpetualGraphic": {
+                          "value": true
+                        },
+                        "metaDescription": {
+                          "value": ""
+                        },
+                        "metaKeywords": {
+                          "value": ""
+                        },
+                        "metaSocialDescriptionOverride": {
+                          "value": ""
+                        },
+                        "metaSocialImageOverride": {
+                          "value": {}
+                        },
+                        "metaTitleTagOverride": {
+                          "value": ""
+                        },
+                        "noFollow": {
+                          "value": false
+                        },
+                        "noIndex": {
+                          "value": false
+                        },
+                        "priority": {
+                          "value": ""
+                        }
+                      },
+                      "hasContent": false
+                    }
+                  ],
+                  "page-section-nav": []
+                },
+                "hasContent": true
+              },
+              {
+                "uid": "ed041f18-78d7-4402-be93-9e0b6ae0b4d4",
+                "componentName": "BasicContentPageSection",
+                "dataSource": "{7C966D77-CFCA-4106-89D3-418AFCE838B1}",
+                "params": {},
+                "fields": {
+                  "header": {
+                    "value": "Experience"
+                  },
+                  "jumpLinkLabel": {
+                    "value": "Experience"
+                  }
+                },
+                "placeholders": {
+                  "page-section": [
+                    {
+                      "uid": "a29031d4-db0b-42e8-8065-5b817096c094",
+                      "componentName": "BasicContentRichTextWithReadMore",
+                      "dataSource": "{EAB82857-5A74-4E5D-A81C-DFBB927F101E}",
+                      "params": {
+                        "role": "experience"
+                      },
+                      "fields": {
+                        "ctaButton": {
+                          "value": {
+                            "href": ""
+                          }
+                        },
+                        "header": {
+                          "value": "Representative Matters"
+                        },
+                        "readLessLabel": {
+                          "value": "Read Less"
+                        },
+                        "readMoreLabel": {
+                          "value": "Read More"
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "text": {
+                          "value": ""
+                        }
+                      },
+                      "hasContent": false
+                    }
+                  ],
+                  "page-section-nav": []
+                },
+                "hasContent": false
+              },
+              {
+                "uid": "6901f32e-6eda-483e-812e-6ae669c7e171",
+                "componentName": "BasicContentPageSection",
+                "dataSource": "{D1D5C15C-86AE-4C14-AC52-D833A73BED8C}",
+                "params": {},
+                "fields": {
+                  "header": {
+                    "value": "Community Involvement"
+                  },
+                  "jumpLinkLabel": {
+                    "value": "Community Involvement"
+                  }
+                },
+                "placeholders": {
+                  "page-section": [
+                    {
+                      "uid": "7f022fad-ecc0-4f78-94a6-2d38d08d8d6e",
+                      "componentName": "BasicContentRichTextWithReadMore",
+                      "dataSource": "{21375DDA-E1FF-4199-B56D-4FF47FFE78A6}",
+                      "params": {
+                        "role": "memberships"
+                      },
+                      "fields": {
+                        "ctaButton": {
+                          "value": {
+                            "href": ""
+                          }
+                        },
+                        "header": {
+                          "value": "Membership & Activities"
+                        },
+                        "readLessLabel": {
+                          "value": "Read Less"
+                        },
+                        "readMoreLabel": {
+                          "value": "Read More"
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "text": {
+                          "value": ""
+                        }
+                      },
+                      "hasContent": false
+                    },
+                    {
+                      "uid": "9130c058-4af6-4012-8a16-37dc31ff95ab",
+                      "componentName": "BasicContentRichTextWithReadMore",
+                      "dataSource": "{10315870-E974-4B0E-9596-A23DFC637241}",
+                      "params": {
+                        "role": "pro-bono"
+                      },
+                      "fields": {
+                        "ctaButton": {
+                          "value": {
+                            "href": ""
+                          }
+                        },
+                        "header": {
+                          "value": "Pro Bono"
+                        },
+                        "readLessLabel": {
+                          "value": "Read Less"
+                        },
+                        "readMoreLabel": {
+                          "value": "Read More"
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "text": {
+                          "value": ""
+                        }
+                      },
+                      "hasContent": false
+                    }
+                  ],
+                  "page-section-nav": []
+                },
+                "hasContent": false
+              },
+              {
+                "uid": "03dddafe-b292-4d97-a974-e2edc9ac7db8",
+                "componentName": "BasicContentPageSection",
+                "dataSource": "{7417124D-8B6F-4679-A7E9-DB0441F5E0D0}",
+                "params": {},
+                "fields": {
+                  "header": {
+                    "value": "Credentials"
+                  },
+                  "jumpLinkLabel": {
+                    "value": "Credentials"
+                  }
+                },
+                "placeholders": {
+                  "page-section": [
+                    {
+                      "uid": "f0aa0b06-273e-4989-b64b-64f816557f7b",
+                      "componentName": "PeopleCourtAdmissions",
+                      "dataSource": "",
+                      "params": {},
+                      "placeholders": {
+                        "court-admissions": [
+                          {
+                            "uid": "39eda6c9-34f1-4131-b9a9-0a97a12ada2c",
+                            "componentName": "PeopleCourtAdmissionItem",
+                            "dataSource": "{DCB6B098-71B6-4DDE-8835-954BA0E725F7}",
+                            "params": {},
+                            "fields": {
+                              "court": {
+                                "id": "49ec241d-ea7c-4769-a7d4-4026f795dd33",
+                                "url": "/en/sitecore/content/global-content/courts/us-patent--trademark-office",
+                                "name": "US Patent  Trademark Office",
+                                "displayName": "US Patent  Trademark Office",
+                                "fields": {
+                                  "femaleAlternativeName": {
+                                    "value": ""
+                                  },
+                                  "name": {
+                                    "value": "U.S. Patent & Trademark Office"
+                                  }
+                                }
+                              },
+                              "jurisdictionException": {
+                                "value": ""
+                              },
+                              "year": {
+                                "value": null
+                              },
+                              "courtName": "U.S. Patent & Trademark Office"
+                            },
+                            "hasContent": true
+                          },
+                          {
+                            "uid": "34b27a12-6a8c-4eba-a980-865190ca5246",
+                            "componentName": "PeopleCourtAdmissionItem",
+                            "dataSource": "{66F3E182-5F6A-488B-8791-4EF3FDA23770}",
+                            "params": {},
+                            "fields": {
+                              "court": {
+                                "id": "e3032365-6c36-4256-8acc-0765b58afc4c",
+                                "url": "/en/sitecore/content/global-content/courts/illinois",
+                                "name": "Illinois",
+                                "displayName": "Illinois",
+                                "fields": {
+                                  "femaleAlternativeName": {
+                                    "value": ""
+                                  },
+                                  "name": {
+                                    "value": "Illinois"
+                                  }
+                                }
+                              },
+                              "jurisdictionException": {
+                                "value": ""
+                              },
+                              "year": {
+                                "value": null
+                              },
+                              "courtName": "Illinois"
+                            },
+                            "hasContent": true
+                          }
+                        ],
+                        "court-admissions-disclaimer": [
+                          {
+                            "uid": "1708c240-c235-4fe5-a24c-179af1cb371f",
+                            "componentName": "PeopleProfessionalDisclaimer",
+                            "dataSource": "",
+                            "params": {},
+                            "fields": {
+                              "admissionsOverride": {
+                                "value": ""
+                              },
+                              "customOrderCourts": {
+                                "value": false
+                              },
+                              "admissionsHeader": {
+                                "value": "Admissions & Certifications"
+                              },
+                              "backgroundImage": {
+                                "value": {}
+                              },
+                              "clerkshipsHeader": {
+                                "value": "Clerkships"
+                              },
+                              "clerkshipsOverride": {
+                                "value": ""
+                              },
+                              "customOrderClerkships": {
+                                "value": false
+                              },
+                              "hideClerkshipsFromBio": {
+                                "value": false
+                              },
+                              "customOrderEducation": {
+                                "value": false
+                              },
+                              "educationHeader": {
+                                "value": "Education"
+                              },
+                              "educationOverride": {
+                                "value": ""
+                              },
+                              "hideLevel": {
+                                "value": false
+                              },
+                              "level": {
+                                "id": "84c60710-deb5-4786-a816-1d7802788a59",
+                                "url": "/en/sitecore/content/global-content/lawyer-levels/associate",
+                                "name": "Associate",
+                                "displayName": "Associate",
+                                "fields": {
+                                  "name": {
+                                    "value": "Associate"
+                                  }
+                                }
+                              },
+                              "customOrderLanguages": {
+                                "value": false
+                              },
+                              "hideLanguagesFromBio": {
+                                "value": false
+                              },
+                              "spokenLanguagesHeader": {
+                                "value": "Languages"
+                              },
+                              "spokenLanguagesOverride": {
+                                "value": ""
+                              },
+                              "services": [
+                                {
+                                  "id": "636fcbb8-d3d4-4dbe-9c74-bbef4d9736e3",
+                                  "url": "/en/services/intellectual-property-litigation",
+                                  "name": "Intellectual Property Litigation",
+                                  "displayName": "Intellectual Property Litigation",
+                                  "fields": {
+                                    "name": {
+                                      "value": "IP Litigation"
+                                    }
+                                  }
+                                }
+                              ],
+                              "customOrderServices": {
+                                "value": false
+                              },
+                              "ignorePeopleSoftServicesLoad": {
+                                "value": false
+                              },
+                              "practicesPreviewOverride": {
+                                "value": ""
+                              },
+                              "practicesPreview": [],
+                              "blogs": [],
+                              "resources": [],
+                              "spokenLanguages": [],
+                              "bioBannerContent": {
+                                "value": ""
+                              },
+                              "bioBannerHeader": {
+                                "value": ""
+                              },
+                              "phone2": {
+                                "value": ""
+                              },
+                              "phone3": {
+                                "value": ""
+                              },
+                              "phone4": {
+                                "value": ""
+                              },
+                              "phone": {
+                                "value": "+1 312 853 7081"
+                              },
+                              "vCardShowMultipleOffices": {
+                                "value": false
+                              },
+                              "email": {
+                                "value": "mark.elinski@sidley.com"
+                              },
+                              "mobilePhone": {
+                                "value": ""
+                              },
+                              "notAdmittedToPracticeDisclaimer": {
+                                "value": ""
+                              },
+                              "levelOverride": {
+                                "value": ""
+                              },
+                              "employeeId": {
+                                "value": "34129"
+                              },
+                              "englishNameForSearch": {
+                                "value": ""
+                              },
+                              "firstName": {
+                                "value": "Mark"
+                              },
+                              "suffix": {
+                                "value": ""
+                              },
+                              "lastName": {
+                                "value": "Elinski"
+                              },
+                              "maidenName": {
+                                "value": ""
+                              },
+                              "middleName": {
+                                "value": ""
+                              },
+                              "nameSynonyms": {
+                                "value": ""
+                              },
+                              "nickName": {
+                                "value": ""
+                              },
+                              "prefix": {
+                                "value": ""
+                              },
+                              "pronouns": {
+                                "value": ""
+                              },
+                              "photoConsent": {
+                                "value": true
+                              },
+                              "photo": {
+                                "value": {}
+                              },
+                              "offices": [
+                                {
+                                  "id": "ca8c7916-0a81-43ce-b8fc-00372c6cfc24",
+                                  "url": "/en/locations/offices/chicago",
+                                  "name": "Chicago",
+                                  "displayName": "Chicago",
+                                  "fields": {
+                                    "postalCode": {
+                                      "value": "60603"
+                                    },
+                                    "name": {
+                                      "value": "Chicago"
+                                    },
+                                    "stateorProvince": {
+                                      "id": "54021802-2494-4de2-8a29-876bef14437e",
+                                      "url": "/en/sitecore/content/global-content/states-and-provinces/illinois",
+                                      "name": "Illinois",
+                                      "displayName": "Illinois",
+                                      "fields": {
+                                        "abbreviation": {
+                                          "value": "IL"
+                                        },
+                                        "name": {
+                                          "value": "Illinois"
+                                        }
+                                      }
+                                    },
+                                    "phantomOffice": {
+                                      "value": false
+                                    },
+                                    "mapURL": {
+                                      "value": "http://maps.google.com/maps?q=One+South+Dearborn,+Chicago,+Illinois+60603++&hl=en&sll=40.76239,-73.978071&sspn=0.003543,0.002811&z=15"
+                                    },
+                                    "country": null,
+                                    "phoneNumber": {
+                                      "value": "+1 312 853 7000"
+                                    },
+                                    "city": {
+                                      "value": "Chicago"
+                                    },
+                                    "street": {
+                                      "value": "One South Dearborn"
+                                    },
+                                    "photo": {
+                                      "value": {
+                                        "src": "/-/media/locations/office-top-images/mn5817_office_image_chicago.jpg?h=2161&iar=0&w=3840&rev=b233ac6ac6c14e829135a83af4c697a1&sc_lang=en&hash=AE1AF7DED27C953BE74DE60581592D08",
+                                        "alt": "Chicago",
+                                        "width": "3840",
+                                        "height": "2161"
+                                      }
+                                    }
+                                  }
+                                }
+                              ],
+                              "suppressedOffices": [],
+                              "vanityUrl": {
+                                "value": ""
+                              },
+                              "showPerpetualGraphic": {
+                                "value": true
+                              },
+                              "metaDescription": {
+                                "value": ""
+                              },
+                              "metaKeywords": {
+                                "value": ""
+                              },
+                              "metaSocialDescriptionOverride": {
+                                "value": ""
+                              },
+                              "metaSocialImageOverride": {
+                                "value": {}
+                              },
+                              "metaTitleTagOverride": {
+                                "value": ""
+                              },
+                              "noFollow": {
+                                "value": false
+                              },
+                              "noIndex": {
+                                "value": false
+                              },
+                              "priority": {
+                                "value": ""
+                              }
+                            },
+                            "hasContent": false
+                          }
+                        ]
+                      },
+                      "hasContent": true
+                    },
+                    {
+                      "uid": "b93ad72d-3288-4a3d-80c6-0610c6c1a856",
+                      "componentName": "PeopleEducation",
+                      "dataSource": "",
+                      "params": {},
+                      "placeholders": {
+                        "education": [
+                          {
+                            "uid": "b528c05f-5a8b-4a4a-a1f5-e17e2badeec9",
+                            "componentName": "PeopleEducationItem",
+                            "dataSource": "{9B38A3D1-64D9-4CC1-9F16-257275C5E5AE}",
+                            "params": {},
+                            "fields": {
+                              "concentration": {
+                                "value": ""
+                              },
+                              "degree": {
+                                "id": "b0afa82c-2ad5-48a8-88c4-4edfad9bf1ec",
+                                "url": "/en/sitecore/content/global-content/degrees/jd",
+                                "name": "JD",
+                                "displayName": "JD",
+                                "fields": {
+                                  "name": {
+                                    "value": "J.D."
+                                  }
+                                }
+                              },
+                              "educationType": {
+                                "id": "73b79682-3414-4e74-af72-57a45ea8d31c",
+                                "url": "/en/sitecore/content/global-content/education-types/legal-education",
+                                "name": "Legal Education",
+                                "displayName": "Legal Education",
+                                "fields": {
+                                  "name": {
+                                    "value": "Legal Education"
+                                  }
+                                }
+                              },
+                              "honorsText": {
+                                "value": "Harvard Journal of Law & Technology Student Note Competition, Arlyn Miner Book Award, Kirkland & Ellis Scholar, Lowden-Wigmore Prize, Best Speaker, Julius H. Miner Moot Court Competition, Co-President, Intellectual Property Law Society, Editor-in-Chief, Journal of Technology & Intellectual Property, Dean's List, Order of the Coif, <i>magna cum laude</i>"
+                              },
+                              "honors": [
+                                {
+                                  "id": "ba963ded-e2a0-4048-8b34-846792939552",
+                                  "url": "/en/sitecore/content/global-content/honors/harvard-journal-of-law--technology-student-note-competition",
+                                  "name": "Harvard Journal of Law  Technology Student Note Competition",
+                                  "displayName": "Harvard Journal of Law & Technology Student Note Competition",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Harvard Journal of Law & Technology Student Note Competition"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "500ffa7b-8e29-49ec-a3b8-ea15c3a1f95d",
+                                  "url": "/en/sitecore/content/global-content/honors/arlyn-miner-book-award",
+                                  "name": "Arlyn Miner Book Award",
+                                  "displayName": "Arlyn Miner Book Award",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Arlyn Miner Book Award"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "d6d8a4f9-64c8-4c39-9c24-fcc1d75c58bb",
+                                  "url": "/en/sitecore/content/global-content/honors/kirkland--ellis-scholar",
+                                  "name": "Kirkland  Ellis Scholar",
+                                  "displayName": "Kirkland & Ellis Scholar",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Kirkland & Ellis Scholar"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "e0976f8d-2678-41a9-ab41-4547ed398d7a",
+                                  "url": "/en/sitecore/content/global-content/honors/lowden-wigmore-prize",
+                                  "name": "Lowden-Wigmore Prize",
+                                  "displayName": "Lowden-Wigmore Prize",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Lowden-Wigmore Prize"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "e3549bc9-094b-47b2-885f-8ac34e46b082",
+                                  "url": "/en/sitecore/content/global-content/honors/best-speaker-julius-h-miner-moot-court-competition",
+                                  "name": "Best Speaker Julius H Miner Moot Court Competition",
+                                  "displayName": "Best Speaker, Julius H. Miner Moot Court Competition",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Best Speaker, Julius H. Miner Moot Court Competition"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "cd87fdbb-c947-43e5-8b2a-3f499c8acd14",
+                                  "url": "/en/sitecore/content/global-content/honors/copresident-intellectual-property-law-society",
+                                  "name": "CoPresident Intellectual Property Law Society",
+                                  "displayName": "Co-President, Intellectual Property Law Society",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Co-President, Intellectual Property Law Society"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "4af12cff-8960-4117-bcce-3e6afe940ed2",
+                                  "url": "/en/sitecore/content/global-content/honors/editorinchief-journal-of-technology--intellectual-property",
+                                  "name": "EditorinChief Journal of Technology  Intellectual Property",
+                                  "displayName": "Editor-in-Chief, Journal of Technology & Intellectual Property",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Editor-in-Chief, Journal of Technology & Intellectual Property"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "f53cd2fc-9b91-4e67-8fc7-234918b0905d",
+                                  "url": "/en/sitecore/content/global-content/honors/deans-list",
+                                  "name": "Deans List",
+                                  "displayName": "Dean's List",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Dean's List"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "fee39187-3bd3-4bda-8f3b-e1c12e5420ef",
+                                  "url": "/en/sitecore/content/global-content/honors/order-of-the-coif",
+                                  "name": "Order of the Coif",
+                                  "displayName": "Order of the Coif",
+                                  "fields": {
+                                    "name": {
+                                      "value": "Order of the Coif"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "219936d8-fadc-4d50-9fd1-d9dfa35b0213",
+                                  "url": "/en/sitecore/content/global-content/honors/magna-cum-laude",
+                                  "name": "magna cum laude",
+                                  "displayName": "magna cum laude",
+                                  "fields": {
+                                    "name": {
+                                      "value": "<i>magna cum laude</i>"
+                                    }
+                                  }
+                                }
+                              ],
+                              "school": {
+                                "id": "0bbb570b-c8f7-4282-adf0-51eef0382c6f",
+                                "url": "/en/sitecore/content/global-content/schools/northwestern-school-of-law",
+                                "name": "Northwestern School of Law",
+                                "displayName": "Northwestern School of Law",
+                                "fields": {
+                                  "name": {
+                                    "value": "Northwestern School of Law"
+                                  }
+                                }
+                              },
+                              "showYear": {
+                                "value": true
+                              },
+                              "year": {
+                                "value": null
+                              }
+                            },
+                            "hasContent": true
+                          },
+                          {
+                            "uid": "600041d5-3cf2-4104-8c96-791ce0d02f03",
+                            "componentName": "PeopleEducationItem",
+                            "dataSource": "{2D2D1C4D-60E5-4CE3-936C-A3CF0334351E}",
+                            "params": {},
+                            "fields": {
+                              "concentration": {
+                                "value": ""
+                              },
+                              "degree": {
+                                "id": "1d4f50ea-d01d-4982-9710-3cd6843c8dc0",
+                                "url": "/en/sitecore/content/global-content/degrees/bs",
+                                "name": "BS",
+                                "displayName": "BS",
+                                "fields": {
+                                  "name": {
+                                    "value": "B.S."
+                                  }
+                                }
+                              },
+                              "educationType": {
+                                "id": "b9b4a335-eba8-4fd7-8c3f-58981477ad52",
+                                "url": "/en/sitecore/content/global-content/education-types/undergraduate-education",
+                                "name": "Undergraduate Education",
+                                "displayName": "Undergraduate Education",
+                                "fields": {
+                                  "name": {
+                                    "value": "Undergraduate Education"
+                                  }
+                                }
+                              },
+                              "honorsText": {
+                                "value": ""
+                              },
+                              "honors": [],
+                              "school": {
+                                "id": "6b553d58-643d-47e6-8fac-8d587acd31be",
+                                "url": "/en/sitecore/content/global-content/schools/michigan-state-university",
+                                "name": "Michigan State University",
+                                "displayName": "Michigan State University",
+                                "fields": {
+                                  "name": {
+                                    "value": "Michigan State University"
+                                  }
+                                }
+                              },
+                              "showYear": {
+                                "value": true
+                              },
+                              "year": {
+                                "value": null
+                              }
+                            },
+                            "hasContent": true
+                          }
+                        ]
+                      },
+                      "hasContent": true
+                    },
+                    {
+                      "uid": "23df76eb-061c-4949-8c77-647c8d74b458",
+                      "componentName": "PeopleClerkships",
+                      "dataSource": "",
+                      "params": {},
+                      "placeholders": {
+                        "clerkships": []
+                      },
+                      "hasContent": false
+                    },
+                    {
+                      "uid": "c32921e1-21fe-4f29-9e7c-8af9bb684dcb",
+                      "componentName": "PeopleSpokenLanguages",
+                      "dataSource": "",
+                      "params": {},
+                      "fields": {
+                        "admissionsOverride": {
+                          "value": ""
+                        },
+                        "customOrderCourts": {
+                          "value": false
+                        },
+                        "admissionsHeader": {
+                          "value": "Admissions & Certifications"
+                        },
+                        "backgroundImage": {
+                          "value": {}
+                        },
+                        "clerkshipsHeader": {
+                          "value": "Clerkships"
+                        },
+                        "clerkshipsOverride": {
+                          "value": ""
+                        },
+                        "customOrderClerkships": {
+                          "value": false
+                        },
+                        "hideClerkshipsFromBio": {
+                          "value": false
+                        },
+                        "customOrderEducation": {
+                          "value": false
+                        },
+                        "educationHeader": {
+                          "value": "Education"
+                        },
+                        "educationOverride": {
+                          "value": ""
+                        },
+                        "hideLevel": {
+                          "value": false
+                        },
+                        "level": {
+                          "id": "84c60710-deb5-4786-a816-1d7802788a59",
+                          "url": "/en/sitecore/content/global-content/lawyer-levels/associate",
+                          "name": "Associate",
+                          "displayName": "Associate",
+                          "fields": {
+                            "name": {
+                              "value": "Associate"
+                            }
+                          }
+                        },
+                        "customOrderLanguages": {
+                          "value": false
+                        },
+                        "hideLanguagesFromBio": {
+                          "value": false
+                        },
+                        "spokenLanguagesHeader": {
+                          "value": "Languages"
+                        },
+                        "spokenLanguagesOverride": {
+                          "value": ""
+                        },
+                        "services": [
+                          {
+                            "id": "636fcbb8-d3d4-4dbe-9c74-bbef4d9736e3",
+                            "url": "/en/services/intellectual-property-litigation",
+                            "name": "Intellectual Property Litigation",
+                            "displayName": "Intellectual Property Litigation",
+                            "fields": {
+                              "name": {
+                                "value": "IP Litigation"
+                              }
+                            }
+                          }
+                        ],
+                        "customOrderServices": {
+                          "value": false
+                        },
+                        "ignorePeopleSoftServicesLoad": {
+                          "value": false
+                        },
+                        "practicesPreviewOverride": {
+                          "value": ""
+                        },
+                        "practicesPreview": [],
+                        "blogs": [],
+                        "resources": [],
+                        "spokenLanguages": [],
+                        "bioBannerContent": {
+                          "value": ""
+                        },
+                        "bioBannerHeader": {
+                          "value": ""
+                        },
+                        "phone2": {
+                          "value": ""
+                        },
+                        "phone3": {
+                          "value": ""
+                        },
+                        "phone4": {
+                          "value": ""
+                        },
+                        "phone": {
+                          "value": "+1 312 853 7081"
+                        },
+                        "vCardShowMultipleOffices": {
+                          "value": false
+                        },
+                        "email": {
+                          "value": "mark.elinski@sidley.com"
+                        },
+                        "mobilePhone": {
+                          "value": ""
+                        },
+                        "notAdmittedToPracticeDisclaimer": {
+                          "value": ""
+                        },
+                        "levelOverride": {
+                          "value": ""
+                        },
+                        "employeeId": {
+                          "value": "34129"
+                        },
+                        "englishNameForSearch": {
+                          "value": ""
+                        },
+                        "firstName": {
+                          "value": "Mark"
+                        },
+                        "suffix": {
+                          "value": ""
+                        },
+                        "lastName": {
+                          "value": "Elinski"
+                        },
+                        "maidenName": {
+                          "value": ""
+                        },
+                        "middleName": {
+                          "value": ""
+                        },
+                        "nameSynonyms": {
+                          "value": ""
+                        },
+                        "nickName": {
+                          "value": ""
+                        },
+                        "prefix": {
+                          "value": ""
+                        },
+                        "pronouns": {
+                          "value": ""
+                        },
+                        "photoConsent": {
+                          "value": true
+                        },
+                        "photo": {
+                          "value": {}
+                        },
+                        "offices": [
+                          {
+                            "id": "ca8c7916-0a81-43ce-b8fc-00372c6cfc24",
+                            "url": "/en/locations/offices/chicago",
+                            "name": "Chicago",
+                            "displayName": "Chicago",
+                            "fields": {
+                              "postalCode": {
+                                "value": "60603"
+                              },
+                              "name": {
+                                "value": "Chicago"
+                              },
+                              "stateorProvince": {
+                                "id": "54021802-2494-4de2-8a29-876bef14437e",
+                                "url": "/en/sitecore/content/global-content/states-and-provinces/illinois",
+                                "name": "Illinois",
+                                "displayName": "Illinois",
+                                "fields": {
+                                  "abbreviation": {
+                                    "value": "IL"
+                                  },
+                                  "name": {
+                                    "value": "Illinois"
+                                  }
+                                }
+                              },
+                              "phantomOffice": {
+                                "value": false
+                              },
+                              "mapURL": {
+                                "value": "http://maps.google.com/maps?q=One+South+Dearborn,+Chicago,+Illinois+60603++&hl=en&sll=40.76239,-73.978071&sspn=0.003543,0.002811&z=15"
+                              },
+                              "country": null,
+                              "phoneNumber": {
+                                "value": "+1 312 853 7000"
+                              },
+                              "city": {
+                                "value": "Chicago"
+                              },
+                              "street": {
+                                "value": "One South Dearborn"
+                              },
+                              "photo": {
+                                "value": {
+                                  "src": "/-/media/locations/office-top-images/mn5817_office_image_chicago.jpg?h=2161&iar=0&w=3840&rev=b233ac6ac6c14e829135a83af4c697a1&sc_lang=en&hash=AE1AF7DED27C953BE74DE60581592D08",
+                                  "alt": "Chicago",
+                                  "width": "3840",
+                                  "height": "2161"
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "suppressedOffices": [],
+                        "vanityUrl": {
+                          "value": ""
+                        },
+                        "showPerpetualGraphic": {
+                          "value": true
+                        },
+                        "metaDescription": {
+                          "value": ""
+                        },
+                        "metaKeywords": {
+                          "value": ""
+                        },
+                        "metaSocialDescriptionOverride": {
+                          "value": ""
+                        },
+                        "metaSocialImageOverride": {
+                          "value": {}
+                        },
+                        "metaTitleTagOverride": {
+                          "value": ""
+                        },
+                        "noFollow": {
+                          "value": false
+                        },
+                        "noIndex": {
+                          "value": false
+                        },
+                        "priority": {
+                          "value": ""
+                        }
+                      },
+                      "hasContent": false
+                    }
+                  ],
+                  "page-section-nav": []
+                },
+                "hasContent": true
+              },
+              {
+                "uid": "f72eda6d-3ebd-4f8d-b5eb-ff18a192f294",
+                "componentName": "InsightsRelatedResources",
+                "dataSource": "{0CBED50B-04D0-4125-B2C9-CC8473150A54}",
+                "params": {},
+                "fields": {
+                  "readMoreThreshold": {
+                    "value": 6
+                  },
+                  "jumpLinkLabel": {
+                    "value": ""
+                  },
+                  "header": {
+                    "value": "Related Resources"
+                  },
+                  "resources": []
+                }
+              },
+              {
+                "uid": "2445f461-f860-4ee0-bec0-a06b941912c4",
+                "componentName": "InsightsRelatedBlogs",
+                "dataSource": "{1AEDB2C4-B6FE-42B1-8311-B1AEC9EE74F0}",
+                "params": {},
+                "fields": {
+                  "readMoreThreshold": {
+                    "value": 6
+                  },
+                  "jumpLinkLabel": {
+                    "value": ""
+                  },
+                  "header": {
+                    "value": "Related Blogs"
+                  }
+                }
+              },
+              {
+                "uid": "66fdff91-eb6e-4f38-bfbe-e75080170de1",
+                "componentName": "ServicesRelatedServices",
+                "dataSource": "{3EC29F30-D50C-4BFB-9483-740823FE55AC}",
+                "params": {},
+                "fields": {
+                  "jumpLinkLabel": {
+                    "value": "Related Capabilities"
+                  },
+                  "readMoreThreshold": {
+                    "value": 100
+                  },
+                  "header": {
+                    "value": "Capabilities"
+                  }
+                }
+              },
+              {
+                "uid": "8a02d72a-42e0-4b40-a76d-26367a4f1c31",
+                "componentName": "InsightsLeftNavigationNewsInsights",
+                "dataSource": "{F4B4BE0B-B4E0-4138-A117-7358159BF015}",
+                "params": {},
+                "fields": {
+                  "jumpLinkLabel": {
+                    "value": "News & Insights"
+                  },
+                  "header": {
+                    "value": "News & Insights"
+                  }
+                },
+                "placeholders": {
+                  "left-navigation-news-insights-tabs": [
+                    {
+                      "uid": "011a92b5-97cf-4d15-8873-f38fa15eb5ff",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{68CC66CB-BD93-4DFB-886A-15072F61BB45}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "a1490a5f-7dfd-42d0-aa83-0cefcc2337f1",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/blogs",
+                          "name": "Blogs",
+                          "displayName": "Blogs",
+                          "fields": {
+                            "name": {
+                              "value": "Blogs"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "templateIds": [
+                            "5dbc7257-7cca-433c-a643-3fcdc90c18db"
+                          ],
+                          "associations": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "take": 4,
+                          "excludedItemIds": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": []
+                            },
+                            "totalFound": 0,
+                            "results": []
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "fddc25fb-2d2d-45c9-a6cb-230c6f4b92a9",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{62F5CDEC-C4C4-4EAC-BAD2-92E0A6BDD5C8}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "79d17545-d78d-484f-b37f-fa3c0b52033b",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/publications",
+                          "name": "Publications",
+                          "displayName": "Publications",
+                          "fields": {
+                            "name": {
+                              "value": "Publications"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": "<ul>\n    <li>Author, &ldquo;The Radio Loophole&rsquo;s Expiration Date: A Historical Argument for Reform,&rdquo; <em>Northwestern Journal of Technology &amp; Intellectual Property</em>, April 23, 2026. </li>\n</ul>"
+                        },
+                        "pinnedNewsandInsights": [],
+                        "search": {
+                          "label": "",
+                          "textOverride": "<ul>\n    <li>Author, &ldquo;The Radio Loophole&rsquo;s Expiration Date: A Historical Argument for Reform,&rdquo; <em>Northwestern Journal of Technology &amp; Intellectual Property</em>, April 23, 2026. </li>\n</ul>"
+                        }
+                      }
+                    },
+                    {
+                      "uid": "7baa1c42-1aee-4795-a6aa-5d725fbd9763",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{5DD72ACB-3D00-46A1-8F7F-05363485FA7A}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "1f5d98ad-b624-48b0-8ff8-7c6658ac0726",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/events",
+                          "name": "Events",
+                          "displayName": "Events",
+                          "fields": {
+                            "name": {
+                              "value": "Events"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "758707cc-118c-466a-9250-96953f45fa64"
+                          ],
+                          "take": 4,
+                          "excludedItemIds": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": []
+                            },
+                            "totalFound": 0,
+                            "results": []
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "2c41656a-9817-41c1-b903-11fe24931c87",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{FD210216-200E-45D8-8EC2-2810119DE42D}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "9a7cabf9-2295-4b4f-8b78-e98ec00682b4",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/news",
+                          "name": "News",
+                          "displayName": "News",
+                          "fields": {
+                            "name": {
+                              "value": "News"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "294731d4-1034-4ac5-a33b-de8fc58d6711",
+                            "18b15b25-0b54-4b6f-8f78-88dd225cebe2"
+                          ],
+                          "take": 4,
+                          "excludedItemIds": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": []
+                            },
+                            "totalFound": 0,
+                            "results": []
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "89e9452c-ca92-46f0-8034-159b4432698c",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{B5DAD2CA-7F9C-4FF0-A957-683C97B13E35}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "da8fd2b3-fdc2-4322-9910-56e85b310f3b",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/accolades",
+                          "name": "Accolades",
+                          "displayName": "Accolades",
+                          "fields": {
+                            "name": {
+                              "value": "Accolades"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "c4f89bec-eb3d-49a6-b32e-ff4460e33fe5"
+                          ],
+                          "take": 4,
+                          "includeIndividualAchievements": true,
+                          "excludedItemIds": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": []
+                            },
+                            "totalFound": 0,
+                            "results": []
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "21f68f22-db76-49fc-be87-a7f438dd992a",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{92534AA2-1262-4B1A-964D-35A6C20698E4}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "7dcf768f-ea74-47e8-b776-cbbce60a61c8",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/stories",
+                          "name": "Stories",
+                          "displayName": "Stories",
+                          "fields": {
+                            "name": {
+                              "value": "Stories"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "d98c6d34-5a0e-47f4-a03b-59913650e73d"
+                          ],
+                          "take": 4,
+                          "excludedItemIds": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": []
+                            },
+                            "totalFound": 0,
+                            "results": []
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    },
+                    {
+                      "uid": "f02a4e6b-4ad3-43b8-b1cd-9fa39c14e885",
+                      "componentName": "InsightsLeftNavigationNewsInsightsTab",
+                      "dataSource": "{502CED21-0B88-4B17-9BE4-05FD5F9B7984}",
+                      "params": {},
+                      "fields": {
+                        "insightType": {
+                          "id": "1555e634-85c0-4493-a93d-a9605e7d1fdb",
+                          "url": "/en/sitecore/content/global-content/left-navigation-insight-types/media",
+                          "name": "Media",
+                          "displayName": "Media",
+                          "fields": {
+                            "name": {
+                              "value": "Media"
+                            }
+                          }
+                        },
+                        "isDefaultPinnedTab": {
+                          "value": false
+                        },
+                        "label": {
+                          "value": ""
+                        },
+                        "pageSize": {
+                          "value": 4
+                        },
+                        "readMoreText": {
+                          "value": ""
+                        },
+                        "textOverride": {
+                          "value": ""
+                        },
+                        "pinnedNewsandInsights": [],
+                        "filter": {
+                          "getResults": false,
+                          "associations": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ],
+                          "biosInDraftState": false,
+                          "ignorePeopleSoft": false,
+                          "customOrderServices": false,
+                          "insightTypes": [
+                            "4ba34966-f1f0-4e25-a947-b767976e430d",
+                            "3bf1265d-e9e0-47ee-93da-c2ad9b2f72e6"
+                          ],
+                          "take": 4,
+                          "excludedItemIds": [
+                            "9e91cc93-47d1-49e0-9051-30a809e210e5"
+                          ]
+                        },
+                        "search": {
+                          "label": "",
+                          "results": {
+                            "criteria": {
+                              "services": [],
+                              "types": []
+                            },
+                            "totalFound": 0,
+                            "results": []
+                          },
+                          "textOverride": ""
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "page-footer": [
+              {
+                "uid": "48069469-fb5a-453e-a0f0-3087bacb93de",
+                "componentName": "NavigationPdfFooterDisclaimer",
+                "dataSource": "{253FB635-CB42-4558-A390-4F2CF91FDCA2}",
+                "params": {},
+                "fields": {
+                  "description": {
+                    "value": ""
+                  }
+                }
+              },
+              {
+                "uid": "d3c3d9bf-6241-432b-bf0d-fdfa38c1553a",
+                "componentName": "NavigationEmailDisclaimer",
+                "dataSource": "{55944DF0-F6F7-4CC4-9954-552CE2AFCEFE}",
+                "params": {},
+                "fields": {
+                  "acceptButtonLabel": {
+                    "value": "Accept"
+                  },
+                  "declineButtonLabel": {
+                    "value": "Cancel"
+                  },
+                  "description": {
+                    "value": "<p>No Legal Advice or Lawyer-Client Relationship: Please do not send us confidential information until you speak with one of our lawyers and receive our authorization to send that information to us. Providing information to the Firm via email links on this Web site or otherwise will not create a lawyer-client relationship in the absence of an express agreement by the Firm to create such a relationship, and will not prevent the Firm from representing someone else in connection with the matter in question or a related matter, and will not obligate us to keep such information confidential.</p>\n<p>By sending us an email, you confirm you read and understood this disclaimer.</p>\n<p>Please see our Privacy Policy for information on how we may use any personal information that you provide to us.</p>"
+                  },
+                  "headline": {
+                    "value": "Email Disclaimer"
+                  }
+                }
+              }
+            ],
+            "footer": [
+              {
+                "uid": "df8a1b32-c76e-4f05-a395-b54e3a18525b",
+                "componentName": "NavigationFooter",
+                "dataSource": "{9C5D669B-567C-4624-BF9D-1E8257C0D34A}",
+                "params": {},
+                "fields": {
+                  "copyrightText": {
+                    "value": "©2026 Sidley Austin LLP"
+                  },
+                  "logo": {
+                    "value": {
+                      "src": "/-/media/images/logo/sidley-logo-white.svg?iar=0&rev=37d47eaad4f843ce8e6de37431740847&hash=ED7EE9A724F5E8E96DB7B045443F7E8F",
+                      "alt": "Sidley"
+                    }
+                  },
+                  "description": {
+                    "value": ""
+                  },
+                  "headline": {
+                    "value": "Keep up to date with Sidley"
+                  },
+                  "signupLinkText": {
+                    "value": "Sign Up"
+                  },
+                  "signupLinkUrl": {
+                    "value": {
+                      "href": "https://sites-sidley.vuturevx.com/9/18/landing-pages/subscribe-form-website.asp",
+                      "linktype": "external",
+                      "url": "https://sites-sidley.vuturevx.com/9/18/landing-pages/subscribe-form-website.asp",
+                      "anchor": "",
+                      "target": "_blank",
+                      "rel": "noreferrer"
+                    }
+                  },
+                  "footerLinks": [
+                    {
+                      "id": "840db58a-ca5c-4ec7-aa3d-69a6134417b3",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/client-collaboration-tools",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{4C1D8A6F-F156-42BF-8D80-54BE018D485A}"
+                          }
+                        },
+                        "text": {
+                          "value": "Client Login"
+                        }
+                      }
+                    },
+                    {
+                      "id": "2ea40a8e-62b4-4409-a21f-702511feda6e",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/html-sitemap",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{3561C0BF-E676-4763-A2BE-28DAF0B21D6C}"
+                          }
+                        },
+                        "text": {
+                          "value": "Sitemap"
+                        }
+                      }
+                    },
+                    {
+                      "id": "e787d3aa-dcfd-4c31-b4ee-980221913a5e",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/attorney-advertising",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{FE4A14B7-7B6F-4F4D-9031-3FDFAEDE33AB}"
+                          }
+                        },
+                        "text": {
+                          "value": "Attorney Advertising"
+                        }
+                      }
+                    },
+                    {
+                      "id": "bf5a7c06-ceff-4ef8-bf70-c007d1611d82",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/privacy-policy",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{EFDF083E-B8CA-4BF9-A224-78FC46BA700D}"
+                          }
+                        },
+                        "text": {
+                          "value": "Privacy Policy"
+                        }
+                      }
+                    },
+                    {
+                      "id": "db57bbec-9c30-44fa-a5da-9ecfe37adbf5",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/terms-and-conditions",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{FF282452-45C5-414F-8CB6-141D627673D1}"
+                          }
+                        },
+                        "text": {
+                          "value": "Terms and Conditions"
+                        }
+                      }
+                    },
+                    {
+                      "id": "1001096d-12c7-4d9b-a764-cce13349a2c6",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/social-media-directory",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{E9447D41-C439-42A9-9B5A-BB6F2B03008A}"
+                          }
+                        },
+                        "text": {
+                          "value": "Social Media Directory"
+                        }
+                      }
+                    },
+                    {
+                      "id": "eaee1e7e-8552-44f9-aebe-7192a4df053d",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/contact-us",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{4CD18CFE-C047-490C-ACCD-C85FBE1A03E0}"
+                          }
+                        },
+                        "text": {
+                          "value": "Contact"
+                        }
+                      }
+                    },
+                    {
+                      "id": "df692da5-12df-4691-a935-4769092af5f9",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/award-methodologies",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{507E90AC-9A0C-4236-B720-378CE4571D71}"
+                          }
+                        },
+                        "text": {
+                          "value": "Award Methodologies"
+                        }
+                      }
+                    },
+                    {
+                      "id": "dcfb03dc-cab6-478f-9cab-dca2846c7dd0",
+                      "fields": {
+                        "targetURL": {
+                          "value": {
+                            "href": "/en/sidley-pages/transparency-in-coverage",
+                            "text": "",
+                            "anchor": "",
+                            "linktype": "internal",
+                            "class": "",
+                            "title": "",
+                            "target": "",
+                            "querystring": "",
+                            "id": "{662EDF96-DD1D-4185-A219-006F7941FE3F}"
+                          }
+                        },
+                        "text": {
+                          "value": "Medical Plan Transparency"
+                        }
+                      }
+                    },
+                    {
+                      "id": "a7b49a9f-d808-4177-accb-02d906b07d6c",
+                      "fields": {
+                        "text": {
+                          "value": "$name"
+                        }
+                      }
+                    }
+                  ],
+                  "socialLinks": [
+                    {
+                      "id": "45109958-9887-409f-904d-30f0b2f2c483",
+                      "fields": {
+                        "headline": {
+                          "value": "Stay Connected"
+                        }
+                      },
+                      "children": [
+                        {
+                          "id": "05e28821-8422-4d8c-ac6a-50790b53fa26",
+                          "fields": {
+                            "socialIcon": {
+                              "value": {
+                                "src": "/-/media/images/social-icons/linkedin.svg?iar=0&rev=0b5c3c12fdb24c7b93a3c7be1fa43c07&hash=6ABD5653826DD68F3664F93C8073A271",
+                                "alt": ""
+                              }
+                            },
+                            "socialLinkUrl": {
+                              "value": {
+                                "href": "https://www.linkedin.com/company/sidley-austin",
+                                "text": "LinkedIn",
+                                "linktype": "external",
+                                "url": "https://www.linkedin.com/company/sidley-austin",
+                                "anchor": "",
+                                "target": ""
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "c6e6e5e4-45c2-419f-97e4-c0c2b6be8abd",
+                          "fields": {
+                            "socialIcon": {
+                              "value": {
+                                "src": "/-/media/images/social-icons/twitter-x.svg?iar=0&rev=2a814afa94ad4e9995981cdc0345befe&hash=0A970B1BDE6F265F6829D2F032CED9DD",
+                                "alt": ""
+                              }
+                            },
+                            "socialLinkUrl": {
+                              "value": {
+                                "href": "https://twitter.com/SidleyLaw",
+                                "text": "X",
+                                "linktype": "external",
+                                "url": "https://twitter.com/SidleyLaw",
+                                "anchor": "",
+                                "target": ""
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "2ccb0e9e-b8cc-4318-a9c6-7ea44ddfceac",
+                          "fields": {
+                            "socialIcon": {
+                              "value": {
+                                "src": "/-/media/images/social-icons/facebook.svg?iar=0&rev=ccf96bafdad7480baeed3ecbc682e8ae&hash=998973AB47F97BACA3A22377F19D477A",
+                                "alt": ""
+                              }
+                            },
+                            "socialLinkUrl": {
+                              "value": {
+                                "href": "https://www.facebook.com/sidleyaustinllpofficial/",
+                                "text": "Facebook",
+                                "linktype": "external",
+                                "url": "https://www.facebook.com/sidleyaustinllpofficial/",
+                                "anchor": "",
+                                "target": ""
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "dc3a827d-9780-4ae4-9d28-4bb7125709e9",
+                          "fields": {
+                            "socialIcon": {
+                              "value": {
+                                "src": "/-/media/images/social-icons/instagram.svg?iar=0&rev=508a5b88ec4a4ca5ba9f01af45f81606&hash=4E5EC919FE9311EBEFF529890A602F66",
+                                "alt": ""
+                              }
+                            },
+                            "socialLinkUrl": {
+                              "value": {
+                                "href": "https://www.instagram.com/sidleyaustin/",
+                                "text": "Instagram",
+                                "linktype": "external",
+                                "url": "https://www.instagram.com/sidleyaustin/",
+                                "anchor": "",
+                                "target": ""
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "dictionary": {
+      "Accolades": "Accolade",
+      "Alpha Sort Ascending": "Name: A-Z",
+      "Alpha Sort Descending": "Name: Z-A",
+      "Announcements": "Announcement ",
+      "Back to insights": "Back to Insights",
+      "Beneficiaries": "Beneficiaries",
+      "Blogs": "Blogs",
+      "Chinese (Simplified)": "Chinese (Simplified)",
+      "Clear filters": "Clear filters",
+      "Close Menu": "Close Menu",
+      "Close modal": "Close modal",
+      "Close Search": "Close Search",
+      "Collapse": "Collapse",
+      "Content Type": "Content Type",
+      "Date": "Date",
+      "date (newest)": "Date (newest) ",
+      "date (oldest)": "Date (oldest)",
+      "12 - 24 Months": "12 - 24 Months",
+      "Last 12 months": "Last 12 months",
+      "Last 3 Months": "Last 3 Months",
+      "Last 6 Months": "Last 6 Months",
+      "Older than 2 years": "Older than 2 years",
+      "Past Month": "Past Month",
+      "Past Week": "Past Week",
+      "de": "\r\nDeutsch",
+      "View PDF": "View PDF",
+      "en": "English",
+      "English": "English",
+      "es": "Español",
+      "Event": "Event",
+      "Explore Insights": "Explore Insights",
+      "Explore Sidley": "Explore Sidley",
+      "Filter Search Placeholder": "Begin typing...",
+      "Filters": "Filters",
+      "fr": "Français",
+      "he": "עִבְרִית",
+      "Home": "Home",
+      "ja": "日本語",
+      "Japanese": "Japanese",
+      "jump to": "Jump To",
+      "Languages": "Languages",
+      "Load Less": "See Less",
+      "Load More": "Load More",
+      "Locations": "Locations",
+      "Maiden Name Pre Text": "Formerly",
+      "Main": "Main",
+      "Map": "Map",
+      "Mobile": "Mobile",
+      "More information": "More information",
+      "Next Slide": "Next Slide",
+      "nl-NL": "Nederlands",
+      "No Results!": "No professionals are related to this service.",
+      "of": "of",
+      "Open Menu": "Open Menu",
+      "Open Search": "Open Search",
+      "Page Translation Available": "Page Translations Available",
+      "Play Video": "Play Video",
+      "Press Releases": "Press Release",
+      "Previous Slide": "Previous Slide",
+      "Projects": "Projects",
+      "pt": "Português",
+      "Read Less": "Read Less",
+      "Read More": "Read More",
+      "relevancy": "relevancy",
+      "Relevancy Sort": "Relevancy",
+      "Resources": "Resources",
+      "Scroll": "Scroll",
+      "SEARCH": "SEARCH",
+      "Search Admissions": "Search Admissions",
+      "Search Education": "Search Education",
+      "Search Suggestions": "Search Suggestions",
+      "Section": "Filter By",
+      "See More": "See More",
+      "Select a Location": "Select a Location",
+      "Services": "Services & Industries",
+      "Share": "Share",
+      "SORT": "Sort",
+      "Title Sort": "Title",
+      "Titles": "Titles",
+      "Trending Topics": "Trending Topics",
+      "Download Vcard": "Download vCard",
+      "View Blog": "View Blog",
+      "View Blogs": "View Blogs",
+      "View More": "View More",
+      "You Searched For": "You searched for",
+      "zh-Hans": "中文",
+      "zh-hans": "中文"
+    },
+    "headLinks": [],
+    "componentProps": {},
+    "env": {
+      "coveoOrgId": "sidleyaustincloud",
+      "coveoAccessToken": "xxfd28b39d-9c5a-4ea6-9dd8-cd67c927699c",
+      "coveoSource": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+      "resizeImages": false,
+      "pdfPrintServerUrl": "https://1npdf11.onenorth.com/pdfrenderer.svc/v1/abcpdf11/GetRenderedPdfByUrl",
+      "localBaseUrl": "",
+      "turnstileSiteKey": "0x4AAAAAABfTU2_s9c7eq5wc",
+      "pdfBaseUrl": "https://www.sidley.com"
+    }
+  },
+  "__N_SSG": true
+}

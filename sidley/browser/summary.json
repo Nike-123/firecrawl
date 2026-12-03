@@ -1,0 +1,472 @@
+[
+  {
+    "id": "001",
+    "status": 200,
+    "url": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 409216
+  },
+  {
+    "id": "002",
+    "status": 200,
+    "url": "https://secure.intelligence-enterprise.com/Track/Capture.aspx?retType=js&trk_jshv=1&trk_uid=&trk_user=264306&trk_sw=800&trk_sh=600&trk_ref=&trk_tit=People%20%7C%20Sidley%20Austin%20LLP&trk_loc=https%3A%2F%2Fwww.sidley.com%2Fen%2Fpeople%3Fq%3Dintellectual%2520property%26cq%3D%2540alltemplates%253D%253D(768E5951B28C42C2B2B944EEADE23F38)%26numberOfResults%3D96&trk_agn=Netscape&trk_agv=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36&trk_dom=www.sidley.com&trk_cookie=NA&trk_dt=false",
+    "bytes": 0
+  },
+  {
+    "id": "003",
+    "status": 200,
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people.json?path=people",
+    "contentType": "application/json",
+    "bytes": 303380,
+    "json": true,
+    "resultKeys": [],
+    "firstResults": []
+  },
+  {
+    "id": "004",
+    "status": 200,
+    "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&aip=1&a=2122161237&t=pageview&_s=1&dl=https%3A%2F%2Fwww.sidley.com%2Fen%2Fpeople%3Fq%3Dintellectual%2520property%26cq%3D%2540alltemplates%253D%253D(768E5951B28C42C2B2B944EEADE23F38)%26numberOfResults%3D96&ul=en-us&dt=People%20%7C%20Sidley%20Austin%20LLP&sr=800x600&vp=1440x1200&_u=YEBAAEABAAAAACAAI~&jid=889755128&gjid=346702012&cid=93168668.1796272980&tid=UA-155108063-1&_gid=1229129863.1796272980&_r=1&_slc=1&gtm=45He6c11n81KKQHWNCv831108826za200zd831108826xf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616985~115938466~115938468~120385422~123785234&z=686286154",
+    "contentType": "text/plain",
+    "bytes": 3
+  },
+  {
+    "id": "005",
+    "status": 200,
+    "url": "https://sidleyaustincloud.org.coveo.com/rest/search/v2?organizationId=sidleyaustincloud",
+    "contentType": "application/json;charset=utf-8",
+    "bytes": 454078,
+    "json": true,
+    "totalCount": 187,
+    "totalCountFiltered": 187,
+    "resultsCount": 96,
+    "resultKeys": [
+      "title",
+      "uri",
+      "printableUri",
+      "clickUri",
+      "uniqueId",
+      "primaryid",
+      "excerpt",
+      "firstSentences",
+      "summary",
+      "flags",
+      "hasHtmlVersion",
+      "hasMobileHtmlVersion",
+      "score",
+      "percentScore",
+      "rankingInfo",
+      "rating",
+      "isTopResult",
+      "isRecommendation",
+      "isUserActionView",
+      "titleHighlights",
+      "firstSentencesHighlights",
+      "excerptHighlights",
+      "printableUriHighlights",
+      "summaryHighlights",
+      "parentResult",
+      "childResults",
+      "totalNumberOfChildResults",
+      "absentTerms",
+      "raw",
+      "Title",
+      "Uri",
+      "PrintableUri",
+      "ClickUri",
+      "UniqueId",
+      "Excerpt",
+      "FirstSentences"
+    ],
+    "firstResults": [
+      {
+        "title": "Anna Remis | People | Sidley Austin LLP",
+        "raw": {
+          "lastz32xname": "Remis",
+          "photoz32xconsent": "1",
+          "sysurihash": "ñKOuTaLe9FyTTuvD",
+          "urihash": "ñKOuTaLe9FyTTuvD",
+          "officeslinks": "[{\"name\":\"San Francisco\",\"url\":\"/en/locations/offices/san-francisco\"},{\"name\":\"Palo Alto\",\"url\":\"/en/locations/offices/palo-alto\"}]",
+          "phonez32x2": "+1 650 565 7102",
+          "imagealt": "Remis, Anna",
+          "admissiontitles": [
+            "California",
+            "Illinois"
+          ],
+          "permanentid": "E27C1FFE17C1479F99511C16E266AE9F",
+          "syslanguage": [
+            "English"
+          ],
+          "officestitles": [
+            "San Francisco",
+            "Palo Alto"
+          ],
+          "date": 1795037663000,
+          "titlename": "Partner",
+          "servicestitles": [
+            "Technology",
+            "Technology and Life Sciences Transactions",
+            "Automotive and Mobility",
+            "Emerging Companies and Venture Capital",
+            "M&A",
+            "Aviation and Airlines",
+            "Artificial Intelligence"
+          ],
+          "urllink": "/en/sites/main/home/people/r/remis-anna-j",
+          "syssource": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "email": "aremis@sidley.com",
+          "sysdate": 1795037663000,
+          "firstz32xname": "Anna",
+          "hidez32xlevel": "0",
+          "source": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "sectiontitle": "People",
+          "collection": "default",
+          "phone": "+1 415 772 1287",
+          "titlecf": "Anna Remis",
+          "educationtitles": [
+            "University of California, Berkeley School of Law",
+            "The George Washington University"
+          ],
+          "imageurl": "/-/media/images/people/r/remis-anna/lowresolutionimage/aremis.jpg?sc_lang=en&hash=26A51CAF7D97A3AD414EFF5D4EBE12BC",
+          "language": [
+            "English"
+          ],
+          "z95xid": "e27c1ffe17c1479f99511c16e266ae9f",
+          "alltemplates": [
+            "768e5951b28c42c2b2b944eeade23f38",
+            "590b80617a544750bb0732e073fc5258",
+            "672208e0208e4dec895e4088630a47e1",
+            "e891c49686e54d0584d70a3861f8eeee",
+            "58f9d4733767421a9c2fc9e8684d44eb",
+            "af3f50793bd94107a43b255747dbed87",
+            "cfc3d842188b4396b159b95606382afb",
+            "341b99682a5541d0aab7d62a3c9684f7",
+            "3aaa47dc53074b199156f703fbbe8729",
+            "31bc0aa3b4714a14878362ee66c14f41",
+            "d2cfb482712c4065890cd0c07c37ebc6",
+            "c8495659c20b4ff886ca7fbf294f815c"
+          ],
+          "syscollection": "default"
+        }
+      },
+      {
+        "title": "Jessica Johnson Fishfeld | People | Sidley Austin LLP",
+        "raw": {
+          "lastz32xname": "Fishfeld",
+          "photoz32xconsent": "1",
+          "sysurihash": "6O7DpDBjtVMMyosm",
+          "urihash": "6O7DpDBjtVMMyosm",
+          "officeslinks": "[{\"name\":\"Miami\",\"url\":\"/en/locations/offices/miami\"}]",
+          "imagealt": "Fishfeld, Jessica Johnson",
+          "admissiontitles": [
+            "Florida",
+            "Illinois"
+          ],
+          "permanentid": "B6A7989A58B447F8B48643F7DC4479DA",
+          "syslanguage": [
+            "English"
+          ],
+          "officestitles": [
+            "Miami"
+          ],
+          "date": 1795687592000,
+          "titlename": "Partner",
+          "servicestitles": [
+            "Commercial Litigation and Disputes",
+            "Product Liability and Mass Torts"
+          ],
+          "urllink": "/en/sites/main/home/people/f/fishfeld-jessica",
+          "syssource": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "email": "jessica.fishfeld@sidley.com",
+          "sysdate": 1795687592000,
+          "firstz32xname": "Jessica",
+          "hidez32xlevel": "0",
+          "middlez32xname": "Johnson",
+          "source": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "sectiontitle": "People",
+          "collection": "default",
+          "phone": "+1 305 391 5286",
+          "titlecf": "Jessica Johnson Fishfeld",
+          "educationtitles": [
+            "University of Miami School of Law",
+            "University of Miami"
+          ],
+          "imageurl": "/-/media/images/people/f/fishfeld-jessica-johnson/lowresolutionimage/jfishfeld.jpg?sc_lang=en&hash=937A00446DF7407CC16CF5A3B76964EE",
+          "language": [
+            "English"
+          ],
+          "z95xid": "b6a7989a58b447f8b48643f7dc4479da",
+          "alltemplates": [
+            "768e5951b28c42c2b2b944eeade23f38",
+            "590b80617a544750bb0732e073fc5258",
+            "672208e0208e4dec895e4088630a47e1",
+            "e891c49686e54d0584d70a3861f8eeee",
+            "58f9d4733767421a9c2fc9e8684d44eb",
+            "af3f50793bd94107a43b255747dbed87",
+            "cfc3d842188b4396b159b95606382afb",
+            "341b99682a5541d0aab7d62a3c9684f7",
+            "3aaa47dc53074b199156f703fbbe8729",
+            "31bc0aa3b4714a14878362ee66c14f41",
+            "d2cfb482712c4065890cd0c07c37ebc6",
+            "c8495659c20b4ff886ca7fbf294f815c"
+          ],
+          "syscollection": "default"
+        }
+      },
+      {
+        "title": "Zach Johnston | People | Sidley Austin LLP",
+        "raw": {
+          "lastz32xname": "Johnston",
+          "photoz32xconsent": "1",
+          "sysurihash": "cH3KjoBeðUudsk60",
+          "urihash": "cH3KjoBeðUudsk60",
+          "officeslinks": "[{\"name\":\"Dallas\",\"url\":\"/en/locations/offices/dallas\"}]",
+          "imagealt": "Johnston, Zach",
+          "admissiontitles": [
+            "Texas"
+          ],
+          "permanentid": "913F7C60D44144AF9EE98D43112F4CFD",
+          "syslanguage": [
+            "English"
+          ],
+          "officestitles": [
+            "Dallas"
+          ],
+          "date": 1793264713000,
+          "titlename": "Managing Associate",
+          "servicestitles": [
+            "Emerging Companies and Venture Capital",
+            "M&A",
+            "Technology and Life Sciences Transactions"
+          ],
+          "urllink": "/en/sites/main/home/people/j/johnston-zach",
+          "syssource": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "email": "zjohnston@sidley.com",
+          "sysdate": 1793264713000,
+          "firstz32xname": "Zach",
+          "hidez32xlevel": "0",
+          "source": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "sectiontitle": "People",
+          "collection": "default",
+          "phone": "+1 214 969 3596",
+          "titlecf": "Zach Johnston",
+          "educationtitles": [
+            "DePaul University College of Law",
+            "DePaul University College of Law",
+            "Texas Christian University"
+          ],
+          "imageurl": "/-/media/images/people/j/johnston-zach/lowresolutionimage/zjohnston.jpg?sc_lang=en&hash=77040246C55C341B7DD7525289628D30",
+          "language": [
+            "English"
+          ],
+          "z95xid": "913f7c60d44144af9ee98d43112f4cfd",
+          "alltemplates": [
+            "768e5951b28c42c2b2b944eeade23f38",
+            "590b80617a544750bb0732e073fc5258",
+            "672208e0208e4dec895e4088630a47e1",
+            "e891c49686e54d0584d70a3861f8eeee",
+            "58f9d4733767421a9c2fc9e8684d44eb",
+            "af3f50793bd94107a43b255747dbed87",
+            "cfc3d842188b4396b159b95606382afb",
+            "341b99682a5541d0aab7d62a3c9684f7",
+            "3aaa47dc53074b199156f703fbbe8729",
+            "31bc0aa3b4714a14878362ee66c14f41",
+            "d2cfb482712c4065890cd0c07c37ebc6",
+            "c8495659c20b4ff886ca7fbf294f815c"
+          ],
+          "syscollection": "default"
+        }
+      },
+      {
+        "title": "Mark Elinski | People | Sidley Austin LLP",
+        "raw": {
+          "lastz32xname": "Elinski",
+          "photoz32xconsent": "1",
+          "sysurihash": "W0J6cCoHaSR5GRBR",
+          "urihash": "W0J6cCoHaSR5GRBR",
+          "officeslinks": "[{\"name\":\"Chicago\",\"url\":\"/en/locations/offices/chicago\"}]",
+          "admissiontitles": [
+            "U.S. Patent & Trademark Office",
+            "Illinois"
+          ],
+          "permanentid": "9E91CC9347D149E0905130A809E210E5",
+          "syslanguage": [
+            "English"
+          ],
+          "officestitles": [
+            "Chicago"
+          ],
+          "date": 1794651113000,
+          "titlename": "Associate",
+          "servicestitles": [
+            "IP Litigation"
+          ],
+          "urllink": "/en/sites/main/home/people/e/elinski-mark-aaron",
+          "syssource": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "email": "mark.elinski@sidley.com",
+          "sysdate": 1794651113000,
+          "firstz32xname": "Mark",
+          "hidez32xlevel": "0",
+          "source": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "sectiontitle": "People",
+          "collection": "default",
+          "phone": "+1 312 853 7081",
+          "titlecf": "Mark Elinski",
+          "educationtitles": [
+            "Northwestern School of Law",
+            "Michigan State University"
+          ],
+          "language": [
+            "English"
+          ],
+          "z95xid": "9e91cc9347d149e0905130a809e210e5",
+          "alltemplates": [
+            "768e5951b28c42c2b2b944eeade23f38",
+            "590b80617a544750bb0732e073fc5258",
+            "672208e0208e4dec895e4088630a47e1",
+            "e891c49686e54d0584d70a3861f8eeee",
+            "58f9d4733767421a9c2fc9e8684d44eb",
+            "af3f50793bd94107a43b255747dbed87",
+            "cfc3d842188b4396b159b95606382afb",
+            "341b99682a5541d0aab7d62a3c9684f7",
+            "3aaa47dc53074b199156f703fbbe8729",
+            "31bc0aa3b4714a14878362ee66c14f41",
+            "d2cfb482712c4065890cd0c07c37ebc6",
+            "c8495659c20b4ff886ca7fbf294f815c"
+          ],
+          "syscollection": "default"
+        }
+      },
+      {
+        "title": "Tung T. Nguyen | People | Sidley Austin LLP",
+        "raw": {
+          "lastz32xname": "Nguyen",
+          "photoz32xconsent": "1",
+          "sysurihash": "52kaQY6x0y3lL4H5",
+          "urihash": "52kaQY6x0y3lL4H5",
+          "officeslinks": "[{\"name\":\"Dallas\",\"url\":\"/en/locations/offices/dallas\"}]",
+          "imagealt": "Nguyen, Tung T.",
+          "admissiontitles": [
+            "U.S. Patent & Trademark Office",
+            "U.S. Court of Appeals, 11th Circuit",
+            "U.S. Court of Appeals, Federal Circuit",
+            "U.S. District Court, E.D. of Texas",
+            "U.S. District Court, W.D. of Texas",
+            "U.S. District Court, N.D. of Texas",
+            "U.S. District Court, S.D. of Texas",
+            "Texas"
+          ],
+          "permanentid": "D356FD95382A4A94BBE7B8814DABB187",
+          "syslanguage": [
+            "English"
+          ],
+          "officestitles": [
+            "Dallas"
+          ],
+          "date": 1790068525000,
+          "titlename": "Counsel",
+          "servicestitles": [
+            "IP Litigation",
+            "Technology",
+            "Technology and Life Sciences Transactions"
+          ],
+          "urllink": "/en/sites/main/home/people/n/nguyen-tung-t",
+          "syssource": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "email": "tnguyen@sidley.com",
+          "sysdate": 1790068525000,
+          "firstz32xname": "Tung",
+          "hidez32xlevel": "0",
+          "middlez32xname": "T.",
+          "source": "Coveo_web_index - SIDLEYAUST_SC103U0_LB",
+          "sectiontitle": "People",
+          "collection": "default",
+          "phone": "+1 214 981 3478",
+          "titlecf": "Tung T. Nguyen",
+          "educationtitles": [
+            "SMU Dedman School of Law",
+            "Southern Methodist University"
+          ],
+          "imageurl": "/-/media/images/people/n/nguyen-tung-t/lowresolutionimage/tnguyen.jpg?sc_lang=en&hash=81B812A16FBE8BAFFB850527A331B198",
+          "language": [
+            "English"
+          ],
+          "z95xid": "d356fd95382a4a94bbe7b8814dabb187",
+          "alltemplates": [
+            "768e5951b28c42c2b2b944eeade23f38",
+            "590b80617a544750bb0732e073fc5258",
+            "672208e0208e4dec895e4088630a47e1",
+            "e891c49686e54d0584d70a3861f8eeee",
+            "58f9d4733767421a9c2fc9e8684d44eb",
+            "af3f50793bd94107a43b255747dbed87",
+            "cfc3d842188b4396b159b95606382afb",
+            "341b99682a5541d0aab7d62a3c9684f7",
+            "3aaa47dc53074b199156f703fbbe8729",
+            "31bc0aa3b4714a14878362ee66c14f41",
+            "d2cfb482712c4065890cd0c07c37ebc6",
+            "c8495659c20b4ff886ca7fbf294f815c"
+          ],
+          "syscollection": "default"
+        }
+      }
+    ]
+  },
+  {
+    "id": "006",
+    "status": 200,
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/r/remis-anna-j.json?path=people&path=r&path=remis-anna-j",
+    "contentType": "application/json",
+    "bytes": 84080,
+    "json": true,
+    "resultKeys": [],
+    "firstResults": []
+  },
+  {
+    "id": "007",
+    "status": 200,
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/t/terry-maxwell-h.json?path=people&path=t&path=terry-maxwell-h",
+    "contentType": "application/json",
+    "bytes": 57867,
+    "json": true,
+    "resultKeys": [],
+    "firstResults": []
+  },
+  {
+    "id": "008",
+    "status": 200,
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/e/elinski-mark-aaron.json?path=people&path=e&path=elinski-mark-aaron",
+    "contentType": "application/json",
+    "bytes": 50215,
+    "json": true,
+    "resultKeys": [],
+    "firstResults": []
+  },
+  {
+    "id": "009",
+    "status": 200,
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/j/johnston-zach.json?path=people&path=j&path=johnston-zach",
+    "contentType": "application/json",
+    "bytes": 77027,
+    "json": true,
+    "resultKeys": [],
+    "firstResults": []
+  },
+  {
+    "id": "010",
+    "status": 200,
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/f/fishfeld-jessica.json?path=people&path=f&path=fishfeld-jessica",
+    "contentType": "application/json",
+    "bytes": 70403,
+    "json": true,
+    "resultKeys": [],
+    "firstResults": []
+  },
+  {
+    "id": "011",
+    "status": 200,
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/n/nguyen-tung-t.json?path=people&path=n&path=nguyen-tung-t",
+    "contentType": "application/json",
+    "bytes": 70520,
+    "json": true,
+    "resultKeys": [],
+    "firstResults": []
+  }
+]

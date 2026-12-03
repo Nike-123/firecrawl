@@ -1,0 +1,191 @@
+[
+  {
+    "id": "001",
+    "url": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+    "method": "GET",
+    "headers": {
+      "accept-language": "en-US,en;q=0.9",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "002",
+    "url": "https://secure.intelligence-enterprise.com/Track/Capture.aspx?retType=js&trk_jshv=1&trk_uid=&trk_user=264306&trk_sw=800&trk_sh=600&trk_ref=&trk_tit=People%20%7C%20Sidley%20Austin%20LLP&trk_loc=https%3A%2F%2Fwww.sidley.com%2Fen%2Fpeople%3Fq%3Dintellectual%2520property%26cq%3D%2540alltemplates%253D%253D(768E5951B28C42C2B2B944EEADE23F38)%26numberOfResults%3D96&trk_agn=Netscape&trk_agv=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36&trk_dom=www.sidley.com&trk_cookie=NA&trk_dt=false",
+    "method": "GET",
+    "headers": {
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96"
+    }
+  },
+  {
+    "id": "003",
+    "url": "https://sidleyaustincloud.org.coveo.com/rest/search/v2?organizationId=sidleyaustincloud",
+    "method": "OPTIONS",
+    "headers": {
+      "accept": "*/*",
+      "access-control-request-headers": "authorization,content-type",
+      "access-control-request-method": "POST",
+      "origin": "https://www.sidley.com",
+      "sec-fetch-mode": "cors",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "004",
+    "url": "https://sidleyaustincloud.org.coveo.com/rest/search/v2?organizationId=sidleyaustincloud",
+    "method": "POST",
+    "headers": {
+      "authorization": "Bearer xxfd28b39d-9c5a-4ea6-9dd8-cd67c927699c",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "content-type": "application/json"
+    },
+    "postData": "{\"locale\":\"en-US\",\"debug\":false,\"tab\":\"default\",\"referrer\":null,\"timezone\":\"UTC\",\"cq\":\"@alltemplates==(768E5951B28C42C2B2B944EEADE23F38)\",\"dq\":\"@titlecf=\\\"intellectual property\\\"*\",\"context\":{\"language\":\"en\",\"source\":\"Coveo_web_index - SIDLEYAUST_SC103U0_LB\"},\"fieldsToInclude\":[\"author\",\"language\",\"urihash\",\"objecttype\",\"collection\",\"source\",\"permanentid\",\"alltemplates\",\"titlecf\",\"searchimage\",\"imageurl\",\"displayz32xdate\",\"date\",\"datesort\",\"formatteddate\",\"imagealt\",\"contenttag\",\"contenttype\",\"shortz32xdescription\",\"abstract\",\"desc\",\"urllink\",\"z95xid\",\"firstz32xname\",\"officeslinks\",\"email\",\"phone\",\"phonez32x2\",\"phonez32x3\",\"phonez32x4\",\"officesz32xlinks\",\"photoz32xconsent\",\"spokenz32xlanguages\",\"prefiz120x\",\"middlez32xname\",\"lastz32xname\",\"suffiz120x\",\"maidenz32xname\",\"notz32xadmittedz32xtoz32xpracticez32xdisclaimer\",\"titlename\",\"levelz32xoverride\",\"hidez32xlevel\",\"attachmentredirecturl\",\"translatedprofessionalname\",\"associationstitles\",\"servicestitles\",\"officestitles\",\"educationtitles\",\"admissiontitles\",\"sectiontitle\"],\"q\":\"intellectual property\",\"enableQuerySyntax\":false,\"searchHub\":\"PeopleLanding jss\",\"sortCriteria\":\"relevancy\",\"analytics\":{\"clientId\":\"0fa68cdb-2246-4876-9fe8-7a1de0d89f33\",\"clientTimestamp\":\"2026-12-03T04:42:59.249Z\",\"documentReferrer\":null,\"documentLocation\":\"https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96\",\"originContext\":\"Search\",\"actionCause\":\"interfaceLoad\",\"capture\":true,\"source\":[\"@coveo/headless@3.46.0\"]},\"queryCorrection\":{\"enabled\":true,\"options\":{\"automaticallyCorrect\":\"whenNoResults\"}},\"enableDidYouMean\":false,\"facets\":[{\"filterFacetCount\":true,\"injectionDepth\":10000,\"numberOfValues\":1000,\"sortCriteria\":\"alphanumeric\",\"resultsMustMatch\":\"atLeastOneValue\",\"type\":\"specific\",\"currentValues\":[],\"freezeCurrentValues\":false,\"isFieldExpanded\":false,\"preventAutoSelect\":false,\"field\":\"z95xtemplatename\",\"facetId\":\"z95xtemplatename\",\"customSort\":[\"Partner\",\"Senior Counsel\",\"Deputy General Counsel\",\"Counsel\",\"Pro Bono Counsel\",\"Senior Managing Associate\",\"Managing Associate\",\"Associate\",\"Staff Attorney\",\"Senior Policy Advisor\",\"Policy Advisor\",\"China Advisor\",\"Legal Manager\",\"Land Professional\",\"Registered Foreign Lawyer\",\"Advisor\",\"Managing Counsel\"],\"tabs\":{},\"activeTab\":\"\"},{\"filterFacetCount\":true,\"injectionDepth\":10000,\"numberOfValues\":1000,\"sortCriteria\":\"alphanumeric\",\"resultsMustMatch\":\"atLeastOneValue\",\"type\":\"specific\",\"currentValues\":[],\"freezeCurrentValues\":false,\"isFieldExpanded\":false,\"preventAutoSelect\":false,\"field\":\"servicestitles\",\"facetId\":\"servicestitles\",\"customSort\":[\"Partner\",\"Senior Counsel\",\"Deputy General Counsel\",\"Counsel\",\"Pro Bono Counsel\",\"Senior Managing Associate\",\"Managing Associate\",\"Associate\",\"Staff Attorney\",\"Senior Policy Advisor\",\"Policy Advisor\",\"China Advisor\",\"Legal Manager\",\"Land Professional\",\"Registered Foreign Lawyer\",\"Advisor\",\"Managing Counsel\"],\"tabs\":{},\"activeTab\":\"\"},{\"filterFacetCount\":true,\"injectionDepth\":10000,\"numberOfValues\":1000,\"sortCriteria\":\"alphanumeric\",\"resultsMustMatch\":\"atLeastOneValue\",\"type\":\"specific\",\"currentValues\":[],\"freezeCurrentValues\":false,\"isFieldExpanded\":false,\"preventAutoSelect\":false,\"field\":\"officestitles\",\"facetId\":\"officestitles\",\"customSort\":[\"Partner\",\"Senior Counsel\",\"Deputy General Counsel\",\"Counsel\",\"Pro Bono Counsel\",\"Senior Managing Associate\",\"Managing Associate\",\"Associate\",\"Staff Attorney\",\"Senior Policy Advisor\",\"Policy Advisor\",\"China Advisor\",\"Legal Manager\",\"Land Professional\",\"Registered Foreign Lawyer\",\"Advisor\",\"Managing Counsel\"],\"tabs\":{},\"activeTab\":\"\"},{\"filterFacetCount\":true,\"injectionDepth\":10000,\"numberOfValues\":1000,\"sortCriteria\":\"alphanumeric\",\"resultsMustMatch\":\"atLeastOneValue\",\"type\":\"specific\",\"currentValues\":[],\"freezeCurrentValues\":false,\"isFieldExpanded\":false,\"preventAutoSelect\":false,\"field\":\"titlename\",\"facetId\":\"titlename\",\"customSort\":[\"Partner\",\"Senior Counsel\",\"Deputy General Counsel\",\"Counsel\",\"Pro Bono Counsel\",\"Senior Managing Associate\",\"Managing Associate\",\"Associate\",\"Staff Attorney\",\"Senior Policy Advisor\",\"Policy Advisor\",\"China Advisor\",\"Legal Manager\",\"Land Professional\",\"Registered Foreign Lawyer\",\"Advisor\",\"Managing Counsel\"],\"tabs\":{},\"activeTab\":\"\"},{\"filterFacetCount\":true,\"injectionDepth\":10000,\"numberOfValues\":1000,\"sortCriteria\":\"alphanumeric\",\"resultsMustMatch\":\"atLeastOneValue\",\"type\":\"specific\",\"currentValues\":[],\"freezeCurrentValues\":false,\"isFieldExpanded\":false,\"preventAutoSelect\":false,\"field\":\"admissiontitles\",\"facetId\":\"admissiontitles\",\"customSort\":[\"Partner\",\"Senior Counsel\",\"Deputy General Counsel\",\"Counsel\",\"Pro Bono Counsel\",\"Senior Managing Associate\",\"Managing Associate\",\"Associate\",\"Staff Attorney\",\"Senior Policy Advisor\",\"Policy Advisor\",\"China Advisor\",\"Legal Manager\",\"Land Professional\",\"Registered Foreign Lawyer\",\"Advisor\",\"Managing Counsel\"],\"tabs\":{},\"activeTab\":\"\"},{\"filterFacetCount\":true,\"injectionDepth\":10000,\"numberOfValues\":1000,\"sortCriteria\":\"alphanumeric\",\"resultsMustMatch\":\"atLeastOneValue\",\"type\":\"specific\",\"currentValues\":[],\"freezeCurrentValues\":false,\"isFieldExpanded\":false,\"preventAutoSelect\":false,\"field\":\"educationtitles\",\"facetId\":\"educationtitles\",\"customSort\":[\"Partner\",\"Senior Counsel\",\"Deputy General Counsel\",\"Counsel\",\"Pro Bono Counsel\",\"Senior Managing Associate\",\"Managing Associate\",\"Associate\",\"Staff Attorney\",\"Senior Policy Advisor\",\"Policy Advisor\",\"China Advisor\",\"Legal Manager\",\"Land Professional\",\"Registered Foreign Lawyer\",\"Advisor\",\"Managing Counsel\"],\"tabs\":{},\"activeTab\":\"\"}],\"numberOfResults\":96,\"firstResult\":0,\"facetOptions\":{\"freezeFacetOrder\":false},\"wildcards\":true}"
+  },
+  {
+    "id": "005",
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people.json?path=people",
+    "method": "GET",
+    "headers": {
+      "x-nextjs-data": "1",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+      "purpose": "prefetch",
+      "x-middleware-prefetch": "1",
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "006",
+    "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&aip=1&a=2122161237&t=pageview&_s=1&dl=https%3A%2F%2Fwww.sidley.com%2Fen%2Fpeople%3Fq%3Dintellectual%2520property%26cq%3D%2540alltemplates%253D%253D(768E5951B28C42C2B2B944EEADE23F38)%26numberOfResults%3D96&ul=en-us&dt=People%20%7C%20Sidley%20Austin%20LLP&sr=800x600&vp=1440x1200&_u=YEBAAEABAAAAACAAI~&jid=889755128&gjid=346702012&cid=93168668.1796272980&tid=UA-155108063-1&_gid=1229129863.1796272980&_r=1&_slc=1&gtm=45He6c11n81KKQHWNCv831108826za200zd831108826xf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616985~115938466~115938468~120385422~123785234&z=686286154",
+    "method": "POST",
+    "headers": {
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "content-type": "text/plain"
+    },
+    "postData": ""
+  },
+  {
+    "id": "007",
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/r/remis-anna-j.json?path=people&path=r&path=remis-anna-j",
+    "method": "GET",
+    "headers": {
+      "x-nextjs-data": "1",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+      "purpose": "prefetch",
+      "x-middleware-prefetch": "1",
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "008",
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/e/elinski-mark-aaron.json?path=people&path=e&path=elinski-mark-aaron",
+    "method": "GET",
+    "headers": {
+      "x-nextjs-data": "1",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+      "purpose": "prefetch",
+      "x-middleware-prefetch": "1",
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "009",
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/f/fishfeld-jessica.json?path=people&path=f&path=fishfeld-jessica",
+    "method": "GET",
+    "headers": {
+      "x-nextjs-data": "1",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+      "purpose": "prefetch",
+      "x-middleware-prefetch": "1",
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "010",
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/n/nguyen-tung-t.json?path=people&path=n&path=nguyen-tung-t",
+    "method": "GET",
+    "headers": {
+      "x-nextjs-data": "1",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+      "purpose": "prefetch",
+      "x-middleware-prefetch": "1",
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "011",
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/j/johnston-zach.json?path=people&path=j&path=johnston-zach",
+    "method": "GET",
+    "headers": {
+      "x-nextjs-data": "1",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+      "purpose": "prefetch",
+      "x-middleware-prefetch": "1",
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "012",
+    "url": "https://www.sidley.com/_next/data/1794862102228/en/people/t/terry-maxwell-h.json?path=people&path=t&path=terry-maxwell-h",
+    "method": "GET",
+    "headers": {
+      "x-nextjs-data": "1",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+      "purpose": "prefetch",
+      "x-middleware-prefetch": "1",
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "013",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-NLYDMECVES&gtm=45je6c11v878243674za20ozb831108826zd831108826xf1&_p=1796272978726&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=93168668.1796272980&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=0~115938466~115938468~120213116~120385423~123785233&sid=1796272981&sct=1&seg=0&dl=https%3A%2F%2Fwww.sidley.com%2Fen%2Fpeople%3Fq%3Dintellectual%2520property%26cq%3D%2540alltemplates%253D%253D(768E5951B28C42C2B2B944EEADE23F38)%26numberOfResults%3D96&dt=People%20%7C%20Sidley%20Austin%20LLP&en=page_view&_fv=1&_ss=1&tfd=2927",
+    "method": "POST",
+    "headers": {
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96"
+    }
+  },
+  {
+    "id": "014",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-NLYDMECVES&gtm=45je6c11v878243674za20ozb831108826zd831108826xf1&_p=1796272978726&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAACAAQ&are=1&cid=93168668.1796272980&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-us&_s=2&tag_exp=0~115938466~115938468~120213116~120385423~123785233&sid=1796272981&sct=1&seg=1&dl=https%3A%2F%2Fwww.sidley.com%2Fen%2Fpeople%3Fq%3Dintellectual%2520property%26cq%3D%2540alltemplates%253D%253D(768E5951B28C42C2B2B944EEADE23F38)%26numberOfResults%3D96&dt=People%20%7C%20Sidley%20Austin%20LLP&en=page_view&_et=3&tfd=2942",
+    "method": "POST",
+    "headers": {
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96"
+    }
+  },
+  {
+    "id": "015",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-NLYDMECVES&gtm=45je6c11v878243674za20gzb831108826zd831108826xf1&_p=1796272978726&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=93168668.1796272980&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-us&_s=3&tag_exp=0~115938466~115938468~120213116~120385423~123785233&sid=1796272981&sct=1&seg=1&dl=https%3A%2F%2Fwww.sidley.com%2Fen%2Fpeople%3Fq%3Dintellectual%2520property%26cq%3D%2540alltemplates%253D%253D(768E5951B28C42C2B2B944EEADE23F38)%26numberOfResults%3D96&dt=People%20%7C%20Sidley%20Austin%20LLP&en=view_search_results&ep.search_term=intellectual%20property&_et=1&tfd=2945",
+    "method": "POST",
+    "headers": {
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96"
+    }
+  },
+  {
+    "id": "016",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-NLYDMECVES&gtm=45je6c11v878243674za20ozb831108826zd831108826xf1&_p=1796272978726&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAACAAQ&are=1&cid=93168668.1796272980&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-us&_s=4&tag_exp=0~115938466~115938468~120213116~120385423~123785233&sid=1796272981&sct=1&seg=1&dl=https%3A%2F%2Fwww.sidley.com%2Fen%2Fpeople%3Fq%3Dintellectual%2520property%26cq%3D%2540alltemplates%253D%253D(768E5951B28C42C2B2B944EEADE23F38)%26numberOfResults%3D96&dt=People%20%7C%20Sidley%20Austin%20LLP&en=page_view&_et=1&tfd=7945",
+    "method": "POST",
+    "headers": {
+      "accept-language": "en-US,en;q=0.9",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "referer": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96"
+    }
+  }
+]
