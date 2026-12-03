@@ -1,0 +1,27 @@
+name: Cantor Colburn directory verification
+on:
+  push:
+    branches: [arena/93837e65-firecrawl]
+    paths:
+      - .github/workflows/cantorcolburn-verify.yml
+      - .github/scripts/cantorcolburn_verify.py
+      - cantorcolburn_export/records.tsv
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests beautifulsoup4
+      - run: python .github/scripts/cantorcolburn_verify.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cantorcolburn-verification
+          path: cantorcolburn_ci/
+          retention-days: 7
