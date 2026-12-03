@@ -1,0 +1,1252 @@
+{
+  "source": "https://www.bskb.com/professionals?&pager=1",
+  "criteria": "Include professionals whose BSKB profile lists one or more IP services (Prosecution, Post Grant Proceedings, Trademarks & Copyright, Litigation, Opinions & Counseling, Design Patents, Licensing) or whose profile biography explicitly describes intellectual-property/patent/trademark work. Exclude staff without IP service or IP biography.",
+  "totalPages": 6,
+  "listingCount": 47,
+  "includedPeople": 47,
+  "excluded": [],
+  "uniqueEmails": 47,
+  "uniqueNames": 47,
+  "profileEmailsMatched": 47,
+  "vCardsVerified": 46,
+  "vcardEmailConflicts": [
+    {
+      "index": 10,
+      "name": "James T. Eller Jr.",
+      "profileEmail": "jeller@bskb.com",
+      "vcardEmail": "jte@bskb.com",
+      "resolution": "Kept current profile-page email; vCard retained as alternate evidence"
+    },
+    {
+      "index": 20,
+      "name": "James C. Larsen",
+      "profileEmail": "jlarsen@bskb.com",
+      "vcardEmail": "james.c.larsen@bskb.com",
+      "resolution": "Kept current profile-page email; vCard retained as alternate evidence"
+    },
+    {
+      "index": 33,
+      "name": "Vanessa Perez-Ramos",
+      "profileEmail": "vanessa.perez@bskb.com",
+      "vcardEmail": "vperez@bskb.com",
+      "resolution": "Kept current profile-page email; vCard retained as alternate evidence"
+    }
+  ],
+  "missingFields": 0,
+  "duplicateEmails": 0,
+  "duplicateNames": 0,
+  "nameSource": "vCard N/FN where available, with profile display names resolving middle initials, nicknames, and multiword names. Profile-page emails are authoritative; vCard discrepancies are recorded.",
+  "records": [
+    {
+      "index": 1,
+      "displayName": "Joseph R. Anderson",
+      "first_name": "Joseph",
+      "last_name": "Anderson",
+      "email": "joseph.anderson@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Joseph Anderson",
+      "vcardN": "Anderson;Joseph",
+      "vcardEmail": "joseph.anderson@bskb.com",
+      "vcardTitle": "Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/joseph-r-anderson"
+    },
+    {
+      "index": 2,
+      "displayName": "Richard Anderson",
+      "first_name": "Richard",
+      "last_name": "Anderson",
+      "email": "dra@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Design Patents",
+        "Licensing",
+        "Opinions & Counseling",
+        "Post Grant Proceedings",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Richard Anderson",
+      "vcardN": "Anderson;Richard;;;",
+      "vcardEmail": "dra@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "profile display name (D. Richard Anderson)",
+      "profileUrl": "https://www.bskb.com/professionals/d-richard-anderson"
+    },
+    {
+      "index": 3,
+      "displayName": "MaryAnne Armstrong, Ph.D.",
+      "first_name": "MaryAnne",
+      "last_name": "Armstrong",
+      "email": "maa@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Litigation",
+        "Opinions & Counseling",
+        "Post Grant Proceedings",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "MaryAnne Armstrong",
+      "vcardN": "Armstrong;MaryAnne;;;",
+      "vcardEmail": "maa@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/maryanne-armstrong-ph-d"
+    },
+    {
+      "index": 4,
+      "displayName": "John W. Bailey",
+      "first_name": "John",
+      "last_name": "Bailey",
+      "email": "jwb@bskb.com",
+      "profileTitle": "Senior Counsel",
+      "services": [
+        "Design Patents",
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "John Bailey",
+      "vcardN": "Bailey;John;;;",
+      "vcardEmail": "jwb@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/john-w-bailey"
+    },
+    {
+      "index": 5,
+      "displayName": "Chad J. Billings",
+      "first_name": "Chad",
+      "last_name": "Billings",
+      "email": "cjb@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Opinions & Counseling",
+        "Post Grant Proceedings",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Chad Billings",
+      "vcardN": "Billings;Chad;;;",
+      "vcardEmail": "cjb@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/chad-j-billiings"
+    },
+    {
+      "index": 6,
+      "displayName": "David A. Bilodeau",
+      "first_name": "David",
+      "last_name": "Bilodeau",
+      "email": "dab@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Opinions & Counseling",
+        "Post Grant Proceedings",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "David Bilodeau",
+      "vcardN": "Bilodeau;David;;;",
+      "vcardEmail": "dab@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/david-a-bilodeau"
+    },
+    {
+      "index": 7,
+      "displayName": "Eric J. Boyer",
+      "first_name": "Eric",
+      "last_name": "Boyer",
+      "email": "eric.boyer@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Boyer, Eric",
+      "vcardN": "Boyer;Eric",
+      "vcardEmail": "eric.boyer@bskb.com",
+      "vcardTitle": "Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/eric-boyer"
+    },
+    {
+      "index": 8,
+      "displayName": "Esther H. Chong",
+      "first_name": "Esther",
+      "last_name": "Chong",
+      "email": "ehc@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Esther Chong",
+      "vcardN": "Chong;Esther;;;",
+      "vcardEmail": "ehc@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/esther-h-chong"
+    },
+    {
+      "index": 9,
+      "displayName": "Ronald G. DeWitt, Jr., CPA",
+      "first_name": "Ronald",
+      "last_name": "DeWitt",
+      "email": "rdewitt@bskb.com",
+      "profileTitle": "Executive Director",
+      "services": [],
+      "industries": [],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Ronald DeWitt",
+      "vcardN": "DeWitt;Ronald;;;",
+      "vcardEmail": "rdewitt@bskb.com",
+      "vcardTitle": "Executive Director",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/ronald-g-dewitt-jr"
+    },
+    {
+      "index": 10,
+      "displayName": "James T. Eller Jr.",
+      "first_name": "James",
+      "last_name": "Eller",
+      "email": "jeller@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Design Patents",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "James Eller",
+      "vcardN": "Eller;James;;;",
+      "vcardEmail": "jte@bskb.com",
+      "emailMatchesVCard": false,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/james-t-eller-jr"
+    },
+    {
+      "index": 11,
+      "displayName": "Bradford F. Fritz",
+      "first_name": "Bradford",
+      "last_name": "Fritz",
+      "email": "bradford.f.fritz@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Bradford F. Fritz",
+      "vcardN": "Fritz;Bradford;F.",
+      "vcardEmail": "bradford.f.fritz@bskb.com",
+      "vcardTitle": "Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/bradford-f-fritz"
+    },
+    {
+      "index": 12,
+      "displayName": "Charles Gorenstein",
+      "first_name": "Charles",
+      "last_name": "Gorenstein",
+      "email": "cg@bskb.com",
+      "profileTitle": "Senior Counsel",
+      "services": [
+        "Licensing",
+        "Litigation",
+        "Prosecution",
+        "Trademarks & Copyright"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Charles Gorenstein",
+      "vcardN": "Gorenstein;Charles;;;",
+      "vcardEmail": "cg@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/charles-gorenstein"
+    },
+    {
+      "index": 13,
+      "displayName": "David M. Habib",
+      "first_name": "David",
+      "last_name": "Habib",
+      "email": "david.habib@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Licensing",
+        "Prosecution",
+        "Trademarks & Copyright"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Habib, David",
+      "vcardN": "Habib;David",
+      "vcardEmail": "david.habib@bskb.com",
+      "vcardTitle": "Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/david-habib"
+    },
+    {
+      "index": 14,
+      "displayName": "Maki Hatsumi",
+      "first_name": "Maki",
+      "last_name": "Hatsumi",
+      "email": "mh@bskb.com",
+      "profileTitle": "Registered Patent Agent",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Maki Hatsumi",
+      "vcardN": "Hatsumi;Maki;;;",
+      "vcardEmail": "mh@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/maki-hatsumi"
+    },
+    {
+      "index": 15,
+      "displayName": "Greg Cheng-Kang Hsu",
+      "first_name": "Greg",
+      "last_name": "Hsu",
+      "email": "gh@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Greg (Cheng-Kang) Hsu",
+      "vcardN": "Hsu;Greg (Cheng-Kang);;;",
+      "vcardTitle": "Partner",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/greg-cheng-kang-hsu",
+      "vcardEmail": "gh@bskb.com"
+    },
+    {
+      "index": 16,
+      "displayName": "Seth S. Kim",
+      "first_name": "Seth",
+      "last_name": "Kim",
+      "email": "skim@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Seth Kim",
+      "vcardN": "Kim;Seth;;;",
+      "vcardEmail": "skim@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/seth-s-kim"
+    },
+    {
+      "index": 17,
+      "displayName": "Joseph A. Kolasch",
+      "first_name": "Joseph",
+      "last_name": "Kolasch",
+      "email": "jak@bskb.com",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Joseph Kolasch",
+      "vcardN": "Kolasch;Joseph;;;",
+      "vcardEmail": "jak@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/joseph-a-kolasch"
+    },
+    {
+      "index": 18,
+      "displayName": "Toyohiko Konno",
+      "first_name": "Toyohiko",
+      "last_name": "Konno",
+      "email": "tk@bskb.com",
+      "profileTitle": "Registered Patent Agent",
+      "services": [
+        "Design Patents",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Toyohiko Konno",
+      "vcardN": "Konno;Toyohiko;;;",
+      "vcardEmail": "tk@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/toyohiko-konno"
+    },
+    {
+      "index": 19,
+      "displayName": "Hyuk Jung Kwon",
+      "first_name": "Hyuk Jung",
+      "last_name": "Kwon",
+      "email": "hkwon@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Licensing",
+        "Litigation",
+        "Opinions & Counseling",
+        "Prosecution",
+        "Trademarks & Copyright"
+      ],
+      "industries": [
+        "Electronics & IT"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Kwon, Hyuk Jung",
+      "vcardN": "Kwon;Hyuk;Jung",
+      "vcardEmail": "hkwon@bskb.com",
+      "vcardTitle": "Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/hyuk-jung-kwon"
+    },
+    {
+      "index": 20,
+      "displayName": "James C. Larsen",
+      "first_name": "James",
+      "last_name": "Larsen",
+      "email": "jlarsen@bskb.com",
+      "profileTitle": "Of Counsel",
+      "services": [],
+      "industries": [
+        "Electronics & IT"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "James C. Larsen",
+      "vcardN": "Larsen;James;C.",
+      "vcardEmail": "james.c.larsen@bskb.com",
+      "vcardTitle": "Of Counsel",
+      "emailMatchesVCard": false,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/james-c-larsen"
+    },
+    {
+      "index": 21,
+      "displayName": "Irene (Qing) Lin",
+      "first_name": "Irene (Qing)",
+      "last_name": "Lin",
+      "email": "irene.lin@bskb.com",
+      "profileTitle": "Registered Patent Agent",
+      "services": [
+        "Design Patents",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Irene (Qing) Lin",
+      "vcardN": "Lin;Irene (Qing);;;",
+      "vcardEmail": "irene.lin@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/irene-lin"
+    },
+    {
+      "index": 22,
+      "displayName": "Eric H. Liou",
+      "first_name": "Eric",
+      "last_name": "Liou",
+      "email": "eliou@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Eric H. Liou",
+      "vcardN": "Liou;Eric;H.",
+      "vcardEmail": "eliou@bskb.com",
+      "vcardTitle": "Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/eric-h-liou"
+    },
+    {
+      "index": 23,
+      "displayName": "Laura C. Lutz",
+      "first_name": "Laura",
+      "last_name": "Lutz",
+      "email": "lcl@bskb.com",
+      "profileTitle": "Of Counsel",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "profileUrl": "https://www.bskb.com/professionals/laura-c-lutz"
+    },
+    {
+      "index": 24,
+      "displayName": "Burman Y. Mathis",
+      "first_name": "Burman",
+      "last_name": "Mathis",
+      "email": "burman.mathis@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Litigation",
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Mathis, Burman",
+      "vcardN": "Mathis;Burman",
+      "vcardEmail": "burman.mathis@bskb.com",
+      "vcardTitle": "Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/burman-mathis"
+    },
+    {
+      "index": 25,
+      "displayName": "Christopher J. McDonald",
+      "first_name": "Christopher",
+      "last_name": "McDonald",
+      "email": "christopher.j.mcdonald@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Design Patents",
+        "Prosecution"
+      ],
+      "industries": [
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Christopher McDonald",
+      "vcardN": "McDonald;Christopher;;;",
+      "vcardEmail": "christopher.j.mcdonald@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/christopher-j-mcdonald"
+    },
+    {
+      "index": 26,
+      "displayName": "Craig A. McRobbie",
+      "first_name": "Craig",
+      "last_name": "McRobbie",
+      "email": "cam@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Litigation",
+        "Opinions & Counseling",
+        "Post Grant Proceedings",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Craig McRobbie",
+      "vcardN": "McRobbie;Craig;;;",
+      "vcardEmail": "cam@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/craig-a-mcrobbie"
+    },
+    {
+      "index": 27,
+      "displayName": "Andrew D. Meikle",
+      "first_name": "Andrew",
+      "last_name": "Meikle",
+      "email": "adm@bskb.com",
+      "profileTitle": "Senior Counsel",
+      "services": [
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Andrew Meikle",
+      "vcardN": "Meikle;Andrew;;;",
+      "vcardEmail": "adm@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/andrew-d-meikle"
+    },
+    {
+      "index": 28,
+      "displayName": "Gerald M. Murphy, Jr.",
+      "first_name": "Gerald",
+      "last_name": "Murphy",
+      "email": "gmm@bskb.com",
+      "profileTitle": "Senior Counsel",
+      "services": [
+        "Litigation",
+        "Opinions & Counseling",
+        "Post Grant Proceedings",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Gerald Murphy",
+      "vcardN": "Murphy;Gerald;;;",
+      "vcardEmail": "gmm@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/gerald-m-murphy-jr"
+    },
+    {
+      "index": 29,
+      "displayName": "Michael K. Mutter",
+      "first_name": "Michael",
+      "last_name": "Mutter",
+      "email": "mkm@bskb.com",
+      "profileTitle": "Retired Partner",
+      "services": [
+        "Licensing",
+        "Litigation",
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Michael Mutter",
+      "vcardN": "Mutter;Michael;;;",
+      "vcardEmail": "mkm@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/michael-k-mutter",
+      "emailResolution": "Used personal vCard email mkm@bskb.com; profile mailto is the generic mailroom@bskb.com."
+    },
+    {
+      "index": 30,
+      "displayName": "Jun (Atsushi) Nakamura",
+      "first_name": "Jun (Atsushi)",
+      "last_name": "Nakamura",
+      "email": "jn@bskb.com",
+      "profileTitle": "Registered Patent Agent",
+      "services": [
+        "Licensing",
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Jun Nakamura",
+      "vcardN": "Nakamura;Jun;;;",
+      "vcardEmail": "jn@bskb.com",
+      "vcardTitle": "Registered Patent Agent",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/jun-nakamura"
+    },
+    {
+      "index": 31,
+      "displayName": "Alexander W. Nelson",
+      "first_name": "Alexander",
+      "last_name": "Nelson",
+      "email": "alexander.nelson@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Licensing",
+        "Litigation",
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Nelson, Alexander",
+      "vcardN": "Nelson;Alexander",
+      "vcardEmail": "alexander.nelson@bskb.com",
+      "vcardTitle": "Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/alexander-nelson"
+    },
+    {
+      "index": 32,
+      "displayName": "Eugene T. Perez",
+      "first_name": "Eugene",
+      "last_name": "Perez",
+      "email": "etp@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Opinions & Counseling",
+        "Post Grant Proceedings",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Eugene Perez",
+      "vcardN": "Perez;Eugene;;;",
+      "vcardEmail": "etp@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/eugene-t-perez"
+    },
+    {
+      "index": 33,
+      "displayName": "Vanessa Perez-Ramos",
+      "first_name": "Vanessa",
+      "last_name": "Perez-Ramos",
+      "email": "vanessa.perez@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Licensing",
+        "Opinions & Counseling",
+        "Post Grant Proceedings",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Vanessa Perez",
+      "vcardN": "Perez;Vanessa;;;",
+      "vcardEmail": "vperez@bskb.com",
+      "vcardTitle": "Of Counsel",
+      "emailMatchesVCard": false,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/vanessa-perez-ramos"
+    },
+    {
+      "index": 34,
+      "displayName": "Jason W. Rhodes",
+      "first_name": "Jason",
+      "last_name": "Rhodes",
+      "email": "jwr@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Jason Rhodes",
+      "vcardN": "Rhodes;Jason;;;",
+      "vcardEmail": "jwr@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/jason-w-rhodes"
+    },
+    {
+      "index": 35,
+      "displayName": "Bradley D. Richards",
+      "first_name": "Bradley",
+      "last_name": "Richards",
+      "email": "bradley.richards@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Design Patents",
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Richards, Bradley",
+      "vcardN": "Richards;Bradley",
+      "vcardEmail": "bradley.richards@bskb.com",
+      "vcardTitle": "Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/bradley-richards"
+    },
+    {
+      "index": 36,
+      "displayName": "Chad M. Rink",
+      "first_name": "Chad",
+      "last_name": "Rink",
+      "email": "chad.m.rink@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Chad Rink",
+      "vcardN": "Rink;Chad;;;",
+      "vcardEmail": "chad.m.rink@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/chad-m-rink"
+    },
+    {
+      "index": 37,
+      "displayName": "Reed Risenmay",
+      "first_name": "Reed",
+      "last_name": "Risenmay",
+      "email": "reed.risenmay@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Risenmay, Reed",
+      "vcardN": "Risenmay;Reed",
+      "vcardEmail": "reed.risenmay@bskb.com",
+      "vcardTitle": "Electrical Patent Attorney",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/reed-risenmay"
+    },
+    {
+      "index": 38,
+      "displayName": "Arun Shome",
+      "first_name": "Arun",
+      "last_name": "Shome",
+      "email": "arun.shome@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Shome, Arun",
+      "vcardN": "Shome;Arun",
+      "vcardEmail": "arun.shome@bskb.com",
+      "vcardTitle": "Associate Mechanical",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/arun-shome"
+    },
+    {
+      "index": 39,
+      "displayName": "James M. Slattery",
+      "first_name": "James",
+      "last_name": "Slattery",
+      "email": "jms@bskb.com",
+      "profileTitle": "Senior Counsel",
+      "services": [
+        "Design Patents",
+        "Opinions & Counseling",
+        "Prosecution",
+        "Trademarks & Copyright"
+      ],
+      "industries": [
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "James Slattery",
+      "vcardN": "Slattery;James;;;",
+      "vcardEmail": "jms@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/james-m-slattery"
+    },
+    {
+      "index": 40,
+      "displayName": "Michael T. Smith",
+      "first_name": "Michael",
+      "last_name": "Smith",
+      "email": "michael.t.smith@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Litigation",
+        "Post Grant Proceedings",
+        "Prosecution",
+        "Trademarks & Copyright"
+      ],
+      "industries": [],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Michael T. Smith",
+      "vcardN": "Smith;Michael;T.",
+      "vcardEmail": "michael.t.smith@bskb.com",
+      "vcardTitle": "Of Counsel",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/michael-t-smith"
+    },
+    {
+      "index": 41,
+      "displayName": "Leonard R. Svensson",
+      "first_name": "Leonard",
+      "last_name": "Svensson",
+      "email": "lrs@bskb.com",
+      "profileTitle": "Senior Counsel",
+      "services": [
+        "Litigation",
+        "Opinions & Counseling",
+        "Post Grant Proceedings"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Leonard R. Svensson",
+      "vcardN": "Svensson;Leonard;R.",
+      "vcardEmail": "lrs@bskb.com",
+      "vcardTitle": "Senior Counsel",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/leonard-r-svensson"
+    },
+    {
+      "index": 42,
+      "displayName": "Catherine M. Voisinet",
+      "first_name": "Catherine",
+      "last_name": "Voisinet",
+      "email": "cathy.m.voisinet@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Design Patents",
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Electronics & IT",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Catherine M. Voisinet",
+      "vcardN": "Voisinet;Catherine;M.",
+      "vcardEmail": "cathy.m.voisinet@bskb.com",
+      "vcardTitle": "Of Counsel",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/catherine-m-voisinet"
+    },
+    {
+      "index": 43,
+      "displayName": "Marc S. Weiner",
+      "first_name": "Marc",
+      "last_name": "Weiner",
+      "email": "msw@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Litigation",
+        "Opinions & Counseling",
+        "Post Grant Proceedings",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Electronics & IT",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Marc Weiner",
+      "vcardN": "Weiner;Marc;;;",
+      "vcardEmail": "msw@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/marc-s-weiner"
+    },
+    {
+      "index": 44,
+      "displayName": "Ellie R. Weiner",
+      "first_name": "Ellie",
+      "last_name": "Weiner",
+      "email": "ellen.weiner@bskb.com",
+      "profileTitle": "Technical Advisor",
+      "services": [
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech"
+      ],
+      "bioIp": false,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Weiner, Ellen",
+      "vcardN": "Weiner;Ellen",
+      "vcardEmail": "ellen.weiner@bskb.com",
+      "vcardTitle": "Technical Advisor",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/ellie-weiner"
+    },
+    {
+      "index": 45,
+      "displayName": "Chad D. Wells",
+      "first_name": "Chad",
+      "last_name": "Wells",
+      "email": "cdw@bskb.com",
+      "profileTitle": "Partner",
+      "services": [
+        "Design Patents",
+        "Litigation",
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Chad Wells",
+      "vcardN": "Wells;Chad;;;",
+      "vcardEmail": "cdw@bskb.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/chad-d-wells"
+    },
+    {
+      "index": 46,
+      "displayName": "Chris Wheeler",
+      "first_name": "Chris",
+      "last_name": "Wheeler",
+      "email": "christopher.wheeler@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Licensing",
+        "Opinions & Counseling",
+        "Prosecution"
+      ],
+      "industries": [
+        "Chemical",
+        "Life Sciences/Biotech",
+        "Mechanical"
+      ],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Wheeler, Christopher",
+      "vcardN": "Wheeler;Christopher",
+      "vcardEmail": "christopher.wheeler@bskb.com",
+      "vcardTitle": "Chemical Patent Attorney",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/christopher-wheeler"
+    },
+    {
+      "index": 47,
+      "displayName": "Crystal Yi",
+      "first_name": "Crystal",
+      "last_name": "Yi",
+      "email": "crystal.yi@bskb.com",
+      "profileTitle": "Associate",
+      "services": [
+        "Litigation",
+        "Opinions & Counseling",
+        "Prosecution",
+        "Trademarks & Copyright"
+      ],
+      "industries": [],
+      "bioIp": true,
+      "include": true,
+      "vcardStatus": 200,
+      "vcardFN": "Crystal H. Yi",
+      "vcardN": "Yi;Crystal;H.",
+      "vcardEmail": "crystal.yi@bskb.com",
+      "vcardTitle": "Trademark Associate",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "profileUrl": "https://www.bskb.com/professionals/crystal-yi"
+    }
+  ],
+  "generatedAt": "2026-12-03T06:25:41.858Z",
+  "emailOverrides": [
+    {
+      "index": 29,
+      "name": "Michael K. Mutter",
+      "profileEmail": "mailroom@bskb.com",
+      "deliveredEmail": "mkm@bskb.com",
+      "reason": "Profile mailto is a generic mailroom; personal vCard email used"
+    }
+  ],
+  "vcardEmailNote": "Greg Hsu uses item1.EMAIL in the vCard; normalized extraction confirms gh@bskb.com."
+}
