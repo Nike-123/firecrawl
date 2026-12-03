@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/bskb-ip-extract.yml
       - .github/scripts/bskb_ip_extract.mjs
+      - .github/scripts/bskb_vcards.mjs
 permissions:
   contents: write
 jobs:
@@ -28,6 +29,7 @@ jobs:
           set -euo pipefail
           mkdir -p bskb/pages bskb/profiles
           node .github/scripts/bskb_ip_extract.mjs 2>&1 | tee bskb/extraction-run.log
+          node .github/scripts/bskb_vcards.mjs 2>&1 | tee bskb/vcard-run.log
       - name: Commit BSKB evidence
         if: always()
         run: |
