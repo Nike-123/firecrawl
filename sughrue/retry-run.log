@@ -1,14 +1,14 @@
-/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/node/BrowserLauncher.js:343
-                    throw new Error(`Could not find Chrome (ver. ${this.puppeteer.browserVersion}). This can occur if either\n` +
+retry {"index":24,"status":200,"h1":"John T. Callahan","title":"John T. Callahan","emails":["jcallahan@sughrue.com"],"ld":[{"name":"John T. Callahan","givenName":"John","familyName":"Callahan","email":"jcallahan@sughrue.com","jobTitle":"Partner"}],"profileFile":"sughrue/profiles/24-john-t-callahan.html"}
+retry {"index":43,"status":200,"h1":"Hui Chen Wauters","title":"Hui Chen Wauters","emails":["hwauters@sughrue.com"],"ld":[{"name":"Hui Chen Wauters","givenName":"Hui","familyName":"Wauters","email":"hwauters@sughrue.com","jobTitle":"Partner"}],"profileFile":"sughrue/profiles/43-hui-chen-wauters.html"}
+/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Frame.js:189
+                        ? new Error(`${response.errorText} at ${url}`)
                           ^
 
-Error: Could not find Chrome (ver. 148.0.7778.97). This can occur if either
- 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
- 2. your cache path is incorrectly configured (which is: /home/runner/.cache/puppeteer).
-For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
-    at ChromeLauncher.resolveExecutablePath (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/node/BrowserLauncher.js:343:27)
-    at ChromeLauncher.computeLaunchArguments (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/node/ChromeLauncher.js:94:24)
-    at async ChromeLauncher.launch (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/node/BrowserLauncher.js:91:28)
-    at async file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_vcards.mjs:7:17
+Error: net::ERR_ABORTED at https://www.sughrue.com/sujin-park.vcf
+    at navigate (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Frame.js:189:27)
+    at async Deferred.race (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/util/Deferred.js:36:20)
+    at async CdpFrame.goto (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Frame.js:155:25)
+    at async CdpPage.goto (/tmp/browser/node_modules/puppeteer-core/lib/cjs/puppeteer/api/Page.js:580:20)
+    at async file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_vcards.mjs:47:18
 
 Node.js v22.23.5
