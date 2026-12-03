@@ -1,0 +1,10 @@
+file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_extract.mjs:21
+  throw new Error(`${url}: ${last}`);
+        ^
+
+Error: https://www.sughrue.com/people?search%5Bpost_type%5D=person&search%5Bkeyword%5D=intellectual%20property: HTTP 403
+    at fetchText (file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_extract.mjs:21:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_extract.mjs:53:16
+
+Node.js v22.23.5
