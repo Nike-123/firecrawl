@@ -1,0 +1,962 @@
+[
+  [
+    "first_name",
+    "last_name",
+    "email",
+    "practice"
+  ],
+  [
+    "Saad",
+    "Alam",
+    "saad.alam@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Michael",
+    "Albert",
+    "michael.albert@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Nourin",
+    "Alsharif",
+    "nourin.alsharif@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "C.",
+    "Hunter Baker",
+    "c.hunter.baker@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Jason",
+    "W. Balich",
+    "jason.balich@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Cassandra",
+    "M. Baloga",
+    "cassandra.baloga@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Dalgis",
+    "(Dee) Barras",
+    "dalgis.barras@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Logan",
+    "R. Beck",
+    "logan.beck@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Kaylah",
+    "R. Birmingham",
+    "kaylah.birmingham@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Brandon",
+    "S. Blackwell",
+    "brandon.blackwell@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Elizabeth",
+    "M. Boehm",
+    "elizabeth.boehm@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Sheila",
+    "C. Bonitatibus",
+    "sheila.bonitatibus@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Arden",
+    "Bonzo",
+    "arden.bonzo@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Joseph",
+    "M. Bowler",
+    "joseph.bowler@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Emily",
+    "K. Burge",
+    "emily.burge@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Jennifer",
+    "R. Bush",
+    "jennifer.bush@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Colin",
+    "G. Buss",
+    "colin.buss@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Jackson",
+    "G. Cacioppo",
+    "jackson.cacioppo@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Tani",
+    "Chen",
+    "tani.chen@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Victor",
+    "Cheung",
+    "victor.cheung@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Charles",
+    "P. Choi",
+    "charles.choi@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Bryan",
+    "S. Conley",
+    "bryan.conley@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Mark",
+    "J. Consilvio",
+    "mark.consilvio@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Gregory",
+    "F. Corbett",
+    "gregory.corbett@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Johanna",
+    "L. Crimins",
+    "johanna.crimins@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Maria",
+    "R. Crusey",
+    "maria.crusey@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "K.",
+    "Guadalupe Cruz",
+    "lupe.cruz@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "John",
+    "W. Custer",
+    "john.custer@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "William",
+    "Czaplyski",
+    "william.czaplyski@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Cara",
+    "B. Dawson",
+    "cara.dawson@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Libbie",
+    "A. DiMarco",
+    "elizabeth.dimarco@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Heather",
+    "J. DiPietrantonio",
+    "heather.dipietrantonio@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Samuel",
+    "L. Doskocil",
+    "samuel.doskocil@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Stuart",
+    "V. C. Duncan Smith",
+    "stuart.duncansmith@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Roque",
+    "El-Hayek",
+    "roque.el-hayek@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Neil",
+    "P. Ferraro",
+    "neil.ferraro@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Laney",
+    "Flanagan",
+    "laney.flanagan@wolfgreenfield.com",
+    "Trademark"
+  ],
+  [
+    "Thomas",
+    "A. Franklin",
+    "thomas.franklin@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Z.",
+    "Jean Ge",
+    "jean.ge@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Lingyin",
+    "Ge",
+    "lingyin.ge@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "David",
+    "S. Gesner",
+    "david.gesner@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Richard",
+    "F. Giunta",
+    "rich.giunta@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Tyler",
+    "N. Goddard",
+    "tyler.goddard@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Andy",
+    "P. Golden",
+    "andy.golden@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Karen",
+    "E. Gover",
+    "karen.gover@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Matthew",
+    "H. Grady",
+    "matthew.grady@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Christina",
+    "E. Gray",
+    "christina.gray@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Philip",
+    "J. Hamzik",
+    "philip.hamzik@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "John",
+    "S. Harmon",
+    "john.harmon@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Jason",
+    "M. Honeyman",
+    "jason.honeyman@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "John",
+    "C. Hovestadt",
+    "john.hovestadt@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Gerald",
+    "B. Hrycyszyn",
+    "gerald.hrycyszyn@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Robert",
+    "E. Hunt",
+    "robert.hunt@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Elisabeth",
+    "H. Hunt",
+    "elisabeth.hunt@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Nathan",
+    "T. Jacobs",
+    "nathan.jacobs@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Dong",
+    "June (DJ) Jang",
+    "dongjune.jang@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Robert",
+    "A. Jensen",
+    "robert.jensen@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Cyrus",
+    "Y. Jin",
+    "cyrus.jin@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Mary",
+    "Agnes Joens",
+    "maryagnes.joens@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Marc",
+    "S. Johannes",
+    "marc.johannes@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Melissa",
+    "B. Johannes",
+    "melissa.johannes@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Oona",
+    "M. Johnstone",
+    "oona.johnstone@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Evan",
+    "C. Jones",
+    "evan.jones@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Victoria",
+    "Julian",
+    "victoria.julian@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Conor",
+    "Kavanagh",
+    "conor.kavanagh@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Hunter",
+    "Keeton",
+    "hunter.keeton@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Jessamine",
+    "N. Lee",
+    "jessamine.lee@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Olivia",
+    "S. Leland",
+    "olivia.leland@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Lin",
+    "Li",
+    "lin.li@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Dong",
+    "Hui Liang",
+    "donghui.liang@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Christina",
+    "M. Licursi",
+    "christina.licursi@wolfgreenfield.com",
+    "Trademark"
+  ],
+  [
+    "Robin",
+    "Lindemann",
+    "robin.lindemann@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Jenny",
+    "(Le) Liu",
+    "jenny.liu@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Helen",
+    "C. Lockhart",
+    "helen.lockhart@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Chelsea",
+    "A. Loughran",
+    "chelsea.loughran@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Shangxing",
+    "“Simon” Lu",
+    "simon.lu@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Flora",
+    "Luo",
+    "flora.luo@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Meaghan",
+    "Luster",
+    "meaghan.luster@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Kevin",
+    "MacDonald",
+    "kevin.macdonald@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Andrew",
+    "G. Maher",
+    "andrew.maher@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Nidhi",
+    "Malla",
+    "nidhi.malla@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Andrew",
+    "D. Mathis",
+    "andrew.mathis@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Allison",
+    "Mayne",
+    "allison.mayne@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Gabriel",
+    "J. McCool",
+    "gabriel.mccool@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "John",
+    "McGrath",
+    "john.mcgrath@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Scott",
+    "A. McKeown",
+    "scott.mckeown@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Ryan",
+    "C. McNaughton",
+    "ryan.mcnaughton@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Madeline",
+    "(Maddie) R. McNear",
+    "madeline.mcnear@wolfgreenfield.com",
+    "Trademark"
+  ],
+  [
+    "Michele",
+    "Moresco",
+    "michele.moresco@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "James",
+    "H. Morris",
+    "james.morris@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Gustavo",
+    "(Gus) A. Narvaez",
+    "gustavo.narvaez@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Gregory",
+    "S. Nieberg",
+    "gregory.nieberg@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Joseph",
+    "M. Noreika",
+    "joseph.noreika@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Jake",
+    "Otterbein",
+    "jake.otterbein@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Timothy",
+    "J. Oyer",
+    "timothy.oyer@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Michael",
+    "S. Parsons",
+    "michael.parsons@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Zachary",
+    "P. Piccolomini",
+    "zachary.piccolomini@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Roshan",
+    "Plamthottam",
+    "roshan.plamthottam@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Brian",
+    "D. Polizzotti",
+    "brian.polizzotti@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Michael",
+    "J. Pomianek",
+    "michael.pomianek@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Curtis",
+    "R. Powell",
+    "curtis.powell@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Randy",
+    "J. Pritzker",
+    "randy.pritzker@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Kylee",
+    "A. Prosser",
+    "kylee.sullivan@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Stephen",
+    "S. Rabinowitz",
+    "stephen.rabinowitz@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Michael",
+    "N. Rader",
+    "michael.rader@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Suresh",
+    "Rav",
+    "suresh.rav@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Karthik",
+    "Ravishankar",
+    "karthik.ravishankar@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "James",
+    "C. Redondo",
+    "james.redondo@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Nafis",
+    "Reza",
+    "nafis.reza@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Laura",
+    "Rogers",
+    "laura.rogers@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Jonathan",
+    "B. Roses",
+    "jonathan.roses@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Daniel",
+    "G. Rudoy",
+    "daniel.rudoy@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Edward",
+    "J. Russavage",
+    "edward.russavage@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Eric",
+    "Rutt",
+    "eric.rutt@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Robert",
+    "N. Sahr",
+    "robert.sahr@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Danielle",
+    "C. Samblanet",
+    "danielle.samblanet@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Anant",
+    "K. Saraswat",
+    "anant.saraswat@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Turhan",
+    "F. Sarwar",
+    "turhan.sarwar@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Andrew",
+    "P. Schlaus",
+    "andrew.schlaus@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Sarah",
+    "C. Schlotter",
+    "sarah.schlotter@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Leannah",
+    "N. Schmitt",
+    "leannah.schmitt@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Caitlin",
+    "Schneider",
+    "caitlin.schneider@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "George",
+    "T. “Jorde” Scott",
+    "jorde.scott@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Harrison",
+    "E. Shecter",
+    "harrison.shecter@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Amanda",
+    "B. Slade",
+    "amanda.slade@wolfgreenfield.com",
+    "Trademark"
+  ],
+  [
+    "Nathan",
+    "R. Speed",
+    "nathan.speed@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Charles",
+    "T. Steenburg",
+    "charles.steenburg@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Charlotte",
+    "R. Stewart-Sloan",
+    "charlotte.stewart-sloan@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "John",
+    "L. Strand",
+    "john.strand@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Jonathan",
+    "R. Thompson",
+    "jonathan.thompson@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Maryanne",
+    "Trevisan",
+    "maryanne.trevisan@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Aaron",
+    "Y. Tsui",
+    "aaron.tsui@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Lucas",
+    "C. Valdes",
+    "lucas.valdes@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "John",
+    "R. Van Amsterdam",
+    "john.vanamsterdam@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Ryan",
+    "M. Van Olst",
+    "ryan.vanolst@wolfgreenfield.com",
+    "Trademark"
+  ],
+  [
+    "Andrew",
+    "Varrenti",
+    "andrew.varrenti@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Amanda",
+    "Varrichione",
+    "amanda.varrichione@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Janice",
+    "A. Vatland",
+    "janice.vatland@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Jessica",
+    "A. von Reyn",
+    "jessica.vonreyn@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Katherine",
+    "T. Wade",
+    "katherine.wade@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Robert",
+    "H. Walat",
+    "robert.walat@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Patrick",
+    "R. H. Waller",
+    "patrick.waller@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Edmund",
+    "J. Walsh",
+    "edmund.walsh@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Benjamin",
+    "Walsh",
+    "benjamin.walsh@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Jennifer",
+    "J. Wang",
+    "jennifer.wang@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "R.",
+    "Kenton Weigel",
+    "kenton.weigel@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "John",
+    "L. Welch",
+    "john.welch@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Zachary",
+    "Westhoff",
+    "zachary.westhoff@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Adam",
+    "R. Wichman",
+    "adam.wichman@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Andrew",
+    "W. Williams",
+    "andrew.williams@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Douglas",
+    "R. Wolf",
+    "doug.wolf@wolfgreenfield.com",
+    "Both"
+  ],
+  [
+    "Jie",
+    "Xiang",
+    "jie.xiang@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Hanrong",
+    "(Belle) Ye",
+    "belle.ye@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Daniel",
+    "W. Young",
+    "daniel.young@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Adrienne",
+    "C. Zagieboylo",
+    "adrienne.zagieboylo@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Anna",
+    "P. Zagieboylo",
+    "anna.zagieboylo@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Max",
+    "Zegers",
+    "max.zegers@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "Adam",
+    "S. Zeiger",
+    "adam.zeiger@wolfgreenfield.com",
+    "Patent"
+  ],
+  [
+    "William",
+    "Wei Zhang",
+    "wei.zhang@wolfgreenfield.com",
+    "Patent"
+  ]
+]

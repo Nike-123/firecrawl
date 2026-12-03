@@ -1,0 +1,956 @@
+[
+  {
+    "first_name": "Saad",
+    "last_name": "Alam",
+    "email": "saad.alam@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "Albert",
+    "email": "michael.albert@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Nourin",
+    "last_name": "Alsharif",
+    "email": "nourin.alsharif@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "C.",
+    "last_name": "Hunter Baker",
+    "email": "c.hunter.baker@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jason",
+    "last_name": "W. Balich",
+    "email": "jason.balich@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Cassandra",
+    "last_name": "M. Baloga",
+    "email": "cassandra.baloga@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Dalgis",
+    "last_name": "(Dee) Barras",
+    "email": "dalgis.barras@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Logan",
+    "last_name": "R. Beck",
+    "email": "logan.beck@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Kaylah",
+    "last_name": "R. Birmingham",
+    "email": "kaylah.birmingham@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Brandon",
+    "last_name": "S. Blackwell",
+    "email": "brandon.blackwell@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Elizabeth",
+    "last_name": "M. Boehm",
+    "email": "elizabeth.boehm@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Sheila",
+    "last_name": "C. Bonitatibus",
+    "email": "sheila.bonitatibus@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Arden",
+    "last_name": "Bonzo",
+    "email": "arden.bonzo@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Joseph",
+    "last_name": "M. Bowler",
+    "email": "joseph.bowler@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Emily",
+    "last_name": "K. Burge",
+    "email": "emily.burge@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jennifer",
+    "last_name": "R. Bush",
+    "email": "jennifer.bush@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Colin",
+    "last_name": "G. Buss",
+    "email": "colin.buss@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jackson",
+    "last_name": "G. Cacioppo",
+    "email": "jackson.cacioppo@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Tani",
+    "last_name": "Chen",
+    "email": "tani.chen@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Victor",
+    "last_name": "Cheung",
+    "email": "victor.cheung@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Charles",
+    "last_name": "P. Choi",
+    "email": "charles.choi@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Bryan",
+    "last_name": "S. Conley",
+    "email": "bryan.conley@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Mark",
+    "last_name": "J. Consilvio",
+    "email": "mark.consilvio@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Gregory",
+    "last_name": "F. Corbett",
+    "email": "gregory.corbett@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Johanna",
+    "last_name": "L. Crimins",
+    "email": "johanna.crimins@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Maria",
+    "last_name": "R. Crusey",
+    "email": "maria.crusey@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "K.",
+    "last_name": "Guadalupe Cruz",
+    "email": "lupe.cruz@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "John",
+    "last_name": "W. Custer",
+    "email": "john.custer@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "William",
+    "last_name": "Czaplyski",
+    "email": "william.czaplyski@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Cara",
+    "last_name": "B. Dawson",
+    "email": "cara.dawson@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Libbie",
+    "last_name": "A. DiMarco",
+    "email": "elizabeth.dimarco@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Heather",
+    "last_name": "J. DiPietrantonio",
+    "email": "heather.dipietrantonio@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Samuel",
+    "last_name": "L. Doskocil",
+    "email": "samuel.doskocil@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Stuart",
+    "last_name": "V. C. Duncan Smith",
+    "email": "stuart.duncansmith@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Roque",
+    "last_name": "El-Hayek",
+    "email": "roque.el-hayek@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Neil",
+    "last_name": "P. Ferraro",
+    "email": "neil.ferraro@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Laney",
+    "last_name": "Flanagan",
+    "email": "laney.flanagan@wolfgreenfield.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Thomas",
+    "last_name": "A. Franklin",
+    "email": "thomas.franklin@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Z.",
+    "last_name": "Jean Ge",
+    "email": "jean.ge@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Lingyin",
+    "last_name": "Ge",
+    "email": "lingyin.ge@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "David",
+    "last_name": "S. Gesner",
+    "email": "david.gesner@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Richard",
+    "last_name": "F. Giunta",
+    "email": "rich.giunta@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Tyler",
+    "last_name": "N. Goddard",
+    "email": "tyler.goddard@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Andy",
+    "last_name": "P. Golden",
+    "email": "andy.golden@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Karen",
+    "last_name": "E. Gover",
+    "email": "karen.gover@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Matthew",
+    "last_name": "H. Grady",
+    "email": "matthew.grady@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Christina",
+    "last_name": "E. Gray",
+    "email": "christina.gray@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Philip",
+    "last_name": "J. Hamzik",
+    "email": "philip.hamzik@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "John",
+    "last_name": "S. Harmon",
+    "email": "john.harmon@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jason",
+    "last_name": "M. Honeyman",
+    "email": "jason.honeyman@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "John",
+    "last_name": "C. Hovestadt",
+    "email": "john.hovestadt@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Gerald",
+    "last_name": "B. Hrycyszyn",
+    "email": "gerald.hrycyszyn@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Robert",
+    "last_name": "E. Hunt",
+    "email": "robert.hunt@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Elisabeth",
+    "last_name": "H. Hunt",
+    "email": "elisabeth.hunt@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Nathan",
+    "last_name": "T. Jacobs",
+    "email": "nathan.jacobs@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Dong",
+    "last_name": "June (DJ) Jang",
+    "email": "dongjune.jang@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Robert",
+    "last_name": "A. Jensen",
+    "email": "robert.jensen@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Cyrus",
+    "last_name": "Y. Jin",
+    "email": "cyrus.jin@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Mary",
+    "last_name": "Agnes Joens",
+    "email": "maryagnes.joens@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Marc",
+    "last_name": "S. Johannes",
+    "email": "marc.johannes@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Melissa",
+    "last_name": "B. Johannes",
+    "email": "melissa.johannes@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Oona",
+    "last_name": "M. Johnstone",
+    "email": "oona.johnstone@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Evan",
+    "last_name": "C. Jones",
+    "email": "evan.jones@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Victoria",
+    "last_name": "Julian",
+    "email": "victoria.julian@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Conor",
+    "last_name": "Kavanagh",
+    "email": "conor.kavanagh@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Hunter",
+    "last_name": "Keeton",
+    "email": "hunter.keeton@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Jessamine",
+    "last_name": "N. Lee",
+    "email": "jessamine.lee@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Olivia",
+    "last_name": "S. Leland",
+    "email": "olivia.leland@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Lin",
+    "last_name": "Li",
+    "email": "lin.li@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Dong",
+    "last_name": "Hui Liang",
+    "email": "donghui.liang@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Christina",
+    "last_name": "M. Licursi",
+    "email": "christina.licursi@wolfgreenfield.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Robin",
+    "last_name": "Lindemann",
+    "email": "robin.lindemann@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jenny",
+    "last_name": "(Le) Liu",
+    "email": "jenny.liu@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Helen",
+    "last_name": "C. Lockhart",
+    "email": "helen.lockhart@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Chelsea",
+    "last_name": "A. Loughran",
+    "email": "chelsea.loughran@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Shangxing",
+    "last_name": "“Simon” Lu",
+    "email": "simon.lu@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Flora",
+    "last_name": "Luo",
+    "email": "flora.luo@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Meaghan",
+    "last_name": "Luster",
+    "email": "meaghan.luster@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Kevin",
+    "last_name": "MacDonald",
+    "email": "kevin.macdonald@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Andrew",
+    "last_name": "G. Maher",
+    "email": "andrew.maher@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Nidhi",
+    "last_name": "Malla",
+    "email": "nidhi.malla@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Andrew",
+    "last_name": "D. Mathis",
+    "email": "andrew.mathis@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Allison",
+    "last_name": "Mayne",
+    "email": "allison.mayne@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Gabriel",
+    "last_name": "J. McCool",
+    "email": "gabriel.mccool@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "John",
+    "last_name": "McGrath",
+    "email": "john.mcgrath@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Scott",
+    "last_name": "A. McKeown",
+    "email": "scott.mckeown@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Ryan",
+    "last_name": "C. McNaughton",
+    "email": "ryan.mcnaughton@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Madeline",
+    "last_name": "(Maddie) R. McNear",
+    "email": "madeline.mcnear@wolfgreenfield.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Michele",
+    "last_name": "Moresco",
+    "email": "michele.moresco@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "James",
+    "last_name": "H. Morris",
+    "email": "james.morris@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Gustavo",
+    "last_name": "(Gus) A. Narvaez",
+    "email": "gustavo.narvaez@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Gregory",
+    "last_name": "S. Nieberg",
+    "email": "gregory.nieberg@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Joseph",
+    "last_name": "M. Noreika",
+    "email": "joseph.noreika@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jake",
+    "last_name": "Otterbein",
+    "email": "jake.otterbein@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Timothy",
+    "last_name": "J. Oyer",
+    "email": "timothy.oyer@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "S. Parsons",
+    "email": "michael.parsons@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Zachary",
+    "last_name": "P. Piccolomini",
+    "email": "zachary.piccolomini@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Roshan",
+    "last_name": "Plamthottam",
+    "email": "roshan.plamthottam@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Brian",
+    "last_name": "D. Polizzotti",
+    "email": "brian.polizzotti@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "J. Pomianek",
+    "email": "michael.pomianek@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Curtis",
+    "last_name": "R. Powell",
+    "email": "curtis.powell@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Randy",
+    "last_name": "J. Pritzker",
+    "email": "randy.pritzker@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Kylee",
+    "last_name": "A. Prosser",
+    "email": "kylee.sullivan@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Stephen",
+    "last_name": "S. Rabinowitz",
+    "email": "stephen.rabinowitz@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "N. Rader",
+    "email": "michael.rader@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Suresh",
+    "last_name": "Rav",
+    "email": "suresh.rav@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Karthik",
+    "last_name": "Ravishankar",
+    "email": "karthik.ravishankar@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "James",
+    "last_name": "C. Redondo",
+    "email": "james.redondo@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Nafis",
+    "last_name": "Reza",
+    "email": "nafis.reza@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Laura",
+    "last_name": "Rogers",
+    "email": "laura.rogers@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jonathan",
+    "last_name": "B. Roses",
+    "email": "jonathan.roses@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Daniel",
+    "last_name": "G. Rudoy",
+    "email": "daniel.rudoy@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Edward",
+    "last_name": "J. Russavage",
+    "email": "edward.russavage@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Eric",
+    "last_name": "Rutt",
+    "email": "eric.rutt@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Robert",
+    "last_name": "N. Sahr",
+    "email": "robert.sahr@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Danielle",
+    "last_name": "C. Samblanet",
+    "email": "danielle.samblanet@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Anant",
+    "last_name": "K. Saraswat",
+    "email": "anant.saraswat@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Turhan",
+    "last_name": "F. Sarwar",
+    "email": "turhan.sarwar@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Andrew",
+    "last_name": "P. Schlaus",
+    "email": "andrew.schlaus@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Sarah",
+    "last_name": "C. Schlotter",
+    "email": "sarah.schlotter@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Leannah",
+    "last_name": "N. Schmitt",
+    "email": "leannah.schmitt@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Caitlin",
+    "last_name": "Schneider",
+    "email": "caitlin.schneider@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "George",
+    "last_name": "T. “Jorde” Scott",
+    "email": "jorde.scott@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Harrison",
+    "last_name": "E. Shecter",
+    "email": "harrison.shecter@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Amanda",
+    "last_name": "B. Slade",
+    "email": "amanda.slade@wolfgreenfield.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Nathan",
+    "last_name": "R. Speed",
+    "email": "nathan.speed@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Charles",
+    "last_name": "T. Steenburg",
+    "email": "charles.steenburg@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Charlotte",
+    "last_name": "R. Stewart-Sloan",
+    "email": "charlotte.stewart-sloan@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "John",
+    "last_name": "L. Strand",
+    "email": "john.strand@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Jonathan",
+    "last_name": "R. Thompson",
+    "email": "jonathan.thompson@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Maryanne",
+    "last_name": "Trevisan",
+    "email": "maryanne.trevisan@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Aaron",
+    "last_name": "Y. Tsui",
+    "email": "aaron.tsui@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Lucas",
+    "last_name": "C. Valdes",
+    "email": "lucas.valdes@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "John",
+    "last_name": "R. Van Amsterdam",
+    "email": "john.vanamsterdam@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Ryan",
+    "last_name": "M. Van Olst",
+    "email": "ryan.vanolst@wolfgreenfield.com",
+    "practice": "Trademark"
+  },
+  {
+    "first_name": "Andrew",
+    "last_name": "Varrenti",
+    "email": "andrew.varrenti@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Amanda",
+    "last_name": "Varrichione",
+    "email": "amanda.varrichione@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Janice",
+    "last_name": "A. Vatland",
+    "email": "janice.vatland@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jessica",
+    "last_name": "A. von Reyn",
+    "email": "jessica.vonreyn@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Katherine",
+    "last_name": "T. Wade",
+    "email": "katherine.wade@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Robert",
+    "last_name": "H. Walat",
+    "email": "robert.walat@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Patrick",
+    "last_name": "R. H. Waller",
+    "email": "patrick.waller@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Edmund",
+    "last_name": "J. Walsh",
+    "email": "edmund.walsh@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Benjamin",
+    "last_name": "Walsh",
+    "email": "benjamin.walsh@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Jennifer",
+    "last_name": "J. Wang",
+    "email": "jennifer.wang@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "R.",
+    "last_name": "Kenton Weigel",
+    "email": "kenton.weigel@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "John",
+    "last_name": "L. Welch",
+    "email": "john.welch@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Zachary",
+    "last_name": "Westhoff",
+    "email": "zachary.westhoff@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Adam",
+    "last_name": "R. Wichman",
+    "email": "adam.wichman@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Andrew",
+    "last_name": "W. Williams",
+    "email": "andrew.williams@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Douglas",
+    "last_name": "R. Wolf",
+    "email": "doug.wolf@wolfgreenfield.com",
+    "practice": "Both"
+  },
+  {
+    "first_name": "Jie",
+    "last_name": "Xiang",
+    "email": "jie.xiang@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Hanrong",
+    "last_name": "(Belle) Ye",
+    "email": "belle.ye@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Daniel",
+    "last_name": "W. Young",
+    "email": "daniel.young@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Adrienne",
+    "last_name": "C. Zagieboylo",
+    "email": "adrienne.zagieboylo@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Anna",
+    "last_name": "P. Zagieboylo",
+    "email": "anna.zagieboylo@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Max",
+    "last_name": "Zegers",
+    "email": "max.zegers@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "Adam",
+    "last_name": "S. Zeiger",
+    "email": "adam.zeiger@wolfgreenfield.com",
+    "practice": "Patent"
+  },
+  {
+    "first_name": "William",
+    "last_name": "Wei Zhang",
+    "email": "wei.zhang@wolfgreenfield.com",
+    "practice": "Patent"
+  }
+]
