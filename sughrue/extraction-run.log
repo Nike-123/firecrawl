@@ -1,10 +1,56 @@
-file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_extract.mjs:21
-  throw new Error(`${url}: ${last}`);
-        ^
-
-Error: https://www.sughrue.com/people?search%5Bpost_type%5D=person&search%5Bkeyword%5D=intellectual%20property: HTTP 403
-    at fetchText (file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_extract.mjs:21:9)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async file:///home/runner/work/firecrawl/firecrawl/.github/scripts/sughrue_extract.mjs:53:16
-
-Node.js v22.23.5
+page=1 status=200 title="People" bytes=93222 body="Skip Navigation\nFIRM\nABOUT THE FIRM\nCAREERS AT SUGHRUE\nAttorneys\nStaff\nSummer Associates\nEducation & Training\nCurrent Openings\nCONTACT US\nPEOPLE\nFind "
+page 1 parsed 30
+page=2 status=200 title="People" bytes=75318 body="Skip Navigation\nFIRM\nABOUT THE FIRM\nCAREERS AT SUGHRUE\nAttorneys\nStaff\nSummer Associates\nEducation & Training\nCurrent Openings\nCONTACT US\nPEOPLE\nFind "
+page 2 parsed 22
+profile 1/52 Sujin Park status=200 emails=spark@sughrue.com
+profile 2/52 Keiko K. Takagi status=200 emails=ktakagi@sughrue.com
+profile 3/52 J. Warren Lytle, Jr. status=200 emails=jlytle@sughrue.com
+profile 4/52 Michael G. Raucci status=200 emails=mraucci@sughrue.com
+profile 5/52 Michael R. Dzwonczyk status=200 emails=mdzwonczyk@sughrue.com
+profile 6/52 Brian W. Hannon status=200 emails=bhannon@sughrue.com
+profile 7/52 Sang Young "Brad" Han status=200 emails=shan@sughrue.com
+profile 8/52 Andrew J. Taska status=200 emails=ataska@sughrue.com
+profile 9/52 Brett S. Sylvester status=200 emails=bsylvester@sughrue.com
+profile 10/52 Thomas A. Negley status=200 emails=tnegley@sughrue.com
+profile 11/52 Jody Haller Drake status=200 emails=jdrake@sughrue.com
+profile 12/52 Kevin C. Kunzendorf status=200 emails=kkunzendorf@sughrue.com
+profile 13/52 Julie S. Shursky status=200 emails=jshursky@sughrue.com
+profile 14/52 Ian C. Barras status=200 emails=ibarras@sughrue.com
+profile 15/52 David P. Emery status=200 emails=demery@sughrue.com
+profile 16/52 S. Stuart Lee status=200 emails=slee@sughrue.com
+profile 17/52 Carl J. Pellegrini status=200 emails=cpellegrini@sughrue.com
+profile 18/52 Robert "Bobby" J. Bronchick status=200 emails=rbronchick@sughrue.com
+profile 19/52 Yejin Kim status=200 emails=yjkim@sughrue.com
+profile 20/52 Matthew Gordon status=200 emails=mgordon@sughrue.com
+profile 21/52 Rajesh C. Noronha status=200 emails=rnoronha@sughrue.com
+profile 22/52 Young Sun Kwon status=200 emails=ykwon@sughrue.com
+profile 23/52 Mark Boland status=200 emails=mboland@sughrue.com
+profile 24/52 John T. Callahan status=429 emails=
+profile 25/52 Hyunseok Park status=200 emails=hpark@sughrue.com
+profile 26/52 Meiling Chen Low status=200 emails=mchen@sughrue.com
+profile 27/52 Ellen Resnick Smith status=200 emails=esmith@sughrue.com
+profile 28/52 Raja N. Saliba status=200 emails=rsaliba@sughrue.com
+profile 29/52 Justin B. Pokotylo status=200 emails=jpokotylo@sughrue.com
+profile 30/52 Joshua Hwang status=200 emails=jwhang@sughrue.com
+profile 31/52 John F. Rabena status=200 emails=jrabena@sughrue.com
+profile 32/52 William H. Mandir status=200 emails=wmandir@sughrue.com
+profile 33/52 John M. Bird status=200 emails=jbird@sughrue.com
+profile 34/52 Christian R. LaPense status=200 emails=clapense@sughrue.com
+profile 35/52 Joshua S. Dean status=200 emails=jdean@sughrue.com
+profile 36/52 Nelson D. Runkle status=200 emails=nrunkle@sughrue.com
+profile 37/52 Maki Saitoh status=200 emails=msaitoh@sughrue.com
+profile 38/52 Fadi N. Kiblawi status=200 emails=fkiblawi@sughrue.com
+profile 39/52 Sunhee (Sunny) Lee status=200 emails=sxlee@sughrue.com
+profile 40/52 Andrew G. Yeretsky status=200 emails=ayeretsky@sughrue.com
+profile 41/52 Stephanie K. Wade status=200 emails=swade@sughrue.com
+profile 42/52 Peter S. Park status=200 emails=pspark@sughrue.com
+profile 43/52 Hui Chen Wauters status=429 emails=
+profile 44/52 Jae Seok Ahn status=200 emails=jahn@sughrue.com
+profile 45/52 Ebenesar Thomas status=200 emails=ethomas@sughrue.com
+profile 46/52 Bruce E. Kramer status=200 emails=bkramer@sughrue.com
+profile 47/52 Susan P. Pan status=200 emails=span@sughrue.com
+profile 48/52 Christopher R. Lipp status=200 emails=clipp@sughrue.com
+profile 49/52 Gabrielle S. Roth status=200 emails=groth@sughrue.com
+profile 50/52 Leigh Ann Lindquist status=200 emails=llindquist@sughrue.com
+profile 51/52 Danny (Xufeng) Hou status=200 emails=dhou@sughrue.com
+profile 52/52 L. Roman Rachuba II status=200 emails=lrachuba@sughrue.com
