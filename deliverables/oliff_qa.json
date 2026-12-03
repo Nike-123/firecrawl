@@ -1183,5 +1183,23 @@
       "thirdPartyUrl": null,
       "note": "No person-specific address found in saved profile HTML."
     }
-  ]
+  ],
+  "googleSheet": {
+    "title": "Oliff People",
+    "spreadsheetId": "1bHZCkBCgqqAEM8v8qpoLgpiesAa-c8FluQ_2IRKZ_nw",
+    "url": "https://docs.google.com/spreadsheets/d/1bHZCkBCgqqAEM8v8qpoLgpiesAa-c8FluQ_2IRKZ_nw/edit",
+    "tab": "People",
+    "range": "People!A1:C49",
+    "header": [
+      "first_name",
+      "last_name",
+      "email"
+    ],
+    "rows": 48,
+    "verified": true,
+    "readbackRows": 49,
+    "readbackCells": 147,
+    "verifiedAt": "2026-12-03T07:19:23.574Z",
+    "note": "Readback matches all 48 CSV records. Query checks: 48 unique first/last pairs; 30 distinct email values; email@oliff.com intentionally repeated 19 times because it is the firm-wide shared mailbox, not a person-specific email. hr@oliff.com is Erin McCarthy’s functional HR mailbox. Header formatted and basic filter applied."
+  }
 }
