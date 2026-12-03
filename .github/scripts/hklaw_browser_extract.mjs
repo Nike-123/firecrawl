@@ -1,5 +1,7 @@
 import fs from 'node:fs/promises';
-import puppeteer from 'puppeteer';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const puppeteer = require(process.env.PUPPETEER_PATH || '/tmp/browser/node_modules/puppeteer');
 
 const base = 'https://www.hklaw.com/en/professionals?practice=97a32dbc-170e-4ef8-ad6d-2cc94a6450ef';
 await fs.mkdir('hklaw/pages', { recursive: true });

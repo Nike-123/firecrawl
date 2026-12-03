@@ -27,7 +27,7 @@ jobs:
       - name: Extract all Holland & Knight IP people and profiles
         env:
           PUPPETEER_CACHE_DIR: /tmp/browser/cache
-          NODE_PATH: /tmp/browser/node_modules
+          PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
         run: |
           set -euo pipefail
           node .github/scripts/hklaw_browser_extract.mjs 2>&1 | tee hklaw-extraction.log
