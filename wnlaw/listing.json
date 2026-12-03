@@ -1,1 +1,337 @@
-[]
+[
+  {
+    "name": "Jamie Bame",
+    "profileUrl": "https://www.wnlaw.com/professional/jamie-bame/",
+    "slug": "jamie-bame"
+  },
+  {
+    "name": "W. Brad Barger",
+    "profileUrl": "https://www.wnlaw.com/professional/brad-barger/",
+    "slug": "brad-barger"
+  },
+  {
+    "name": "Matthew Barlow",
+    "profileUrl": "https://www.wnlaw.com/professional/matthew-barlow/",
+    "slug": "matthew-barlow"
+  },
+  {
+    "name": "Lisa Bateman",
+    "profileUrl": "https://www.wnlaw.com/professional/lisa-bateman/",
+    "slug": "lisa-bateman"
+  },
+  {
+    "name": "Thomas Bonacci",
+    "profileUrl": "https://www.wnlaw.com/professional/thomas-bonacci/",
+    "slug": "thomas-bonacci"
+  },
+  {
+    "name": "Ethan Boyce",
+    "profileUrl": "https://www.wnlaw.com/professional/ethan-boyce/",
+    "slug": "ethan-boyce"
+  },
+  {
+    "name": "Levi Brown",
+    "profileUrl": "https://www.wnlaw.com/professional/levi-brown/",
+    "slug": "levi-brown"
+  },
+  {
+    "name": "Justin Cassell",
+    "profileUrl": "https://www.wnlaw.com/professional/justin-cassell/",
+    "slug": "justin-cassell"
+  },
+  {
+    "name": "Mansi Chauhan",
+    "profileUrl": "https://www.wnlaw.com/professional/mansi-chauhan/",
+    "slug": "mansi-chauhan"
+  },
+  {
+    "name": "George Chen",
+    "profileUrl": "https://www.wnlaw.com/professional/george-chen/",
+    "slug": "george-chen"
+  },
+  {
+    "name": "Logan Christenson",
+    "profileUrl": "https://www.wnlaw.com/professional/logan-christenson/",
+    "slug": "logan-christenson"
+  },
+  {
+    "name": "Kirk Coombs",
+    "profileUrl": "https://www.wnlaw.com/professional/kirk-coombs/",
+    "slug": "kirk-coombs"
+  },
+  {
+    "name": "David Dellenbach",
+    "profileUrl": "https://www.wnlaw.com/professional/david-dellenbach/",
+    "slug": "david-dellenbach"
+  },
+  {
+    "name": "Rachel Dodge",
+    "profileUrl": "https://www.wnlaw.com/professional/rachel-dodge/",
+    "slug": "rachel-dodge"
+  },
+  {
+    "name": "Kenneth Dyer",
+    "profileUrl": "https://www.wnlaw.com/professional/kenneth-dyer/",
+    "slug": "kenneth-dyer"
+  },
+  {
+    "name": "Tyler Eller",
+    "profileUrl": "https://www.wnlaw.com/professional/tyler-eller/",
+    "slug": "tyler-eller"
+  },
+  {
+    "name": "Spencer Fennemore",
+    "profileUrl": "https://www.wnlaw.com/professional/spencer-fennemore/",
+    "slug": "spencer-fennemore"
+  },
+  {
+    "name": "Sterling Fillmore",
+    "profileUrl": "https://www.wnlaw.com/professional/sterling-fillmore/",
+    "slug": "sterling-fillmore"
+  },
+  {
+    "name": "Brittany Frandsen",
+    "profileUrl": "https://www.wnlaw.com/professional/brittany-frandsen/",
+    "slug": "brittany-frandsen"
+  },
+  {
+    "name": "Michael Frodsham",
+    "profileUrl": "https://www.wnlaw.com/professional/michael-frodsham/",
+    "slug": "michael-frodsham"
+  },
+  {
+    "name": "Lindsey Gifford",
+    "profileUrl": "https://www.wnlaw.com/professional/lindsey-gifford/",
+    "slug": "lindsey-gifford"
+  },
+  {
+    "name": "John Guynn",
+    "profileUrl": "https://www.wnlaw.com/professional/john-guynn/",
+    "slug": "john-guynn"
+  },
+  {
+    "name": "Collin Hansen",
+    "profileUrl": "https://www.wnlaw.com/professional/collin-hansen/",
+    "slug": "collin-hansen"
+  },
+  {
+    "name": "Matthew Healey",
+    "profileUrl": "https://www.wnlaw.com/professional/matthew-healey/",
+    "slug": "matthew-healey"
+  },
+  {
+    "name": "Sarah Hill",
+    "profileUrl": "https://www.wnlaw.com/professional/sarah-hill/",
+    "slug": "sarah-hill"
+  },
+  {
+    "name": "Dacia Holt",
+    "profileUrl": "https://www.wnlaw.com/professional/dacia-holt/",
+    "slug": "dacia-holt"
+  },
+  {
+    "name": "J. Dustin Howell",
+    "profileUrl": "https://www.wnlaw.com/professional/dustin-howell/",
+    "slug": "dustin-howell"
+  },
+  {
+    "name": "Jennifer Hunter",
+    "profileUrl": "https://www.wnlaw.com/professional/jennifer-hunter/",
+    "slug": "jennifer-hunter"
+  },
+  {
+    "name": "Shauna Huston",
+    "profileUrl": "https://www.wnlaw.com/professional/shauna-huston/",
+    "slug": "shauna-huston"
+  },
+  {
+    "name": "Jens Jenkins",
+    "profileUrl": "https://www.wnlaw.com/professional/jens-jenkins/",
+    "slug": "jens-jenkins"
+  },
+  {
+    "name": "Shane Jensen",
+    "profileUrl": "https://www.wnlaw.com/professional/shane-jensen/",
+    "slug": "shane-jensen"
+  },
+  {
+    "name": "David Johnson",
+    "profileUrl": "https://www.wnlaw.com/professional/david-johnson/",
+    "slug": "david-johnson"
+  },
+  {
+    "name": "Chul-Woo Lee",
+    "profileUrl": "https://www.wnlaw.com/professional/chul-woo-lee/",
+    "slug": "chul-woo-lee"
+  },
+  {
+    "name": "Adrian Lee",
+    "profileUrl": "https://www.wnlaw.com/professional/adrian-lee/",
+    "slug": "adrian-lee"
+  },
+  {
+    "name": "Andrew Macdonald",
+    "profileUrl": "https://www.wnlaw.com/professional/andrew-macdonald/",
+    "slug": "andrew-macdonald"
+  },
+  {
+    "name": "Peter Malen",
+    "profileUrl": "https://www.wnlaw.com/professional/peter-malen/",
+    "slug": "peter-malen"
+  },
+  {
+    "name": "Charles (Chuck) Meeker",
+    "profileUrl": "https://www.wnlaw.com/professional/charles-meeker/",
+    "slug": "charles-meeker"
+  },
+  {
+    "name": "Dan Miles",
+    "profileUrl": "https://www.wnlaw.com/professional/dan-miles/",
+    "slug": "dan-miles"
+  },
+  {
+    "name": "Alysha Miller",
+    "profileUrl": "https://www.wnlaw.com/professional/alysha-miller/",
+    "slug": "alysha-miller"
+  },
+  {
+    "name": "Ryan Morris",
+    "profileUrl": "https://www.wnlaw.com/professional/ryan-morris/",
+    "slug": "ryan-morris"
+  },
+  {
+    "name": "Jinhee Nelson",
+    "profileUrl": "https://www.wnlaw.com/professional/jinhee-nelson/",
+    "slug": "jinhee-nelson"
+  },
+  {
+    "name": "Timothy Nichols",
+    "profileUrl": "https://www.wnlaw.com/professional/timothy-nichols/",
+    "slug": "timothy-nichols"
+  },
+  {
+    "name": "Rick Nydegger",
+    "profileUrl": "https://www.wnlaw.com/professional/rick-nydegger/",
+    "slug": "rick-nydegger"
+  },
+  {
+    "name": "Chad Nydegger",
+    "profileUrl": "https://www.wnlaw.com/professional/chad-nydegger/",
+    "slug": "chad-nydegger"
+  },
+  {
+    "name": "J. LaVar Oldham",
+    "profileUrl": "https://www.wnlaw.com/professional/lavar-oldham/",
+    "slug": "lavar-oldham"
+  },
+  {
+    "name": "Reggie Pack",
+    "profileUrl": "https://www.wnlaw.com/professional/reggie-pack/",
+    "slug": "reggie-pack"
+  },
+  {
+    "name": "Brian Platt",
+    "profileUrl": "https://www.wnlaw.com/professional/brian-platt/",
+    "slug": "brian-platt"
+  },
+  {
+    "name": "Lloyd Pollard",
+    "profileUrl": "https://www.wnlaw.com/professional/lloyd-pollard/",
+    "slug": "lloyd-pollard"
+  },
+  {
+    "name": "Lindsey Potter",
+    "profileUrl": "https://www.wnlaw.com/professional/lindsey-potter/",
+    "slug": "lindsey-potter"
+  },
+  {
+    "name": "Jeremy Pratt",
+    "profileUrl": "https://www.wnlaw.com/professional/jeremy-pratt/",
+    "slug": "jeremy-pratt"
+  },
+  {
+    "name": "Carl Reed",
+    "profileUrl": "https://www.wnlaw.com/professional/carl-reed/",
+    "slug": "carl-reed"
+  },
+  {
+    "name": "Jonathan Richards",
+    "profileUrl": "https://www.wnlaw.com/professional/jonathan-richards/",
+    "slug": "jonathan-richards"
+  },
+  {
+    "name": "Callie Rogers",
+    "profileUrl": "https://www.wnlaw.com/professional/callie-buys-rogers/",
+    "slug": "callie-buys-rogers"
+  },
+  {
+    "name": "Fraser Roy",
+    "profileUrl": "https://www.wnlaw.com/professional/fraser-roy/",
+    "slug": "fraser-roy"
+  },
+  {
+    "name": "Shelise Rupp",
+    "profileUrl": "https://www.wnlaw.com/professional/shelise-rupp/",
+    "slug": "shelise-rupp"
+  },
+  {
+    "name": "Angela Silvers",
+    "profileUrl": "https://www.wnlaw.com/professional/angela-silvers/",
+    "slug": "angela-silvers"
+  },
+  {
+    "name": "Emily Smith",
+    "profileUrl": "https://www.wnlaw.com/professional/emily-smith/",
+    "slug": "emily-smith"
+  },
+  {
+    "name": "John Stringham",
+    "profileUrl": "https://www.wnlaw.com/professional/john-stringham/",
+    "slug": "john-stringham"
+  },
+  {
+    "name": "Dana Tangren",
+    "profileUrl": "https://www.wnlaw.com/professional/dana-tangren/",
+    "slug": "dana-tangren"
+  },
+  {
+    "name": "Sarah Terry",
+    "profileUrl": "https://www.wnlaw.com/professional/sarah-terry/",
+    "slug": "sarah-terry"
+  },
+  {
+    "name": "Morgan Tew",
+    "profileUrl": "https://www.wnlaw.com/professional/morgan-tew/",
+    "slug": "morgan-tew"
+  },
+  {
+    "name": "Matthew Todd",
+    "profileUrl": "https://www.wnlaw.com/professional/matthew-todd/",
+    "slug": "matthew-todd"
+  },
+  {
+    "name": "David Todd",
+    "profileUrl": "https://www.wnlaw.com/professional/david-todd/",
+    "slug": "david-todd"
+  },
+  {
+    "name": "Rachelle Turner",
+    "profileUrl": "https://www.wnlaw.com/professional/rachelle-turner/",
+    "slug": "rachelle-turner"
+  },
+  {
+    "name": "Thomas Vuksinick",
+    "profileUrl": "https://www.wnlaw.com/professional/thomas-vuksinick/",
+    "slug": "thomas-vuksinick"
+  },
+  {
+    "name": "Elliott Williams",
+    "profileUrl": "https://www.wnlaw.com/professional/elliott-williams/",
+    "slug": "elliott-williams"
+  },
+  {
+    "name": "Gerrit Winkel",
+    "profileUrl": "https://www.wnlaw.com/professional/gerrit-winkel/",
+    "slug": "gerrit-winkel"
+  }
+]
