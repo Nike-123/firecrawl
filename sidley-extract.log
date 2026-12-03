@@ -1,6 +1,242 @@
-HTTP 200 final URL https://www.sidley.com/en/people?q=intellectual+property&cq=%40alltemplates%3D%3D%28768E5951B28C42C2B2B944EEADE23F38%29&numberOfResults=250 bytes 409216
-Showing text: Showing {0} out of {1} results
-anchors 0 unique people 0
-missing 0 duplicate emails [] duplicate names []
-sample []
-last []
+page 200 409216
+Coveo org sidleyaustincloud token found 38
+totalCount 187 first page 100
+page 100 87
+retrieved 187
+{
+  "listingUrl": "https://www.sidley.com/en/people?q=intellectual%20property&cq=%40alltemplates%3D%3D(768E5951B28C42C2B2B944EEADE23F38)&numberOfResults=96",
+  "endpoint": "https://sidleyaustincloud.org.coveo.com/rest/search/v2?organizationId=sidleyaustincloud",
+  "sourceTotalCount": 187,
+  "retrievedCount": 187,
+  "uniquePeople": 187,
+  "withEmail": 187,
+  "missingEmails": [],
+  "nonSidleyEmails": [],
+  "duplicateEmails": [],
+  "duplicateNames": [],
+  "nameFields": {
+    "withMiddle": 85,
+    "withPrefix": 1,
+    "withSuffix": 0,
+    "missingFirst": 0,
+    "missingLast": 0
+  },
+  "generatedAt": "2026-12-03T04:44:09.808Z"
+}
+sample [
+  {
+    index: 1,
+    fullName: 'Anna Remis',
+    firstRaw: 'Anna',
+    middleRaw: '',
+    lastRaw: 'Remis',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'aremis@sidley.com',
+    title: 'Partner',
+    offices: [ 'San Francisco', 'Palo Alto' ],
+    services: [
+      'Technology',
+      'Technology and Life Sciences Transactions',
+      'Automotive and Mobility',
+      'Emerging Companies and Venture Capital',
+      'M&A',
+      'Aviation and Airlines',
+      'Artificial Intelligence'
+    ],
+    profileUrl: 'https://www.sidley.com/en/people/r/remis-anna-j',
+    permanentId: 'E27C1FFE17C1479F99511C16E266AE9F',
+    siteName: 'e27c1ffe17c1479f99511c16e266ae9f'
+  },
+  {
+    index: 2,
+    fullName: 'Jessica Johnson Fishfeld',
+    firstRaw: 'Jessica',
+    middleRaw: 'Johnson',
+    lastRaw: 'Fishfeld',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'jessica.fishfeld@sidley.com',
+    title: 'Partner',
+    offices: [ 'Miami' ],
+    services: [
+      'Commercial Litigation and Disputes',
+      'Product Liability and Mass Torts'
+    ],
+    profileUrl: 'https://www.sidley.com/en/people/f/fishfeld-jessica',
+    permanentId: 'B6A7989A58B447F8B48643F7DC4479DA',
+    siteName: 'b6a7989a58b447f8b48643f7dc4479da'
+  },
+  {
+    index: 3,
+    fullName: 'Zach Johnston',
+    firstRaw: 'Zach',
+    middleRaw: '',
+    lastRaw: 'Johnston',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'zjohnston@sidley.com',
+    title: 'Managing Associate',
+    offices: [ 'Dallas' ],
+    services: [
+      'Emerging Companies and Venture Capital',
+      'M&A',
+      'Technology and Life Sciences Transactions'
+    ],
+    profileUrl: 'https://www.sidley.com/en/people/j/johnston-zach',
+    permanentId: '913F7C60D44144AF9EE98D43112F4CFD',
+    siteName: '913f7c60d44144af9ee98d43112f4cfd'
+  },
+  {
+    index: 4,
+    fullName: 'Mark Elinski',
+    firstRaw: 'Mark',
+    middleRaw: '',
+    lastRaw: 'Elinski',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'mark.elinski@sidley.com',
+    title: 'Associate',
+    offices: [ 'Chicago' ],
+    services: [ 'IP Litigation' ],
+    profileUrl: 'https://www.sidley.com/en/people/e/elinski-mark-aaron',
+    permanentId: '9E91CC9347D149E0905130A809E210E5',
+    siteName: '9e91cc9347d149e0905130a809e210e5'
+  },
+  {
+    index: 5,
+    fullName: 'Tung T. Nguyen',
+    firstRaw: 'Tung',
+    middleRaw: 'T.',
+    lastRaw: 'Nguyen',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'tnguyen@sidley.com',
+    title: 'Counsel',
+    offices: [ 'Dallas' ],
+    services: [
+      'IP Litigation',
+      'Technology',
+      'Technology and Life Sciences Transactions'
+    ],
+    profileUrl: 'https://www.sidley.com/en/people/n/nguyen-tung-t',
+    permanentId: 'D356FD95382A4A94BBE7B8814DABB187',
+    siteName: 'd356fd95382a4a94bbe7b8814dabb187'
+  }
+]
+last [
+  {
+    index: 183,
+    fullName: 'Daniel J. Hay',
+    firstRaw: 'Daniel',
+    middleRaw: 'J.',
+    lastRaw: 'Hay',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'dhay@sidley.com',
+    title: 'Partner',
+    offices: [ 'Washington, D.C.' ],
+    services: [
+      'Blockchain',
+      'Commercial Litigation and Disputes',
+      'Data Centers and Digital Infrastructure',
+      'Regulatory Litigation',
+      'State Attorneys General and Local Enforcement',
+      'Supreme Court, Appellate, and Litigation Strategies'
+    ],
+    profileUrl: 'https://www.sidley.com/en/people/h/hay-daniel-j',
+    permanentId: 'E863730DE2BE4ADC81AE81ACEBCE7AAD',
+    siteName: 'e863730de2be4adc81ae81acebce7aad'
+  },
+  {
+    index: 184,
+    fullName: 'Sven De Knop',
+    firstRaw: 'Sven',
+    middleRaw: '',
+    lastRaw: 'De Knop',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'sdeknop@sidley.com',
+    title: 'Partner',
+    offices: [ 'Brussels' ],
+    services: [
+      'Global Arbitration, Trade and Advocacy',
+      'Crisis Management and Strategic Response',
+      'Environmental, Health, and Safety',
+      'Food, Drug and Medical Device',
+      'Automotive and Mobility',
+      'Aviation and Airlines',
+      'Global Life Sciences'
+    ],
+    profileUrl: 'https://www.sidley.com/en/people/d/de-knop-sven',
+    permanentId: '8DDEF7FDE9974855AB8868E4A1359A57',
+    siteName: '8ddef7fde9974855ab8868e4a1359a57'
+  },
+  {
+    index: 185,
+    fullName: 'Barret V. Armbruster',
+    firstRaw: 'Barret',
+    middleRaw: 'V.',
+    lastRaw: 'Armbruster',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'barmbruster@sidley.com',
+    title: 'Senior Managing Associate',
+    offices: [ 'Dallas' ],
+    services: [
+      'Aviation and Airlines',
+      'Commercial Litigation and Disputes',
+      'Securities and Shareholder Litigation',
+      'State Attorneys General and Local Enforcement'
+    ],
+    profileUrl: 'https://www.sidley.com/en/people/a/armbruster-barret-v',
+    permanentId: '9A752C3DB48A47648E56132EE0451AA6',
+    siteName: '9a752c3db48a47648e56132ee0451aa6'
+  },
+  {
+    index: 186,
+    fullName: 'Yvette Ostolaza',
+    firstRaw: 'Yvette',
+    middleRaw: '',
+    lastRaw: 'Ostolaza',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'yvette.ostolaza@sidley.com',
+    title: 'Partner',
+    offices: [ 'Dallas', 'Miami', 'New York' ],
+    services: [
+      'Aviation and Airlines',
+      'Commercial Litigation and Disputes',
+      'Crisis Management and Strategic Response',
+      'Energy',
+      'Hospitality',
+      'Securities and Shareholder Litigation',
+      'White Collar Defense and Investigations'
+    ],
+    profileUrl: 'https://www.sidley.com/en/people/o/ostolaza-yvette',
+    permanentId: 'EDADAD86DE7C4D4893E3A1F373AF04A1',
+    siteName: 'edadad86de7c4d4893e3a1f373af04a1'
+  },
+  {
+    index: 187,
+    fullName: 'Rupert Wall',
+    firstRaw: 'Rupert',
+    middleRaw: '',
+    lastRaw: 'Wall',
+    prefixRaw: '',
+    suffixRaw: '',
+    email: 'rwall@sidley.com',
+    title: 'Partner',
+    offices: [ 'London' ],
+    services: [
+      'Blockchain',
+      'Capital Markets',
+      'Data Centers and Digital Infrastructure',
+      'Global Finance',
+      'Investment Funds'
+    ],
+    profileUrl: 'https://www.sidley.com/en/people/w/wall-rupert',
+    permanentId: '87696A2119F24A78AFD175DAE406FC45',
+    siteName: '87696a2119f24a78afd175dae406fc45'
+  }
+]

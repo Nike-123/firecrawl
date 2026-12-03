@@ -1,1 +1,4181 @@
-[]
+[
+  {
+    "index": 1,
+    "fullName": "Anna Remis",
+    "firstRaw": "Anna",
+    "middleRaw": "",
+    "lastRaw": "Remis",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "aremis@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Technology",
+      "Technology and Life Sciences Transactions",
+      "Automotive and Mobility",
+      "Emerging Companies and Venture Capital",
+      "M&A",
+      "Aviation and Airlines",
+      "Artificial Intelligence"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/remis-anna-j",
+    "permanentId": "E27C1FFE17C1479F99511C16E266AE9F",
+    "siteName": "e27c1ffe17c1479f99511c16e266ae9f"
+  },
+  {
+    "index": 2,
+    "fullName": "Jessica Johnson Fishfeld",
+    "firstRaw": "Jessica",
+    "middleRaw": "Johnson",
+    "lastRaw": "Fishfeld",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jessica.fishfeld@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Miami"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Product Liability and Mass Torts"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/f/fishfeld-jessica",
+    "permanentId": "B6A7989A58B447F8B48643F7DC4479DA",
+    "siteName": "b6a7989a58b447f8b48643f7dc4479da"
+  },
+  {
+    "index": 3,
+    "fullName": "Zach Johnston",
+    "firstRaw": "Zach",
+    "middleRaw": "",
+    "lastRaw": "Johnston",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "zjohnston@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Emerging Companies and Venture Capital",
+      "M&A",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/j/johnston-zach",
+    "permanentId": "913F7C60D44144AF9EE98D43112F4CFD",
+    "siteName": "913f7c60d44144af9ee98d43112f4cfd"
+  },
+  {
+    "index": 4,
+    "fullName": "Mark Elinski",
+    "firstRaw": "Mark",
+    "middleRaw": "",
+    "lastRaw": "Elinski",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mark.elinski@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/e/elinski-mark-aaron",
+    "permanentId": "9E91CC9347D149E0905130A809E210E5",
+    "siteName": "9e91cc9347d149e0905130a809e210e5"
+  },
+  {
+    "index": 5,
+    "fullName": "Tung T. Nguyen",
+    "firstRaw": "Tung",
+    "middleRaw": "T.",
+    "lastRaw": "Nguyen",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "tnguyen@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "IP Litigation",
+      "Technology",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/n/nguyen-tung-t",
+    "permanentId": "D356FD95382A4A94BBE7B8814DABB187",
+    "siteName": "d356fd95382a4a94bbe7b8814dabb187"
+  },
+  {
+    "index": 6,
+    "fullName": "Maxwell H. Terry",
+    "firstRaw": "Maxwell",
+    "middleRaw": "H.",
+    "lastRaw": "Terry",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "maxwell.terry@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/t/terry-maxwell-h",
+    "permanentId": "3AF43449FD904E2A9B791E4B8E86E487",
+    "siteName": "3af43449fd904e2a9b791e4b8e86e487"
+  },
+  {
+    "index": 7,
+    "fullName": "Bin Wang",
+    "firstRaw": "Bin",
+    "middleRaw": "",
+    "lastRaw": "Wang",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "bin.wang@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/wang-bin",
+    "permanentId": "D89DB065DC734A24A2CED2E02B26D20B",
+    "siteName": "d89db065dc734a24a2ced2e02b26d20b"
+  },
+  {
+    "index": 8,
+    "fullName": "Joanna Wu",
+    "firstRaw": "Joanna",
+    "middleRaw": "",
+    "lastRaw": "Wu",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "joanna.wu@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "Boston"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/wu-joanna",
+    "permanentId": "19252F5DB64647A3B9DB0368E6E5FBC5",
+    "siteName": "19252f5db64647a3b9db0368e6e5fbc5"
+  },
+  {
+    "index": 9,
+    "fullName": "Clive Gringras",
+    "firstRaw": "Clive",
+    "middleRaw": "",
+    "lastRaw": "Gringras",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "clive.gringras@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "IP Litigation",
+      "Privacy and Cybersecurity",
+      "Technology",
+      "Artificial Intelligence"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/gringras-clive",
+    "permanentId": "A61A2FF60FEB4B51B39F187825492E0B",
+    "siteName": "a61a2ff60feb4b51b39f187825492e0b"
+  },
+  {
+    "index": 10,
+    "fullName": "Mary T. Hannon",
+    "firstRaw": "Mary",
+    "middleRaw": "T.",
+    "lastRaw": "Hannon",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mhannon@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "IP Litigation",
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/hannon-mary-t",
+    "permanentId": "3F49289B157D4195A78236C3794542F1",
+    "siteName": "3f49289b157d4195a78236c3794542f1"
+  },
+  {
+    "index": 11,
+    "fullName": "Kailey M. Fairchild",
+    "firstRaw": "Kailey",
+    "middleRaw": "M.",
+    "lastRaw": "Fairchild",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "kailey.fairchild@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/f/fairchild-kailey-m",
+    "permanentId": "8025925A5BC442208886ADF50DAC38B5",
+    "siteName": "8025925a5bc442208886adf50dac38b5"
+  },
+  {
+    "index": 12,
+    "fullName": "Taylor K. Ishida",
+    "firstRaw": "Taylor",
+    "middleRaw": "K.",
+    "lastRaw": "Ishida",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "taylor.ishida@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Palo Alto",
+      "San Francisco"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/i/ishida-taylor",
+    "permanentId": "BD2AAEA49BAF46EA8815D68E604FC66E",
+    "siteName": "bd2aaea49baf46ea8815d68e604fc66e"
+  },
+  {
+    "index": 13,
+    "fullName": "Samuel N. Tiu",
+    "firstRaw": "Samuel",
+    "middleRaw": "N.",
+    "lastRaw": "Tiu",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "stiu@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Los Angeles",
+      "Century City"
+    ],
+    "services": [
+      "Global Life Sciences",
+      "IP Litigation",
+      "Technology",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/t/tiu-samuel-n",
+    "permanentId": "C1648F2EFD93462BBCC4FAF0DD67C933",
+    "siteName": "c1648f2efd93462bbcc4faf0dd67c933"
+  },
+  {
+    "index": 14,
+    "fullName": "James Mendenhall",
+    "firstRaw": "James",
+    "middleRaw": "",
+    "lastRaw": "Mendenhall",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jmendenhall@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Data Centers and Digital Infrastructure",
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/mendenhall-james",
+    "permanentId": "00A10DE4F0A0491689CEA4B6FD7613CF",
+    "siteName": "00a10de4f0a0491689cea4b6fd7613cf"
+  },
+  {
+    "index": 15,
+    "fullName": "Brett Hostert",
+    "firstRaw": "Brett",
+    "middleRaw": "",
+    "lastRaw": "Hostert",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "brett.hostert@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/hostert-brett",
+    "permanentId": "6DFE941E81EA427B8AFFFF63D1F456B4",
+    "siteName": "6dfe941e81ea427b8affff63d1f456b4"
+  },
+  {
+    "index": 16,
+    "fullName": "Charlie Wright",
+    "firstRaw": "Charlie",
+    "middleRaw": "",
+    "lastRaw": "Wright",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "charlie.wright@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Consumer Class Actions",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/wright-charlie",
+    "permanentId": "9676BDCB26904523A4408C8047A5AAE6",
+    "siteName": "9676bdcb26904523a4408c8047a5aae6"
+  },
+  {
+    "index": 17,
+    "fullName": "Nima H. Mohebbi",
+    "firstRaw": "Nima",
+    "middleRaw": "H.",
+    "lastRaw": "Mohebbi",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "nima.mohebbi@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "Entertainment, Sports and Media",
+      "Commercial Litigation and Disputes",
+      "Crisis Management and Strategic Response",
+      "Blockchain",
+      "Beauty & Wellness",
+      "Consumer Class Actions",
+      "Artificial Intelligence"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/mohebbi-nima",
+    "permanentId": "B9F23ED816C64589BE556A26BFBED786",
+    "siteName": "b9f23ed816c64589be556a26bfbed786"
+  },
+  {
+    "index": 18,
+    "fullName": "Ed Roper",
+    "firstRaw": "Ed",
+    "middleRaw": "",
+    "lastRaw": "Roper",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "ed.roper@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "M&A"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/roper-ed",
+    "permanentId": "A14D82E045644AE9A23CA42AC6B3B129",
+    "siteName": "a14d82e045644ae9a23ca42ac6b3b129"
+  },
+  {
+    "index": 19,
+    "fullName": "Gary J. Beier",
+    "firstRaw": "Gary",
+    "middleRaw": "J.",
+    "lastRaw": "Beier",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "gbeier@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "False Claims Act",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/beier-gary-j",
+    "permanentId": "35ED36A285554C9BBE8D99AC9DD9960F",
+    "siteName": "35ed36a285554c9bbe8d99ac9dd9960f"
+  },
+  {
+    "index": 20,
+    "fullName": "AJ Harris",
+    "firstRaw": "AJ",
+    "middleRaw": "",
+    "lastRaw": "Harris",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "aj.harris@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Global Finance"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/harris-aj",
+    "permanentId": "6F4E51ECBBBE4F8C976F63813759D51F",
+    "siteName": "6f4e51ecbbbe4f8c976f63813759d51f"
+  },
+  {
+    "index": 21,
+    "fullName": "Elisabeth Bruckner",
+    "firstRaw": "Elisabeth",
+    "middleRaw": "",
+    "lastRaw": "Bruckner",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "elisabeth.bruckner@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/bruckner-elisabeth",
+    "permanentId": "8873E64BD0554BC8A2DE4BBF2988BECA",
+    "siteName": "8873e64bd0554bc8a2de4bbf2988beca"
+  },
+  {
+    "index": 22,
+    "fullName": "Amisha Gandhi",
+    "firstRaw": "Amisha",
+    "middleRaw": "",
+    "lastRaw": "Gandhi",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "amisha.gandhi@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "IP Litigation",
+      "Privacy and Cybersecurity"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/gandhi-amisha",
+    "permanentId": "25599854E94F4632A133AB1561488FB5",
+    "siteName": "25599854e94f4632a133ab1561488fb5"
+  },
+  {
+    "index": 23,
+    "fullName": "Christine Engen",
+    "firstRaw": "Christine",
+    "middleRaw": "",
+    "lastRaw": "Engen",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "christine.engen@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/e/engen-christine",
+    "permanentId": "27AA0C94EEC644128D657A740602306A",
+    "siteName": "27aa0c94eec644128d657a740602306a"
+  },
+  {
+    "index": 24,
+    "fullName": "Tatjana Sachse",
+    "firstRaw": "Tatjana",
+    "middleRaw": "",
+    "lastRaw": "Sachse",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "tsachse@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "Geneva"
+    ],
+    "services": [
+      "Antitrust and Competition",
+      "Aviation and Airlines",
+      "Food, Drug and Medical Device",
+      "Global Arbitration, Trade and Advocacy",
+      "Global Life Sciences"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/sachse-tatjana",
+    "permanentId": "7C5D3D1D0B314608A793FB110F39E4A4",
+    "siteName": "7c5d3d1d0b314608a793fb110f39e4a4"
+  },
+  {
+    "index": 25,
+    "fullName": "Alexis Cohen",
+    "firstRaw": "Alexis",
+    "middleRaw": "",
+    "lastRaw": "Cohen",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "acohen@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/cohen-alexis",
+    "permanentId": "5426D42BF34F4E25A6B1441DD254DF0A",
+    "siteName": "5426d42bf34f4e25a6b1441dd254df0a"
+  },
+  {
+    "index": 26,
+    "fullName": "Claire Homsher",
+    "firstRaw": "Claire",
+    "middleRaw": "",
+    "lastRaw": "Homsher",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "chomsher@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/homsher-claire",
+    "permanentId": "E5A68B1CC8774D41BD6D8105F232F344",
+    "siteName": "e5a68b1cc8774d41bd6d8105f232f344"
+  },
+  {
+    "index": 27,
+    "fullName": "Lauren Katzeff",
+    "firstRaw": "Lauren",
+    "middleRaw": "",
+    "lastRaw": "Katzeff",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "lkatzeff@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "IP Litigation",
+      "Global Life Sciences",
+      "Technology",
+      "Healthcare",
+      "Regulatory Litigation",
+      "False Claims Act"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/katzeff-lauren-cranford",
+    "permanentId": "4C1FFDD82260455BAD7E1ED487BE50A6",
+    "siteName": "4c1ffdd82260455bad7e1ed487be50a6"
+  },
+  {
+    "index": 28,
+    "fullName": "Jeffrey P. Kushan",
+    "firstRaw": "Jeffrey",
+    "middleRaw": "P.",
+    "lastRaw": "Kushan",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jkushan@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Delaware Litigation",
+      "Global Life Sciences",
+      "IP Litigation",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/kushan-jeffrey-p",
+    "permanentId": "0F237EA310A54DC68886359C66D8CF4B",
+    "siteName": "0f237ea310a54dc68886359c66d8cf4b"
+  },
+  {
+    "index": 29,
+    "fullName": "Irene Yang",
+    "firstRaw": "Irene",
+    "middleRaw": "",
+    "lastRaw": "Yang",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "irene.yang@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Delaware Litigation",
+      "Global Life Sciences",
+      "IP Litigation",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/y/yang-irene-i",
+    "permanentId": "FAAB99CAD9B748DC8868416B97392D2B",
+    "siteName": "faab99cad9b748dc8868416b97392d2b"
+  },
+  {
+    "index": 30,
+    "fullName": "Mara Alioto",
+    "firstRaw": "Mara",
+    "middleRaw": "",
+    "lastRaw": "Alioto",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "malioto@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Blockchain",
+      "Global Finance"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/a/alioto-mara",
+    "permanentId": "36381414BA164235A0D27EC49849DD48",
+    "siteName": "36381414ba164235a0d27ec49849dd48"
+  },
+  {
+    "index": 31,
+    "fullName": "Greg Lantier",
+    "firstRaw": "Greg",
+    "middleRaw": "",
+    "lastRaw": "Lantier",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "greg.lantier@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "IP Litigation",
+      "Financial Institutions",
+      "Global Life Sciences",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lantier-gregory",
+    "permanentId": "D617F893FD384F748A4937DAE4725A49",
+    "siteName": "d617f893fd384f748a4937dae4725a49"
+  },
+  {
+    "index": 32,
+    "fullName": "Chelsea A. Priest",
+    "firstRaw": "Chelsea",
+    "middleRaw": "A.",
+    "lastRaw": "Priest",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "cpriest@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Product Liability and Mass Torts",
+      "State Attorneys General and Local Enforcement",
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/priest-chelsea-a",
+    "permanentId": "BBAF1BB5597D405EA15919233E74B30E",
+    "siteName": "bbaf1bb5597d405ea15919233e74b30e"
+  },
+  {
+    "index": 33,
+    "fullName": "David J. Vidal Kaufman",
+    "firstRaw": "David",
+    "middleRaw": "J.",
+    "lastRaw": "Vidal Kaufman",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "david.vidalkaufman@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Capital Markets"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/v/vidal-kaufman-david-j",
+    "permanentId": "82427E610E1F47BC9F620D2832D5F30D",
+    "siteName": "82427e610e1f47bc9f620d2832d5f30d"
+  },
+  {
+    "index": 34,
+    "fullName": "Michael L. Roberts",
+    "firstRaw": "Michael",
+    "middleRaw": "L.",
+    "lastRaw": "Roberts",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mlroberts@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/roberts-michael-l",
+    "permanentId": "4B33847D7870456FBEFD4757D30C07D7",
+    "siteName": "4b33847d7870456fbefd4757d30c07d7"
+  },
+  {
+    "index": 35,
+    "fullName": "Horace Qiao",
+    "firstRaw": "Horace",
+    "middleRaw": "",
+    "lastRaw": "Qiao",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "horace.qiao@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Capital Markets"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/q/qiao-horace",
+    "permanentId": "C7E420CE0AB3465F81598CFF51C18B4E",
+    "siteName": "c7e420ce0ab3465f81598cff51c18b4e"
+  },
+  {
+    "index": 36,
+    "fullName": "Katie Percz",
+    "firstRaw": "Katie",
+    "middleRaw": "",
+    "lastRaw": "Percz",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "katie.percz@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Global Finance"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/percz-katie",
+    "permanentId": "33CD850EEC884700B37A7A678170F8B9",
+    "siteName": "33cd850eec884700b37a7a678170f8b9"
+  },
+  {
+    "index": 37,
+    "fullName": "Liv Herriot",
+    "firstRaw": "Liv",
+    "middleRaw": "",
+    "lastRaw": "Herriot",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "liv.herriot@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "Palo Alto",
+      "San Francisco"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/herriot-liv",
+    "permanentId": "C367A3394B534F30B3D5CDEA0907E539",
+    "siteName": "c367a3394b534f30b3d5cdea0907e539"
+  },
+  {
+    "index": 38,
+    "fullName": "Natalie T. Crawford",
+    "firstRaw": "Natalie",
+    "middleRaw": "T.",
+    "lastRaw": "Crawford",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "ncrawford@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/crawford-natalie-t",
+    "permanentId": "15CE38A2066E43E3A0BD0162FFE2452F",
+    "siteName": "15ce38a2066e43e3a0bd0162ffe2452f"
+  },
+  {
+    "index": 39,
+    "fullName": "Stephen M. Fronk",
+    "firstRaw": "Stephen",
+    "middleRaw": "M.",
+    "lastRaw": "Fronk",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "sfronk@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Entertainment, Sports and Media",
+      "M&A",
+      "Technology",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/f/fronk-stephen-m",
+    "permanentId": "42923F60D85545BA81B08AB196B1BD4B",
+    "siteName": "42923f60d85545ba81b08ab196b1bd4b"
+  },
+  {
+    "index": 40,
+    "fullName": "Rachelle Soderstrom",
+    "firstRaw": "Rachelle",
+    "middleRaw": "",
+    "lastRaw": "Soderstrom",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rsoderstrom@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Beauty & Wellness",
+      "Blockchain",
+      "Data Centers and Digital Infrastructure",
+      "Global Life Sciences",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/soderstrom-rachelle",
+    "permanentId": "4727DF9913DE4BE39BFE912293C13A6C",
+    "siteName": "4727df9913de4be39bfe912293c13a6c"
+  },
+  {
+    "index": 41,
+    "fullName": "Andy Dykstra",
+    "firstRaw": "Andy",
+    "middleRaw": "",
+    "lastRaw": "Dykstra",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "adykstra@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/d/dykstra-andy",
+    "permanentId": "FADEEB1B4E4B48C78428BB0E5FDD7254",
+    "siteName": "fadeeb1b4e4b48c78428bb0e5fdd7254"
+  },
+  {
+    "index": 42,
+    "fullName": "Gilbert Smolenski",
+    "firstRaw": "Gilbert",
+    "middleRaw": "",
+    "lastRaw": "Smolenski",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "gilbert.smolenski@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/smolenski-gilbert",
+    "permanentId": "18C6541B3AB7483B8F6BD856F0370FFB",
+    "siteName": "18c6541b3ab7483b8f6bd856f0370ffb"
+  },
+  {
+    "index": 43,
+    "fullName": "Michael D. Hatcher",
+    "firstRaw": "Michael",
+    "middleRaw": "D.",
+    "lastRaw": "Hatcher",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mhatcher@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "IP Litigation",
+      "Supreme Court, Appellate, and Litigation Strategies",
+      "Commercial Litigation and Disputes",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/hatcher-michael-d",
+    "permanentId": "CFA3EC773B1946119A36D4925CA9D770",
+    "siteName": "cfa3ec773b1946119a36d4925ca9d770"
+  },
+  {
+    "index": 44,
+    "fullName": "Russell G. Weiss",
+    "firstRaw": "Russell",
+    "middleRaw": "G.",
+    "lastRaw": "Weiss",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rweiss@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "Artificial Intelligence",
+      "Blockchain",
+      "Emerging Companies and Venture Capital",
+      "Entertainment, Sports and Media",
+      "M&A",
+      "Technology",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/weiss-russell-g",
+    "permanentId": "99C169AF345741379788A14D8D06A05F",
+    "siteName": "99c169af345741379788a14d8d06a05f"
+  },
+  {
+    "index": 45,
+    "fullName": "Rachel B. Zingg",
+    "firstRaw": "Rachel",
+    "middleRaw": "B.",
+    "lastRaw": "Zingg",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rzingg@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/z/zingg-rachel-b",
+    "permanentId": "1C936470293944CCBC367DCFF8D61549",
+    "siteName": "1c936470293944ccbc367dcff8d61549"
+  },
+  {
+    "index": 46,
+    "fullName": "Tyler J. Domino",
+    "firstRaw": "Tyler",
+    "middleRaw": "J.",
+    "lastRaw": "Domino",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "tdomino@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/d/domino-tyler-j",
+    "permanentId": "6BC34FFBE6004F54B2AFA8885FEFFC16",
+    "siteName": "6bc34ffbe6004f54b2afa8885feffc16"
+  },
+  {
+    "index": 47,
+    "fullName": "Dusan Clark",
+    "firstRaw": "Dusan",
+    "middleRaw": "",
+    "lastRaw": "Clark",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "dclark@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions",
+      "M&A",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/clark-dusan",
+    "permanentId": "583C2070C8EB4009876B120367C8BB7C",
+    "siteName": "583c2070c8eb4009876b120367c8bb7c"
+  },
+  {
+    "index": 48,
+    "fullName": "Cassidy A. Pomeroy-Carter",
+    "firstRaw": "Cassidy",
+    "middleRaw": "A.",
+    "lastRaw": "Pomeroy-Carter",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "cpomeroycarter@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Global Life Sciences",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/pomeroycarter-cassidy-a",
+    "permanentId": "641471FFBE344BF09CB9E97C1EB815D9",
+    "siteName": "641471ffbe344bf09cb9e97c1eb815d9"
+  },
+  {
+    "index": 49,
+    "fullName": "Jennifer Brant",
+    "firstRaw": "Jennifer",
+    "middleRaw": "",
+    "lastRaw": "Brant",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jennifer.brant@sidley.com",
+    "title": "Policy Senior Advisor",
+    "offices": [
+      "Geneva"
+    ],
+    "services": [
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/brant-jennifer",
+    "permanentId": "0FCE84C4ECB64E98BD8B8FA2805893BA",
+    "siteName": "0fce84c4ecb64e98bd8b8fa2805893ba"
+  },
+  {
+    "index": 50,
+    "fullName": "Randi W. Singer",
+    "firstRaw": "Randi",
+    "middleRaw": "W.",
+    "lastRaw": "Singer",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "randi.singer@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York",
+      "Palo Alto",
+      "San Francisco"
+    ],
+    "services": [
+      "Entertainment, Sports and Media",
+      "Commercial Litigation and Disputes",
+      "IP Litigation",
+      "Artificial Intelligence",
+      "Technology",
+      "State Attorneys General and Local Enforcement"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/singer-randi-w",
+    "permanentId": "B45212C3F66E47CBB491EAEB3693C5D7",
+    "siteName": "b45212c3f66e47cbb491eaeb3693c5d7"
+  },
+  {
+    "index": 51,
+    "fullName": "Scott T. Lindberg",
+    "firstRaw": "Scott",
+    "middleRaw": "T.",
+    "lastRaw": "Lindberg",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "scott.lindberg@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Houston"
+    ],
+    "services": [
+      "Energy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lindberg-scott-t",
+    "permanentId": "D2C0AE1E82304A418C97EEC40FD7A009",
+    "siteName": "d2c0ae1e82304a418c97eec40fd7a009"
+  },
+  {
+    "index": 52,
+    "fullName": "Zachary Brusewitz",
+    "firstRaw": "Zachary",
+    "middleRaw": "",
+    "lastRaw": "Brusewitz",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "zachary.brusewitz@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Global Finance"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/brusewitz-zachary",
+    "permanentId": "DDF2890A519446958ED32A5106C1D2AA",
+    "siteName": "ddf2890a519446958ed32a5106c1d2aa"
+  },
+  {
+    "index": 53,
+    "fullName": "Emma Wilfong",
+    "firstRaw": "Emma",
+    "middleRaw": "",
+    "lastRaw": "Wilfong",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "emma.wilfong@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/wilfong-emma",
+    "permanentId": "85D04EAE8F6F47889530C8BD31C60315",
+    "siteName": "85d04eae8f6f47889530c8bd31c60315"
+  },
+  {
+    "index": 54,
+    "fullName": "Jean Qiu",
+    "firstRaw": "Jean",
+    "middleRaw": "",
+    "lastRaw": "Qiu",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jean.qiu@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Beijing"
+    ],
+    "services": [
+      "Global Life Sciences",
+      "M&A",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/q/qiu-jean",
+    "permanentId": "2E76AD385AD340C2B906F342E02A5FC8",
+    "siteName": "2e76ad385ad340c2b906f342e02a5fc8"
+  },
+  {
+    "index": 55,
+    "fullName": "Jessica Martinez",
+    "firstRaw": "Jessica",
+    "middleRaw": "",
+    "lastRaw": "Martinez",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jessica.martinez@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Boston"
+    ],
+    "services": [
+      "White Collar Defense and Investigations"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/martinez-jessica",
+    "permanentId": "794EBEA0881D441C88951EA791CB6452",
+    "siteName": "794ebea0881d441c88951ea791cb6452"
+  },
+  {
+    "index": 56,
+    "fullName": "John J. Kuster",
+    "firstRaw": "John",
+    "middleRaw": "J.",
+    "lastRaw": "Kuster",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jkuster@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Delaware Litigation",
+      "Financial Institutions",
+      "Real Estate",
+      "White Collar Defense and Investigations"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/kuster-john-j",
+    "permanentId": "8CF77531984D427091CFE2B551684BFB",
+    "siteName": "8cf77531984d427091cfe2b551684bfb"
+  },
+  {
+    "index": 57,
+    "fullName": "Mike Bettinger",
+    "firstRaw": "Mike",
+    "middleRaw": "",
+    "lastRaw": "Bettinger",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mbettinger@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "IP Litigation",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/bettinger-michael-j",
+    "permanentId": "6DA6BF909BC74599942102F3023F4FE5",
+    "siteName": "6da6bf909bc74599942102f3023f4fe5"
+  },
+  {
+    "index": 58,
+    "fullName": "Sue Wang",
+    "firstRaw": "Sue",
+    "middleRaw": "",
+    "lastRaw": "Wang",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "sue.wang@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Global Life Sciences",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/wang-sue",
+    "permanentId": "ECBD3B9C3CA448D7BA9497B9525081B8",
+    "siteName": "ecbd3b9c3ca448d7ba9497b9525081b8"
+  },
+  {
+    "index": 59,
+    "fullName": "E. Kyle Barnett",
+    "firstRaw": "E. Kyle",
+    "middleRaw": "",
+    "lastRaw": "Barnett",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "ebarnett@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "M&A",
+      "Private Equity",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/barnett-e-kyle",
+    "permanentId": "F0CFE6499E3D40FAAC5BCC20E3822994",
+    "siteName": "f0cfe6499e3d40faac5bcc20e3822994"
+  },
+  {
+    "index": 60,
+    "fullName": "Tomoki Ishiara",
+    "firstRaw": "Tomoki",
+    "middleRaw": "",
+    "lastRaw": "Ishiara",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "tishiara@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Tokyo"
+    ],
+    "services": [
+      "Global Life Sciences",
+      "M&A",
+      "Private Equity",
+      "Shareholder Activism and Corporate Defense",
+      "Supreme Court, Appellate, and Litigation Strategies",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/i/ishiara-tomoki",
+    "permanentId": "979437B88E9341B2ADF6582C159E786A",
+    "siteName": "979437b88e9341b2adf6582c159e786a"
+  },
+  {
+    "index": 61,
+    "fullName": "Victoria Ciudin",
+    "firstRaw": "Victoria",
+    "middleRaw": "",
+    "lastRaw": "Ciudin",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "victoria.ciudin@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Brussels"
+    ],
+    "services": [
+      "Antitrust and Competition"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/ciudin-victoria",
+    "permanentId": "66D3319FC41545E59061C79BFE366182",
+    "siteName": "66d3319fc41545e59061c79bfe366182"
+  },
+  {
+    "index": 62,
+    "fullName": "Jennifer J. Clark",
+    "firstRaw": "Jennifer",
+    "middleRaw": "J.",
+    "lastRaw": "Clark",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jennifer.clark@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Regulatory Litigation",
+      "Supreme Court, Appellate, and Litigation Strategies",
+      "White Collar Defense and Investigations"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/clark-jennifer-j",
+    "permanentId": "1AE6A38908F641D18E8EDB55F0F81F1E",
+    "siteName": "1ae6a38908f641d18e8edb55f0f81f1e"
+  },
+  {
+    "index": 63,
+    "fullName": "Neven A. Abdo",
+    "firstRaw": "Neven",
+    "middleRaw": "A.",
+    "lastRaw": "Abdo",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "neven.abdo@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/a/abdo-neven-a",
+    "permanentId": "65417487F68C4DE781953A80C39C62C1",
+    "siteName": "65417487f68c4de781953a80c39c62c1"
+  },
+  {
+    "index": 64,
+    "fullName": "Mike A. Ortega",
+    "firstRaw": "Mike",
+    "middleRaw": "A.",
+    "lastRaw": "Ortega",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mike.ortega@sidley.com",
+    "title": "Staff Attorney",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/o/ortega-mike-a",
+    "permanentId": "2893C7B3ADDB4735A13BD11103471E99",
+    "siteName": "2893c7b3addb4735a13bd11103471e99"
+  },
+  {
+    "index": 65,
+    "fullName": "Yuhan Wu",
+    "firstRaw": "Yuhan",
+    "middleRaw": "",
+    "lastRaw": "Wu",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "yuhan.wu@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Palo Alto",
+      "San Francisco"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/wu-yuhan",
+    "permanentId": "2546815C3D2E4CA7A439421F6913AFFD",
+    "siteName": "2546815c3d2e4ca7a439421f6913affd"
+  },
+  {
+    "index": 66,
+    "fullName": "Jiqiang (JQ) Lin",
+    "firstRaw": "Jiqiang (JQ)",
+    "middleRaw": "",
+    "lastRaw": "Lin",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jq.lin@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lin-jq",
+    "permanentId": "B65FF517396C48C0AF85D1C4B0C57AC0",
+    "siteName": "b65ff517396c48c0af85d1c4b0c57ac0"
+  },
+  {
+    "index": 67,
+    "fullName": "Leif E. Peterson II",
+    "firstRaw": "Leif",
+    "middleRaw": "E.",
+    "lastRaw": "Peterson II",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "leif.peterson@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/peterson-ii-leif-e",
+    "permanentId": "F5085D34CD244B97830F09FD1F370CB1",
+    "siteName": "f5085d34cd244b97830f09fd1f370cb1"
+  },
+  {
+    "index": 68,
+    "fullName": "Adam Welland",
+    "firstRaw": "Adam",
+    "middleRaw": "",
+    "lastRaw": "Welland",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "adam.welland@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "San Diego"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/welland-adam",
+    "permanentId": "8BCFC0BBEE174A3CAF714715EAF449D1",
+    "siteName": "8bcfc0bbee174a3caf714715eaf449d1"
+  },
+  {
+    "index": 69,
+    "fullName": "Michael J. Willian",
+    "firstRaw": "Michael",
+    "middleRaw": "J.",
+    "lastRaw": "Willian",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mwillian@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/willian-michael-j",
+    "permanentId": "AC49DBD4B384411EBBD7BCBF607CB7A7",
+    "siteName": "ac49dbd4b384411ebbd7bcbf607cb7a7"
+  },
+  {
+    "index": 70,
+    "fullName": "Averyn Lee",
+    "firstRaw": "Averyn",
+    "middleRaw": "",
+    "lastRaw": "Lee",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "averyn.lee@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lee-averyn",
+    "permanentId": "F7B47896CE134B6F9858C27BAC71644C",
+    "siteName": "f7b47896ce134b6f9858c27bac71644c"
+  },
+  {
+    "index": 71,
+    "fullName": "Kyle Tanzer",
+    "firstRaw": "Kyle",
+    "middleRaw": "",
+    "lastRaw": "Tanzer",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "ktanzer@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Miami"
+    ],
+    "services": [
+      "Antitrust and Competition",
+      "Commercial Litigation and Disputes",
+      "Securities and Shareholder Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/t/tanzer-kyle",
+    "permanentId": "F88277E6721C45BCA23911439EED1749",
+    "siteName": "f88277e6721c45bca23911439eed1749"
+  },
+  {
+    "index": 72,
+    "fullName": "Sabrina K. Glavota",
+    "firstRaw": "Sabrina",
+    "middleRaw": "K.",
+    "lastRaw": "Glavota",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "sglavota@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "Emerging Companies and Venture Capital",
+      "M&A",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/glavota-sabrina-k",
+    "permanentId": "F4E87DBDCF454500A76D02598E78A38B",
+    "siteName": "f4e87dbdcf454500a76d02598e78a38b"
+  },
+  {
+    "index": 73,
+    "fullName": "Elizabeth R. Tabas Carson",
+    "firstRaw": "Elizabeth",
+    "middleRaw": "R.",
+    "lastRaw": "Tabas Carson",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "etabas@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Banking, Payments and Fintech",
+      "Blockchain",
+      "Capital Markets",
+      "Data Centers and Digital Infrastructure",
+      "Global Finance",
+      "Global Life Sciences",
+      "Investment Funds",
+      "Private Equity"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/t/tabas-carson-elizabeth-r",
+    "permanentId": "70C2A0E486454897BF94527DF27B360E",
+    "siteName": "70c2a0e486454897bf94527df27b360e"
+  },
+  {
+    "index": 74,
+    "fullName": "Jacob Blakeslee",
+    "firstRaw": "Jacob",
+    "middleRaw": "",
+    "lastRaw": "Blakeslee",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jacob.blakeslee@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Charlotte"
+    ],
+    "services": [
+      "Data Centers and Digital Infrastructure",
+      "Financial Institutions",
+      "Global Finance"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/blakeslee-jacob",
+    "permanentId": "9B56A8AA511141A5A1ADE8863299E267",
+    "siteName": "9b56a8aa511141a5a1ade8863299e267"
+  },
+  {
+    "index": 75,
+    "fullName": "Eden Shemuelian",
+    "firstRaw": "Eden",
+    "middleRaw": "",
+    "lastRaw": "Shemuelian",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "eden.shemuelian@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "Beauty & Wellness",
+      "Private Equity"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/shemuelian-eden",
+    "permanentId": "86B9935C41554F73AD5F4BF5E141735F",
+    "siteName": "86b9935c41554f73ad5f4bf5e141735f"
+  },
+  {
+    "index": 76,
+    "fullName": "Timothy J. Muris",
+    "firstRaw": "Timothy",
+    "middleRaw": "J.",
+    "lastRaw": "Muris",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "tmuris@sidley.com",
+    "title": "Senior Counsel",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Privacy and Cybersecurity",
+      "Antitrust and Competition",
+      "State Attorneys General and Local Enforcement"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/muris-timothy-j",
+    "permanentId": "D2EBD2274304407DBB6AE51BF9604108",
+    "siteName": "d2ebd2274304407dbb6ae51bf9604108"
+  },
+  {
+    "index": 77,
+    "fullName": "Joshua J. Fougere",
+    "firstRaw": "Joshua",
+    "middleRaw": "J.",
+    "lastRaw": "Fougere",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jfougere@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "False Claims Act",
+      "IP Litigation",
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/f/fougere-joshua-j",
+    "permanentId": "C54826AC60584820A8823F3E89CCA837",
+    "siteName": "c54826ac60584820a8823f3e89cca837"
+  },
+  {
+    "index": 78,
+    "fullName": "Fatima Butt",
+    "firstRaw": "Fatima",
+    "middleRaw": "",
+    "lastRaw": "Butt",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "fatima.butt@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Data Centers and Digital Infrastructure",
+      "M&A",
+      "Privacy and Cybersecurity",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/butt-fatima",
+    "permanentId": "66C68FFD46D44ECE82E68929F95E84F2",
+    "siteName": "66c68ffd46d44ece82e68929f95e84f2"
+  },
+  {
+    "index": 79,
+    "fullName": "Karen O. Cottle",
+    "firstRaw": "Karen",
+    "middleRaw": "O.",
+    "lastRaw": "Cottle",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "kcottle@sidley.com",
+    "title": "Senior Counsel",
+    "offices": [
+      "Palo Alto",
+      "San Francisco"
+    ],
+    "services": [
+      "Corporate Governance",
+      "Global Life Sciences",
+      "Privacy and Cybersecurity",
+      "Public Company Advisory",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/cottle-karen-o",
+    "permanentId": "5CDECF920FD84F34BD751BB9D7BA5FC2",
+    "siteName": "5cdecf920fd84f34bd751bb9d7ba5fc2"
+  },
+  {
+    "index": 80,
+    "fullName": "Allie Goldman",
+    "firstRaw": "Allie",
+    "middleRaw": "",
+    "lastRaw": "Goldman",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "allie.goldman@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/goldman-allie",
+    "permanentId": "F960857B93744DA881A261A8FDCA13AB",
+    "siteName": "f960857b93744da881a261a8fdca13ab"
+  },
+  {
+    "index": 81,
+    "fullName": "Jillian Sheridan Stonecipher",
+    "firstRaw": "Jillian",
+    "middleRaw": "Sheridan",
+    "lastRaw": "Stonecipher",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jstonecipher@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "False Claims Act",
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/stonecipher-jillian-sheridan",
+    "permanentId": "04291BDFED664D2AA70567797DF7B2B7",
+    "siteName": "04291bdfed664d2aa70567797df7b2b7"
+  },
+  {
+    "index": 82,
+    "fullName": "David Ryan",
+    "firstRaw": "David",
+    "middleRaw": "",
+    "lastRaw": "Ryan",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "david.ryan@sidley.com",
+    "title": "Registered Foreign Lawyer",
+    "offices": [
+      "Hong Kong"
+    ],
+    "services": [
+      "Data Centers and Digital Infrastructure",
+      "M&A",
+      "Private Equity",
+      "Technology",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/ryan-david",
+    "permanentId": "D0BD639F70C740BC969C726971BADA99",
+    "siteName": "d0bd639f70c740bc969c726971bada99"
+  },
+  {
+    "index": 83,
+    "fullName": "Collin P. Wedel",
+    "firstRaw": "Collin",
+    "middleRaw": "P.",
+    "lastRaw": "Wedel",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "cwedel@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Los Angeles",
+      "Century City"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "False Claims Act",
+      "Insurance Disputes",
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/wedel-collin-p",
+    "permanentId": "AED42C50BADE4C8C826BB98A9DEB5FB3",
+    "siteName": "aed42c50bade4c8c826bb98a9deb5fb3"
+  },
+  {
+    "index": 84,
+    "fullName": "Todd J. Friedbacher",
+    "firstRaw": "Todd J.",
+    "middleRaw": "",
+    "lastRaw": "Friedbacher",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "tfriedbacher@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Geneva",
+      "Washington, D.C."
+    ],
+    "services": [
+      "Aviation and Airlines",
+      "Global Arbitration, Trade and Advocacy",
+      "Global Life Sciences",
+      "Crisis Management and Strategic Response"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/f/friedbacher-todd-j",
+    "permanentId": "32F424E5279F49149232393D4B4EFE5C",
+    "siteName": "32f424e5279f49149232393d4b4efe5c"
+  },
+  {
+    "index": 85,
+    "fullName": "Martin Feng",
+    "firstRaw": "Martin",
+    "middleRaw": "",
+    "lastRaw": "Feng",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "martin.feng@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/f/feng-martin",
+    "permanentId": "AC131DDE2EB749DD981D38E7AF39DDC7",
+    "siteName": "ac131dde2eb749dd981d38e7af39ddc7"
+  },
+  {
+    "index": 86,
+    "fullName": "Rollin A. Ransom",
+    "firstRaw": "Rollin",
+    "middleRaw": "A.",
+    "lastRaw": "Ransom",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rransom@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Los Angeles",
+      "Century City"
+    ],
+    "services": [
+      "Entertainment, Sports and Media",
+      "Commercial Litigation and Disputes",
+      "IP Litigation",
+      "Artificial Intelligence",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/ransom-rollin-a",
+    "permanentId": "34390FC4344F41018F4F12A688353D0A",
+    "siteName": "34390fc4344f41018f4f12a688353d0a"
+  },
+  {
+    "index": 87,
+    "fullName": "Kseniya K. Belysheva",
+    "firstRaw": "Kseniya",
+    "middleRaw": "K.",
+    "lastRaw": "Belysheva",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "kbelysheva@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Los Angeles",
+      "Century City"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/belysheva-kseniya-k",
+    "permanentId": "C8B049BAE9654598946929BD2345A19F",
+    "siteName": "c8b049bae9654598946929bd2345a19f"
+  },
+  {
+    "index": 88,
+    "fullName": "Judith Shophet Sidkoff",
+    "firstRaw": "Judith",
+    "middleRaw": "Shophet",
+    "lastRaw": "Sidkoff",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "judith.sidkoff@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "Product Liability and Mass Torts",
+      "Consumer Class Actions",
+      "State Attorneys General and Local Enforcement"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/sidkoff-judith-shophet",
+    "permanentId": "5A830C1670894E57BD7E0C269F188F85",
+    "siteName": "5a830c1670894e57bd7e0c269f188f85"
+  },
+  {
+    "index": 89,
+    "fullName": "Brooke Böll",
+    "firstRaw": "Brooke",
+    "middleRaw": "",
+    "lastRaw": "Böll",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "brooke.boll@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Los Angeles",
+      "Century City"
+    ],
+    "services": [
+      "Data Centers and Digital Infrastructure",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/boll-brooke-s",
+    "permanentId": "E21E0A7700E3476099CA7F41A967E817",
+    "siteName": "e21e0a7700e3476099ca7f41a967e817"
+  },
+  {
+    "index": 90,
+    "fullName": "Sam Hamilton",
+    "firstRaw": "Sam",
+    "middleRaw": "",
+    "lastRaw": "Hamilton",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "sam.hamilton@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Global Finance",
+      "Private Equity",
+      "Restructuring"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/hamilton-sam",
+    "permanentId": "A78BEFF73D9D46D994DEAC510FD3FB59",
+    "siteName": "a78beff73d9d46d994deac510fd3fb59"
+  },
+  {
+    "index": 91,
+    "fullName": "Paul Kariyawasam",
+    "firstRaw": "Paul",
+    "middleRaw": "",
+    "lastRaw": "Kariyawasam",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "pkariyawasam@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Palo Alto",
+      "San Francisco"
+    ],
+    "services": [
+      "Blockchain",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/kariyawasam-paul",
+    "permanentId": "A0120E1A53734C81A0E07FB18E1BB1B1",
+    "siteName": "a0120e1a53734c81a0e07fb18e1bb1b1"
+  },
+  {
+    "index": 92,
+    "fullName": "Courtney N. Luster",
+    "firstRaw": "Courtney",
+    "middleRaw": "N.",
+    "lastRaw": "Luster",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "cluster@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Aviation and Airlines",
+      "Data Centers and Digital Infrastructure",
+      "M&A",
+      "Private Equity"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/luster-courtney-n",
+    "permanentId": "EC4372BEFCB143A99DB876181A0869B0",
+    "siteName": "ec4372befcb143a99db876181a0869b0"
+  },
+  {
+    "index": 93,
+    "fullName": "Peter A. Bruland",
+    "firstRaw": "Peter",
+    "middleRaw": "A.",
+    "lastRaw": "Bruland",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "pbruland@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/bruland-peter-a",
+    "permanentId": "04AFD387A22A494BB043B4578C9E2B13",
+    "siteName": "04afd387a22a494bb043b4578c9e2b13"
+  },
+  {
+    "index": 94,
+    "fullName": "Takeshi Funaki",
+    "firstRaw": "Takeshi",
+    "middleRaw": "",
+    "lastRaw": "Funaki",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "takeshi.funaki@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Tokyo"
+    ],
+    "services": [
+      "Food, Drug and Medical Device",
+      "Global Life Sciences",
+      "M&A",
+      "Private Equity",
+      "Shareholder Activism and Corporate Defense"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/f/funaki-takeshi",
+    "permanentId": "F8354F332B00417787B98B107B09DDF6",
+    "siteName": "f8354f332b00417787b98b107b09ddf6"
+  },
+  {
+    "index": 95,
+    "fullName": "Rochelle C. Mulondo",
+    "firstRaw": "Rochelle",
+    "middleRaw": "C.",
+    "lastRaw": "Mulondo",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rochelle.mulondo@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/mulondo-rochelle-c",
+    "permanentId": "4B8865D13137442E88880CC4FB1C5007",
+    "siteName": "4b8865d13137442e88880cc4fb1c5007"
+  },
+  {
+    "index": 96,
+    "fullName": "Chelsea M. Himes",
+    "firstRaw": "Chelsea",
+    "middleRaw": "M.",
+    "lastRaw": "Himes",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "chimes@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/himes-chelsea-m",
+    "permanentId": "C301933B78F04CC486D6FAD6C1A938D0",
+    "siteName": "c301933b78f04cc486d6fad6c1a938d0"
+  },
+  {
+    "index": 97,
+    "fullName": "Nicholas L. Salas",
+    "firstRaw": "Nicholas",
+    "middleRaw": "L.",
+    "lastRaw": "Salas",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "nicholas.salas@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Global Finance"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/salas-nicholas-l",
+    "permanentId": "FFC5562DF16B43D59C84D97E3B5ACE69",
+    "siteName": "ffc5562df16b43d59c84d97e3b5ace69"
+  },
+  {
+    "index": 98,
+    "fullName": "Jim Albrecht",
+    "firstRaw": "Jim",
+    "middleRaw": "",
+    "lastRaw": "Albrecht",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jim.albrecht@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Global Finance"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/a/albrecht-jim",
+    "permanentId": "D4D5E067B57D4064B7AFADB2B0507B74",
+    "siteName": "d4d5e067b57d4064b7afadb2b0507b74"
+  },
+  {
+    "index": 99,
+    "fullName": "Raneem Eter",
+    "firstRaw": "Raneem",
+    "middleRaw": "",
+    "lastRaw": "Eter",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "reter@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/e/eter-raneem",
+    "permanentId": "5A463B2425E04412BE500FD875FF244A",
+    "siteName": "5a463b2425e04412be500fd875ff244a"
+  },
+  {
+    "index": 100,
+    "fullName": "Jessica Kowalski",
+    "firstRaw": "Jessica",
+    "middleRaw": "",
+    "lastRaw": "Kowalski",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jessica.kowalski@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/kowalski-jessica",
+    "permanentId": "DB6A1A237E55413AB536EA6C82CA2A38",
+    "siteName": "db6a1a237e55413ab536ea6c82ca2a38"
+  },
+  {
+    "index": 101,
+    "fullName": "Hyeisoo Kim",
+    "firstRaw": "Hyeisoo",
+    "middleRaw": "",
+    "lastRaw": "Kim",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "hyeisoo.kim@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "Restructuring"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/kim-hyeisoo",
+    "permanentId": "65A8207FA105448EBCD0FB699FEF0112",
+    "siteName": "65a8207fa105448ebcd0fb699fef0112"
+  },
+  {
+    "index": 102,
+    "fullName": "Elizabeth K. McLean",
+    "firstRaw": "Elizabeth",
+    "middleRaw": "K.",
+    "lastRaw": "McLean",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "elizabeth.mclean@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/mclean-elizabeth-k",
+    "permanentId": "9C3DF3F3DBA84B2E990E94AD562AC8A1",
+    "siteName": "9c3df3f3dba84b2e990e94ad562ac8a1"
+  },
+  {
+    "index": 103,
+    "fullName": "Kalen Sullivan",
+    "firstRaw": "Kalen",
+    "middleRaw": "",
+    "lastRaw": "Sullivan",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "kalen.sullivan@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/sullivan-kalen",
+    "permanentId": "F8F3A6F9CDDB4DF88BB4DCB5200B6880",
+    "siteName": "f8f3a6f9cddb4df88bb4dcb5200b6880"
+  },
+  {
+    "index": 104,
+    "fullName": "Kenneth A. Polite Jr.",
+    "firstRaw": "Kenneth",
+    "middleRaw": "A.",
+    "lastRaw": "Polite Jr.",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "kpolite@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C.",
+      "New York"
+    ],
+    "services": [
+      "Crisis Management and Strategic Response",
+      "Delaware Litigation",
+      "False Claims Act",
+      "White Collar Defense and Investigations"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/polite-jr-kenneth-a",
+    "permanentId": "A14DDD76BE234FE3AE9511BD9E6807BC",
+    "siteName": "a14ddd76be234fe3ae9511bd9e6807bc"
+  },
+  {
+    "index": 105,
+    "fullName": "Alexandra K. Piarino",
+    "firstRaw": "Alexandra",
+    "middleRaw": "K.",
+    "lastRaw": "Piarino",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "alexandra.piarino@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "San Diego",
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "Entertainment, Sports and Media",
+      "M&A"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/piarino-alexandra-k",
+    "permanentId": "1D2C0064D77C48959839BC52326215CB",
+    "siteName": "1d2c0064d77c48959839bc52326215cb"
+  },
+  {
+    "index": 106,
+    "fullName": "Shelby Greaves Pierce",
+    "firstRaw": "Shelby",
+    "middleRaw": "Greaves",
+    "lastRaw": "Pierce",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "shelby.pierce@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "False Claims Act"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/greaves-shelby-l",
+    "permanentId": "E771529DFF44499B9303F3AE00218DE9",
+    "siteName": "e771529dff44499b9303f3ae00218de9"
+  },
+  {
+    "index": 107,
+    "fullName": "Sharon Lee",
+    "firstRaw": "Sharon",
+    "middleRaw": "",
+    "lastRaw": "Lee",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "sharon.lee@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Global Life Sciences",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lee-sharon",
+    "permanentId": "5B4E83A94234470A891F2DB998B8FC80",
+    "siteName": "5b4e83a94234470a891f2db998b8fc80"
+  },
+  {
+    "index": 108,
+    "fullName": "Katie Clemmons",
+    "firstRaw": "Katie",
+    "middleRaw": "",
+    "lastRaw": "Clemmons",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "katie.clemmons@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Entertainment, Sports and Media",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/clemmons-katie",
+    "permanentId": "42AB86882C5A4F919688EA8F74ABB7DD",
+    "siteName": "42ab86882c5a4f919688ea8f74abb7dd"
+  },
+  {
+    "index": 109,
+    "fullName": "Andi Greco",
+    "firstRaw": "Andi",
+    "middleRaw": "",
+    "lastRaw": "Greco",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "andi.greco@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/greco-burgandi-a",
+    "permanentId": "7804414865CD4FF2AB64375CAB2FD309",
+    "siteName": "7804414865cd4ff2ab64375cab2fd309"
+  },
+  {
+    "index": 110,
+    "fullName": "Collin J Marshall",
+    "firstRaw": "Collin",
+    "middleRaw": "J",
+    "lastRaw": "Marshall",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "collin.marshall@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/marshall-collin-j",
+    "permanentId": "390FBCFF128042029B23D58EB1A3BD3E",
+    "siteName": "390fbcff128042029b23d58eb1a3bd3e"
+  },
+  {
+    "index": 111,
+    "fullName": "Mark P. Guerrera",
+    "firstRaw": "Mark",
+    "middleRaw": "P.",
+    "lastRaw": "Guerrera",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mguerrera@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Data Centers and Digital Infrastructure",
+      "False Claims Act",
+      "Regulatory Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/guerrera-mark-p",
+    "permanentId": "DA25F37FADC749F7AAA0BB605849A777",
+    "siteName": "da25f37fadc749f7aaa0bb605849a777"
+  },
+  {
+    "index": 112,
+    "fullName": "Jeri Leigh Miller",
+    "firstRaw": "Jeri Leigh",
+    "middleRaw": "",
+    "lastRaw": "Miller",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jeri.miller@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Energy",
+      "Financial Institutions",
+      "Hospitality",
+      "Restructuring",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/miller-jeri-leigh",
+    "permanentId": "254579DAB95D425699E585D22F35296B",
+    "siteName": "254579dab95d425699e585d22f35296b"
+  },
+  {
+    "index": 113,
+    "fullName": "Lila Hope",
+    "firstRaw": "Lila",
+    "middleRaw": "",
+    "lastRaw": "Hope",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "lila.hope@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Palo Alto",
+      "San Francisco"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/hope-lila",
+    "permanentId": "2C09B89A61CE4140B5351DEBEABB82BA",
+    "siteName": "2c09b89a61ce4140b5351debeabb82ba"
+  },
+  {
+    "index": 114,
+    "fullName": "Alexander E. Koster",
+    "firstRaw": "Alexander",
+    "middleRaw": "E.",
+    "lastRaw": "Koster",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "alexander.koster@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Financial Institutions",
+      "Insurance"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/koster-alexander-e",
+    "permanentId": "20620C84123041A3A981AB879E6D01A9",
+    "siteName": "20620c84123041a3a981ab879e6d01a9"
+  },
+  {
+    "index": 115,
+    "fullName": "Beatriz Azcuy",
+    "firstRaw": "Beatriz",
+    "middleRaw": "",
+    "lastRaw": "Azcuy",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "bazcuy@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Miami",
+      "Dallas",
+      "New York"
+    ],
+    "services": [
+      "Aviation and Airlines",
+      "Real Estate"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/a/azcuy-beatriz",
+    "permanentId": "A918C894F5824D9CAA26F8FCEDBA21E3",
+    "siteName": "a918c894f5824d9caa26f8fcedba21e3"
+  },
+  {
+    "index": 116,
+    "fullName": "Joshua T. Hofheimer",
+    "firstRaw": "Joshua",
+    "middleRaw": "T.",
+    "lastRaw": "Hofheimer",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jhofheimer@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Century City",
+      "Palo Alto",
+      "Los Angeles",
+      "San Francisco"
+    ],
+    "services": [
+      "Agribusiness and Food",
+      "Emerging Companies and Venture Capital",
+      "Global Life Sciences",
+      "Private Equity",
+      "Technology",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/hofheimer-joshua-t",
+    "permanentId": "BBB575B732C5446CB884793E517A5716",
+    "siteName": "bbb575b732c5446cb884793e517a5716"
+  },
+  {
+    "index": 117,
+    "fullName": "Richard W. Smith",
+    "firstRaw": "Richard",
+    "middleRaw": "W.",
+    "lastRaw": "Smith",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rwsmith@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Blockchain",
+      "Commercial Litigation and Disputes",
+      "Crisis Management and Strategic Response",
+      "Data Centers and Digital Infrastructure",
+      "Entertainment, Sports and Media",
+      "False Claims Act",
+      "State Attorneys General and Local Enforcement"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/smith-richard-w",
+    "permanentId": "376AD74A7E4D40D59C0CA8F50C7C616A",
+    "siteName": "376ad74a7e4d40d59c0ca8f50c7c616a"
+  },
+  {
+    "index": 118,
+    "fullName": "Jennifer Raab",
+    "firstRaw": "Jennifer",
+    "middleRaw": "",
+    "lastRaw": "Raab",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jen.raab@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Palo Alto",
+      "San Francisco"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/raab-jen",
+    "permanentId": "6FAC88A999B74D958F7AA5627C7D8D90",
+    "siteName": "6fac88a999b74d958f7aa5627c7d8d90"
+  },
+  {
+    "index": 119,
+    "fullName": "Andrew W. Shoyer",
+    "firstRaw": "Andrew",
+    "middleRaw": "W.",
+    "lastRaw": "Shoyer",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "ashoyer@sidley.com",
+    "title": "Senior Counsel",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Global Arbitration, Trade and Advocacy",
+      "Energy",
+      "Technology and Life Sciences Transactions",
+      "Insurance",
+      "Agribusiness and Food",
+      "Global Life Sciences",
+      "Technology",
+      "Blockchain"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/shoyer-andrew-w",
+    "permanentId": "522466FDF0C446F19B4744BCD5C317BB",
+    "siteName": "522466fdf0c446f19b4744bcd5c317bb"
+  },
+  {
+    "index": 120,
+    "fullName": "Sona De",
+    "firstRaw": "Sona",
+    "middleRaw": "",
+    "lastRaw": "De",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "sde@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York",
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Global Life Sciences",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/d/de-sona",
+    "permanentId": "5B1A24D3D7AF44068211A1DDF42864F0",
+    "siteName": "5b1a24d3d7af44068211a1ddf42864f0"
+  },
+  {
+    "index": 121,
+    "fullName": "Graeme Waller",
+    "firstRaw": "Graeme",
+    "middleRaw": "",
+    "lastRaw": "Waller",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "gwaller@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Emerging Companies and Venture Capital",
+      "M&A",
+      "Private Equity"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/waller-graeme-r",
+    "permanentId": "A9231588B2BB4AA5A76CC66DD9A4BD22",
+    "siteName": "a9231588b2bb4aa5a76cc66dd9a4bd22"
+  },
+  {
+    "index": 122,
+    "fullName": "Lauren M. De Lilly",
+    "firstRaw": "Lauren",
+    "middleRaw": "M.",
+    "lastRaw": "De Lilly",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "ldelilly@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Los Angeles",
+      "Century City"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Consumer Class Actions",
+      "Regulatory Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/d/de-lilly-lauren-m",
+    "permanentId": "2DFBA388694244E6892FE7235E455D16",
+    "siteName": "2dfba388694244e6892fe7235e455d16"
+  },
+  {
+    "index": 123,
+    "fullName": "Mark L. Kaufmann",
+    "firstRaw": "Mark",
+    "middleRaw": "L.",
+    "lastRaw": "Kaufmann",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mkaufmann@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Aviation and Airlines",
+      "Data Centers and Digital Infrastructure",
+      "Technology",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/kaufmann-mark-l",
+    "permanentId": "F7CFDCE666F748E995A57CF86637E11A",
+    "siteName": "f7cfdce666f748e995a57cf86637e11a"
+  },
+  {
+    "index": 124,
+    "fullName": "Richard M. Chen",
+    "firstRaw": "Richard",
+    "middleRaw": "M.",
+    "lastRaw": "Chen",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rchen@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Global Life Sciences",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/chen-richard-m",
+    "permanentId": "CF8056D645574A088F5D7F082D9FA49B",
+    "siteName": "cf8056d645574a088f5d7f082d9fa49b"
+  },
+  {
+    "index": 125,
+    "fullName": "Alyssa M. Hasbrouck",
+    "firstRaw": "Alyssa",
+    "middleRaw": "M.",
+    "lastRaw": "Hasbrouck",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "ahasbrouck@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/hasbrouck-alyssa-m",
+    "permanentId": "839FB337E5FE4CB488D4A25B3BDDC0FE",
+    "siteName": "839fb337e5fe4cb488d4a25b3bddc0fe"
+  },
+  {
+    "index": 126,
+    "fullName": "Jonathan Lafferty",
+    "firstRaw": "Jonathan",
+    "middleRaw": "",
+    "lastRaw": "Lafferty",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jlafferty@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Consumer Class Actions",
+      "Crisis Management and Strategic Response",
+      "Data Centers and Digital Infrastructure",
+      "Global Arbitration, Trade and Advocacy",
+      "Shareholder Activism and Corporate Defense",
+      "State Attorneys General and Local Enforcement"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lafferty-jonathan",
+    "permanentId": "ABF733169BA048A99553E1FC1298DEA7",
+    "siteName": "abf733169ba048a99553e1fc1298dea7"
+  },
+  {
+    "index": 127,
+    "fullName": "Rebecca K. Wood",
+    "firstRaw": "Rebecca",
+    "middleRaw": "K.",
+    "lastRaw": "Wood",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rwood@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Food, Drug and Medical Device",
+      "Global Life Sciences",
+      "State Attorneys General and Local Enforcement"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/wood-rebecca-k",
+    "permanentId": "EF359BCA39844C0F9BF3C7E0810636CE",
+    "siteName": "ef359bca39844c0f9bf3c7e0810636ce"
+  },
+  {
+    "index": 128,
+    "fullName": "Victoria L. Spencer",
+    "firstRaw": "Victoria",
+    "middleRaw": "L.",
+    "lastRaw": "Spencer",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "vspencer@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "Entertainment, Sports and Media",
+      "Global Finance",
+      "M&A"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/spencer-victoria",
+    "permanentId": "64A2441AE565487CAF7B0732F5DD6572",
+    "siteName": "64a2441ae565487caf7b0732f5dd6572"
+  },
+  {
+    "index": 129,
+    "fullName": "Bruce R. Braun",
+    "firstRaw": "Bruce",
+    "middleRaw": "R.",
+    "lastRaw": "Braun",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "bbraun@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Accountants and Professional Liability",
+      "Commercial Litigation and Disputes",
+      "Crisis Management and Strategic Response",
+      "Delaware Litigation",
+      "Public Company Advisory",
+      "Securities Enforcement and Regulatory"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/b/braun-bruce-r",
+    "permanentId": "9259487028B04E1BA7A98A47A5CA881A",
+    "siteName": "9259487028b04e1ba7a98a47a5ca881a"
+  },
+  {
+    "index": 130,
+    "fullName": "Elisabetta Righini",
+    "firstRaw": "Elisabetta",
+    "middleRaw": "",
+    "lastRaw": "Righini",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "erighini@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Brussels"
+    ],
+    "services": [
+      "Antitrust and Competition",
+      "Artificial Intelligence",
+      "Technology",
+      "Robotics, Automation, and Drones (RAD)",
+      "Data Centers and Digital Infrastructure"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/righini-elisabetta",
+    "permanentId": "2E0CBCC4AB6D41CF944BF92E41FB7295",
+    "siteName": "2e0cbcc4ab6d41cf944bf92e41fb7295"
+  },
+  {
+    "index": 131,
+    "fullName": "Adam K. Weinstein",
+    "firstRaw": "Adam",
+    "middleRaw": "K.",
+    "lastRaw": "Weinstein",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "aweinstein@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Corporate Governance",
+      "Global Life Sciences",
+      "M&A",
+      "Private Equity",
+      "Public Company Advisory"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/weinstein-adam",
+    "permanentId": "232B975C99D3413D81BAEF58594FB31D",
+    "siteName": "232b975c99d3413d81baef58594fb31d"
+  },
+  {
+    "index": 132,
+    "fullName": "Tai-Heng Cheng",
+    "firstRaw": "Tai-Heng",
+    "middleRaw": "",
+    "lastRaw": "Cheng",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "tcheng@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Global Arbitration, Trade and Advocacy",
+      "White Collar Defense and Investigations"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/cheng-taiheng",
+    "permanentId": "378D288F4ABC4759847E1FAF1DC79C5C",
+    "siteName": "378d288f4abc4759847e1faf1dc79c5c"
+  },
+  {
+    "index": 133,
+    "fullName": "Giles Judd",
+    "firstRaw": "Giles",
+    "middleRaw": "",
+    "lastRaw": "Judd",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "gjudd@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "San Diego"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Consumer Class Actions",
+      "Product Liability and Mass Torts",
+      "State Attorneys General and Local Enforcement"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/j/judd-giles",
+    "permanentId": "B844C254752A48BB84E1CC1CCB902B31",
+    "siteName": "b844c254752a48bb84e1cc1ccb902b31"
+  },
+  {
+    "index": 134,
+    "fullName": "Garrett M. Lance",
+    "firstRaw": "Garrett",
+    "middleRaw": "M.",
+    "lastRaw": "Lance",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "glance@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Blockchain",
+      "Commercial Litigation and Disputes",
+      "Privacy and Cybersecurity",
+      "State Attorneys General and Local Enforcement"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lance-garrett-m",
+    "permanentId": "14CA2AD4ED8745C89D7FB2CD3D815DBF",
+    "siteName": "14ca2ad4ed8745c89d7fb2cd3d815dbf"
+  },
+  {
+    "index": 135,
+    "fullName": "Scott R. Lassar",
+    "firstRaw": "Scott",
+    "middleRaw": "R.",
+    "lastRaw": "Lassar",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "slassar@sidley.com",
+    "title": "Senior Counsel",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "White Collar Defense and Investigations",
+      "Securities Enforcement and Regulatory",
+      "Antitrust and Competition"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lassar-scott-r",
+    "permanentId": "E9EFFE1BBB4E4F9C9CC85433B9E7A0F2",
+    "siteName": "e9effe1bbb4e4f9c9cc85433b9e7a0f2"
+  },
+  {
+    "index": 136,
+    "fullName": "Ryan B. McLeod",
+    "firstRaw": "Ryan",
+    "middleRaw": "B.",
+    "lastRaw": "McLeod",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rmcleod@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Employee Benefits and Executive Compensation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/mcleod-ryan-b",
+    "permanentId": "BF6E95590544498AA62C6E3CCB6D7068",
+    "siteName": "bf6e95590544498aa62c6e3ccb6d7068"
+  },
+  {
+    "index": 137,
+    "fullName": "Steven J. Horowitz",
+    "firstRaw": "Steven",
+    "middleRaw": "J.",
+    "lastRaw": "Horowitz",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "shorowitz@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Supreme Court, Appellate, and Litigation Strategies",
+      "IP Litigation",
+      "Antitrust and Competition",
+      "Technology",
+      "Global Life Sciences"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/horowitz-steven-j",
+    "permanentId": "3036DFADF22A4814BA5F778CB3FF3D8E",
+    "siteName": "3036dfadf22a4814ba5f778cb3ff3d8e"
+  },
+  {
+    "index": 138,
+    "fullName": "Mayan Katz",
+    "firstRaw": "Mayan",
+    "middleRaw": "",
+    "lastRaw": "Katz",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mkatz@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Emerging Companies and Venture Capital",
+      "Global Life Sciences",
+      "M&A",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/katz-mayan",
+    "permanentId": "AE7D20155D164BACA8957F866F26740A",
+    "siteName": "ae7d20155d164baca8957f866f26740a"
+  },
+  {
+    "index": 139,
+    "fullName": "Mevelyn Ong",
+    "firstRaw": "Mevelyn",
+    "middleRaw": "",
+    "lastRaw": "Ong",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mevelyn.ong@sidley.com",
+    "title": "Registered Foreign Lawyer",
+    "offices": [
+      "Hong Kong"
+    ],
+    "services": [
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/o/ong-mevelyn",
+    "permanentId": "7ECD930907E44C89A732281E74957661",
+    "siteName": "7ecd930907e44c89a732281e74957661"
+  },
+  {
+    "index": 140,
+    "fullName": "Jon A. Olsen",
+    "firstRaw": "Jon",
+    "middleRaw": "A.",
+    "lastRaw": "Olsen",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jon.olsen@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "San Diego"
+    ],
+    "services": [
+      "Emerging Companies and Venture Capital",
+      "M&A",
+      "Public Company Advisory",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/o/olsen-jon-a",
+    "permanentId": "C0DA055D622E42C08008B4D8F114A112",
+    "siteName": "c0da055d622e42c08008b4d8f114a112"
+  },
+  {
+    "index": 141,
+    "fullName": "Josie Welland",
+    "firstRaw": "Josie",
+    "middleRaw": "",
+    "lastRaw": "Welland",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "josie.welland@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Accountants and Professional Liability",
+      "Commercial Litigation and Disputes",
+      "Securities Enforcement and Regulatory",
+      "White Collar Defense and Investigations"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/welland-josie",
+    "permanentId": "B52EEFACEB934D3AA289446E2E2D01AE",
+    "siteName": "b52eefaceb934d3aa289446e2e2d01ae"
+  },
+  {
+    "index": 142,
+    "fullName": "Stephanie P. Koh",
+    "firstRaw": "Stephanie",
+    "middleRaw": "P.",
+    "lastRaw": "Koh",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "skoh@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Delaware Litigation",
+      "Global Life Sciences",
+      "IP Litigation",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/koh-stephanie-p",
+    "permanentId": "70DDBE893A924C69AFDEAEABBCFAA6F0",
+    "siteName": "70ddbe893a924c69afdeaeabbcfaa6f0"
+  },
+  {
+    "index": 143,
+    "fullName": "Garrett Sciortino",
+    "firstRaw": "Garrett",
+    "middleRaw": "",
+    "lastRaw": "Sciortino",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "gsciortino@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/sciortino-garrett",
+    "permanentId": "44AA9EF78EFB48AE9EA9891C1D86A05D",
+    "siteName": "44aa9ef78efb48ae9ea9891c1d86a05d"
+  },
+  {
+    "index": 144,
+    "fullName": "Ruchun Ji",
+    "firstRaw": "Ruchun",
+    "middleRaw": "",
+    "lastRaw": "Ji",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rji@sidley.com",
+    "title": "Registered Foreign Lawyer (New York, USA) / Partner, Sidley Austin LLP",
+    "offices": [
+      "Beijing",
+      "Palo Alto",
+      "San Francisco"
+    ],
+    "services": [
+      "M&A",
+      "Private Equity",
+      "Capital Markets",
+      "Emerging Companies and Venture Capital",
+      "Data Centers and Digital Infrastructure",
+      "Global Life Sciences",
+      "Technology",
+      "Public Company Advisory",
+      "Automotive and Mobility"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/j/ji-ruchun",
+    "permanentId": "AEBC34A598774807B1084DD6A753C82C",
+    "siteName": "aebc34a598774807b1084dd6a753c82c"
+  },
+  {
+    "index": 145,
+    "fullName": "Morgan R. Mendicino",
+    "firstRaw": "Morgan",
+    "middleRaw": "R.",
+    "lastRaw": "Mendicino",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mmendicino@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/mendicino-morgan-r",
+    "permanentId": "6E24D1065F27497BB238DC4796835559",
+    "siteName": "6e24d1065f27497bb238dc4796835559"
+  },
+  {
+    "index": 146,
+    "fullName": "Jackson T. Garvey",
+    "firstRaw": "Jackson",
+    "middleRaw": "T.",
+    "lastRaw": "Garvey",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "jgarvey@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Restructuring"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/garvey-jackson-t",
+    "permanentId": "B9E182B2A3114AEF9A5EB6C7DBEA1346",
+    "siteName": "b9e182b2a3114aef9a5eb6c7dbea1346"
+  },
+  {
+    "index": 147,
+    "fullName": "Dr. Amy L. Mahan",
+    "firstRaw": "Amy",
+    "middleRaw": "L.",
+    "lastRaw": "Mahan",
+    "prefixRaw": "Dr.",
+    "suffixRaw": "",
+    "email": "amy.mahan@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "Boston"
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/mahan-amy-l",
+    "permanentId": "350109CC194441E199BACA5CAD3C7463",
+    "siteName": "350109cc194441e199baca5cad3c7463"
+  },
+  {
+    "index": 148,
+    "fullName": "Eric Kauffman",
+    "firstRaw": "Eric",
+    "middleRaw": "",
+    "lastRaw": "Kauffman",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "eric.kauffman@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "San Diego"
+    ],
+    "services": [
+      "Private Equity",
+      "M&A",
+      "Labor, Employment and Immigration",
+      "Global Life Sciences",
+      "Public Company Advisory",
+      "Beauty & Wellness"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/kauffman-eric",
+    "permanentId": "DDB81574F4DB4AA388AA6F6E4A84C508",
+    "siteName": "ddb81574f4db4aa388aa6f6e4a84c508"
+  },
+  {
+    "index": 149,
+    "fullName": "Christopher Gleason",
+    "firstRaw": "Christopher",
+    "middleRaw": "",
+    "lastRaw": "Gleason",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "cgleason@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Dallas",
+      "New York"
+    ],
+    "services": [
+      "Global Finance",
+      "Private Equity",
+      "Healthcare",
+      "Energy",
+      "Data Centers and Digital Infrastructure"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/gleason-christopher",
+    "permanentId": "3F04E58630074A2C945386493D53C3E0",
+    "siteName": "3f04e58630074a2c945386493d53c3e0"
+  },
+  {
+    "index": 150,
+    "fullName": "Mehdi Khodadad",
+    "firstRaw": "Mehdi",
+    "middleRaw": "",
+    "lastRaw": "Khodadad",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mkhodadad@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Century City",
+      "San Francisco",
+      "Los Angeles",
+      "Palo Alto"
+    ],
+    "services": [
+      "Capital Markets",
+      "Global Life Sciences",
+      "Healthcare",
+      "M&A",
+      "Private Equity",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/mehdi-khodadad",
+    "permanentId": "F135828CAB214E88B7900B6CB2B68E35",
+    "siteName": "f135828cab214e88b7900b6cb2b68e35"
+  },
+  {
+    "index": 151,
+    "fullName": "Deepak Raju",
+    "firstRaw": "Deepak",
+    "middleRaw": "",
+    "lastRaw": "Raju",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "deepak.raju@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "Geneva"
+    ],
+    "services": [
+      "Aviation and Airlines",
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/raju-deepak",
+    "permanentId": "93D56E651CC04A5EB26DBF619070DC49",
+    "siteName": "93d56e651cc04a5eb26dbf619070dc49"
+  },
+  {
+    "index": 152,
+    "fullName": "Nathaniel C. Love",
+    "firstRaw": "Nathaniel",
+    "middleRaw": "C.",
+    "lastRaw": "Love",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "nlove@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "IP Litigation",
+      "Supreme Court, Appellate, and Litigation Strategies",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/love-nathaniel-c",
+    "permanentId": "E529A6CBE0AC46E7BC72E01BF739F5D4",
+    "siteName": "e529a6cbe0ac46e7bc72e01bf739f5d4"
+  },
+  {
+    "index": 153,
+    "fullName": "Fergus O'Domhnaill",
+    "firstRaw": "Fergus",
+    "middleRaw": "",
+    "lastRaw": "O'Domhnaill",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "fergus.odomhnaill@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Global Finance",
+      "Private Equity",
+      "Restructuring"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/o/odomhnaill-fergus",
+    "permanentId": "10AE160A2BB240A2A9664F2F094DA885",
+    "siteName": "10ae160a2bb240a2a9664f2f094da885"
+  },
+  {
+    "index": 154,
+    "fullName": "Melissa Colón-Bosolet",
+    "firstRaw": "Melissa",
+    "middleRaw": "",
+    "lastRaw": "Colón-Bosolet",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mcolon-bosolet@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Crisis Management and Strategic Response",
+      "Securities Enforcement and Regulatory",
+      "White Collar Defense and Investigations",
+      "Securities and Shareholder Litigation",
+      "False Claims Act"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/colnbosolet-melissa",
+    "permanentId": "B242B4D019BE409EA0CA59C0EF35FC90",
+    "siteName": "b242b4d019be409ea0ca59c0ef35fc90"
+  },
+  {
+    "index": 155,
+    "fullName": "Lauren G. Grau",
+    "firstRaw": "Lauren",
+    "middleRaw": "G.",
+    "lastRaw": "Grau",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "lggrau@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Aviation and Airlines",
+      "Beauty & Wellness",
+      "Global Life Sciences",
+      "M&A",
+      "Technology",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/g/grau-lauren-g",
+    "permanentId": "F34198B1E6C14DFBB668B37559BCA25D",
+    "siteName": "f34198b1e6c14dfbb668b37559bca25d"
+  },
+  {
+    "index": 156,
+    "fullName": "William D. Howell",
+    "firstRaw": "William",
+    "middleRaw": "D.",
+    "lastRaw": "Howell",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "bhowell@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Capital Markets",
+      "M&A",
+      "Private Equity",
+      "Public Company Advisory"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/howell-william-d",
+    "permanentId": "E5DEB473445246398A115DC52BCE9CFE",
+    "siteName": "e5deb473445246398a115dc52bce9cfe"
+  },
+  {
+    "index": 157,
+    "fullName": "Zina Chatzidimitriadou",
+    "firstRaw": "Zina",
+    "middleRaw": "",
+    "lastRaw": "Chatzidimitriadou",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "zchatzidimitriadou@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Food, Drug and Medical Device",
+      "Global Life Sciences",
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/chatzidimitriadou-zina",
+    "permanentId": "FA1D34F761E44CAAACCC893225284FFB",
+    "siteName": "fa1d34f761e44caaaccc893225284ffb"
+  },
+  {
+    "index": 158,
+    "fullName": "Madeleine Joseph",
+    "firstRaw": "Madeleine",
+    "middleRaw": "",
+    "lastRaw": "Joseph",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mjoseph@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Product Liability and Mass Torts",
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/j/joseph-madeleine",
+    "permanentId": "0DDB88B888D042009C827C4695DC4F54",
+    "siteName": "0ddb88b888d042009c827c4695dc4f54"
+  },
+  {
+    "index": 159,
+    "fullName": "Matthew C. Thompson",
+    "firstRaw": "Matthew",
+    "middleRaw": "C.",
+    "lastRaw": "Thompson",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mthompson@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "M&A",
+      "Global Finance",
+      "Private Equity",
+      "Entertainment, Sports and Media"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/t/thompson-matthew-c",
+    "permanentId": "2F450722D3024295B482BA54423528A7",
+    "siteName": "2f450722d3024295b482ba54423528a7"
+  },
+  {
+    "index": 160,
+    "fullName": "Mark K. Castiglia",
+    "firstRaw": "Mark",
+    "middleRaw": "K.",
+    "lastRaw": "Castiglia",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mcastiglia@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Century City",
+      "New York",
+      "Los Angeles"
+    ],
+    "services": [
+      "M&A",
+      "Private Equity",
+      "Entertainment, Sports and Media"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/castiglia-mark-k",
+    "permanentId": "0C6D26FE802942C4A0A2D5F34CE510FE",
+    "siteName": "0c6d26fe802942c4a0a2d5f34ce510fe"
+  },
+  {
+    "index": 161,
+    "fullName": "Daniel M. Philion",
+    "firstRaw": "Daniel",
+    "middleRaw": "M.",
+    "lastRaw": "Philion",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "dphilion@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "New York"
+    ],
+    "services": [
+      "Global Finance",
+      "Blockchain"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/philion-daniel-m",
+    "permanentId": "E72AAF84A3674BC69CD31ACF7A5DA395",
+    "siteName": "e72aaf84a3674bc69cd31acf7a5da395"
+  },
+  {
+    "index": 162,
+    "fullName": "Lilya Tessler",
+    "firstRaw": "Lilya",
+    "middleRaw": "",
+    "lastRaw": "Tessler",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "ltessler@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Dallas",
+      "Miami"
+    ],
+    "services": [
+      "Blockchain",
+      "Emerging Companies and Venture Capital",
+      "Public Company Advisory",
+      "Securities Enforcement and Regulatory",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/t/tessler-lilya-t",
+    "permanentId": "E86344E72FB14682AC8F4C10AC127A4F",
+    "siteName": "e86344e72fb14682ac8f4c10ac127a4f"
+  },
+  {
+    "index": 163,
+    "fullName": "Emily Zipperstein",
+    "firstRaw": "Emily",
+    "middleRaw": "",
+    "lastRaw": "Zipperstein",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "ezipperstein@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Century City",
+      "Los Angeles"
+    ],
+    "services": [
+      "Beauty & Wellness",
+      "Emerging Companies and Venture Capital",
+      "Entertainment, Sports and Media",
+      "Hospitality",
+      "M&A",
+      "Private Equity"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/z/zipperstein-emily",
+    "permanentId": "1FD2B67F521D41BFAA861143F7D9BC60",
+    "siteName": "1fd2b67f521d41bfaa861143f7d9bc60"
+  },
+  {
+    "index": 164,
+    "fullName": "Amana Abdulwakeel",
+    "firstRaw": "Amana",
+    "middleRaw": "",
+    "lastRaw": "Abdulwakeel",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "aabdulwakeel@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "IP Litigation"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/a/abdulwakeel-amana",
+    "permanentId": "BD237A0CA7044A568B7EE4D28438ADC4",
+    "siteName": "bd237a0ca7044a568b7ee4d28438adc4"
+  },
+  {
+    "index": 165,
+    "fullName": "Daniel D. Rubinstein",
+    "firstRaw": "Daniel",
+    "middleRaw": "D.",
+    "lastRaw": "Rubinstein",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "drubinstein@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Crisis Management and Strategic Response",
+      "False Claims Act",
+      "Global Life Sciences",
+      "State Attorneys General and Local Enforcement",
+      "White Collar Defense and Investigations"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/rubinstein-daniel-d",
+    "permanentId": "D600294E0A9F4817BF72DE5E96A66E2E",
+    "siteName": "d600294e0a9f4817bf72de5e96a66e2e"
+  },
+  {
+    "index": 166,
+    "fullName": "W. Hardy Callcott",
+    "firstRaw": "W.",
+    "middleRaw": "Hardy",
+    "lastRaw": "Callcott",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "hcallcott@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "San Francisco",
+      "Palo Alto"
+    ],
+    "services": [
+      "Artificial Intelligence",
+      "Blockchain",
+      "Investment Funds",
+      "Public Company Advisory",
+      "Securities and Shareholder Litigation",
+      "Securities Enforcement and Regulatory",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/callcott-w-hardy",
+    "permanentId": "24562470E4064B459796B7B898E842B1",
+    "siteName": "24562470e4064b459796b7b898e842b1"
+  },
+  {
+    "index": 167,
+    "fullName": "Robert Lewis",
+    "firstRaw": "Robert",
+    "middleRaw": "",
+    "lastRaw": "Lewis",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rlewis@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Global Finance",
+      "Capital Markets",
+      "Energy",
+      "Investment Funds",
+      "REITs"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lewis-robert-j",
+    "permanentId": "7E5DD20316E141DFB415894CA11C3F6D",
+    "siteName": "7e5dd20316e141dfb415894ca11c3f6d"
+  },
+  {
+    "index": 168,
+    "fullName": "Shawn M. Higgins",
+    "firstRaw": "Shawn",
+    "middleRaw": "M.",
+    "lastRaw": "Higgins",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "shawn.higgins@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/higgins-shawn-m",
+    "permanentId": "ACD933F0C88D477D8CDA6EC215C5E6BD",
+    "siteName": "acd933f0c88d477d8cda6ec215c5e6bd"
+  },
+  {
+    "index": 169,
+    "fullName": "Flynn K. Madden",
+    "firstRaw": "Flynn",
+    "middleRaw": "K.",
+    "lastRaw": "Madden",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "flynn.madden@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/m/madden-flynn-k",
+    "permanentId": "77AEE9FBCAC843B8B4837397C8B834AB",
+    "siteName": "77aee9fbcac843b8b4837397c8b834ab"
+  },
+  {
+    "index": 170,
+    "fullName": "Stacy Crosnicker",
+    "firstRaw": "Stacy",
+    "middleRaw": "",
+    "lastRaw": "Crosnicker",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "scrosnicker@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Employee Benefits and Executive Compensation",
+      "Global Life Sciences"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/crosnicker-stacy",
+    "permanentId": "53A81040C8CA4A9090259A837FA1291E",
+    "siteName": "53a81040c8ca4a9090259a837fa1291e"
+  },
+  {
+    "index": 171,
+    "fullName": "Shambhavi Pandey",
+    "firstRaw": "Shambhavi",
+    "middleRaw": "",
+    "lastRaw": "Pandey",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "spandey@sidley.com",
+    "title": "Associate",
+    "offices": [
+      "Geneva"
+    ],
+    "services": [
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/pandey-shambhavi",
+    "permanentId": "603EC00DAED143CCBDBF16845176F830",
+    "siteName": "603ec00daed143ccbdbf16845176f830"
+  },
+  {
+    "index": 172,
+    "fullName": "Katherine Connolly",
+    "firstRaw": "Katherine",
+    "middleRaw": "",
+    "lastRaw": "Connolly",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "katherine.connolly@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Geneva"
+    ],
+    "services": [
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/c/connolly-katherine",
+    "permanentId": "BDF713D2940D4970A337CE2627E214A9",
+    "siteName": "bdf713d2940d4970a337ce2627e214a9"
+  },
+  {
+    "index": 173,
+    "fullName": "Lauren Shapiro",
+    "firstRaw": "Lauren",
+    "middleRaw": "",
+    "lastRaw": "Shapiro",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "lshapiro@sidley.com",
+    "title": "Managing Associate",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Blockchain",
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/s/shapiro-lauren",
+    "permanentId": "647853132F7246F78BC78DEE5201D4AB",
+    "siteName": "647853132f7246f78bc78dee5201d4ab"
+  },
+  {
+    "index": 174,
+    "fullName": "David Roney",
+    "firstRaw": "David",
+    "middleRaw": "",
+    "lastRaw": "Roney",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "droney@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Geneva",
+      "London"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Global Arbitration, Trade and Advocacy",
+      "Global Life Sciences",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/r/roney-david-p",
+    "permanentId": "BDD8BF4143394800AD3625EC22B2E2E6",
+    "siteName": "bdd8bf4143394800ad3625ec22b2e2e6"
+  },
+  {
+    "index": 175,
+    "fullName": "Nicolas J.S. Lockhart",
+    "firstRaw": "Nicolas J.S.",
+    "middleRaw": "",
+    "lastRaw": "Lockhart",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "nlockhart@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Geneva"
+    ],
+    "services": [
+      "Automotive and Mobility",
+      "Aviation and Airlines",
+      "Environmental, Health, and Safety",
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/l/lockhart-nicolas-js",
+    "permanentId": "554AAFE3D21241B286E7B931362AEBF2",
+    "siteName": "554aafe3d21241b286e7b931362aebf2"
+  },
+  {
+    "index": 176,
+    "fullName": "Rajib Pal",
+    "firstRaw": "Rajib",
+    "middleRaw": "",
+    "lastRaw": "Pal",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rpal@sidley.com",
+    "title": "Counsel",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/pal-rajib",
+    "permanentId": "DE13885249D54952A4C19E27BD1E5C77",
+    "siteName": "de13885249d54952a4c19e27bd1e5c77"
+  },
+  {
+    "index": 177,
+    "fullName": "Christopher M. Egleson",
+    "firstRaw": "Christopher",
+    "middleRaw": "M.",
+    "lastRaw": "Egleson",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "cegleson@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Palo Alto",
+      "New York",
+      "San Francisco"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Supreme Court, Appellate, and Litigation Strategies",
+      "White Collar Defense and Investigations"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/e/egleson-chris-m",
+    "permanentId": "B016A2C5E69D4FFAAA61BEA442364756",
+    "siteName": "b016a2c5e69d4ffaaa61bea442364756"
+  },
+  {
+    "index": 178,
+    "fullName": "Tacy F. Flint",
+    "firstRaw": "Tacy",
+    "middleRaw": "F.",
+    "lastRaw": "Flint",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "tflint@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Chicago"
+    ],
+    "services": [
+      "Commercial Litigation and Disputes",
+      "Delaware Litigation",
+      "False Claims Act",
+      "IP Litigation",
+      "Supreme Court, Appellate, and Litigation Strategies",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/f/flint-tacy-f",
+    "permanentId": "EC690BB2EECA476E951AF00A2AEE7EDB",
+    "siteName": "ec690bb2eeca476e951af00a2aee7edb"
+  },
+  {
+    "index": 179,
+    "fullName": "Carter G. Phillips",
+    "firstRaw": "Carter",
+    "middleRaw": "G.",
+    "lastRaw": "Phillips",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "cphillips@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C.",
+      "Chicago"
+    ],
+    "services": [
+      "Supreme Court, Appellate, and Litigation Strategies",
+      "Crisis Management and Strategic Response",
+      "False Claims Act"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/p/phillips-carter-g",
+    "permanentId": "59DB9294A3A24618A3FF90EB771A6540",
+    "siteName": "59db9294a3a24618a3ff90eb771a6540"
+  },
+  {
+    "index": 180,
+    "fullName": "Ken Daly",
+    "firstRaw": "Ken",
+    "middleRaw": "",
+    "lastRaw": "Daly",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "kdaly@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Brussels"
+    ],
+    "services": [
+      "Antitrust and Competition",
+      "Entertainment, Sports and Media",
+      "Financial Institutions",
+      "Global Life Sciences",
+      "M&A",
+      "Technology",
+      "Technology and Life Sciences Transactions"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/d/daly-ken",
+    "permanentId": "5CEF3173FA174728BE981C5901DFC767",
+    "siteName": "5cef3173fa174728be981c5901dfc767"
+  },
+  {
+    "index": 181,
+    "fullName": "Richard Weiner",
+    "firstRaw": "Richard",
+    "middleRaw": "",
+    "lastRaw": "Weiner",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rweiner@sidley.com",
+    "title": "Senior Counsel",
+    "offices": [
+      "Washington, D.C.",
+      "Brussels"
+    ],
+    "services": [
+      "Aviation and Airlines",
+      "Energy",
+      "Environmental, Health, and Safety",
+      "Global Arbitration, Trade and Advocacy",
+      "Technology"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/weiner-richard",
+    "permanentId": "D3BB76D00AA74AD8B628BF19BA0B23BF",
+    "siteName": "d3bb76d00aa74ad8b628bf19ba0b23bf"
+  },
+  {
+    "index": 182,
+    "fullName": "Maryanne Kamau",
+    "firstRaw": "Maryanne",
+    "middleRaw": "",
+    "lastRaw": "Kamau",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "mkamau@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Brussels"
+    ],
+    "services": [
+      "Automotive and Mobility",
+      "Environmental, Health, and Safety",
+      "Global Arbitration, Trade and Advocacy"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/k/kamau-maryanne-w",
+    "permanentId": "7C3AE63A5B3545FC9FB9A290428463CA",
+    "siteName": "7c3ae63a5b3545fc9fb9a290428463ca"
+  },
+  {
+    "index": 183,
+    "fullName": "Daniel J. Hay",
+    "firstRaw": "Daniel",
+    "middleRaw": "J.",
+    "lastRaw": "Hay",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "dhay@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Washington, D.C."
+    ],
+    "services": [
+      "Blockchain",
+      "Commercial Litigation and Disputes",
+      "Data Centers and Digital Infrastructure",
+      "Regulatory Litigation",
+      "State Attorneys General and Local Enforcement",
+      "Supreme Court, Appellate, and Litigation Strategies"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/h/hay-daniel-j",
+    "permanentId": "E863730DE2BE4ADC81AE81ACEBCE7AAD",
+    "siteName": "e863730de2be4adc81ae81acebce7aad"
+  },
+  {
+    "index": 184,
+    "fullName": "Sven De Knop",
+    "firstRaw": "Sven",
+    "middleRaw": "",
+    "lastRaw": "De Knop",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "sdeknop@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Brussels"
+    ],
+    "services": [
+      "Global Arbitration, Trade and Advocacy",
+      "Crisis Management and Strategic Response",
+      "Environmental, Health, and Safety",
+      "Food, Drug and Medical Device",
+      "Automotive and Mobility",
+      "Aviation and Airlines",
+      "Global Life Sciences"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/d/de-knop-sven",
+    "permanentId": "8DDEF7FDE9974855AB8868E4A1359A57",
+    "siteName": "8ddef7fde9974855ab8868e4a1359a57"
+  },
+  {
+    "index": 185,
+    "fullName": "Barret V. Armbruster",
+    "firstRaw": "Barret",
+    "middleRaw": "V.",
+    "lastRaw": "Armbruster",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "barmbruster@sidley.com",
+    "title": "Senior Managing Associate",
+    "offices": [
+      "Dallas"
+    ],
+    "services": [
+      "Aviation and Airlines",
+      "Commercial Litigation and Disputes",
+      "Securities and Shareholder Litigation",
+      "State Attorneys General and Local Enforcement"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/a/armbruster-barret-v",
+    "permanentId": "9A752C3DB48A47648E56132EE0451AA6",
+    "siteName": "9a752c3db48a47648e56132ee0451aa6"
+  },
+  {
+    "index": 186,
+    "fullName": "Yvette Ostolaza",
+    "firstRaw": "Yvette",
+    "middleRaw": "",
+    "lastRaw": "Ostolaza",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "yvette.ostolaza@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "Dallas",
+      "Miami",
+      "New York"
+    ],
+    "services": [
+      "Aviation and Airlines",
+      "Commercial Litigation and Disputes",
+      "Crisis Management and Strategic Response",
+      "Energy",
+      "Hospitality",
+      "Securities and Shareholder Litigation",
+      "White Collar Defense and Investigations"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/o/ostolaza-yvette",
+    "permanentId": "EDADAD86DE7C4D4893E3A1F373AF04A1",
+    "siteName": "edadad86de7c4d4893e3a1f373af04a1"
+  },
+  {
+    "index": 187,
+    "fullName": "Rupert Wall",
+    "firstRaw": "Rupert",
+    "middleRaw": "",
+    "lastRaw": "Wall",
+    "prefixRaw": "",
+    "suffixRaw": "",
+    "email": "rwall@sidley.com",
+    "title": "Partner",
+    "offices": [
+      "London"
+    ],
+    "services": [
+      "Blockchain",
+      "Capital Markets",
+      "Data Centers and Digital Infrastructure",
+      "Global Finance",
+      "Investment Funds"
+    ],
+    "profileUrl": "https://www.sidley.com/en/people/w/wall-rupert",
+    "permanentId": "87696A2119F24A78AFD175DAE406FC45",
+    "siteName": "87696a2119f24a78afd175dae406fc45"
+  }
+]
