@@ -1,20 +1,22 @@
+initial visible=24 remaining=NaN derivedTotal=NaN
 load-more click=1 profiles=24->48
 load-more click=2 profiles=48->72
 load-more click=3 profiles=72->96
 load-more click=4 profiles=96->120
 load-more click=5 profiles=120->144
 load-more click=6 profiles=144->168
-listing unique=168 emails=168 loadMoreClicks=6
-first=Amin Al-Sarraf last=Ziwen Zhu
+load-more click=7 profiles=168->170
+listing unique=170 emails=170 loadMoreClicks=7
+first=Amin Al-Sarraf last=Mary C. Zinsner
 <!DOCTYPE html><html lang="en-US" prefix="og: https://ogp.me/ns#" class=""><head>
     <meta charset="UTF-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge"><script async="" src="https://scripts.clarity.ms/0.8.80-beta/clarity.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-YMZEBJDRCB&amp;cx=c&amp;gtm=4e6c11"></script><script type="text/javascript" async="" src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js?did=01941956-f641-7a36-a284-88ce938449fd"></script><script async="" src="https://www.clarity.ms/tag/vq6cubs2gq?ref=wordpress"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WT56LH8"></script><script type="text/javascript">(window.NREUM||(NREUM={})).init={"privacy":{"cookies_enabled":true},"ajax":{"deny_list":["bam.nr-data.net"]},"feature_flags":["rum_v2"],"distributed_tracing":{"enabled":true}};(window.NREUM||(NREUM={})).loader_config={"agentID":"718437488","accountID":"8055924","trustKey":"66686","xpid":"XAYCVF9RDBAGXVVbDgUHV1c=","licenseKey":"NRJS-ba4ea23e0beea32469c","applicationID":"694994013","browserID":"718437488"};;/*! For license information please see nr-loader-spa-1.324.1.min.js.LICENSE.txt */
+    <meta http-equiv="x-ua-compatible" content="ie=edge"><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-YMZEBJDRCB&amp;cx=c&amp;gtm=4e6c11"></script><script type="text/javascript" async="" src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js?did=01941956-f641-7a36-a284-88ce938449fd"></script><script async="" src="https://scripts.clarity.ms/0.8.80-beta/clarity.js"></script><script async="" src="https://www.clarity.ms/tag/vq6cubs2gq?ref=wordpress"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WT56LH8"></script><script type="text/javascript">(window.NREUM||(NREUM={})).init={"privacy":{"cookies_enabled":true},"ajax":{"deny_list":["bam.nr-data.net"]},"feature_flags":["rum_v2"],"distributed_tracing":{"enabled":true}};(window.NREUM||(NREUM={})).loader_config={"agentID":"718437488","accountID":"8055924","trustKey":"66686","xpid":"XAYCVF9RDBAGXVVbDgUHV1c=","licenseKey":"NRJS-ba4ea23e0beea32469c","applicationID":"694994013","browserID":"718437488"};;/*! For license information please see nr-loader-spa-1.324.1.min.js.LICENSE.txt */
 (()=>{var e={8122(e,t,r){"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),s=0===Object.keys(r).length?e:r;for(let a in s)if(void 0!==e[a])try{if(null===e[a]){r[a]=null;continue}Array.isArray(e[a])&&Array.isArray(t[a])?r[a]=Array.from(new Set([...e[a],...t[a]])):e[a]instanceof Map||e[a]instanceof Set||e[a]instanceof Date||e[a]instanceof RegExp?r[a]=e[a]:"object"==typeof e[a]&&null!==t[a]&&"object"==typeof t[a]?r[a]=i(e[a],t[a]):r[a]=e[a]}catch(e){r[a]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){"use strict";r.d(t,{f:()=>a});var n=r(384),i=r(8122);const s={beacon:n.N
-file:///home/runner/work/firecrawl/firecrawl/.github/scripts/troutman_extract.mjs:111
+file:///home/runner/work/firecrawl/firecrawl/.github/scripts/troutman_extract.mjs:119
   throw new Error(`Expected ${expectedTotal} people, got ${unique.length}`);
         ^
 
-Error: Expected 146 people, got 168
-    at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/troutman_extract.mjs:111:9
+Error: Expected NaN people, got 170
+    at file:///home/runner/work/firecrawl/firecrawl/.github/scripts/troutman_extract.mjs:119:9
 
 Node.js v22.23.5
