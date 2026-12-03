@@ -1,0 +1,39 @@
+name: Sughrue profile and vCard verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/db4c6ab3-firecrawl]
+    paths:
+      - .github/workflows/sughrue-retry.yml
+      - .github/scripts/sughrue_vcards.mjs
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser driver
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+        run: npm install --prefix /tmp/browser puppeteer@24
+      - name: Retry missing profiles and fetch vCards
+        env:
+          PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
+        run:
+          |
+          set -euo pipefail
+          node .github/scripts/sughrue_vcards.mjs 2>&1 | tee sughrue/retry-run.log
+      - name: Commit verification evidence
+        if: always()
+        run:
+          |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f sughrue
+          git commit -m 'Verify Sughrue profiles and vCards' || echo 'No changes'
+          git pull --rebase origin arena/db4c6ab3-firecrawl
+          git push origin HEAD:arena/db4c6ab3-firecrawl
