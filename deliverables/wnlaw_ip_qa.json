@@ -145,7 +145,18 @@
     "readbackColumns": 4,
     "readbackCells": 256,
     "verified": true,
-    "verification": "Read back People!A1:D64; every value matched wnlaw/sheet-input.json exactly."
+    "verification": "Read back People!A1:D64; every value matched wnlaw/sheet-input.json exactly.",
+    "basicFilter": {
+      "range": "People!A1:D64",
+      "enabled": true,
+      "columns": [
+        "first_name",
+        "last_name",
+        "email",
+        "practice"
+      ],
+      "note": "Google Sheets basic filter enabled across the full dataset; filter menu available on every column, including practice."
+    }
   },
   "people": [
     {

@@ -392,5 +392,10 @@
   "verifiedAgainst": "wnlaw/sheet-input.json",
   "rows": 64,
   "columns": 4,
-  "cells": 256
+  "cells": 256,
+  "basicFilter": {
+    "range": "People!A1:D64",
+    "enabled": true,
+    "verified": true
+  }
 }
