@@ -1,0 +1,287 @@
+{
+  "Jacqueline Tapia Duenas": [
+    {
+      "email": "jtapia@harrityllp.com",
+      "code": 250,
+      "line": "250 2.1.5 Ok"
+    },
+    {
+      "email": "jtduenas@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jtduenas@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jtd@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jtd@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "j.tapia@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <j.tapia@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jacquelinetapia@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jacquelinetapia@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jacquelineduenas@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jacquelineduenas@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jduenas@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jduenas@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jtapiaduenas@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jtapiaduenas@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jtapiaduenasmx@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jtapiaduenasmx@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "j.tapia-duenas@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <j.tapia-duenas@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jduenas1@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jduenas1@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "j.tapia.duenas@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <j.tapia.duenas@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jacqueline.tapia@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jacqueline.tapia@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jacqueline.duenas@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jacqueline.duenas@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "tapiduenas@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <tapiduenas@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jduenash@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jduenash@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jacquelinetapiaduenas@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jacquelinetapiaduenas@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jtduenaz@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jtduenaz@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jtapiaduena@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jtapiaduena@harrityllp.com>: Recipient address rejected: User unknown"
+    }
+  ],
+  "Patricia Feighan": [
+    {
+      "email": "tfeighan@harrityllp.com",
+      "code": 250,
+      "line": "250 2.1.5 Ok"
+    },
+    {
+      "email": "pfeighan@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <pfeighan@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "patriciafeighan@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <patriciafeighan@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "triciafeighan@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <triciafeighan@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "tricia@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <tricia@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "patricia@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <patricia@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "pfeighan1@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <pfeighan1@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "p.feighan@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <p.feighan@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "t.feighan@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <t.feighan@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "feighanp@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <feighanp@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "feighant@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <feighant@harrityllp.com>: Recipient address rejected: User unknown"
+    }
+  ],
+  "James L. Olsen": [
+    {
+      "email": "jolsen@harrityllp.com",
+      "code": 250,
+      "line": "250 2.1.5 Ok"
+    },
+    {
+      "email": "jimolsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jimolsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jlolsen@harrityllp.com",
+      "code": 250,
+      "line": "250 2.1.5 Ok"
+    },
+    {
+      "email": "jolson@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jolson@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "j.olsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <j.olsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jim.olsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jim.olsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "james.olsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <james.olsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jlo@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jlo@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jolsen1@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jolsen1@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jimmyolsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jimmyolsen@harrityllp.com>: Recipient address rejected: User unknown"
+    }
+  ],
+  "James M. Olsen": [
+    {
+      "email": "jmolsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jmolsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jolsen@harrityllp.com",
+      "code": 250,
+      "line": "250 2.1.5 Ok"
+    },
+    {
+      "email": "jamieolsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jamieolsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jamie.olsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jamie.olsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "j.olsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <j.olsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jolson@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jolson@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "james.olsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <james.olsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jm.olsen@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jm.olsen@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jmo@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jmo@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jolsen2@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jolsen2@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "jamieso@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <jamieso@harrityllp.com>: Recipient address rejected: User unknown"
+    }
+  ],
+  "Shawn Lillemo": [
+    {
+      "email": "slillemo@harrityllp.com",
+      "code": 250,
+      "line": "250 2.1.5 Ok"
+    },
+    {
+      "email": "shawnlillemo@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <shawnlillemo@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "s.lillemo@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <s.lillemo@harrityllp.com>: Recipient address rejected: User unknown"
+    },
+    {
+      "email": "slillemo1@harrityllp.com",
+      "code": 550,
+      "line": "550 5.1.1 <slillemo1@harrityllp.com>: Recipient address rejected: User unknown"
+    }
+  ]
+}
