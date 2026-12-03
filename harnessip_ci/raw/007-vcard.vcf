@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:John R. Buser
+N:Buser;John;R.;;
+ORG:Harness IP
+TITLE:Of Counsel
+EMAIL;TYPE=INTERNET:jbuser@harnessip.com
+TEL;TYPE=WORK,VOICE:248.341.1068
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/john-r-buser/
+NOTE:John Buser is a registered patent attorney with more than 25 years of experience in patent prosecution and intellectual property law. Known for his meticulous attention to detail and client-focused approach, John has authored and prosecuted over 400 patent applications spanning electrical and electronic technologies. He works closely with inventors and technical teams to translate complex ideas into robust intellectual property protection, emphasizing precision, thoroughness, and strategic planning.
+PHOTO:[embedded image omitted]
+END:VCARD

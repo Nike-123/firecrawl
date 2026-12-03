@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Gary D. Yacura
+N:Yacura;Gary;D.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:gyacura@harnessip.com
+TEL;TYPE=WORK,VOICE:703.668.8000
+TEL;TYPE=WORK,FAX:703.668.8200
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/gary-d-yacura/
+NOTE:Gary Yacura is a Patent Attorney focusing on Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

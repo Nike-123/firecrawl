@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Scott E. Yackey
+N:Yackey;Scott;E.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:syackey@harnessip.com
+TEL;TYPE=WORK,VOICE:469.777.5423
+TEL;TYPE=WORK,FAX:469.777.5401
+ADR;TYPE=WORK:;;2600 Network Boulevard 230;Frisco;TX;75034;
+LABEL;TYPE=WORK:2600 Network Boulevard\n230\nFrisco, TX 75034
+URL:https://www.harnessip.com/people/scott-e-yackey/
+NOTE:Scott Yackey is a Patent Attorney focusing on Patent Law, Trademark & Service Marks, IP Litigation, PTAB Proceedings, and International Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

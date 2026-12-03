@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Michael J. Thomas
+NICKNAME:Mike
+N:Thomas;Michael;J.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:mthomas@harnessip.com
+TEL;TYPE=WORK,VOICE:314.446.7640
+TEL;TYPE=WORK,FAX:314.726.7501
+ADR;TYPE=WORK:;;7733 Forsyth Blvd.  2200;Clayton;MO;63105;
+LABEL;TYPE=WORK:7733 Forsyth Blvd. \n2200\nClayton, MO 63105
+URL:https://www.harnessip.com/people/michael-j-thomas/
+NOTE:Michael represents and advises clients in every area of intellectual property law, including obtaining utility and design patents, trademark registrations and copyright protection worldwide; negotiating and licensing intellectual property rights; conducting due diligence, freedom to operate and patent validity studies; and litigating disputes via the federal courts and Inter Partes Reviews (IPRs). He has argued successfully before the Patent Trial and Appeal Board (PTAB) at the United States Patent and Trademark Office (USPTO), and before the U.S. Court of Appeals for the Federal Circuit. Michael also routinely advises foreign counsel about the intricacies of U.S. patent and trademark practice.
+PHOTO:[embedded image omitted]
+END:VCARD

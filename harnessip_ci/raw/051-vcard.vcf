@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Timothy D. MacIntyre
+NICKNAME:Tim
+N:MacIntyre;Timothy;D.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:tdmacintyre@harnessip.com
+TEL;TYPE=WORK,VOICE:248.641.1230
+TEL;TYPE=WORK,FAX:248.641.0270
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/timothy-d-macintyre/
+NOTE:Tim MacIntyre is a Patent Attorney focusing on Patent Law and IP Litigation.
+PHOTO:[embedded image omitted]
+END:VCARD

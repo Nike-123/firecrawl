@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Donald R Hageman
+NICKNAME:Don
+N:Hageman;Donald; R;;
+ORG:Harness IP
+TITLE:Associate
+EMAIL;TYPE=INTERNET:dhageman@harnessip.com
+TEL;TYPE=WORK,VOICE:314.726.7521
+ADR;TYPE=WORK:;;7733 Forsyth Blvd.  2200;Clayton;MO;63105;
+LABEL;TYPE=WORK:7733 Forsyth Blvd. \n2200\nClayton, MO 63105
+URL:https://www.harnessip.com/people/donald-r-hageman/
+PHOTO:[embedded image omitted]
+END:VCARD

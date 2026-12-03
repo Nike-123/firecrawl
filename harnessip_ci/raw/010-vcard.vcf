@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Alex C. Chang
+N:Chang;Alex;C.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:achang@harnessip.com
+TEL;TYPE=WORK,VOICE:703.668.8059
+TEL;TYPE=WORK,FAX:703.668.8200
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/alex-c-chang/
+NOTE:Alex Chang is a Patent Attorney focusing on Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

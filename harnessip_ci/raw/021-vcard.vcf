@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Peter S. Firey
+NICKNAME:Pete
+N:Firey;Peter;S.;;
+ORG:Harness IP
+TITLE:Associate
+EMAIL;TYPE=INTERNET:pfirey@harnessip.com
+TEL;TYPE=WORK,VOICE:703.668.8015 
+TEL;TYPE=WORK,FAX:703.668.8200 
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/peter-s-firey/
+NOTE:Peter Firey is a Patent Attorney specializing in Patent Law and IP Transactions.
+PHOTO:[embedded image omitted]
+END:VCARD

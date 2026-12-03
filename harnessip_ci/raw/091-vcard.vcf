@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Andrew C. Wegman
+NICKNAME:Andy
+N:Wegman;Andrew;C.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:awegman@harnessip.com
+TEL;TYPE=WORK,VOICE:314.726.7507
+TEL;TYPE=WORK,FAX:314.726.7501
+ADR;TYPE=WORK:;;7733 Forsyth Blvd.  2200;Clayton;MO;63105;
+LABEL;TYPE=WORK:7733 Forsyth Blvd. \n2200\nClayton, MO 63105
+URL:https://www.harnessip.com/people/andrew-c-wegman/
+NOTE:As a patent attorney, Andrew counsels clients on chemical engineering processes, industrial and agricultural chemicals, pharmaceuticals and drug delivery systems, and alternative fuel technologies.
+PHOTO:[embedded image omitted]
+END:VCARD

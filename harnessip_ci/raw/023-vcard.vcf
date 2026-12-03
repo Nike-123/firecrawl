@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jeremiah J. Foley
+N:Foley;Jeremiah;J.;;
+ORG:Harness IP
+TITLE:Associate
+EMAIL;TYPE=INTERNET:jfoley@harnessip.com
+TEL;TYPE=WORK,VOICE:248.341.1327
+TEL;TYPE=WORK,FAX:248.641.0270
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/jeremiah-j-foley/
+NOTE:Jeremiah Foley is an Intellectual Property Attorney focusing on Patent Law, Trademarks, Copyrights, IP Litigation, IP Transactions, and International Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

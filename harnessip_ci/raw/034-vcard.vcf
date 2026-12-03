@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Paul R. Hoffer
+N:Hoffer;Paul;R.;;
+ORG:Harness IP
+TITLE:Of Counsel
+EMAIL;TYPE=INTERNET:phoffer@harnessip.com
+TEL;TYPE=WORK,VOICE:248.641.1224
+TEL;TYPE=WORK,FAX:248.641.0270
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/paul-r-hoffer/
+NOTE:Paul's practice involves trademark clearance, prosecution, enforcement, and brand management.
+PHOTO:[embedded image omitted]
+END:VCARD

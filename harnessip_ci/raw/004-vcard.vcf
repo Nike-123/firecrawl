@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Caley Bennett
+N:Bennett;Caley;;;
+ORG:Harness IP
+TITLE:Associate
+EMAIL;TYPE=INTERNET:cebennett@harnessip.com
+TEL;TYPE=WORK,VOICE:248.123.4567
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/caley-bennett/
+PHOTO:[embedded image omitted]
+END:VCARD

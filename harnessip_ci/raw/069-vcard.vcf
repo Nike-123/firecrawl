@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Brent G. Seitz
+N:Seitz;Brent;G.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:bseitz@harnessip.com
+TEL;TYPE=WORK,VOICE:248.641.1262
+TEL;TYPE=WORK,FAX:248.641.0270
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/brent-g-seitz/
+NOTE:Brent Seitz is a Patent Attorney focusing on Patent Law, Trademarks and Service Marks, Copyrights, IP Litigation, IP Transactions, and International Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

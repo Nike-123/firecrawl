@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jeffrey J. Chapp
+NICKNAME:Jeff
+N:Chapp;Jeffrey;J.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:jchapp@harnessip.com
+TEL;TYPE=WORK,VOICE:248.641.1251
+TEL;TYPE=WORK,FAX:248.641.0270
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/jeffrey-j-chapp/
+NOTE:Jeff Chapp is a Patent Attorney focusing on Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

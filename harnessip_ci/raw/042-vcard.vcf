@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Daniel D. Kim
+NICKNAME:Dan
+N:Kim;Daniel;D.;;
+ORG:Harness IP
+TITLE:Associate
+EMAIL;TYPE=INTERNET:dkim@harnessip.com
+TEL;TYPE=WORK,VOICE:703.668.8066
+TEL;TYPE=WORK,FAX:703.668.8200
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/daniel-d-kim/
+PHOTO:[embedded image omitted]
+END:VCARD

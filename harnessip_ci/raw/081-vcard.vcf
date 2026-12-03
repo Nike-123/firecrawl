@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jennifer R. Turchyn
+NICKNAME:Jennie
+N:Turchyn;Jennifer;R.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:jturchyn@harnessip.com
+TEL;TYPE=WORK,VOICE:248.341.1377
+TEL;TYPE=WORK,FAX:248.641.0270
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/jennifer-r-turchyn/
+NOTE:Jennifer Turchyn is a Patent Attorney focused on Patent Law and Intellectual Property Litigation.
+PHOTO:[embedded image omitted]
+END:VCARD

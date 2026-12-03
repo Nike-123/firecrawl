@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Geoffrey D. Aurini
+NICKNAME:Geoff
+N:Aurini;Geoffrey;D.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:gaurini@harnessip.com
+TEL;TYPE=WORK,VOICE:248.341.1238
+TEL;TYPE=WORK,FAX:248.641.0270
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/geoffrey-d-aurini/
+NOTE:Geoff Aurini is an Intellectual Property Attorney focusing on Copyrights and Trademarks & Service Marks.
+PHOTO:[embedded image omitted]
+END:VCARD

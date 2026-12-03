@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Greg W. Meyer
+NICKNAME:Gregory
+N:Meyer;Greg;W.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:gmeyer@harnessip.com
+TEL;TYPE=WORK,VOICE:314.446.7690
+TEL;TYPE=WORK,FAX:314.726.7501
+ADR;TYPE=WORK:;;7733 Forsyth Blvd.  2200;Clayton;MO;63105;
+LABEL;TYPE=WORK:7733 Forsyth Blvd. \n2200\nClayton, MO 63105
+URL:https://www.harnessip.com/people/greg-w-meyer/
+PHOTO:[embedded image omitted]
+END:VCARD

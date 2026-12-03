@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:John A. Castellano, III
+N:Castellano;John;A.;;III
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:jcastellano@harnessip.com
+TEL;TYPE=WORK,VOICE:703.668.8029
+TEL;TYPE=WORK,FAX:703.668.8200
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/john-a-castellano-iii/
+NOTE:John Castellano is a Patent Attorney focusing on Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

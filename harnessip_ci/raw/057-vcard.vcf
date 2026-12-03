@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Chris K. Miller
+NICKNAME:Christopher
+N:Miller;Chris;K,;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:ckmiller@harnessip.com
+TEL;TYPE=WORK,VOICE:469.777.5412
+TEL;TYPE=WORK,FAX:469.777.5401
+ADR;TYPE=WORK:;;2600 Network Boulevard 230;Frisco;TX;75034;
+LABEL;TYPE=WORK:2600 Network Boulevard\n230\nFrisco, TX 75034
+URL:https://www.harnessip.com/people/chris-k-miller/
+NOTE:Chris Miller is a Patent Attorney focusing on Patent Law, Trademarks & Service Marks, Copyrights, and IP Litigation.
+PHOTO:[embedded image omitted]
+END:VCARD

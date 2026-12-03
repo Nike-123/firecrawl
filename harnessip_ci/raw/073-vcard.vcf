@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Corey E. Smith
+N:Smith;Corey;E.;;
+ORG:Harness IP
+TITLE:Of Counsel
+EMAIL;TYPE=INTERNET:csmith@harnessip.com
+TEL;TYPE=WORK,VOICE:703.668.8021
+TEL;TYPE=WORK,FAX:703.668.8200
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/corey-e-smith/
+NOTE:Corey Smith is a Patent Attorney focusing on Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

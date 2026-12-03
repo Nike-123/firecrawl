@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:John M. White
+N:White;John;M.;;
+ORG:Harness IP
+TITLE:Special Counsel
+EMAIL;TYPE=INTERNET:jwhite@harnessip.com
+TEL;TYPE=WORK,VOICE:703.668.8027
+TEL;TYPE=WORK,FAX:703.668.8200
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/john-m-white/
+NOTE:John White is a Registered Patent Attorney focusing on Patent Law, Trademarks and Service Marks, IP Litigation, PTAB Proceedings, Copyrights, IP Transactions, and International Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

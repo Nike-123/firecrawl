@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Kisuk Lee
+N:Lee;Kisuk;;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:klee@harnessip.com
+TEL;TYPE=WORK,VOICE:314.446.7670
+TEL;TYPE=WORK,FAX:314.726.7501
+ADR;TYPE=WORK:;;7733 Forsyth Blvd.  2200;Clayton;MO;63105;
+LABEL;TYPE=WORK:7733 Forsyth Blvd. \n2200\nClayton, MO 63105
+URL:https://www.harnessip.com/people/kisuk-lee/
+NOTE:Kisuk Lee is a Patent Attorney focusing on Patent Law, Trademarks & Service Marks, Copyrights, IP Transactions, and International Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

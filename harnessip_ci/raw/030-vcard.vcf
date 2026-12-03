@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Derek Garsee
+N:Garsee;Derek;;;
+ORG:Harness IP
+TITLE:Associate
+EMAIL;TYPE=INTERNET:dgarsee@harnessip.com
+TEL;TYPE=WORK,VOICE:248.341.1102
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/derek-garsee/
+PHOTO:[embedded image omitted]
+END:VCARD

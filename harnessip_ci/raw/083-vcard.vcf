@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Nathan Vielmette
+N:Vielmette;Nathan;;;
+ORG:Harness IP
+TITLE:Associate Attorney
+EMAIL;TYPE=INTERNET:nvielmette@harnessip.com
+TEL;TYPE=WORK,VOICE:703.668.8078
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/nathan-vielmette/
+PHOTO:[embedded image omitted]
+END:VCARD

@@ -1,0 +1,1184 @@
+[
+  {
+    "url": "https://www.harnessip.com/people/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/benjamin-alston/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/benjamin-alston/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/geoffrey-d-aurini/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/geoffrey-d-aurini/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/geoffrey-d-aurini/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/geoffrey-d-aurini/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/benjamin-alston/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/benjamin-alston/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/paul-h-baszner/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/paul-h-baszner/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/caley-bennett/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/caley-bennett/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/paul-h-baszner/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/paul-h-baszner/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/caley-bennett/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/caley-bennett/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jewell-n-briggs/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jewell-n-briggs/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/nancy-k-britt/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/nancy-k-britt/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jewell-n-briggs/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jewell-n-briggs/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/nancy-k-britt/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/nancy-k-britt/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/john-r-buser/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/john-r-buser/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/john-a-castellano-iii/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/john-a-castellano-iii/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/john-r-buser/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/john-r-buser/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/john-a-castellano-iii/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/john-a-castellano-iii/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/christopher-m-cauble/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/christopher-m-cauble/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/alex-c-chang/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/alex-c-chang/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/christopher-m-cauble/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/christopher-m-cauble/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/alex-c-chang/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/alex-c-chang/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jeffrey-j-chapp/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jeffrey-j-chapp/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/r-wade-cribbs/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/r-wade-cribbs/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/r-wade-cribbs/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/r-wade-cribbs/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jeffrey-j-chapp/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jeffrey-j-chapp/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-p-doerr/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-p-doerr/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/matthew-l-cutler/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/matthew-l-cutler/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/matthew-l-cutler/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/matthew-l-cutler/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-p-doerr/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-p-doerr/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/keith-p-driscoll/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/keith-p-driscoll/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/nicholas-s-drysdale/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/nicholas-s-drysdale/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/nicholas-s-drysdale/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/nicholas-s-drysdale/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/keith-p-driscoll/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/keith-p-driscoll/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/lisa-m-duross/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/lisa-m-duross/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/mark-d-elchuk/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/mark-d-elchuk/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/lisa-m-duross/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/lisa-m-duross/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/mark-d-elchuk/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/mark-d-elchuk/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/stanley-m-erjavac/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/stanley-m-erjavac/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/monte-l-falcoff/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/monte-l-falcoff/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/stanley-m-erjavac/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/stanley-m-erjavac/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/monte-l-falcoff/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/monte-l-falcoff/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/peter-s-firey/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/peter-s-firey/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/john-w-fitzpatrick/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/john-w-fitzpatrick/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/john-w-fitzpatrick/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/john-w-fitzpatrick/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/peter-s-firey/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/peter-s-firey/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jeremiah-j-foley/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jeremiah-j-foley/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/glenn-e-forbis/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/glenn-e-forbis/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/glenn-e-forbis/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/glenn-e-forbis/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jeremiah-j-foley/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jeremiah-j-foley/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/leeann-ford/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/leeann-ford/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/charlie-franklin/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/charlie-franklin/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/charlie-franklin/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/charlie-franklin/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/leeann-ford/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/leeann-ford/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/alexandra-m-fuchs/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/alexandra-m-fuchs/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/anthony-g-fussner/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/anthony-g-fussner/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/alexandra-m-fuchs/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/alexandra-m-fuchs/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/anthony-g-fussner/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/anthony-g-fussner/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-gamble/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-gamble/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/derek-garsee/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/derek-garsee/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-gamble/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-gamble/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/derek-garsee/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/derek-garsee/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/donald-r-hageman/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/donald-r-hageman/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/hans-haglund/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/hans-haglund/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/hans-haglund/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/hans-haglund/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/donald-r-hageman/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/donald-r-hageman/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jason-a-heist/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jason-a-heist/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/paul-r-hoffer/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/paul-r-hoffer/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jason-a-heist/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jason-a-heist/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/paul-r-hoffer/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/paul-r-hoffer/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/blair-m-hoyt/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/blair-m-hoyt/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-p-kella/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-p-kella/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-p-kella/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-p-kella/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/blair-m-hoyt/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/blair-m-hoyt/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/victor-kernus/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/victor-kernus/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/hemant-m-keskar/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/hemant-m-keskar/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/victor-kernus/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/victor-kernus/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/hemant-m-keskar/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/hemant-m-keskar/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/sepanta-khoshnoud/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/sepanta-khoshnoud/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/paul-kim/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/paul-kim/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/sepanta-khoshnoud/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/sepanta-khoshnoud/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/paul-kim/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/paul-kim/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/sung-pil-kim/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/sung-pil-kim/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/daniel-d-kim/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/daniel-d-kim/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/sung-pil-kim/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/sung-pil-kim/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/daniel-d-kim/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/daniel-d-kim/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/hyungseok-harold-ko/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/hyungseok-harold-ko/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/elisabeth-koral/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/elisabeth-koral/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/hyungseok-harold-ko/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/hyungseok-harold-ko/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/elisabeth-koral/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/elisabeth-koral/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/kiyoshi-kozu/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/kiyoshi-kozu/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/kisuk-lee/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/kisuk-lee/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/kiyoshi-kozu/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/kiyoshi-kozu/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/kisuk-lee/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/kisuk-lee/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/matthew-lestina/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/matthew-lestina/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/evan-f-liebovitz/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/evan-f-liebovitz/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/matthew-lestina/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/matthew-lestina/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/evan-f-liebovitz/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/evan-f-liebovitz/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jeffrey-lin/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jeffrey-lin/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/j-bradley-brad-luchsinger/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/j-bradley-brad-luchsinger/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jeffrey-lin/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jeffrey-lin/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/j-bradley-brad-luchsinger/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/j-bradley-brad-luchsinger/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/timothy-d-macintyre/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/timothy-d-macintyre/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-malinzak/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-malinzak/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/timothy-d-macintyre/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/timothy-d-macintyre/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-malinzak/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-malinzak/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/timothy-j-martin/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/timothy-j-martin/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/ryan-w-massey/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/ryan-w-massey/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/timothy-j-martin/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/timothy-j-martin/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/ryan-w-massey/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/ryan-w-massey/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/greg-w-meyer/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/greg-w-meyer/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/kevin-g-mierzwa/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/kevin-g-mierzwa/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/greg-w-meyer/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/greg-w-meyer/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/kevin-g-mierzwa/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/kevin-g-mierzwa/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/chris-k-miller/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/chris-k-miller/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/april-m-minarik/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/april-m-minarik/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/chris-k-miller/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/chris-k-miller/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/april-m-minarik/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/april-m-minarik/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/stephen-t-olson/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/stephen-t-olson/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/kanako-onishi/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/kanako-onishi/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/stephen-t-olson/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/stephen-t-olson/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/douglas-w-owens/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/douglas-w-owens/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/kanako-onishi/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/kanako-onishi/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/brian-g-panka/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/brian-g-panka/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/douglas-w-owens/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/douglas-w-owens/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/ameya-purohit/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/ameya-purohit/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/brian-g-panka/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/brian-g-panka/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/leanne-m-rakers/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/leanne-m-rakers/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/ameya-purohit/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/ameya-purohit/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/douglas-a-robinson/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/douglas-a-robinson/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/leanne-m-rakers/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/leanne-m-rakers/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jessica-s-sachs/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jessica-s-sachs/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/douglas-a-robinson/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/douglas-a-robinson/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/joel-r-samuels/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/joel-r-samuels/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jessica-s-sachs/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jessica-s-sachs/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/g-gregory-schivley/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/g-gregory-schivley/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/joel-r-samuels/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/joel-r-samuels/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/brent-g-seitz/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/brent-g-seitz/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/g-gregory-schivley/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/g-gregory-schivley/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/edward-s-shapiro/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/edward-s-shapiro/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/brent-g-seitz/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/brent-g-seitz/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/colleen-n-shovlin/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/colleen-n-shovlin/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/edward-s-shapiro/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/edward-s-shapiro/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/robert-m-siminski/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/robert-m-siminski/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/colleen-n-shovlin/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/colleen-n-shovlin/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/corey-e-smith/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/corey-e-smith/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/robert-m-siminski/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/robert-m-siminski/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/mark-a-spinelli/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/mark-a-spinelli/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/corey-e-smith/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/corey-e-smith/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/david-l-suter/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/david-l-suter/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/mark-a-spinelli/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/mark-a-spinelli/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/w-r-duke-taylor/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/w-r-duke-taylor/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/david-l-suter/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/david-l-suter/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-l-taylor/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-l-taylor/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/w-r-duke-taylor/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/w-r-duke-taylor/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-l-teich/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-l-teich/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-l-taylor/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-l-taylor/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-l-teich/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-l-teich/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-j-thomas/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-j-thomas/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/david-j-tucker/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/david-j-tucker/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-j-thomas/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-j-thomas/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/david-j-tucker/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/david-j-tucker/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jennifer-r-turchyn/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jennifer-r-turchyn/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/david-p-utykanski/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/david-p-utykanski/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jennifer-r-turchyn/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jennifer-r-turchyn/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/david-p-utykanski/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/david-p-utykanski/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/nathan-vielmette/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/nathan-vielmette/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/bryant-e-wade/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/bryant-e-wade/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/nathan-vielmette/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/nathan-vielmette/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/bryant-e-wade/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/bryant-e-wade/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/donald-g-walker/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/donald-g-walker/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/joseph-e-walsh-jr/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/joseph-e-walsh-jr/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/donald-g-walker/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/donald-g-walker/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/joseph-e-walsh-jr/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/joseph-e-walsh-jr/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/steven-d-wangerow/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/steven-d-wangerow/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/philip-warn/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/philip-warn/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/steven-d-wangerow/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/steven-d-wangerow/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/richard-w-warner/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/richard-w-warner/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/philip-warn/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/philip-warn/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/andrew-m-waxman/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/andrew-m-waxman/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/richard-w-warner/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/richard-w-warner/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/andrew-m-waxman/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/andrew-m-waxman/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/andrew-c-wegman/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/andrew-c-wegman/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/bryan-k-wheelock/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/bryan-k-wheelock/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/andrew-c-wegman/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/andrew-c-wegman/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/john-m-white/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/john-m-white/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/bryan-k-wheelock/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/bryan-k-wheelock/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/john-m-white/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/john-m-white/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-d-wiggins/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-d-wiggins/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jennifer-m-woodside-wojtala/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jennifer-m-woodside-wojtala/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/michael-d-wiggins/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/michael-d-wiggins/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/jennifer-m-woodside-wojtala/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/jennifer-m-woodside-wojtala/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/robert-d-wulff/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/robert-d-wulff/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/scott-e-yackey/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/scott-e-yackey/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/robert-d-wulff/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/robert-d-wulff/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/scott-e-yackey/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/scott-e-yackey/vcard/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/gary-d-yacura/",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/gary-d-yacura/"
+  },
+  {
+    "url": "https://www.harnessip.com/people/gary-d-yacura/vcard",
+    "attempt": 1,
+    "status": 200,
+    "final_url": "https://www.harnessip.com/people/gary-d-yacura/vcard/"
+  }
+]

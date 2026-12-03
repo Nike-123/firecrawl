@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Keith P. Driscoll
+N:Driscoll;Keith;P.;;
+ORG:Harness IP
+TITLE:Associate
+EMAIL;TYPE=INTERNET:kdriscoll@harnessip.com
+TEL;TYPE=WORK,VOICE:248.341.1191
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/keith-p-driscoll/
+NOTE:Keith's practice focuses on complex litigation. In and out of the courtroom, Keith simplifies complex legal matters into easy-to-understand concepts - essential to success in any litigation.
+PHOTO:[embedded image omitted]
+END:VCARD

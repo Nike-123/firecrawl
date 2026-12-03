@@ -1,0 +1,3620 @@
+[
+  {
+    "directory_name": "Benjamin Alston",
+    "profile_url": "https://www.harnessip.com/people/benjamin-alston/",
+    "id": "relatedattorney-18419",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/benjamin-alston/",
+      "sha256": "08d3be3dddeeb764b6f81767a6476f704b6809183084e4c8f1f2d49ade0b2318",
+      "bytes": 64787,
+      "path": "harnessip_ci/raw/001-profile.html"
+    },
+    "profile_name": "Benjamin Alston",
+    "profile_address_text": "Direct: 703.668.8030 balston@harnessip.com Download vCard",
+    "profile_emails": [
+      "balston@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/benjamin-alston/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/benjamin-alston/vcard/",
+      "sha256": "5bb3c3a6eebb2a13363e796cff12382e1651d04aa6513295a78ffd439d3acbb1",
+      "bytes": 699417,
+      "path": "harnessip_ci/raw/001-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Benjamin Alston"
+    ],
+    "vcard_n": [
+      "Alston;Benjamin;;;"
+    ],
+    "vcard_email": [
+      "balston@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Geoffrey D. Aurini",
+    "profile_url": "https://www.harnessip.com/people/geoffrey-d-aurini/",
+    "id": "relatedattorney-3834",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/geoffrey-d-aurini/",
+      "sha256": "c152d1a6cb40a434bd60036b0754ef03987d1e7351df6b457ec5a45d58e675df",
+      "bytes": 67348,
+      "path": "harnessip_ci/raw/002-profile.html"
+    },
+    "profile_name": "Geoffrey D. Aurini",
+    "profile_address_text": "Direct: 248.341.1238 Fax: 248.641.0270 gaurini@harnessip.com Download vCard",
+    "profile_emails": [
+      "gaurini@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/geoffrey-d-aurini/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/geoffrey-d-aurini/vcard/",
+      "sha256": "83b206d159b9b01acfe57b49044e178a50ca8166a9e578acf3465790c5c92f86",
+      "bytes": 162110,
+      "path": "harnessip_ci/raw/002-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Geoffrey D. Aurini"
+    ],
+    "vcard_n": [
+      "Aurini;Geoffrey;D.;;"
+    ],
+    "vcard_email": [
+      "gaurini@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Paul H. Baszner II",
+    "profile_url": "https://www.harnessip.com/people/paul-h-baszner/",
+    "id": "relatedattorney-7068",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/paul-h-baszner/",
+      "sha256": "cf17ff705c47a5146b68e7a9a5d609b7c7e039569ae23ecdcab9acde1df4dfb9",
+      "bytes": 67237,
+      "path": "harnessip_ci/raw/003-profile.html"
+    },
+    "profile_name": "Paul H. Baszner II",
+    "profile_address_text": "Direct: 703.668.8221 Fax: 703.668.8200 pbaszner@harnessip.com Download vCard",
+    "profile_emails": [
+      "pbaszner@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/paul-h-baszner/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/paul-h-baszner/vcard/",
+      "sha256": "db4447bb33c266da4bb2c25baacb55b31855b123402ce38f8b2766f47b2cdec1",
+      "bytes": 228403,
+      "path": "harnessip_ci/raw/003-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Paul H. Baszner II"
+    ],
+    "vcard_n": [
+      "Baszner;Paul;H.;;II"
+    ],
+    "vcard_email": [
+      "pbaszner@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Caley Bennett",
+    "profile_url": "https://www.harnessip.com/people/caley-bennett/",
+    "id": "relatedattorney-15790",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/caley-bennett/",
+      "sha256": "bdfcfec18160e2ca1640cbf0d174d40203f0a88d072abe3d0a74fde2381700b8",
+      "bytes": 66162,
+      "path": "harnessip_ci/raw/004-profile.html"
+    },
+    "profile_name": "Caley Bennett",
+    "profile_address_text": "Direct: 248.123.4567 cebennett@harnessip.com Download vCard",
+    "profile_emails": [
+      "cebennett@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/caley-bennett/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/caley-bennett/vcard/",
+      "sha256": "200dece26bd8a670da7cd475601df5d780442bb463e18933aa352a73579cb8d3",
+      "bytes": 825299,
+      "path": "harnessip_ci/raw/004-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Caley Bennett"
+    ],
+    "vcard_n": [
+      "Bennett;Caley;;;"
+    ],
+    "vcard_email": [
+      "cebennett@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Jewell N. Briggs",
+    "profile_url": "https://www.harnessip.com/people/jewell-n-briggs/",
+    "id": "relatedattorney-6872",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/jewell-n-briggs/",
+      "sha256": "5885c5a46280bd60b002650ff89570ce8540d189594a17791036ef483b29b0fe",
+      "bytes": 69412,
+      "path": "harnessip_ci/raw/005-profile.html"
+    },
+    "profile_name": "Jewell N. Briggs",
+    "profile_address_text": "Direct: 248.341.1380 Fax: 248.641.0270 jbriggs@harnessip.com Download vCard",
+    "profile_emails": [
+      "jbriggs@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/jewell-n-briggs/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/jewell-n-briggs/vcard/",
+      "sha256": "139c41ada6d0a0e4f2b9a4f9594af5d05d6364949a37e7ef0a2eab09e71f0a33",
+      "bytes": 1039908,
+      "path": "harnessip_ci/raw/005-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Jewell N. Briggs"
+    ],
+    "vcard_n": [
+      "Briggs;Jewell;N.;;"
+    ],
+    "vcard_email": [
+      "jbriggs@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "Nancy K. Britt",
+    "profile_url": "https://www.harnessip.com/people/nancy-k-britt/",
+    "id": "relatedattorney-3837",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/nancy-k-britt/",
+      "sha256": "90bdfef283f173bf9fb312bd0986fa7691a6c15abbe27e4ba8b61e949dbf0914",
+      "bytes": 68388,
+      "path": "harnessip_ci/raw/006-profile.html"
+    },
+    "profile_name": "Nancy K. Britt",
+    "profile_address_text": "Direct: 703.668.8072 Fax: 703.668.8200 nbritt@harnessip.com Download vCard",
+    "profile_emails": [
+      "nbritt@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/nancy-k-britt/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/nancy-k-britt/vcard/",
+      "sha256": "21f17da25e0dae1b741df8d278e6e202c14cf34d957c6373e353ed6254dfdcfd",
+      "bytes": 192519,
+      "path": "harnessip_ci/raw/006-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Nancy K. Britt"
+    ],
+    "vcard_n": [
+      "Britt;Nancy;K.;;"
+    ],
+    "vcard_email": [
+      "nbritt@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "John R. Buser",
+    "profile_url": "https://www.harnessip.com/people/john-r-buser/",
+    "id": "relatedattorney-17526",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/john-r-buser/",
+      "sha256": "81423ff9574acd20665c77683799e48570f6512556265a96d3a3faae41ec1c68",
+      "bytes": 66724,
+      "path": "harnessip_ci/raw/007-profile.html"
+    },
+    "profile_name": "John R. Buser",
+    "profile_address_text": "Direct: 248.341.1068 jbuser@harnessip.com Download vCard",
+    "profile_emails": [
+      "jbuser@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/john-r-buser/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/john-r-buser/vcard/",
+      "sha256": "5941adf6e0d4061096481ddbfe39e9948f2c18eb41387077e4b406f26faabe80",
+      "bytes": 601647,
+      "path": "harnessip_ci/raw/007-vcard.vcf"
+    },
+    "vcard_fn": [
+      "John R. Buser"
+    ],
+    "vcard_n": [
+      "Buser;John;R.;;"
+    ],
+    "vcard_email": [
+      "jbuser@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "John A. Castellano, III",
+    "profile_url": "https://www.harnessip.com/people/john-a-castellano-iii/",
+    "id": "relatedattorney-3840",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/john-a-castellano-iii/",
+      "sha256": "6c0fa51f12751dbe17d3731a6ee5cb67da02e0f2d46d4c77bcc7a78c1f5012ba",
+      "bytes": 66427,
+      "path": "harnessip_ci/raw/008-profile.html"
+    },
+    "profile_name": "John A. Castellano, III",
+    "profile_address_text": "Direct: 703.668.8029 Fax: 703.668.8200 jcastellano@harnessip.com Download vCard",
+    "profile_emails": [
+      "jcastellano@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/john-a-castellano-iii/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/john-a-castellano-iii/vcard/",
+      "sha256": "0d7447899b8ceb22e4d61a49a7cb126a34090f959bc0a569f9d7a539d3f7b61f",
+      "bytes": 224335,
+      "path": "harnessip_ci/raw/008-vcard.vcf"
+    },
+    "vcard_fn": [
+      "John A. Castellano, III"
+    ],
+    "vcard_n": [
+      "Castellano;John;A.;;III"
+    ],
+    "vcard_email": [
+      "jcastellano@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Christopher M. Cauble",
+    "profile_url": "https://www.harnessip.com/people/christopher-m-cauble/",
+    "id": "relatedattorney-3841",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/christopher-m-cauble/",
+      "sha256": "e8e314961f3c719f05c45375fa8c4e2699b14b31b5bc636623a3ba6c4bd471a9",
+      "bytes": 71199,
+      "path": "harnessip_ci/raw/009-profile.html"
+    },
+    "profile_name": "Christopher M. Cauble",
+    "profile_address_text": "Direct: 469.777.5413 Fax: 469.777.5401 ccauble@harnessip.com Download vCard",
+    "profile_emails": [
+      "ccauble@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/christopher-m-cauble/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/christopher-m-cauble/vcard/",
+      "sha256": "687319babf7fc8016a04f1297f0ce6158cb8dd572070d2b18f4402130a30bd1c",
+      "bytes": 137333,
+      "path": "harnessip_ci/raw/009-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Christopher M. Cauble"
+    ],
+    "vcard_n": [
+      "Cauble;Christopher;M.;;"
+    ],
+    "vcard_email": [
+      "ccauble@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Alex C. Chang",
+    "profile_url": "https://www.harnessip.com/people/alex-c-chang/",
+    "id": "relatedattorney-3842",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/alex-c-chang/",
+      "sha256": "816bff64d0159a85cc23d0ec01833241e452bebe051ea551a20746a00fe4e2f2",
+      "bytes": 66973,
+      "path": "harnessip_ci/raw/010-profile.html"
+    },
+    "profile_name": "Alex C. Chang",
+    "profile_address_text": "Direct: 703.668.8059 Fax: 703.668.8200 achang@harnessip.com Download vCard",
+    "profile_emails": [
+      "achang@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/alex-c-chang/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/alex-c-chang/vcard/",
+      "sha256": "aa10e871a85a2ecb79fdb1797c0dd5bd4a189cc7a748bfa2b3830e2169e149a1",
+      "bytes": 174435,
+      "path": "harnessip_ci/raw/010-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Alex C. Chang"
+    ],
+    "vcard_n": [
+      "Chang;Alex;C.;;"
+    ],
+    "vcard_email": [
+      "achang@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Jeffrey J. Chapp",
+    "profile_url": "https://www.harnessip.com/people/jeffrey-j-chapp/",
+    "id": "relatedattorney-3843",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/jeffrey-j-chapp/",
+      "sha256": "d9ffd62e9ff885c542d49052a22339a3ecf1754aa7fd4a72b436cb235170d035",
+      "bytes": 67574,
+      "path": "harnessip_ci/raw/011-profile.html"
+    },
+    "profile_name": "Jeffrey J. Chapp",
+    "profile_address_text": "Direct: 248.641.1251 Fax: 248.641.0270 jchapp@harnessip.com Download vCard",
+    "profile_emails": [
+      "jchapp@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/jeffrey-j-chapp/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/jeffrey-j-chapp/vcard/",
+      "sha256": "5dd33321ca07e5ccc00c5e62da669827dc7b78b6b8f1056512ac2393b4eca4ae",
+      "bytes": 769048,
+      "path": "harnessip_ci/raw/011-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Jeffrey J. Chapp"
+    ],
+    "vcard_n": [
+      "Chapp;Jeffrey;J.;;"
+    ],
+    "vcard_email": [
+      "jchapp@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "R. Wade Cribbs",
+    "profile_url": "https://www.harnessip.com/people/r-wade-cribbs/",
+    "id": "relatedattorney-14413",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/r-wade-cribbs/",
+      "sha256": "507dc0d22136416e643af2f23f41d0c3f7a28c3aa1581158d8e5295124d226d5",
+      "bytes": 65994,
+      "path": "harnessip_ci/raw/012-profile.html"
+    },
+    "profile_name": "R. Wade Cribbs",
+    "profile_address_text": "Direct: 703.668.8058 rwcribbs@harnessip.com Download vCard",
+    "profile_emails": [
+      "rwcribbs@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/r-wade-cribbs/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/r-wade-cribbs/vcard/",
+      "sha256": "df3d2d9d645c18ace6bddafef9faf0e1a424279abf53a066fc1dca5ed153079a",
+      "bytes": 660271,
+      "path": "harnessip_ci/raw/012-vcard.vcf"
+    },
+    "vcard_fn": [
+      "R. Wade Cribbs"
+    ],
+    "vcard_n": [
+      "Cribbs;R.;Wade;;"
+    ],
+    "vcard_email": [
+      "rwcribbs@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Matthew L. Cutler",
+    "profile_url": "https://www.harnessip.com/people/matthew-l-cutler/",
+    "id": "relatedattorney-3805",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/matthew-l-cutler/",
+      "sha256": "feb3cefd300685f461ded352bbee309b4733cb5ac34a10802ea04f926c60e756",
+      "bytes": 80666,
+      "path": "harnessip_ci/raw/013-profile.html"
+    },
+    "profile_name": "Matthew L. Cutler",
+    "profile_address_text": "Direct: 314.726.7522 Fax: 314.726.7501 mcutler@harnessip.com Download vCard",
+    "profile_emails": [
+      "mcutler@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/matthew-l-cutler/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/matthew-l-cutler/vcard/",
+      "sha256": "bdc7d01925bd7b5e9ac8630dcaa390774978a5da77166357b935744d3975e81d",
+      "bytes": 104026,
+      "path": "harnessip_ci/raw/013-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Matthew L. Cutler"
+    ],
+    "vcard_n": [
+      "Cutler;Matthew;L.;;"
+    ],
+    "vcard_email": [
+      "mcutler@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Michael P. Doerr",
+    "profile_url": "https://www.harnessip.com/people/michael-p-doerr/",
+    "id": "relatedattorney-3847",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/michael-p-doerr/",
+      "sha256": "5667ef406f1f3874a8916723646af14da38e3107a96ce75b5731f1de27b02068",
+      "bytes": 70339,
+      "path": "harnessip_ci/raw/014-profile.html"
+    },
+    "profile_name": "Michael P. Doerr",
+    "profile_address_text": "Direct: 248.641.1245 Fax: 248.641.0270 mdoerr@harnessip.com Download vCard",
+    "profile_emails": [
+      "mdoerr@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/michael-p-doerr/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/michael-p-doerr/vcard/",
+      "sha256": "eefe69ca331998814f9951cbc085d19393197d7b720a78e9711c68dd1f5349ea",
+      "bytes": 616002,
+      "path": "harnessip_ci/raw/014-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Michael P. Doerr"
+    ],
+    "vcard_n": [
+      "Doerr;Michael;P.;;"
+    ],
+    "vcard_email": [
+      "mdoerr@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Keith P. Driscoll",
+    "profile_url": "https://www.harnessip.com/people/keith-p-driscoll/",
+    "id": "relatedattorney-15235",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/keith-p-driscoll/",
+      "sha256": "83a1f66d1953343ed1824bad2cd3540f38967822929d129562d5b2f3f281434c",
+      "bytes": 70567,
+      "path": "harnessip_ci/raw/015-profile.html"
+    },
+    "profile_name": "Keith P. Driscoll",
+    "profile_address_text": "Direct: 248.341.1191 kdriscoll@harnessip.com Download vCard",
+    "profile_emails": [
+      "kdriscoll@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/keith-p-driscoll/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/keith-p-driscoll/vcard/",
+      "sha256": "021ccb24b2610cd978178b54bcc4587d28c6a1dcfc620ac5506053710d8e85ff",
+      "bytes": 796754,
+      "path": "harnessip_ci/raw/015-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Keith P. Driscoll"
+    ],
+    "vcard_n": [
+      "Driscoll;Keith;P.;;"
+    ],
+    "vcard_email": [
+      "kdriscoll@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Nicholas S. Drysdale",
+    "profile_url": "https://www.harnessip.com/people/nicholas-s-drysdale/",
+    "id": "relatedattorney-3848",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/nicholas-s-drysdale/",
+      "sha256": "a0c1f07dd116f3853097bd28b410f1e7e80554e6cbc4b5ba46a02f4af0016063",
+      "bytes": 67236,
+      "path": "harnessip_ci/raw/016-profile.html"
+    },
+    "profile_name": "Nicholas S. Drysdale",
+    "profile_address_text": "Direct: 248.341.1329 Fax: 248.641.0270 ndrysdale@harnessip.com Download vCard",
+    "profile_emails": [
+      "ndrysdale@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/nicholas-s-drysdale/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/nicholas-s-drysdale/vcard/",
+      "sha256": "ac15c93eb370662255aa41732150801ad5521aca546dd628ae6101192715e8f1",
+      "bytes": 184536,
+      "path": "harnessip_ci/raw/016-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Nicholas S. Drysdale"
+    ],
+    "vcard_n": [
+      "Drysdale;Nicholas;S.;;"
+    ],
+    "vcard_email": [
+      "ndrysdale@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Lisa M. DuRoss",
+    "profile_url": "https://www.harnessip.com/people/lisa-m-duross/",
+    "id": "relatedattorney-3849",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/lisa-m-duross/",
+      "sha256": "32dbec9a286715069f7f30e742bc472761c186097d99dcee2a8ebb8070bc342c",
+      "bytes": 68352,
+      "path": "harnessip_ci/raw/017-profile.html"
+    },
+    "profile_name": "Lisa M. DuRoss",
+    "profile_address_text": "Direct: 248.641.1600 Fax: 248.641.0270 lduross@harnessip.com Download vCard",
+    "profile_emails": [
+      "lduross@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/lisa-m-duross/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/lisa-m-duross/vcard/",
+      "sha256": "b1f7308eae0f894d57150f41990d9c17f5be0870651fae0803d8376554c7f623",
+      "bytes": 345720,
+      "path": "harnessip_ci/raw/017-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Lisa M. DuRoss"
+    ],
+    "vcard_n": [
+      "DuRoss;Lisa;M.;;"
+    ],
+    "vcard_email": [
+      "lduross@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Mark D. Elchuk",
+    "profile_url": "https://www.harnessip.com/people/mark-d-elchuk/",
+    "id": "relatedattorney-3850",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/mark-d-elchuk/",
+      "sha256": "203bb73001b9e124dff0cf7fbf98af0442777673b5cae62228768c9af29fb68b",
+      "bytes": 66862,
+      "path": "harnessip_ci/raw/018-profile.html"
+    },
+    "profile_name": "Mark D. Elchuk",
+    "profile_address_text": "Direct: 248.641.1229 Fax: 248.641.0270 melchuk@harnessip.com Download vCard",
+    "profile_emails": [
+      "melchuk@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/mark-d-elchuk/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/mark-d-elchuk/vcard/",
+      "sha256": "abf18248a81a29a5b70425c04eda3eb471c0cec2e64f6fe5335fc68f2595da1f",
+      "bytes": 195113,
+      "path": "harnessip_ci/raw/018-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Mark D. Elchuk"
+    ],
+    "vcard_n": [
+      "Elchuk;Mark;D.;;"
+    ],
+    "vcard_email": [
+      "melchuk@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Stanley M. Erjavac",
+    "profile_url": "https://www.harnessip.com/people/stanley-m-erjavac/",
+    "id": "relatedattorney-4240",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/stanley-m-erjavac/",
+      "sha256": "34a8d2bb06dc5ee6b1ba70b5a3ca7ae4585fb3601570ce21ee26dbbbf6b3e591",
+      "bytes": 68794,
+      "path": "harnessip_ci/raw/019-profile.html"
+    },
+    "profile_name": "Stanley M. Erjavac",
+    "profile_address_text": "Direct: 248.641.1253 Fax: 248.641.0270 serjavac@harnessip.com Download vCard",
+    "profile_emails": [
+      "serjavac@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/stanley-m-erjavac/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/stanley-m-erjavac/vcard/",
+      "sha256": "d8b8f599a444b9a814482df0cbdb551c925840fd1bdea8fd96b0af708ec3bdaf",
+      "bytes": 194982,
+      "path": "harnessip_ci/raw/019-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Stanley M. Erjavac"
+    ],
+    "vcard_n": [
+      "Erjavac;Stanley;M.;;"
+    ],
+    "vcard_email": [
+      "serjavac@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Monte L. Falcoff",
+    "profile_url": "https://www.harnessip.com/people/monte-l-falcoff/",
+    "id": "relatedattorney-3852",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/monte-l-falcoff/",
+      "sha256": "e7fe65058506d1405e73ecdcce249b700eb95e7b466c26a6e3896fa83503cf81",
+      "bytes": 77429,
+      "path": "harnessip_ci/raw/020-profile.html"
+    },
+    "profile_name": "Monte L. Falcoff",
+    "profile_address_text": "Direct: 248.641.1237 Fax: 248.641.0270 mlfalcoff@harnessip.com Download vCard",
+    "profile_emails": [
+      "mlfalcoff@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/monte-l-falcoff/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/monte-l-falcoff/vcard/",
+      "sha256": "5a14d4979622f2dcc9034830925a458d4c1022d45fb36beb727046c998a08304",
+      "bytes": 180320,
+      "path": "harnessip_ci/raw/020-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Monte L. Falcoff"
+    ],
+    "vcard_n": [
+      "Falcoff;Monte;L.;;"
+    ],
+    "vcard_email": [
+      "mlfalcoff@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Peter S. Firey",
+    "profile_url": "https://www.harnessip.com/people/peter-s-firey/",
+    "id": "relatedattorney-9967",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/peter-s-firey/",
+      "sha256": "032c5130164307c34e6104a538b56e5345b6c420cb9387db0b115d238bfa5271",
+      "bytes": 66683,
+      "path": "harnessip_ci/raw/021-profile.html"
+    },
+    "profile_name": "Peter S. Firey",
+    "profile_address_text": "Direct: 703.668.8015 Fax: 703.668.8200 pfirey@harnessip.com Download vCard",
+    "profile_emails": [
+      "pfirey@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/peter-s-firey/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/peter-s-firey/vcard/",
+      "sha256": "acb541a71d57f8b73ebff364690c3d91c0a93a38837754c1df8fd0d90f1c681f",
+      "bytes": 250866,
+      "path": "harnessip_ci/raw/021-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Peter S. Firey"
+    ],
+    "vcard_n": [
+      "Firey;Peter;S.;;"
+    ],
+    "vcard_email": [
+      "pfirey@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "John W. Fitzpatrick",
+    "profile_url": "https://www.harnessip.com/people/john-w-fitzpatrick/",
+    "id": "relatedattorney-3853",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/john-w-fitzpatrick/",
+      "sha256": "7f29d5780fcdbc968c1d094942e5c8dd1173be7d62dad7f8f1ec8617112e0040",
+      "bytes": 66899,
+      "path": "harnessip_ci/raw/022-profile.html"
+    },
+    "profile_name": "John W. Fitzpatrick",
+    "profile_address_text": "Direct: 703.668.8038 Fax: 703.668.8200 jfitzpatrick@harnessip.com Download vCard",
+    "profile_emails": [
+      "jfitzpatrick@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/john-w-fitzpatrick/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/john-w-fitzpatrick/vcard/",
+      "sha256": "c8b2d50c9c430809f720cad09c0327334ed1e3d9cc1ac8349021313829592f62",
+      "bytes": 189664,
+      "path": "harnessip_ci/raw/022-vcard.vcf"
+    },
+    "vcard_fn": [
+      "John W. Fitzpatrick"
+    ],
+    "vcard_n": [
+      "Fitzpatrick;John;W.;;"
+    ],
+    "vcard_email": [
+      "jfitzpatrick@harnessip.com"
+    ],
+    "vcard_title": [
+      "Senior Counsel"
+    ]
+  },
+  {
+    "directory_name": "Jeremiah J. Foley",
+    "profile_url": "https://www.harnessip.com/people/jeremiah-j-foley/",
+    "id": "relatedattorney-13640",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/jeremiah-j-foley/",
+      "sha256": "0103c439d0905a18c1ce0977b8d413917e6eab5d4783912184278c8b4cd09a88",
+      "bytes": 69626,
+      "path": "harnessip_ci/raw/023-profile.html"
+    },
+    "profile_name": "Jeremiah J. Foley",
+    "profile_address_text": "Direct: 248.341.1327 Fax: 248.641.0270 jfoley@harnessip.com Download vCard",
+    "profile_emails": [
+      "jfoley@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/jeremiah-j-foley/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/jeremiah-j-foley/vcard/",
+      "sha256": "fa5ae21e8f87089cdae5ff871c1f2feb67e57a7ed5f75dd7b06fbaadc9a5b57d",
+      "bytes": 215247,
+      "path": "harnessip_ci/raw/023-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Jeremiah J. Foley"
+    ],
+    "vcard_n": [
+      "Foley;Jeremiah;J.;;"
+    ],
+    "vcard_email": [
+      "jfoley@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Glenn E. Forbis",
+    "profile_url": "https://www.harnessip.com/people/glenn-e-forbis/",
+    "id": "relatedattorney-3854",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/glenn-e-forbis/",
+      "sha256": "e973911e26fec123e58bd1b746665dbd9f302f6638a6f00ceddff379f3743604",
+      "bytes": 91946,
+      "path": "harnessip_ci/raw/024-profile.html"
+    },
+    "profile_name": "Glenn E. Forbis",
+    "profile_address_text": "Direct: 248.641.1249 Fax: 248.641.0270 gforbis@harnessip.com Download vCard",
+    "profile_emails": [
+      "gforbis@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/glenn-e-forbis/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/glenn-e-forbis/vcard/",
+      "sha256": "996c78f39568446c117299742c9dd450932f7e4b675d1b83755ed28b83cc2e7d",
+      "bytes": 196778,
+      "path": "harnessip_ci/raw/024-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Glenn E. Forbis"
+    ],
+    "vcard_n": [
+      "Forbis;Glenn;E.;;"
+    ],
+    "vcard_email": [
+      "gforbis@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "LeeAnn Ford",
+    "profile_url": "https://www.harnessip.com/people/leeann-ford/",
+    "id": "relatedattorney-17587",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/leeann-ford/",
+      "sha256": "1468c441ec3c6b1fa9f37ac8cb8e6e50c489b652a33d0c020fe3d6cb901187f5",
+      "bytes": 67533,
+      "path": "harnessip_ci/raw/025-profile.html"
+    },
+    "profile_name": "LeeAnn Ford",
+    "profile_address_text": "Direct: 248.641.1233 lford@harnessip.com Download vCard",
+    "profile_emails": [
+      "lford@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/leeann-ford/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/leeann-ford/vcard/",
+      "sha256": "d01d438496e3cc66f9181ca673e7088e51ec1603cae9ad997f1868611a966f55",
+      "bytes": 980584,
+      "path": "harnessip_ci/raw/025-vcard.vcf"
+    },
+    "vcard_fn": [
+      "LeeAnn Ford"
+    ],
+    "vcard_n": [
+      "Ford;LeeAnn;;;"
+    ],
+    "vcard_email": [
+      "lford@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "Charlie Franklin, Ph.D.",
+    "profile_url": "https://www.harnessip.com/people/charlie-franklin/",
+    "id": "relatedattorney-3856",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/charlie-franklin/",
+      "sha256": "5de5bb33a66b01c12035d949bcc164692bf1da53f45ea36e3e06327bf9216dc6",
+      "bytes": 68470,
+      "path": "harnessip_ci/raw/026-profile.html"
+    },
+    "profile_name": "Charlie Franklin, Ph.D.",
+    "profile_address_text": "Direct: 314.446.7673 Fax: 314.726.7501 cfranklin@harnessip.com Download vCard",
+    "profile_emails": [
+      "cfranklin@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/charlie-franklin/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/charlie-franklin/vcard/",
+      "sha256": "9b214f4dbea0ce57a2a65b485a756489946a0e8e5ca82573e648fca5281fbb77",
+      "bytes": 67395,
+      "path": "harnessip_ci/raw/026-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Charlie Franklin, Ph.D."
+    ],
+    "vcard_n": [
+      "Franklin;Charlie;;;Ph.D."
+    ],
+    "vcard_email": [
+      "cfranklin@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Alexandra M. Fuchs",
+    "profile_url": "https://www.harnessip.com/people/alexandra-m-fuchs/",
+    "id": "relatedattorney-12591",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/alexandra-m-fuchs/",
+      "sha256": "8491db4ab23041c8629fc65b2f53224d0b1ce015f267bc14350679b933bbb5cc",
+      "bytes": 69851,
+      "path": "harnessip_ci/raw/027-profile.html"
+    },
+    "profile_name": "Alexandra M. Fuchs",
+    "profile_address_text": "Direct: 469.777.5421 Fax: 469.777.5401 afuchs@harnessip.com Download vCard",
+    "profile_emails": [
+      "afuchs@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/alexandra-m-fuchs/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/alexandra-m-fuchs/vcard/",
+      "sha256": "949488984551c2cbdad29d4d9c60adb093b89faaa6ca3f6bbcf447e15c88b41f",
+      "bytes": 210781,
+      "path": "harnessip_ci/raw/027-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Alexandra M. Fuchs"
+    ],
+    "vcard_n": [
+      "Fuchs;Alexandra;M.;;"
+    ],
+    "vcard_email": [
+      "afuchs@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Anthony G. Fussner",
+    "profile_url": "https://www.harnessip.com/people/anthony-g-fussner/",
+    "id": "relatedattorney-3859",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/anthony-g-fussner/",
+      "sha256": "6ea8e19c9ce721c5375662bda82cd8e1b493b0a03ec01513eb281282f4e71e2a",
+      "bytes": 69361,
+      "path": "harnessip_ci/raw/028-profile.html"
+    },
+    "profile_name": "Anthony G. Fussner",
+    "profile_address_text": "Direct: 314.726.7502 Fax: 314.726.7501 afussner@harnessip.com Download vCard",
+    "profile_emails": [
+      "afussner@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/anthony-g-fussner/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/anthony-g-fussner/vcard/",
+      "sha256": "9950d09fd48dea3f6d4ace5439da8581a0a9c7b45459f963e99436d927fe43c1",
+      "bytes": 50349,
+      "path": "harnessip_ci/raw/028-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Anthony G. Fussner"
+    ],
+    "vcard_n": [
+      "Fussner;Anthony;G.;;"
+    ],
+    "vcard_email": [
+      "afussner@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Michael Gamble",
+    "profile_url": "https://www.harnessip.com/people/michael-gamble/",
+    "id": "relatedattorney-4041",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/michael-gamble/",
+      "sha256": "4d348fe2adf657bb50787290f593e3a9307460878628b31e5c947f3d31f9b903",
+      "bytes": 67710,
+      "path": "harnessip_ci/raw/029-profile.html"
+    },
+    "profile_name": "Michael Gamble",
+    "profile_address_text": "Direct: 703.668.8025 Fax: 703.668.8200 mgamble@harnessip.com Download vCard",
+    "profile_emails": [
+      "mgamble@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/michael-gamble/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/michael-gamble/vcard/",
+      "sha256": "bf4e43d96b0c9f900099f162e3e04130aa4395258680640a1de0ba3f3e48d2a8",
+      "bytes": 23234,
+      "path": "harnessip_ci/raw/029-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Michael Gamble"
+    ],
+    "vcard_n": [
+      "Gamble;Michael;;;"
+    ],
+    "vcard_email": [
+      "mgamble@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Derek Garsee",
+    "profile_url": "https://www.harnessip.com/people/derek-garsee/",
+    "id": "relatedattorney-15904",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/derek-garsee/",
+      "sha256": "4fabe12658958244e4a79c30ed87b89b2c2d25a08fac793a30c1d83f3261116f",
+      "bytes": 65509,
+      "path": "harnessip_ci/raw/030-profile.html"
+    },
+    "profile_name": "Derek Garsee",
+    "profile_address_text": "Direct: 248.341.1102 dgarsee@harnessip.com Download vCard",
+    "profile_emails": [
+      "dgarsee@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/derek-garsee/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/derek-garsee/vcard/",
+      "sha256": "6feaecb81008977fbc6427720d58df7e8e9f6f692efd5f6cff8028a2781857e0",
+      "bytes": 218225,
+      "path": "harnessip_ci/raw/030-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Derek Garsee"
+    ],
+    "vcard_n": [
+      "Garsee;Derek;;;"
+    ],
+    "vcard_email": [
+      "dgarsee@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Donald R Hageman",
+    "profile_url": "https://www.harnessip.com/people/donald-r-hageman/",
+    "id": "relatedattorney-17977",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/donald-r-hageman/",
+      "sha256": "1a45fa581845b868750fbc96189e4abe0643ffce27b1dd5392715bbe8b7500c7",
+      "bytes": 65766,
+      "path": "harnessip_ci/raw/031-profile.html"
+    },
+    "profile_name": "Donald R Hageman",
+    "profile_address_text": "Direct: 314.726.7521 dhageman@harnessip.com Download vCard",
+    "profile_emails": [
+      "dhageman@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/donald-r-hageman/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/donald-r-hageman/vcard/",
+      "sha256": "481530b9e324270a0ebed85df187ae009a498531da3bc607669cf05264e8c9bb",
+      "bytes": 999181,
+      "path": "harnessip_ci/raw/031-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Donald R Hageman"
+    ],
+    "vcard_n": [
+      "Hageman;Donald; R;;"
+    ],
+    "vcard_email": [
+      "dhageman@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Hans Haglund",
+    "profile_url": "https://www.harnessip.com/people/hans-haglund/",
+    "id": "relatedattorney-15485",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/hans-haglund/",
+      "sha256": "421353150eaaf8db877399d73684003115461b4eb87c9115696383b52370801b",
+      "bytes": 64831,
+      "path": "harnessip_ci/raw/032-profile.html"
+    },
+    "profile_name": "Hans Haglund",
+    "profile_address_text": "Direct: 703.688.8007 hhaglund@harnessip.com Download vCard",
+    "profile_emails": [
+      "hhaglund@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/hans-haglund/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/hans-haglund/vcard/",
+      "sha256": "1352b8895c1b54490f20db9bd8caf854af1dbf8196c5bb7a240c7e52cf4a6cd5",
+      "bytes": 22467,
+      "path": "harnessip_ci/raw/032-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Hans Haglund"
+    ],
+    "vcard_n": [
+      "Haglund;Hans;;;"
+    ],
+    "vcard_email": [
+      "hhaglund@harnessip.com"
+    ],
+    "vcard_title": [
+      "Managing Director - Business Development"
+    ]
+  },
+  {
+    "directory_name": "Jason A. Heist",
+    "profile_url": "https://www.harnessip.com/people/jason-a-heist/",
+    "id": "relatedattorney-3863",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/jason-a-heist/",
+      "sha256": "dfd133283ebc1dd10fb4f1f6d9dddf0bd463ae684ad538ec215f3bfe0c479b79",
+      "bytes": 65256,
+      "path": "harnessip_ci/raw/033-profile.html"
+    },
+    "profile_name": "Jason A. Heist",
+    "profile_address_text": "Direct: 248.341.1367 Fax: 248.641.0270 jaheist@harnessip.com Download vCard",
+    "profile_emails": [
+      "jaheist@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/jason-a-heist/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/jason-a-heist/vcard/",
+      "sha256": "f7c50f3e53aa27a0ac198cb8474a2a2dd4982845befd914fb896cb726eac2fcc",
+      "bytes": 734016,
+      "path": "harnessip_ci/raw/033-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Jason A. Heist"
+    ],
+    "vcard_n": [
+      "Heist;Jason;A.;;"
+    ],
+    "vcard_email": [
+      "jaheist@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Paul R. Hoffer",
+    "profile_url": "https://www.harnessip.com/people/paul-r-hoffer/",
+    "id": "relatedattorney-14553",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/paul-r-hoffer/",
+      "sha256": "6677c9fc2008cc3a6eaff298cd2b554b629209639e6fb969bf36ca8bd138e26d",
+      "bytes": 68310,
+      "path": "harnessip_ci/raw/034-profile.html"
+    },
+    "profile_name": "Paul R. Hoffer",
+    "profile_address_text": "Direct: 248.641.1224 Fax: 248.641.0270 phoffer@harnessip.com Download vCard",
+    "profile_emails": [
+      "phoffer@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/paul-r-hoffer/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/paul-r-hoffer/vcard/",
+      "sha256": "abf7d4bb1e7491f01ff3b1dfd57bf499e8b92a4fc77bcabe69453345bef8ece3",
+      "bytes": 837135,
+      "path": "harnessip_ci/raw/034-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Paul R. Hoffer"
+    ],
+    "vcard_n": [
+      "Hoffer;Paul;R.;;"
+    ],
+    "vcard_email": [
+      "phoffer@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "Blair M. Hoyt",
+    "profile_url": "https://www.harnessip.com/people/blair-m-hoyt/",
+    "id": "relatedattorney-3867",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/blair-m-hoyt/",
+      "sha256": "4e29d604c4c5ad36ef3d003989923a794a5ca71c1a9b3edd2b62cd9ac5d01428",
+      "bytes": 69495,
+      "path": "harnessip_ci/raw/035-profile.html"
+    },
+    "profile_name": "Blair M. Hoyt",
+    "profile_address_text": "Direct: 703.668.8080 Fax: 703.668.8200 bhoyt@harnessip.com Download vCard",
+    "profile_emails": [
+      "bhoyt@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/blair-m-hoyt/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/blair-m-hoyt/vcard/",
+      "sha256": "2cbea2505f2d509fbd25d1aac596a94d9ecce14d17f72b654a92660ef7c9003b",
+      "bytes": 887057,
+      "path": "harnessip_ci/raw/035-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Blair M. Hoyt"
+    ],
+    "vcard_n": [
+      "Hoyt;Blair;M.;;"
+    ],
+    "vcard_email": [
+      "bhoyt@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Michael P. Kella",
+    "profile_url": "https://www.harnessip.com/people/michael-p-kella/",
+    "id": "relatedattorney-8235",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/michael-p-kella/",
+      "sha256": "cb207d0fd4021bc906ec7284ed9f2a7a1a4de0095e9d0a4eef20df6c8bbdf767",
+      "bytes": 72815,
+      "path": "harnessip_ci/raw/036-profile.html"
+    },
+    "profile_name": "Michael P. Kella",
+    "profile_address_text": "Direct: 314.446.7665 Fax: 314.726.7501 mkella@harnessip.com Download vCard",
+    "profile_emails": [
+      "mkella@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/michael-p-kella/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/michael-p-kella/vcard/",
+      "sha256": "3f72c5913890228629fc67f4ed2239fd4e711ab443d14c808fe692827f3ae591",
+      "bytes": 149674,
+      "path": "harnessip_ci/raw/036-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Michael P. Kella"
+    ],
+    "vcard_n": [
+      "Kella;Michael;P.;;"
+    ],
+    "vcard_email": [
+      "mkella@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Victor Kernus",
+    "profile_url": "https://www.harnessip.com/people/victor-kernus/",
+    "id": "relatedattorney-15418",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/victor-kernus/",
+      "sha256": "4fca39685f1a10d71d65b90c8d8abd21a772f52226450445b67799776661c1b2",
+      "bytes": 71636,
+      "path": "harnessip_ci/raw/037-profile.html"
+    },
+    "profile_name": "Victor Kernus",
+    "profile_address_text": "Direct: 703.668.8074 vkernus@harnessip.com Download vCard",
+    "profile_emails": [
+      "vkernus@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/victor-kernus/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/victor-kernus/vcard/",
+      "sha256": "fd228a521c22c9b9dcf2aea228778c18e197490c850207df7214825324b79d67",
+      "bytes": 20722,
+      "path": "harnessip_ci/raw/037-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Victor Kernus"
+    ],
+    "vcard_n": [
+      "Kernus;Victor;;;"
+    ],
+    "vcard_email": [
+      "vkernus@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "Hemant M. Keskar",
+    "profile_url": "https://www.harnessip.com/people/hemant-m-keskar/",
+    "id": "relatedattorney-3871",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/hemant-m-keskar/",
+      "sha256": "a241dab674fbcc933503835ce70e896675b419357a140ebfd385212a69582aa5",
+      "bytes": 67436,
+      "path": "harnessip_ci/raw/038-profile.html"
+    },
+    "profile_name": "Hemant M. Keskar",
+    "profile_address_text": "Direct: 248.341.1324 Fax: 248.641.0270 hkeskar@harnessip.com Download vCard",
+    "profile_emails": [
+      "hkeskar@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/hemant-m-keskar/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/hemant-m-keskar/vcard/",
+      "sha256": "dc65b98d7a68ed10ce60a5c55d8f8c2b9863bd1eb6c2c6a82f3a37918a069ad2",
+      "bytes": 84307,
+      "path": "harnessip_ci/raw/038-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Hemant M. Keskar"
+    ],
+    "vcard_n": [
+      "Keskar;Hemant;M.;;"
+    ],
+    "vcard_email": [
+      "hkeskar@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Sepanta Khoshnoud",
+    "profile_url": "https://www.harnessip.com/people/sepanta-khoshnoud/",
+    "id": "relatedattorney-14414",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/sepanta-khoshnoud/",
+      "sha256": "eada3dc05ec10f277d171a13b834c938afdcfb42bd1d3d06c68a674ab74ad72b",
+      "bytes": 65656,
+      "path": "harnessip_ci/raw/039-profile.html"
+    },
+    "profile_name": "Sepanta Khoshnoud",
+    "profile_address_text": "Direct: 703.668.8045 skhoshnoud@harnessip.com Download vCard",
+    "profile_emails": [
+      "skhoshnoud@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/sepanta-khoshnoud/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/sepanta-khoshnoud/vcard/",
+      "sha256": "18e801aa4b894cf5516991ab2cef8cb3aa3280a12ee7a63dfe3e951c35526ef1",
+      "bytes": 648249,
+      "path": "harnessip_ci/raw/039-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Sepanta Khoshnoud"
+    ],
+    "vcard_n": [
+      "Khoshnoud;Sepanta;;;"
+    ],
+    "vcard_email": [
+      "skhoshnoud@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Paul Kim",
+    "profile_url": "https://www.harnessip.com/people/paul-kim/",
+    "id": "relatedattorney-3872",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/paul-kim/",
+      "sha256": "ecefd1cdf900b34625b138fc5d13ba1d2bbea8405c8e047bc264d027e2e962cf",
+      "bytes": 66870,
+      "path": "harnessip_ci/raw/040-profile.html"
+    },
+    "profile_name": "Paul Kim",
+    "profile_address_text": "Direct: 703.668.8068 Fax: 703.668.8200 pkim@harnessip.com Download vCard",
+    "profile_emails": [
+      "pkim@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/paul-kim/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/paul-kim/vcard/",
+      "sha256": "30bac32a1674f089596bcd9c95f922626fd0eae2104b09b0e73e1b5ce30d0af3",
+      "bytes": 222597,
+      "path": "harnessip_ci/raw/040-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Paul Kim"
+    ],
+    "vcard_n": [
+      "Kim;Paul;;;"
+    ],
+    "vcard_email": [
+      "pkim@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Sung Pil Kim",
+    "profile_url": "https://www.harnessip.com/people/sung-pil-kim/",
+    "id": "relatedattorney-3873",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/sung-pil-kim/",
+      "sha256": "518b6f84c40b21d832df72a992633af77d1a313af58158ed9c5ca6dd54240c4e",
+      "bytes": 67951,
+      "path": "harnessip_ci/raw/041-profile.html"
+    },
+    "profile_name": "Sung Pil Kim",
+    "profile_address_text": "Direct: 703.668.8099 Fax: 703.668.8200 skim@harnessip.com Download vCard",
+    "profile_emails": [
+      "skim@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/sung-pil-kim/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/sung-pil-kim/vcard/",
+      "sha256": "e68acd4668a59dc47848cdd7d68066fae1b3e36d520b825f09fe5d91e910d6ab",
+      "bytes": 22574,
+      "path": "harnessip_ci/raw/041-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Sung Pil Kim"
+    ],
+    "vcard_n": [
+      "Kim;Sung;Pil;;"
+    ],
+    "vcard_email": [
+      "skim@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Daniel D. Kim",
+    "profile_url": "https://www.harnessip.com/people/daniel-d-kim/",
+    "id": "relatedattorney-10851",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/daniel-d-kim/",
+      "sha256": "38df43e14a2fc5f1bb117fa49d85f9e11301dc22d73b3046cdc9a752cef2ea4d",
+      "bytes": 69061,
+      "path": "harnessip_ci/raw/042-profile.html"
+    },
+    "profile_name": "Daniel D. Kim",
+    "profile_address_text": "Direct: 703.668.8066 Fax: 703.668.8200 dkim@harnessip.com Download vCard",
+    "profile_emails": [
+      "dkim@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/daniel-d-kim/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/daniel-d-kim/vcard/",
+      "sha256": "4aafcc10b14703c694cd2315f4cc0696b93819de9cb5c76e2a10e2c917edb03e",
+      "bytes": 224055,
+      "path": "harnessip_ci/raw/042-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Daniel D. Kim"
+    ],
+    "vcard_n": [
+      "Kim;Daniel;D.;;"
+    ],
+    "vcard_email": [
+      "dkim@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Hyungseok (Harold) Ko",
+    "profile_url": "https://www.harnessip.com/people/hyungseok-harold-ko/",
+    "id": "relatedattorney-18253",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/hyungseok-harold-ko/",
+      "sha256": "3870f9e240db7ee891b597530336deeaebacf83d7a26e90c0236a9603ac7bfcf",
+      "bytes": 69485,
+      "path": "harnessip_ci/raw/043-profile.html"
+    },
+    "profile_name": "Hyungseok (Harold) Ko",
+    "profile_address_text": "Direct: 703.668.8019 hko@harnessip.com Download vCard",
+    "profile_emails": [
+      "hko@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/hyungseok-harold-ko/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/hyungseok-harold-ko/vcard/",
+      "sha256": "bdae5b65c90cd1c31e0b97a1e9ad51c15afa2043113ec2390173aa8d6565228e",
+      "bytes": 733840,
+      "path": "harnessip_ci/raw/043-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Hyungseok (Harold) Ko"
+    ],
+    "vcard_n": [
+      "Ko;Hyungseok (Harold) ;;;"
+    ],
+    "vcard_email": [
+      "hko@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate Attorney at Law, Korean Patent Attorney"
+    ]
+  },
+  {
+    "directory_name": "Elisabeth A. Koral",
+    "profile_url": "https://www.harnessip.com/people/elisabeth-koral/",
+    "id": "relatedattorney-3790",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/elisabeth-koral/",
+      "sha256": "fb13c122d2f271a0b8543119dc8422616a8320e5d3d675ed9431c831a538f0b1",
+      "bytes": 69762,
+      "path": "harnessip_ci/raw/044-profile.html"
+    },
+    "profile_name": "Elisabeth A. Koral",
+    "profile_address_text": "Direct: 314.446.7645 Fax: 314.726.7501 ekoral@harnessip.com Download vCard",
+    "profile_emails": [
+      "ekoral@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/elisabeth-koral/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/elisabeth-koral/vcard/",
+      "sha256": "6d09b40bcfdb2bd85c97cc3b3b2df617ad74dac9b82bfea9364dac9b7ed578fc",
+      "bytes": 258155,
+      "path": "harnessip_ci/raw/044-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Elisabeth A. Koral"
+    ],
+    "vcard_n": [
+      "Koral;Elisabeth;A.;;"
+    ],
+    "vcard_email": [
+      "ekoral@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Kiyoshi Kozu",
+    "profile_url": "https://www.harnessip.com/people/kiyoshi-kozu/",
+    "id": "relatedattorney-3876",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/kiyoshi-kozu/",
+      "sha256": "6042da47cba8bd86a1b2714dc4d1919104b78805798fd5b47fac8886526e96a0",
+      "bytes": 67383,
+      "path": "harnessip_ci/raw/045-profile.html"
+    },
+    "profile_name": "Kiyoshi Kozu",
+    "profile_address_text": "Direct: 248.641.1255 Fax: 248.641.0270 kkozu@harnessip.com Download vCard",
+    "profile_emails": [
+      "kkozu@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/kiyoshi-kozu/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/kiyoshi-kozu/vcard/",
+      "sha256": "9bfd0888efb04765e7c2926f2edce163973f29d95b245d9fd4df479c4283727b",
+      "bytes": 253282,
+      "path": "harnessip_ci/raw/045-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Kiyoshi Kozu"
+    ],
+    "vcard_n": [
+      "Kozu;Kiyoshi;;;"
+    ],
+    "vcard_email": [
+      "kkozu@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Kisuk Lee",
+    "profile_url": "https://www.harnessip.com/people/kisuk-lee/",
+    "id": "relatedattorney-3878",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/kisuk-lee/",
+      "sha256": "f6edecfd45fde09e6540c1c56809021fa773f1880e64abc23566959637e00376",
+      "bytes": 72400,
+      "path": "harnessip_ci/raw/046-profile.html"
+    },
+    "profile_name": "Kisuk Lee",
+    "profile_address_text": "Direct: 314.446.7670 Fax: 314.726.7501 klee@harnessip.com Download vCard",
+    "profile_emails": [
+      "klee@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/kisuk-lee/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/kisuk-lee/vcard/",
+      "sha256": "2770202e8242d521812471526bdce9fc7508c03113d480d8d47b9226ef7a9a53",
+      "bytes": 66902,
+      "path": "harnessip_ci/raw/046-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Kisuk Lee"
+    ],
+    "vcard_n": [
+      "Lee;Kisuk;;;"
+    ],
+    "vcard_email": [
+      "klee@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Matthew Lestina",
+    "profile_url": "https://www.harnessip.com/people/matthew-lestina/",
+    "id": "relatedattorney-18011",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/matthew-lestina/",
+      "sha256": "a29f22a85ec2719d7bc304a70a84d4d08235d77162ad4049010b9c127fee714b",
+      "bytes": 66580,
+      "path": "harnessip_ci/raw/047-profile.html"
+    },
+    "profile_name": "Matthew Lestina",
+    "profile_address_text": "Direct: 703.668.8039 mlestina@harnessip.com Download vCard",
+    "profile_emails": [
+      "mlestina@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/matthew-lestina/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/matthew-lestina/vcard/",
+      "sha256": "850a8577bc6ab508b1b64ed6f2a344ab7857289316085ca1fa95025737bbc652",
+      "bytes": 623176,
+      "path": "harnessip_ci/raw/047-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Matthew Lestina"
+    ],
+    "vcard_n": [
+      "Lestina;Matthew;;;"
+    ],
+    "vcard_email": [
+      "mlestina@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "Evan F. Liebovitz",
+    "profile_url": "https://www.harnessip.com/people/evan-f-liebovitz/",
+    "id": "relatedattorney-9977",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/evan-f-liebovitz/",
+      "sha256": "b81ec40e8a75edd353018eae2e4398104fe4898fa8e83ad7bcfd6e5582c55890",
+      "bytes": 65341,
+      "path": "harnessip_ci/raw/048-profile.html"
+    },
+    "profile_name": "Evan F. Liebovitz",
+    "profile_address_text": "Direct: 703.668.8010 Fax: 703.668.8200 eliebovitz@harnessip.com Download vCard",
+    "profile_emails": [
+      "eliebovitz@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/evan-f-liebovitz/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/evan-f-liebovitz/vcard/",
+      "sha256": "ab4694ec864a1a4d3be849aab4f83d97afb454d0b0c5b07460c8621810852269",
+      "bytes": 243662,
+      "path": "harnessip_ci/raw/048-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Evan F. Liebovitz"
+    ],
+    "vcard_n": [
+      "Liebovitz;Evan;F.;;"
+    ],
+    "vcard_email": [
+      "eliebovitz@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Jeffrey Lin",
+    "profile_url": "https://www.harnessip.com/people/jeffrey-lin/",
+    "id": "relatedattorney-15725",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/jeffrey-lin/",
+      "sha256": "37df6844d92e07eee319f333748358e89a29dde7f76828adf71e3a075d207ece",
+      "bytes": 67269,
+      "path": "harnessip_ci/raw/049-profile.html"
+    },
+    "profile_name": "Jeffrey Lin",
+    "profile_address_text": "Direct: 314.446.7662 jlin@harnessip.com Download vCard",
+    "profile_emails": [
+      "jlin@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/jeffrey-lin/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/jeffrey-lin/vcard/",
+      "sha256": "880cd1ebbcb4fba9853cb0815c9a448f9a49c927d81bf54943e82b6d7643c365",
+      "bytes": 75870,
+      "path": "harnessip_ci/raw/049-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Jeffrey Lin"
+    ],
+    "vcard_n": [
+      "Lin;Jeffrey;;;"
+    ],
+    "vcard_email": [
+      "jlin@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "J. Bradley (Brad) Luchsinger",
+    "profile_url": "https://www.harnessip.com/people/j-bradley-brad-luchsinger/",
+    "id": "relatedattorney-3881",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/j-bradley-brad-luchsinger/",
+      "sha256": "3ecc12d082a0d7bdfe46b55fd1d15fdec696bd2f344498c385501569c23c8523",
+      "bytes": 72227,
+      "path": "harnessip_ci/raw/050-profile.html"
+    },
+    "profile_name": "J. Bradley (Brad) Luchsinger",
+    "profile_address_text": "Direct: 248.641.1281 Fax: 248.641.0270 bluchsinger@harnessip.com Download vCard",
+    "profile_emails": [
+      "bluchsinger@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/j-bradley-brad-luchsinger/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/j-bradley-brad-luchsinger/vcard/",
+      "sha256": "34a893dd49b4b71594d92731ccd332f10c6b40728ca6aa44e0da01d1cefcfd5d",
+      "bytes": 606858,
+      "path": "harnessip_ci/raw/050-vcard.vcf"
+    },
+    "vcard_fn": [
+      "J. Bradley (Brad) Luchsinger"
+    ],
+    "vcard_n": [
+      "Luchsinger;J.;Bradley;;"
+    ],
+    "vcard_email": [
+      "bluchsinger@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Timothy D. MacIntyre",
+    "profile_url": "https://www.harnessip.com/people/timothy-d-macintyre/",
+    "id": "relatedattorney-3882",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/timothy-d-macintyre/",
+      "sha256": "dbcaa3ba9b221ee0b467a61fb3cc91fb0698cb758501872141fb49e5d75edae4",
+      "bytes": 66213,
+      "path": "harnessip_ci/raw/051-profile.html"
+    },
+    "profile_name": "Timothy D. MacIntyre",
+    "profile_address_text": "Direct: 248.641.1230 Fax: 248.641.0270 tdmacintyre@harnessip.com Download vCard",
+    "profile_emails": [
+      "tdmacintyre@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/timothy-d-macintyre/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/timothy-d-macintyre/vcard/",
+      "sha256": "3622fe89f439b11d4772c862224eb30cdd1f45d92ea5b061647c8e1112769ce5",
+      "bytes": 788861,
+      "path": "harnessip_ci/raw/051-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Timothy D. MacIntyre"
+    ],
+    "vcard_n": [
+      "MacIntyre;Timothy;D.;;"
+    ],
+    "vcard_email": [
+      "tdmacintyre@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Michael Malinzak",
+    "profile_url": "https://www.harnessip.com/people/michael-malinzak/",
+    "id": "relatedattorney-3883",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/michael-malinzak/",
+      "sha256": "dde12e15515e2817d393663f15948419f1096ae48d384c2a8858c31d68dacfe6",
+      "bytes": 70181,
+      "path": "harnessip_ci/raw/052-profile.html"
+    },
+    "profile_name": "Michael Malinzak",
+    "profile_address_text": "Direct: 248.641.1273 Fax: 248.641.0270 mmalinzak@harnessip.com Download vCard",
+    "profile_emails": [
+      "mmalinzak@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/michael-malinzak/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/michael-malinzak/vcard/",
+      "sha256": "56aa7705f59b94df0ebe83999ee4fcd087daee7203ef24e387d759e8bedfecc5",
+      "bytes": 183313,
+      "path": "harnessip_ci/raw/052-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Michael Malinzak"
+    ],
+    "vcard_n": [
+      "Malinzak;Michael;;;"
+    ],
+    "vcard_email": [
+      "mmalinzak@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Timothy J. Martin",
+    "profile_url": "https://www.harnessip.com/people/timothy-j-martin/",
+    "id": "relatedattorney-3885",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/timothy-j-martin/",
+      "sha256": "df52bb46c22cfbd22c565b864404894c4ac0c6111ec78e64e8af9d40c60775f4",
+      "bytes": 65396,
+      "path": "harnessip_ci/raw/053-profile.html"
+    },
+    "profile_name": "Timothy J. Martin",
+    "profile_address_text": "Direct: 248.341.1302 Fax: 248.641.0270 tmartin@harnessip.com Download vCard",
+    "profile_emails": [
+      "tmartin@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/timothy-j-martin/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/timothy-j-martin/vcard/",
+      "sha256": "fd4185b03c62dc0a740ed55a0606d5ded7d490afb9c12ce50ccb2643c0613c2e",
+      "bytes": 173452,
+      "path": "harnessip_ci/raw/053-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Timothy J. Martin"
+    ],
+    "vcard_n": [
+      "Martin;Timothy;J.;;"
+    ],
+    "vcard_email": [
+      "tmartin@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Ryan W. Massey",
+    "profile_url": "https://www.harnessip.com/people/ryan-w-massey/",
+    "id": "relatedattorney-3886",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/ryan-w-massey/",
+      "sha256": "df1d0b1db9661f904acc6333cd1dc60090228dc20f5847fdd3458882fc52b583",
+      "bytes": 65308,
+      "path": "harnessip_ci/raw/054-profile.html"
+    },
+    "profile_name": "Ryan W. Massey",
+    "profile_address_text": "Direct: 248.641.1258 Fax: 248.641.0270 rwmassey@harnessip.com Download vCard",
+    "profile_emails": [
+      "rwmassey@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/ryan-w-massey/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/ryan-w-massey/vcard/",
+      "sha256": "d628ee32e4044ede794a8dc0dd98d3a3212e388c730dd46289f5221c253a5aef",
+      "bytes": 87126,
+      "path": "harnessip_ci/raw/054-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Ryan W. Massey"
+    ],
+    "vcard_n": [
+      "Massey;Ryan;W.;;"
+    ],
+    "vcard_email": [
+      "rwmassey@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Greg W. Meyer",
+    "profile_url": "https://www.harnessip.com/people/greg-w-meyer/",
+    "id": "relatedattorney-3887",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/greg-w-meyer/",
+      "sha256": "2e8e6a76b2eff2b8f6aa3774755b3652e05e588bf0822622a98776ffb3bf4dbb",
+      "bytes": 65524,
+      "path": "harnessip_ci/raw/055-profile.html"
+    },
+    "profile_name": "Greg W. Meyer",
+    "profile_address_text": "Direct: 314.446.7690 Fax: 314.726.7501 gmeyer@harnessip.com Download vCard",
+    "profile_emails": [
+      "gmeyer@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/greg-w-meyer/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/greg-w-meyer/vcard/",
+      "sha256": "cb4513ad6cdf432937654b131addd303c1431c4ef73c186ec5952ee4ba415c74",
+      "bytes": 24563,
+      "path": "harnessip_ci/raw/055-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Greg W. Meyer"
+    ],
+    "vcard_n": [
+      "Meyer;Greg;W.;;"
+    ],
+    "vcard_email": [
+      "gmeyer@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Kevin G. Mierzwa",
+    "profile_url": "https://www.harnessip.com/people/kevin-g-mierzwa/",
+    "id": "relatedattorney-3888",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/kevin-g-mierzwa/",
+      "sha256": "2d42599ada58344ca47095f47983393763481f72e5ae5e90ba06c0d8ce49beea",
+      "bytes": 68502,
+      "path": "harnessip_ci/raw/056-profile.html"
+    },
+    "profile_name": "Kevin G. Mierzwa",
+    "profile_address_text": "Direct: 248.641.1212 Fax: 248.641.0270 kmierzwa@harnessip.com Download vCard",
+    "profile_emails": [
+      "kmierzwa@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/kevin-g-mierzwa/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/kevin-g-mierzwa/vcard/",
+      "sha256": "6c1ebb697086ad61c4f1d4fb762418fcd9839e9ab66b362c43664b566df63083",
+      "bytes": 788909,
+      "path": "harnessip_ci/raw/056-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Kevin G. Mierzwa"
+    ],
+    "vcard_n": [
+      "Mierzwa;Kevin;G.;;"
+    ],
+    "vcard_email": [
+      "kmierzwa@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Chris K. Miller",
+    "profile_url": "https://www.harnessip.com/people/chris-k-miller/",
+    "id": "relatedattorney-3890",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/chris-k-miller/",
+      "sha256": "5acd97f7de7e7233d25a338b8d3931316b5aab5cb779c6f3e011c7677628bd22",
+      "bytes": 72071,
+      "path": "harnessip_ci/raw/057-profile.html"
+    },
+    "profile_name": "Chris K. Miller",
+    "profile_address_text": "Direct: 469.777.5412 Fax: 469.777.5401 ckmiller@harnessip.com Download vCard",
+    "profile_emails": [
+      "ckmiller@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/chris-k-miller/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/chris-k-miller/vcard/",
+      "sha256": "cc3ba27e009b0b0b743149bc41e5826c2f7eddedbea2910c87f41bb5af4100c3",
+      "bytes": 165021,
+      "path": "harnessip_ci/raw/057-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Chris K. Miller"
+    ],
+    "vcard_n": [
+      "Miller;Chris;K,;;"
+    ],
+    "vcard_email": [
+      "ckmiller@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "April M. Minarik",
+    "profile_url": "https://www.harnessip.com/people/april-m-minarik/",
+    "id": "relatedattorney-14298",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/april-m-minarik/",
+      "sha256": "5109438de965fb2311d8b2e61320e565a17d72dc7f713f283b03212eb0d4c37f",
+      "bytes": 68725,
+      "path": "harnessip_ci/raw/058-profile.html"
+    },
+    "profile_name": "April M. Minarik",
+    "profile_address_text": "Direct: 248.341.1314 aminarik@harnessip.com Download vCard",
+    "profile_emails": [
+      "aminarik@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/april-m-minarik/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/april-m-minarik/vcard/",
+      "sha256": "e3a1ec96a7a14847ee5c134fbc7103f60e085be90eb4ca723cd24552c0fa3a37",
+      "bytes": 840893,
+      "path": "harnessip_ci/raw/058-vcard.vcf"
+    },
+    "vcard_fn": [
+      "April M. Minarik"
+    ],
+    "vcard_n": [
+      "Minarik;April;M.;;"
+    ],
+    "vcard_email": [
+      "aminarik@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "Stephen T. Olson",
+    "profile_url": "https://www.harnessip.com/people/stephen-t-olson/",
+    "id": "relatedattorney-3770",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/stephen-t-olson/",
+      "sha256": "1f2a8e702dcb947830d4cdc2e9acf26164c5c0ae0a744b35a61bc794e58e28f8",
+      "bytes": 67501,
+      "path": "harnessip_ci/raw/059-profile.html"
+    },
+    "profile_name": "Stephen T. Olson",
+    "profile_address_text": "Direct: 248.641.1267 Fax: 248.641.0270 solson@harnessip.com Download vCard",
+    "profile_emails": [
+      "solson@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/stephen-t-olson/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/stephen-t-olson/vcard/",
+      "sha256": "f6af58bf79cfb20ea477469db39f69bd5de86d16421a6b5df8961530367a780b",
+      "bytes": 730629,
+      "path": "harnessip_ci/raw/059-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Stephen T. Olson"
+    ],
+    "vcard_n": [
+      "Olson;Stephen;T.;;"
+    ],
+    "vcard_email": [
+      "solson@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "Kanako Onishi",
+    "profile_url": "https://www.harnessip.com/people/kanako-onishi/",
+    "id": "relatedattorney-15793",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/kanako-onishi/",
+      "sha256": "8d12631929ac7d03687108bdd3c46e26060b233665120764baac6e6c88553b40",
+      "bytes": 66092,
+      "path": "harnessip_ci/raw/060-profile.html"
+    },
+    "profile_name": "Kanako Onishi",
+    "profile_address_text": "Direct: 248.641.1232 konishi@harnessip.com Download vCard",
+    "profile_emails": [
+      "konishi@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/kanako-onishi/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/kanako-onishi/vcard/",
+      "sha256": "33bf92cf61c61c9b250938e13183d45a5e647c3ac0d8f9f60ea0261f93151868",
+      "bytes": 928672,
+      "path": "harnessip_ci/raw/060-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Kanako Onishi"
+    ],
+    "vcard_n": [
+      "Onishi;Kanako;;;"
+    ],
+    "vcard_email": [
+      "konishi@harnessip.com"
+    ],
+    "vcard_title": [
+      "Patent Agent (Limited Recognition)"
+    ]
+  },
+  {
+    "directory_name": "Douglas W. Owens",
+    "profile_url": "https://www.harnessip.com/people/douglas-w-owens/",
+    "id": "relatedattorney-18094",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/douglas-w-owens/",
+      "sha256": "6898ee09996360c8634aefabc94df1c8ac053df3120654cf4fa31f297021c5d5",
+      "bytes": 65382,
+      "path": "harnessip_ci/raw/061-profile.html"
+    },
+    "profile_name": "Douglas W. Owens",
+    "profile_address_text": "Direct: 703.668.8011 dowens@harnessip.com Download vCard",
+    "profile_emails": [
+      "dowens@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/douglas-w-owens/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/douglas-w-owens/vcard/",
+      "sha256": "f2929b41baf823b5eb4a466a8744507324182c5ae2441fc83b4f458f5882d051",
+      "bytes": 828376,
+      "path": "harnessip_ci/raw/061-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Douglas W. Owens"
+    ],
+    "vcard_n": [
+      "Owens;Douglas ;W.;;"
+    ],
+    "vcard_email": [
+      "dowens@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate Attorney"
+    ]
+  },
+  {
+    "directory_name": "Brian G. Panka",
+    "profile_url": "https://www.harnessip.com/people/brian-g-panka/",
+    "id": "relatedattorney-3897",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/brian-g-panka/",
+      "sha256": "a8df1dba734139f3afcbffac30cccf8db5e948bf1e0ed57906cb2ac01b7ff8bc",
+      "bytes": 65958,
+      "path": "harnessip_ci/raw/062-profile.html"
+    },
+    "profile_name": "Brian G. Panka",
+    "profile_address_text": "Direct: 314.446.7636 Fax: 314.726.7501 bpanka@harnessip.com Download vCard",
+    "profile_emails": [
+      "bpanka@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/brian-g-panka/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/brian-g-panka/vcard/",
+      "sha256": "4240dfa6e1d1b0f2f627bfc3f54c53f156f3a1dfcc202d19c315c2fdd6e12478",
+      "bytes": 160089,
+      "path": "harnessip_ci/raw/062-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Brian G. Panka"
+    ],
+    "vcard_n": [
+      "Panka;Brian;G.;;"
+    ],
+    "vcard_email": [
+      "bpanka@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Ameya Purohit",
+    "profile_url": "https://www.harnessip.com/people/ameya-purohit/",
+    "id": "relatedattorney-15471",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/ameya-purohit/",
+      "sha256": "9bd47b0615b9d9722a4530374bc9348775bf5f375c5c7009a61cb729ee1f5c06",
+      "bytes": 66388,
+      "path": "harnessip_ci/raw/063-profile.html"
+    },
+    "profile_name": "Ameya Purohit",
+    "profile_address_text": "Direct: 703.668.8028 apurohit@harnessip.com Download vCard",
+    "profile_emails": [
+      "apurohit@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/ameya-purohit/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/ameya-purohit/vcard/",
+      "sha256": "bc2e425930c1838be0a0e53aaf9246432cd0152801c9095d9f1c7b0d2e4bf4e3",
+      "bytes": 527541,
+      "path": "harnessip_ci/raw/063-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Ameya Purohit"
+    ],
+    "vcard_n": [
+      "Purohit;Ameya;;;"
+    ],
+    "vcard_email": [
+      "apurohit@harnessip.com"
+    ],
+    "vcard_title": [
+      "Patent Agent (Limited Recognition)"
+    ]
+  },
+  {
+    "directory_name": "Leanne M. Rakers",
+    "profile_url": "https://www.harnessip.com/people/leanne-m-rakers/",
+    "id": "relatedattorney-2984",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/leanne-m-rakers/",
+      "sha256": "5607a7b9b97982c54d7f9ba7763ca8f92cfe07cd2db017f2b37e5294d5480333",
+      "bytes": 72393,
+      "path": "harnessip_ci/raw/064-profile.html"
+    },
+    "profile_name": "Leanne M. Rakers",
+    "profile_address_text": "Direct: 314.726.7514 Fax: 314.726.7501 lrakers@harnessip.com Download vCard",
+    "profile_emails": [
+      "lrakers@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/leanne-m-rakers/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/leanne-m-rakers/vcard/",
+      "sha256": "6454c2b8386ac4ba57a63e16eae399f4384db74d5b8f0de96a7ea0a6a3ac7630",
+      "bytes": 206712,
+      "path": "harnessip_ci/raw/064-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Leanne M. Rakers"
+    ],
+    "vcard_n": [
+      "Rakers;Leanne;M.;;"
+    ],
+    "vcard_email": [
+      "lrakers@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Douglas A. Robinson",
+    "profile_url": "https://www.harnessip.com/people/douglas-a-robinson/",
+    "id": "relatedattorney-3802",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/douglas-a-robinson/",
+      "sha256": "19f95f1c230161b340ad42188bb3dd76a6e28837fcbdb224251d7dede75d3207",
+      "bytes": 80177,
+      "path": "harnessip_ci/raw/065-profile.html"
+    },
+    "profile_name": "Douglas A. Robinson",
+    "profile_address_text": "Direct: 314.446.7683 Fax: 314.726.7501 drobinson@harnessip.com Download vCard",
+    "profile_emails": [
+      "drobinson@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/douglas-a-robinson/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/douglas-a-robinson/vcard/",
+      "sha256": "13227872bc7928a69293889c8ad271f83421ab08238e6b456ad50e329e435cc9",
+      "bytes": 198851,
+      "path": "harnessip_ci/raw/065-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Douglas A. Robinson"
+    ],
+    "vcard_n": [
+      "Robinson;Douglas;A.;;"
+    ],
+    "vcard_email": [
+      "drobinson@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Jessica S. Sachs",
+    "profile_url": "https://www.harnessip.com/people/jessica-s-sachs/",
+    "id": "relatedattorney-3899",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/jessica-s-sachs/",
+      "sha256": "909bde93d8f4f1e3203736cf3cdf469deb17b91cb085b8e0791f4ff5d84f59b7",
+      "bytes": 66666,
+      "path": "harnessip_ci/raw/066-profile.html"
+    },
+    "profile_name": "Jessica S. Sachs",
+    "profile_address_text": "Direct: 248.641.1292 Fax: 248.641.0270 jsachs@harnessip.com Download vCard",
+    "profile_emails": [
+      "jsachs@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/jessica-s-sachs/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/jessica-s-sachs/vcard/",
+      "sha256": "f81bcebc8ee510ddf530fcb7a08d10d9307bd1e6b17d69479a31ff8164a1a3c1",
+      "bytes": 242836,
+      "path": "harnessip_ci/raw/066-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Jessica S. Sachs"
+    ],
+    "vcard_n": [
+      "Sachs;Jessica;S.;;"
+    ],
+    "vcard_email": [
+      "jsachs@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Joel R. Samuels",
+    "profile_url": "https://www.harnessip.com/people/joel-r-samuels/",
+    "id": "relatedattorney-3900",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/joel-r-samuels/",
+      "sha256": "c8b8f3cf1c7c8444c2006e484fd2c22125af8f095fcd97a0b325574d03495a3b",
+      "bytes": 72428,
+      "path": "harnessip_ci/raw/067-profile.html"
+    },
+    "profile_name": "Joel R. Samuels",
+    "profile_address_text": "Direct: 314.726.7509 Fax: 314.726.7501 jsamuels@harnessip.com Download vCard",
+    "profile_emails": [
+      "jsamuels@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/joel-r-samuels/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/joel-r-samuels/vcard/",
+      "sha256": "96701707da7184abbad5e2b1018821be196f68429465ea1e06a2f339a5473d6b",
+      "bytes": 85544,
+      "path": "harnessip_ci/raw/067-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Joel R. Samuels"
+    ],
+    "vcard_n": [
+      "Samuels;Joel;R.;;"
+    ],
+    "vcard_email": [
+      "jsamuels@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "G. Gregory Schivley",
+    "profile_url": "https://www.harnessip.com/people/g-gregory-schivley/",
+    "id": "relatedattorney-3903",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/g-gregory-schivley/",
+      "sha256": "30c590438e6888ceb20837c58b6fa135432d3df72ee5bc03426189085ee8e70f",
+      "bytes": 68421,
+      "path": "harnessip_ci/raw/068-profile.html"
+    },
+    "profile_name": "G. Gregory Schivley",
+    "profile_address_text": "Direct: 248.641.1215 Fax: 248.641.0270 schivley@harnessip.com Download vCard",
+    "profile_emails": [
+      "schivley@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/g-gregory-schivley/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/g-gregory-schivley/vcard/",
+      "sha256": "d42706ef2ac2af12b6f1e0260e360d8d06a5961b179d5f903e738fe7db9e5565",
+      "bytes": 166907,
+      "path": "harnessip_ci/raw/068-vcard.vcf"
+    },
+    "vcard_fn": [
+      "G. Gregory Schivley"
+    ],
+    "vcard_n": [
+      "Schivley;G.;Gregory;;"
+    ],
+    "vcard_email": [
+      "schivley@harnessip.com"
+    ],
+    "vcard_title": [
+      "Senior Counsel"
+    ]
+  },
+  {
+    "directory_name": "Brent G. Seitz",
+    "profile_url": "https://www.harnessip.com/people/brent-g-seitz/",
+    "id": "relatedattorney-3905",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/brent-g-seitz/",
+      "sha256": "e75ef3915ede04fe718967fd893a4c70cae53a34983e9faeb0c4c28aec15eb57",
+      "bytes": 77446,
+      "path": "harnessip_ci/raw/069-profile.html"
+    },
+    "profile_name": "Brent G. Seitz",
+    "profile_address_text": "Direct: 248.641.1262 Fax: 248.641.0270 bseitz@harnessip.com Download vCard",
+    "profile_emails": [
+      "bseitz@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/brent-g-seitz/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/brent-g-seitz/vcard/",
+      "sha256": "2df142cf766af6d8498430a180d8709e6f9ecc94377c7d539759e3e3973cc91a",
+      "bytes": 661858,
+      "path": "harnessip_ci/raw/069-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Brent G. Seitz"
+    ],
+    "vcard_n": [
+      "Seitz;Brent;G.;;"
+    ],
+    "vcard_email": [
+      "bseitz@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Edward S. Shapiro",
+    "profile_url": "https://www.harnessip.com/people/edward-s-shapiro/",
+    "id": "relatedattorney-18414",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/edward-s-shapiro/",
+      "sha256": "a9d677453983f39e605c3a4c9ae025d46dec32786ed3a292bf1e8008ce348a72",
+      "bytes": 67015,
+      "path": "harnessip_ci/raw/070-profile.html"
+    },
+    "profile_name": "Edward S. Shapiro",
+    "profile_address_text": "Download vCard",
+    "profile_emails": [],
+    "vcard_url": [
+      "https://www.harnessip.com/people/edward-s-shapiro/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/edward-s-shapiro/vcard/",
+      "sha256": "89f1fdd4551d52548c722763972c435cfda0c4669478045659d844c5cc6915bb",
+      "bytes": 227807,
+      "path": "harnessip_ci/raw/070-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Edward S. Shapiro"
+    ],
+    "vcard_n": [
+      "Shapiro;Edward;S.;;"
+    ],
+    "vcard_email": [],
+    "vcard_title": [
+      "Technical Specialist"
+    ]
+  },
+  {
+    "directory_name": "Colleen N. Shovlin",
+    "profile_url": "https://www.harnessip.com/people/colleen-n-shovlin/",
+    "id": "relatedattorney-13744",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/colleen-n-shovlin/",
+      "sha256": "81a72856e682f3abb2382754315029a709e932a85e5aec306a452b4803f4ee0c",
+      "bytes": 69955,
+      "path": "harnessip_ci/raw/071-profile.html"
+    },
+    "profile_name": "Colleen N. Shovlin",
+    "profile_address_text": "Direct: 248.641.1203 Fax: 248.641.0270 cshovlin@harnessip.com Download vCard",
+    "profile_emails": [
+      "cshovlin@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/colleen-n-shovlin/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/colleen-n-shovlin/vcard/",
+      "sha256": "177bad4a84ce678afb61016bfc4d3aaa080e96491f17657e9d3fd45987cc95a1",
+      "bytes": 207070,
+      "path": "harnessip_ci/raw/071-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Colleen N. Shovlin"
+    ],
+    "vcard_n": [
+      "Shovlin;Colleen;N.;;"
+    ],
+    "vcard_email": [
+      "cshovlin@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "Robert M. Siminski",
+    "profile_url": "https://www.harnessip.com/people/robert-m-siminski/",
+    "id": "relatedattorney-3767",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/robert-m-siminski/",
+      "sha256": "1ca5e8a72ea455809e6d5d0dddb2eca0669971cf772f285a250a5ea365f7d1f6",
+      "bytes": 70977,
+      "path": "harnessip_ci/raw/072-profile.html"
+    },
+    "profile_name": "Robert M. Siminski",
+    "profile_address_text": "Direct: 248.641.1234 Fax: 248.641.0270 rsiminski@harnessip.com Download vCard",
+    "profile_emails": [
+      "rsiminski@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/robert-m-siminski/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/robert-m-siminski/vcard/",
+      "sha256": "723a618262c1486224f1154746c7693a6bdd135187fa43d2e621eb945fa65c4e",
+      "bytes": 247290,
+      "path": "harnessip_ci/raw/072-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Robert M. Siminski"
+    ],
+    "vcard_n": [
+      "Siminski;Robert;M.;;"
+    ],
+    "vcard_email": [
+      "rsiminski@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Corey E. Smith",
+    "profile_url": "https://www.harnessip.com/people/corey-e-smith/",
+    "id": "relatedattorney-3907",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/corey-e-smith/",
+      "sha256": "4ee2a63f1b7b7ec7bf8cc4bbdf9b267f6a16590201f303adf132081b436c39de",
+      "bytes": 66603,
+      "path": "harnessip_ci/raw/073-profile.html"
+    },
+    "profile_name": "Corey E. Smith",
+    "profile_address_text": "Direct: 703.668.8021 Fax: 703.668.8200 csmith@harnessip.com Download vCard",
+    "profile_emails": [
+      "csmith@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/corey-e-smith/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/corey-e-smith/vcard/",
+      "sha256": "6ceda5a1501362abaa379acd0081638b86b4990e2e858455cfb1f6cef45ab81f",
+      "bytes": 177693,
+      "path": "harnessip_ci/raw/073-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Corey E. Smith"
+    ],
+    "vcard_n": [
+      "Smith;Corey;E.;;"
+    ],
+    "vcard_email": [
+      "csmith@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "Mark A. Spinelli",
+    "profile_url": "https://www.harnessip.com/people/mark-a-spinelli/",
+    "id": "relatedattorney-6347",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/mark-a-spinelli/",
+      "sha256": "d7b5941531a8dac7a2152ed98c2e35d3c63f48c9d15dc91355e30179bbaca2fa",
+      "bytes": 67233,
+      "path": "harnessip_ci/raw/074-profile.html"
+    },
+    "profile_name": "Mark A. Spinelli",
+    "profile_address_text": "Direct: 703.668.8012 Fax: 703.668.8200 mspinelli@harnessip.com Download vCard",
+    "profile_emails": [
+      "mspinelli@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/mark-a-spinelli/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/mark-a-spinelli/vcard/",
+      "sha256": "b9ecb6701833cd80e495b593fc967cc4ae707e121dce96907beabd6047636937",
+      "bytes": 208164,
+      "path": "harnessip_ci/raw/074-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Mark A. Spinelli"
+    ],
+    "vcard_n": [
+      "Spinelli;Mark;A.;;"
+    ],
+    "vcard_email": [
+      "mspinelli@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate"
+    ]
+  },
+  {
+    "directory_name": "David L. Suter",
+    "profile_url": "https://www.harnessip.com/people/david-l-suter/",
+    "id": "relatedattorney-3783",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/david-l-suter/",
+      "sha256": "89792910155c198d1fe74420a99a5691c88d65af5cbc2ae564c244a6f58c5c22",
+      "bytes": 68189,
+      "path": "harnessip_ci/raw/075-profile.html"
+    },
+    "profile_name": "David L. Suter",
+    "profile_address_text": "Direct: 248.641.1241 Fax: 248.641.0270 dsuter@harnessip.com Download vCard",
+    "profile_emails": [
+      "dsuter@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/david-l-suter/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/david-l-suter/vcard/",
+      "sha256": "0f5e4df3c3ca49506783946a2ad594b357444cfc7487c1538d069f490b02db8d",
+      "bytes": 205654,
+      "path": "harnessip_ci/raw/075-vcard.vcf"
+    },
+    "vcard_fn": [
+      "David L. Suter"
+    ],
+    "vcard_n": [
+      "Suter;David;L.;;"
+    ],
+    "vcard_email": [
+      "dsuter@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "W.R. Duke Taylor",
+    "profile_url": "https://www.harnessip.com/people/w-r-duke-taylor/",
+    "id": "relatedattorney-3910",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/w-r-duke-taylor/",
+      "sha256": "911079921a0956f983741765b7537a4968c7c81e094b963b3dd49ab5aa212c8b",
+      "bytes": 64635,
+      "path": "harnessip_ci/raw/076-profile.html"
+    },
+    "profile_name": "W.R. Duke Taylor",
+    "profile_address_text": "Direct: 248.641.1217 Fax: 248.641.0270 wrtaylor@harnessip.com Download vCard",
+    "profile_emails": [
+      "wrtaylor@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/w-r-duke-taylor/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/w-r-duke-taylor/vcard/",
+      "sha256": "e8c05156cf54d638a94b42732418de01ca12adf0a04c3b2a46a62400a629cb13",
+      "bytes": 171498,
+      "path": "harnessip_ci/raw/076-vcard.vcf"
+    },
+    "vcard_fn": [
+      "W.R. Duke Taylor"
+    ],
+    "vcard_n": [
+      "Taylor;W.R.;Duke;;"
+    ],
+    "vcard_email": [
+      "wrtaylor@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Michael L. Taylor",
+    "profile_url": "https://www.harnessip.com/people/michael-l-taylor/",
+    "id": "relatedattorney-3911",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/michael-l-taylor/",
+      "sha256": "70653835c666d5d5d4765a746457033a072c887c9a5115b3265b3a121dce54ea",
+      "bytes": 68692,
+      "path": "harnessip_ci/raw/077-profile.html"
+    },
+    "profile_name": "Michael L. Taylor",
+    "profile_address_text": "Direct: 248.641.1289 Fax: 248.641.0270 mtaylor@harnessip.com Download vCard",
+    "profile_emails": [
+      "mtaylor@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/michael-l-taylor/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/michael-l-taylor/vcard/",
+      "sha256": "bc8a22c80f038f1f780cf2ba92a9f05533794f14be5a9c634f3850575e629535",
+      "bytes": 184824,
+      "path": "harnessip_ci/raw/077-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Michael L. Taylor"
+    ],
+    "vcard_n": [
+      "Taylor;Michael;L.;;"
+    ],
+    "vcard_email": [
+      "mtaylor@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Michael L. Teich",
+    "profile_url": "https://www.harnessip.com/people/michael-l-teich/",
+    "id": "relatedattorney-3912",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/michael-l-teich/",
+      "sha256": "108782fc7e7515407fa98de0fa050a99e5ed71ca5e42417afb44eff0c8d02fbd",
+      "bytes": 72030,
+      "path": "harnessip_ci/raw/078-profile.html"
+    },
+    "profile_name": "Michael L. Teich",
+    "profile_address_text": "Direct: 703.668.8048 Fax: 703.668.8200 mteich@harnessip.com Download vCard",
+    "profile_emails": [
+      "mteich@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/michael-l-teich/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/michael-l-teich/vcard/",
+      "sha256": "4772bd3858d4c72c9b8b0019e1d57b69044de4eef59db63c49bc20fa9d6d5c68",
+      "bytes": 23286,
+      "path": "harnessip_ci/raw/078-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Michael L. Teich"
+    ],
+    "vcard_n": [
+      "Teich;Michael;L.;;"
+    ],
+    "vcard_email": [
+      "mteich@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Michael J. Thomas",
+    "profile_url": "https://www.harnessip.com/people/michael-j-thomas/",
+    "id": "relatedattorney-4605",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/michael-j-thomas/",
+      "sha256": "3bf0f8b776d2c6cf61b41db555a84ddd44d826b714984053d0d15c1146a91b47",
+      "bytes": 70316,
+      "path": "harnessip_ci/raw/079-profile.html"
+    },
+    "profile_name": "Michael J. Thomas",
+    "profile_address_text": "Direct: 314.446.7640 Fax: 314.726.7501 mthomas@harnessip.com Download vCard",
+    "profile_emails": [
+      "mthomas@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/michael-j-thomas/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/michael-j-thomas/vcard/",
+      "sha256": "fb4d9cb1b940f033596ccd33d9d2a4eed7bad6edd04d6aa233aa2767c50e27c1",
+      "bytes": 659183,
+      "path": "harnessip_ci/raw/079-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Michael J. Thomas"
+    ],
+    "vcard_n": [
+      "Thomas;Michael;J.;;"
+    ],
+    "vcard_email": [
+      "mthomas@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "David Tucker",
+    "profile_url": "https://www.harnessip.com/people/david-j-tucker/",
+    "id": "relatedattorney-3913",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/david-j-tucker/",
+      "sha256": "8cbcd7bd2a6148da122bbb39cf2362c911e5c4049418ddf671cd9f11a46d5a91",
+      "bytes": 68974,
+      "path": "harnessip_ci/raw/080-profile.html"
+    },
+    "profile_name": "David Tucker",
+    "profile_address_text": "Direct: 314.446.7681 Fax: 314.726.7501 dtucker@harnessip.com Download vCard",
+    "profile_emails": [
+      "dtucker@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/david-j-tucker/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/david-j-tucker/vcard/",
+      "sha256": "ce15ffaeee96a55e44b717edb99c094c0beb19ff43dbfd6341aced5bb718f647",
+      "bytes": 74516,
+      "path": "harnessip_ci/raw/080-vcard.vcf"
+    },
+    "vcard_fn": [
+      "David Tucker"
+    ],
+    "vcard_n": [
+      "Tucker;David;J.;;"
+    ],
+    "vcard_email": [
+      "dtucker@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Jennifer R. Turchyn",
+    "profile_url": "https://www.harnessip.com/people/jennifer-r-turchyn/",
+    "id": "relatedattorney-6874",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/jennifer-r-turchyn/",
+      "sha256": "4756733df522f6e84785418093a4f9592bbfe12b6f85e4c3be769f279fb29581",
+      "bytes": 69253,
+      "path": "harnessip_ci/raw/081-profile.html"
+    },
+    "profile_name": "Jennifer R. Turchyn",
+    "profile_address_text": "Direct: 248.341.1377 Fax: 248.641.0270 jturchyn@harnessip.com Download vCard",
+    "profile_emails": [
+      "jturchyn@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/jennifer-r-turchyn/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/jennifer-r-turchyn/vcard/",
+      "sha256": "19cb74499a0e2c1450555e10628477c141cfadd0850138252b25f7c0d3157ea0",
+      "bytes": 230157,
+      "path": "harnessip_ci/raw/081-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Jennifer R. Turchyn"
+    ],
+    "vcard_n": [
+      "Turchyn;Jennifer;R.;;"
+    ],
+    "vcard_email": [
+      "jturchyn@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "David P. Utykanski",
+    "profile_url": "https://www.harnessip.com/people/david-p-utykanski/",
+    "id": "relatedattorney-3914",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/david-p-utykanski/",
+      "sha256": "deb6a0bd78c9a3fd677ec0d27e14a2cb72ea183f763fcd63f89d1f671a93f50c",
+      "bytes": 72107,
+      "path": "harnessip_ci/raw/082-profile.html"
+    },
+    "profile_name": "David P. Utykanski",
+    "profile_address_text": "Direct: 248.641.1225 Fax: 248.641.0270 dutykanski@harnessip.com Download vCard",
+    "profile_emails": [
+      "dutykanski@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/david-p-utykanski/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/david-p-utykanski/vcard/",
+      "sha256": "0b5a5a229d3c2a24bd4c723f0627e61557d08fb49a30e13b933d8a8e78da3bc4",
+      "bytes": 166360,
+      "path": "harnessip_ci/raw/082-vcard.vcf"
+    },
+    "vcard_fn": [
+      "David P. Utykanski"
+    ],
+    "vcard_n": [
+      "Utykanski;David;P.;;"
+    ],
+    "vcard_email": [
+      "dutykanski@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Nathan Vielmette",
+    "profile_url": "https://www.harnessip.com/people/nathan-vielmette/",
+    "id": "relatedattorney-17686",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/nathan-vielmette/",
+      "sha256": "63a991660940363d17623d4793252d961e42cf85e1a3f325fe0b195db7b953aa",
+      "bytes": 66675,
+      "path": "harnessip_ci/raw/083-profile.html"
+    },
+    "profile_name": "Nathan Vielmette",
+    "profile_address_text": "Direct: 703.668.8078 nvielmette@harnessip.com Download vCard",
+    "profile_emails": [
+      "nvielmette@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/nathan-vielmette/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/nathan-vielmette/vcard/",
+      "sha256": "6ceca8099571864c419d3371444595880b28d7a242cd01e40b460b0088679e1d",
+      "bytes": 656880,
+      "path": "harnessip_ci/raw/083-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Nathan Vielmette"
+    ],
+    "vcard_n": [
+      "Vielmette;Nathan;;;"
+    ],
+    "vcard_email": [
+      "nvielmette@harnessip.com"
+    ],
+    "vcard_title": [
+      "Associate Attorney"
+    ]
+  },
+  {
+    "directory_name": "Bryant E. Wade",
+    "profile_url": "https://www.harnessip.com/people/bryant-e-wade/",
+    "id": "relatedattorney-3916",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/bryant-e-wade/",
+      "sha256": "da7793e2af0e679ca226d5a54a63bfc8bb25954228d2242c4950a5e43fedb8a1",
+      "bytes": 68175,
+      "path": "harnessip_ci/raw/084-profile.html"
+    },
+    "profile_name": "Bryant E. Wade",
+    "profile_address_text": "Direct: 248.641.1263 Fax: 248.641.0270 bewade@harnessip.com Download vCard",
+    "profile_emails": [
+      "bewade@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/bryant-e-wade/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/bryant-e-wade/vcard/",
+      "sha256": "4a8c92602320f7f1b0340dc9bb9424c5522f672186c8427482f5d8241e71bc54",
+      "bytes": 568063,
+      "path": "harnessip_ci/raw/084-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Bryant E. Wade"
+    ],
+    "vcard_n": [
+      "Wade;Bryant;E.;;"
+    ],
+    "vcard_email": [
+      "bewade@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Donald G. Walker",
+    "profile_url": "https://www.harnessip.com/people/donald-g-walker/",
+    "id": "relatedattorney-3917",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/donald-g-walker/",
+      "sha256": "24a38b68104f6a805f536a246f8b2ff298ff2b1c111f7ee04a0c9dbfb568e99e",
+      "bytes": 66268,
+      "path": "harnessip_ci/raw/085-profile.html"
+    },
+    "profile_name": "Donald G. Walker",
+    "profile_address_text": "Direct: 248.641.1222 Fax: 248.641.0270 dgwalker@harnessip.com Download vCard",
+    "profile_emails": [
+      "dgwalker@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/donald-g-walker/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/donald-g-walker/vcard/",
+      "sha256": "6d2070ddbd16d13090c157ee83b2187cb13a20bfd0734df928da946cff64b9de",
+      "bytes": 196507,
+      "path": "harnessip_ci/raw/085-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Donald G. Walker"
+    ],
+    "vcard_n": [
+      "Walker;Donald;G.;;"
+    ],
+    "vcard_email": [
+      "dgwalker@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Joseph E. Walsh, Jr.",
+    "profile_url": "https://www.harnessip.com/people/joseph-e-walsh-jr/",
+    "id": "relatedattorney-3918",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/joseph-e-walsh-jr/",
+      "sha256": "19224802149d9f18ced98f3c7497a5bf42d793e85f3ad683649b73a5947f5321",
+      "bytes": 72499,
+      "path": "harnessip_ci/raw/086-profile.html"
+    },
+    "profile_name": "Joseph E. Walsh, Jr.",
+    "profile_address_text": "Direct: 314.726.7510 Fax: 314.726.7501 jwalsh@harnessip.com Download vCard",
+    "profile_emails": [
+      "jwalsh@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/joseph-e-walsh-jr/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/joseph-e-walsh-jr/vcard/",
+      "sha256": "8abefba0c6b1c2ebab03280591c532db04360d91362457692d7bd007bdce3f97",
+      "bytes": 742726,
+      "path": "harnessip_ci/raw/086-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Joseph E. Walsh, Jr."
+    ],
+    "vcard_n": [
+      "Walsh;Joseph;E.;;Jr."
+    ],
+    "vcard_email": [
+      "jwalsh@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Steven D. Wangerow",
+    "profile_url": "https://www.harnessip.com/people/steven-d-wangerow/",
+    "id": "relatedattorney-3919",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/steven-d-wangerow/",
+      "sha256": "f4d60839fa311b0df9e78116e414d15249757ab37ec61b7eb8a946e799114694",
+      "bytes": 65770,
+      "path": "harnessip_ci/raw/087-profile.html"
+    },
+    "profile_name": "Steven D. Wangerow",
+    "profile_address_text": "Direct: 248.341.1341 Fax: 248.641.0270 swangerow@harnessip.com Download vCard",
+    "profile_emails": [
+      "swangerow@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/steven-d-wangerow/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/steven-d-wangerow/vcard/",
+      "sha256": "28c655da0b6ed9695023bb2d3ce27b71aca5d4717bea23a5b3b0a0d455f64130",
+      "bytes": 186000,
+      "path": "harnessip_ci/raw/087-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Steven D. Wangerow"
+    ],
+    "vcard_n": [
+      "Wangerow;Steven;D.;;"
+    ],
+    "vcard_email": [
+      "swangerow@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Philip R. Warn",
+    "profile_url": "https://www.harnessip.com/people/philip-warn/",
+    "id": "relatedattorney-17671",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/philip-warn/",
+      "sha256": "6607e022224afd78160520d13f55f8a322646c6c6ef6417dfcbaf98ef4ffb229",
+      "bytes": 67348,
+      "path": "harnessip_ci/raw/088-profile.html"
+    },
+    "profile_name": "Philip R. Warn",
+    "profile_address_text": "Direct: 248.641.1226 prwarn@harnessip.com Download vCard",
+    "profile_emails": [
+      "prwarn@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/philip-warn/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/philip-warn/vcard/",
+      "sha256": "31a7989c2407ce541f1bee2ea4dc4d86091a57193bd6542511addf765b61d3b9",
+      "bytes": 769666,
+      "path": "harnessip_ci/raw/088-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Philip R. Warn"
+    ],
+    "vcard_n": [
+      "Warn;Philip;R.;;"
+    ],
+    "vcard_email": [
+      "prwarn@harnessip.com"
+    ],
+    "vcard_title": [
+      "Of Counsel"
+    ]
+  },
+  {
+    "directory_name": "Richard W. Warner",
+    "profile_url": "https://www.harnessip.com/people/richard-w-warner/",
+    "id": "relatedattorney-3920",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/richard-w-warner/",
+      "sha256": "24f69a376431cf6b9f50d702c8086ab659a14166e04bbef505d6a01313e96326",
+      "bytes": 73848,
+      "path": "harnessip_ci/raw/089-profile.html"
+    },
+    "profile_name": "Richard W. Warner",
+    "profile_address_text": "Direct: 248.641.1271 Fax: 248.641.0270 rwarner@harnessip.com Download vCard",
+    "profile_emails": [
+      "rwarner@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/richard-w-warner/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/richard-w-warner/vcard/",
+      "sha256": "6a8ab14cba4c87ebba2d76bc49e0c1581b21e79b63351148e440b4f339274824",
+      "bytes": 69692,
+      "path": "harnessip_ci/raw/089-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Richard W. Warner"
+    ],
+    "vcard_n": [
+      "Warner;Richard;W.;;"
+    ],
+    "vcard_email": [
+      "rwarner@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Andrew M. Waxman",
+    "profile_url": "https://www.harnessip.com/people/andrew-m-waxman/",
+    "id": "relatedattorney-3921",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/andrew-m-waxman/",
+      "sha256": "e8c28eb6b34e20fcd20abbd4185c8ce3daf07fa25fdbd1c7ff6fd693f03878ea",
+      "bytes": 66835,
+      "path": "harnessip_ci/raw/090-profile.html"
+    },
+    "profile_name": "Andrew M. Waxman",
+    "profile_address_text": "Direct: 703.668.8024 Fax: 703.668.8200 awaxman@harnessip.com Download vCard",
+    "profile_emails": [
+      "awaxman@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/andrew-m-waxman/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/andrew-m-waxman/vcard/",
+      "sha256": "e58d50e0c97ba77f273fbda67cc69ff5f34781a4e7dfbae25c4c84666c6f9018",
+      "bytes": 20150,
+      "path": "harnessip_ci/raw/090-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Andrew M. Waxman"
+    ],
+    "vcard_n": [
+      "Waxman;Andrew;M.;;"
+    ],
+    "vcard_email": [
+      "awaxman@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Andrew C. Wegman",
+    "profile_url": "https://www.harnessip.com/people/andrew-c-wegman/",
+    "id": "relatedattorney-14087",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/andrew-c-wegman/",
+      "sha256": "ab55322739dbf8785a5ea75c47b5d5d7477ce44c35937c4f2b30c90856a78fc0",
+      "bytes": 67871,
+      "path": "harnessip_ci/raw/091-profile.html"
+    },
+    "profile_name": "Andrew C. Wegman",
+    "profile_address_text": "Direct: 314.726.7507 Fax: 314.726.7501 awegman@harnessip.com Download vCard",
+    "profile_emails": [
+      "awegman@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/andrew-c-wegman/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/andrew-c-wegman/vcard/",
+      "sha256": "6988254d117a2d14a3a51ab8e36fb6143f79b7afcb60d17f02a8f6a643ae85e7",
+      "bytes": 83503,
+      "path": "harnessip_ci/raw/091-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Andrew C. Wegman"
+    ],
+    "vcard_n": [
+      "Wegman;Andrew;C.;;"
+    ],
+    "vcard_email": [
+      "awegman@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Bryan K. Wheelock",
+    "profile_url": "https://www.harnessip.com/people/bryan-k-wheelock/",
+    "id": "relatedattorney-3814",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/bryan-k-wheelock/",
+      "sha256": "da73015beedf9649d5b53c57c93c45b2fccbb67d87c4bab8a7a23621f2989cb9",
+      "bytes": 110335,
+      "path": "harnessip_ci/raw/092-profile.html"
+    },
+    "profile_name": "Bryan K. Wheelock",
+    "profile_address_text": "Direct: 314.726.7505 Fax: 314.726.7501 bwheelock@harnessip.com Download vCard",
+    "profile_emails": [
+      "bwheelock@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/bryan-k-wheelock/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/bryan-k-wheelock/vcard/",
+      "sha256": "e526153d509166e04b6cb12d2e1f7631198feaa0e6f85905778eb50d106b2167",
+      "bytes": 217635,
+      "path": "harnessip_ci/raw/092-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Bryan K. Wheelock"
+    ],
+    "vcard_n": [
+      "Wheelock;Bryan;K.;;"
+    ],
+    "vcard_email": [
+      "bwheelock@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "John M. White",
+    "profile_url": "https://www.harnessip.com/people/john-m-white/",
+    "id": "relatedattorney-13695",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/john-m-white/",
+      "sha256": "ab252fe7a418c39dbd6336c1b6d93e66f047e95b4301c480532fbb4f8e57f5a3",
+      "bytes": 77036,
+      "path": "harnessip_ci/raw/093-profile.html"
+    },
+    "profile_name": "John M. White",
+    "profile_address_text": "Direct: 703.668.8027 Fax: 703.668.8200 jwhite@harnessip.com Download vCard",
+    "profile_emails": [
+      "jwhite@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/john-m-white/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/john-m-white/vcard/",
+      "sha256": "21221dafdef30c03008e2f4f52b72387b053d8af8f9acae67d3d62544e5d33e9",
+      "bytes": 20244,
+      "path": "harnessip_ci/raw/093-vcard.vcf"
+    },
+    "vcard_fn": [
+      "John M. White"
+    ],
+    "vcard_n": [
+      "White;John;M.;;"
+    ],
+    "vcard_email": [
+      "jwhite@harnessip.com"
+    ],
+    "vcard_title": [
+      "Special Counsel"
+    ]
+  },
+  {
+    "directory_name": "Michael D. Wiggins",
+    "profile_url": "https://www.harnessip.com/people/michael-d-wiggins/",
+    "id": "relatedattorney-3379",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/michael-d-wiggins/",
+      "sha256": "956d2981629f2ccf727831bec731f2763bc4cdea7c870958837400ae248e58a6",
+      "bytes": 66768,
+      "path": "harnessip_ci/raw/094-profile.html"
+    },
+    "profile_name": "Michael D. Wiggins",
+    "profile_address_text": "Direct: 248.641.1211 Fax: 248.641.0270 mwiggins@harnessip.com Download vCard",
+    "profile_emails": [
+      "mwiggins@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/michael-d-wiggins/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/michael-d-wiggins/vcard/",
+      "sha256": "b60c9dcc0a16d83f149f0198b1d3afba22f23a7c0ab940474a7b1e955a103053",
+      "bytes": 196228,
+      "path": "harnessip_ci/raw/094-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Michael D. Wiggins"
+    ],
+    "vcard_n": [
+      "Wiggins;Michael;D.;;"
+    ],
+    "vcard_email": [
+      "mwiggins@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Jennifer M. Woodside Wojtala",
+    "profile_url": "https://www.harnessip.com/people/jennifer-m-woodside-wojtala/",
+    "id": "relatedattorney-3789",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/jennifer-m-woodside-wojtala/",
+      "sha256": "97eda0041355618b11b3477735c37564a2a15b05d7c6bb44192703ed21eb8917",
+      "bytes": 66409,
+      "path": "harnessip_ci/raw/095-profile.html"
+    },
+    "profile_name": "Jennifer M. Woodside Wojtala",
+    "profile_address_text": "Direct: 248.341.1366 Fax: 248.641.0270 jwoodside@harnessip.com Download vCard",
+    "profile_emails": [
+      "jwoodside@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/jennifer-m-woodside-wojtala/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/jennifer-m-woodside-wojtala/vcard/",
+      "sha256": "33834817b5ea1b71c69d445342710f40f1db3e15c742934399a930955ba34547",
+      "bytes": 227721,
+      "path": "harnessip_ci/raw/095-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Jennifer M. Woodside Wojtala"
+    ],
+    "vcard_n": [
+      "Woodside Wojtala;Jennifer;M.;;"
+    ],
+    "vcard_email": [
+      "jwoodside@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Robert D. Wulff",
+    "profile_url": "https://www.harnessip.com/people/robert-d-wulff/",
+    "id": "relatedattorney-18298",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/robert-d-wulff/",
+      "sha256": "97f62caeaf42a499d22299125b1961f871a4a949d208e156828985ffee7f2f67",
+      "bytes": 64059,
+      "path": "harnessip_ci/raw/096-profile.html"
+    },
+    "profile_name": "Robert D. Wulff",
+    "profile_address_text": "Direct: 314.726.7519 Download vCard",
+    "profile_emails": [],
+    "vcard_url": [
+      "https://www.harnessip.com/people/robert-d-wulff/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/robert-d-wulff/vcard/",
+      "sha256": "1cb32ca061b88ff45510134147afdbecaa6032cd901f64aa943012e01b3f1a13",
+      "bytes": 219700,
+      "path": "harnessip_ci/raw/096-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Robert D. Wulff"
+    ],
+    "vcard_n": [
+      "Wulff;Robert ;D.;;"
+    ],
+    "vcard_email": [],
+    "vcard_title": [
+      "Associate Attorney"
+    ]
+  },
+  {
+    "directory_name": "Scott E. Yackey",
+    "profile_url": "https://www.harnessip.com/people/scott-e-yackey/",
+    "id": "relatedattorney-9179",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/scott-e-yackey/",
+      "sha256": "56794b21def35aa80e7d5be316aaf683c90bd59933da2aaae6f6bf7dc2a0d1c9",
+      "bytes": 72764,
+      "path": "harnessip_ci/raw/097-profile.html"
+    },
+    "profile_name": "Scott E. Yackey",
+    "profile_address_text": "Direct: 469.777.5423 Fax: 469.777.5401 syackey@harnessip.com Download vCard",
+    "profile_emails": [
+      "syackey@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/scott-e-yackey/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/scott-e-yackey/vcard/",
+      "sha256": "b06e877b698532290d57042ec9af3d3319c30bcc5c1ea55092f6ea7b328134a2",
+      "bytes": 78270,
+      "path": "harnessip_ci/raw/097-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Scott E. Yackey"
+    ],
+    "vcard_n": [
+      "Yackey;Scott;E.;;"
+    ],
+    "vcard_email": [
+      "syackey@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  },
+  {
+    "directory_name": "Gary D. Yacura",
+    "profile_url": "https://www.harnessip.com/people/gary-d-yacura/",
+    "id": "relatedattorney-3923",
+    "profile_fetch": {
+      "url": "https://www.harnessip.com/people/gary-d-yacura/",
+      "sha256": "87443913f8ec65f3614aa352c840692b671873d956ec5ce010a2b20e543c4229",
+      "bytes": 66551,
+      "path": "harnessip_ci/raw/098-profile.html"
+    },
+    "profile_name": "Gary D. Yacura",
+    "profile_address_text": "Direct: 703.668.8000 Fax: 703.668.8200 gyacura@harnessip.com Download vCard",
+    "profile_emails": [
+      "gyacura@harnessip.com"
+    ],
+    "vcard_url": [
+      "https://www.harnessip.com/people/gary-d-yacura/"
+    ],
+    "vcard_fetch": {
+      "url": "https://www.harnessip.com/people/gary-d-yacura/vcard/",
+      "sha256": "d862f56f212caf1309860f4e5daddec4725179bfe57c36d715a23be8803692f5",
+      "bytes": 220510,
+      "path": "harnessip_ci/raw/098-vcard.vcf"
+    },
+    "vcard_fn": [
+      "Gary D. Yacura"
+    ],
+    "vcard_n": [
+      "Yacura;Gary;D.;;"
+    ],
+    "vcard_email": [
+      "gyacura@harnessip.com"
+    ],
+    "vcard_title": [
+      "Principal"
+    ]
+  }
+]

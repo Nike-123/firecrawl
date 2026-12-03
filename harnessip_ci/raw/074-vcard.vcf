@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Mark A. Spinelli
+N:Spinelli;Mark;A.;;
+ORG:Harness IP
+TITLE:Associate 
+EMAIL;TYPE=INTERNET:mspinelli@harnessip.com
+TEL;TYPE=WORK,VOICE:703.668.8012
+TEL;TYPE=WORK,FAX:703.668.8200
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/mark-a-spinelli/
+NOTE:Mark Spinelli is a Patent Agent focusing on Patent Law and International Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Alexandra M. Fuchs
+NICKNAME:Alex
+N:Fuchs;Alexandra;M.;;
+ORG:Harness IP
+TITLE:Associate
+EMAIL;TYPE=INTERNET:afuchs@harnessip.com
+TEL;TYPE=WORK,VOICE:469.777.5421
+TEL;TYPE=WORK,FAX:469.777.5401
+ADR;TYPE=WORK:;;2600 Network Boulevard 230;Frisco;TX;75034;
+LABEL;TYPE=WORK:2600 Network Boulevard\n230\nFrisco, TX 75034
+URL:https://www.harnessip.com/people/alexandra-m-fuchs/
+NOTE:Alex Fuchs is a Patent Attorney focusing on Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

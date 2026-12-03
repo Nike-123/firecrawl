@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Joel R. Samuels
+N:Samuels;Joel;R.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:jsamuels@harnessip.com
+TEL;TYPE=WORK,VOICE:314.726.7509
+TEL;TYPE=WORK,FAX:314.726.7501
+ADR;TYPE=WORK:;;7733 Forsyth Blvd.  2200;Clayton;MO;63105;
+LABEL;TYPE=WORK:7733 Forsyth Blvd. \n2200\nClayton, MO 63105
+URL:https://www.harnessip.com/people/joel-r-samuels/
+NOTE:Joel Samuels is an Intellectual Property Attorney focusing on IP Litigation.
+PHOTO:[embedded image omitted]
+END:VCARD

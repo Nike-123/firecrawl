@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jennifer M. Woodside Wojtala
+N:Woodside Wojtala;Jennifer;M.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:jwoodside@harnessip.com
+TEL;TYPE=WORK,VOICE:248.341.1366
+TEL;TYPE=WORK,FAX:248.641.0270
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/jennifer-m-woodside-wojtala/
+NOTE:Jennifer Woodside Wojtala is a Patent Attorney focusing on Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

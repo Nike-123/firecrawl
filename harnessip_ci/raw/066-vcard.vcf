@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jessica S. Sachs
+N:Sachs;Jessica;S.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:jsachs@harnessip.com
+TEL;TYPE=WORK,VOICE:248.641.1292
+TEL;TYPE=WORK,FAX:248.641.0270
+ADR;TYPE=WORK:;;100 Bloomfield Hills Parkway 200;Bloomfield Hills;MI;48304;
+LABEL;TYPE=WORK:100 Bloomfield Hills Parkway\n200\nBloomfield Hills, MI 48304
+URL:https://www.harnessip.com/people/jessica-s-sachs/
+NOTE:Jessica Sachs is an Intellectual Property Attorney focusing on Trademarks & Service Marks, Copyrights, and IP Litigation.
+PHOTO:[embedded image omitted]
+END:VCARD

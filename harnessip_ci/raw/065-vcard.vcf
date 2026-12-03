@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Douglas A. Robinson
+N:Robinson;Douglas;A.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:drobinson@harnessip.com
+TEL;TYPE=WORK,VOICE:314.446.7683
+TEL;TYPE=WORK,FAX:314.726.7501
+ADR;TYPE=WORK:;;7733 Forsyth Blvd.  2200;Clayton;MO;63105;
+LABEL;TYPE=WORK:7733 Forsyth Blvd. \n2200\nClayton, MO 63105
+URL:https://www.harnessip.com/people/douglas-a-robinson/
+NOTE:Doug Robinson is a Patent Attorney focusing on IP Litigation.
+PHOTO:[embedded image omitted]
+END:VCARD

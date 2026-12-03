@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:David Tucker
+NICKNAME:DJ
+N:Tucker;David;J.;;
+ORG:Harness IP
+TITLE:Principal
+EMAIL;TYPE=INTERNET:dtucker@harnessip.com
+TEL;TYPE=WORK,VOICE:314.446.7681
+TEL;TYPE=WORK,FAX:314.726.7501
+ADR;TYPE=WORK:;;7733 Forsyth Blvd.  2200;Clayton;MO;63105;
+LABEL;TYPE=WORK:7733 Forsyth Blvd. \n2200\nClayton, MO 63105
+URL:https://www.harnessip.com/people/david-j-tucker/
+NOTE:David Tucker is a Patent Attorney focusing on Patent Law, Trademarks & Service Marks, Copyrights, IP Litigation, IP Transactions, and International Patent Law.
+PHOTO:[embedded image omitted]
+END:VCARD

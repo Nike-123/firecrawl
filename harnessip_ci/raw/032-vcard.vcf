@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Hans Haglund
+N:Haglund;Hans;;;
+ORG:Harness IP
+TITLE:Managing Director - Business Development
+EMAIL;TYPE=INTERNET:hhaglund@harnessip.com
+TEL;TYPE=WORK,VOICE:703.688.8007
+ADR;TYPE=WORK:;;12950 Worldgate Drive 750;Herndon;VA;20170;
+LABEL;TYPE=WORK:12950 Worldgate Drive\n750\nHerndon, VA 20170
+URL:https://www.harnessip.com/people/hans-haglund/
+PHOTO:[embedded image omitted]
+END:VCARD

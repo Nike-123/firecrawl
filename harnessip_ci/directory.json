@@ -1,0 +1,500 @@
+{
+  "fetch": {
+    "url": "https://www.harnessip.com/people/",
+    "sha256": "6fac6020a79907ceb539dd4ae1b161d6882dcd9526826d3d3241005563f6b310",
+    "bytes": 273918,
+    "path": "harnessip_ci/raw/directory.html"
+  },
+  "cards": [
+    {
+      "directory_name": "Benjamin Alston",
+      "profile_url": "https://www.harnessip.com/people/benjamin-alston/",
+      "id": "relatedattorney-18419"
+    },
+    {
+      "directory_name": "Geoffrey D. Aurini",
+      "profile_url": "https://www.harnessip.com/people/geoffrey-d-aurini/",
+      "id": "relatedattorney-3834"
+    },
+    {
+      "directory_name": "Paul H. Baszner II",
+      "profile_url": "https://www.harnessip.com/people/paul-h-baszner/",
+      "id": "relatedattorney-7068"
+    },
+    {
+      "directory_name": "Caley Bennett",
+      "profile_url": "https://www.harnessip.com/people/caley-bennett/",
+      "id": "relatedattorney-15790"
+    },
+    {
+      "directory_name": "Jewell N. Briggs",
+      "profile_url": "https://www.harnessip.com/people/jewell-n-briggs/",
+      "id": "relatedattorney-6872"
+    },
+    {
+      "directory_name": "Nancy K. Britt",
+      "profile_url": "https://www.harnessip.com/people/nancy-k-britt/",
+      "id": "relatedattorney-3837"
+    },
+    {
+      "directory_name": "John R. Buser",
+      "profile_url": "https://www.harnessip.com/people/john-r-buser/",
+      "id": "relatedattorney-17526"
+    },
+    {
+      "directory_name": "John A. Castellano, III",
+      "profile_url": "https://www.harnessip.com/people/john-a-castellano-iii/",
+      "id": "relatedattorney-3840"
+    },
+    {
+      "directory_name": "Christopher M. Cauble",
+      "profile_url": "https://www.harnessip.com/people/christopher-m-cauble/",
+      "id": "relatedattorney-3841"
+    },
+    {
+      "directory_name": "Alex C. Chang",
+      "profile_url": "https://www.harnessip.com/people/alex-c-chang/",
+      "id": "relatedattorney-3842"
+    },
+    {
+      "directory_name": "Jeffrey J. Chapp",
+      "profile_url": "https://www.harnessip.com/people/jeffrey-j-chapp/",
+      "id": "relatedattorney-3843"
+    },
+    {
+      "directory_name": "R. Wade Cribbs",
+      "profile_url": "https://www.harnessip.com/people/r-wade-cribbs/",
+      "id": "relatedattorney-14413"
+    },
+    {
+      "directory_name": "Matthew L. Cutler",
+      "profile_url": "https://www.harnessip.com/people/matthew-l-cutler/",
+      "id": "relatedattorney-3805"
+    },
+    {
+      "directory_name": "Michael P. Doerr",
+      "profile_url": "https://www.harnessip.com/people/michael-p-doerr/",
+      "id": "relatedattorney-3847"
+    },
+    {
+      "directory_name": "Keith P. Driscoll",
+      "profile_url": "https://www.harnessip.com/people/keith-p-driscoll/",
+      "id": "relatedattorney-15235"
+    },
+    {
+      "directory_name": "Nicholas S. Drysdale",
+      "profile_url": "https://www.harnessip.com/people/nicholas-s-drysdale/",
+      "id": "relatedattorney-3848"
+    },
+    {
+      "directory_name": "Lisa M. DuRoss",
+      "profile_url": "https://www.harnessip.com/people/lisa-m-duross/",
+      "id": "relatedattorney-3849"
+    },
+    {
+      "directory_name": "Mark D. Elchuk",
+      "profile_url": "https://www.harnessip.com/people/mark-d-elchuk/",
+      "id": "relatedattorney-3850"
+    },
+    {
+      "directory_name": "Stanley M. Erjavac",
+      "profile_url": "https://www.harnessip.com/people/stanley-m-erjavac/",
+      "id": "relatedattorney-4240"
+    },
+    {
+      "directory_name": "Monte L. Falcoff",
+      "profile_url": "https://www.harnessip.com/people/monte-l-falcoff/",
+      "id": "relatedattorney-3852"
+    },
+    {
+      "directory_name": "Peter S. Firey",
+      "profile_url": "https://www.harnessip.com/people/peter-s-firey/",
+      "id": "relatedattorney-9967"
+    },
+    {
+      "directory_name": "John W. Fitzpatrick",
+      "profile_url": "https://www.harnessip.com/people/john-w-fitzpatrick/",
+      "id": "relatedattorney-3853"
+    },
+    {
+      "directory_name": "Jeremiah J. Foley",
+      "profile_url": "https://www.harnessip.com/people/jeremiah-j-foley/",
+      "id": "relatedattorney-13640"
+    },
+    {
+      "directory_name": "Glenn E. Forbis",
+      "profile_url": "https://www.harnessip.com/people/glenn-e-forbis/",
+      "id": "relatedattorney-3854"
+    },
+    {
+      "directory_name": "LeeAnn Ford",
+      "profile_url": "https://www.harnessip.com/people/leeann-ford/",
+      "id": "relatedattorney-17587"
+    },
+    {
+      "directory_name": "Charlie Franklin, Ph.D.",
+      "profile_url": "https://www.harnessip.com/people/charlie-franklin/",
+      "id": "relatedattorney-3856"
+    },
+    {
+      "directory_name": "Alexandra M. Fuchs",
+      "profile_url": "https://www.harnessip.com/people/alexandra-m-fuchs/",
+      "id": "relatedattorney-12591"
+    },
+    {
+      "directory_name": "Anthony G. Fussner",
+      "profile_url": "https://www.harnessip.com/people/anthony-g-fussner/",
+      "id": "relatedattorney-3859"
+    },
+    {
+      "directory_name": "Michael Gamble",
+      "profile_url": "https://www.harnessip.com/people/michael-gamble/",
+      "id": "relatedattorney-4041"
+    },
+    {
+      "directory_name": "Derek Garsee",
+      "profile_url": "https://www.harnessip.com/people/derek-garsee/",
+      "id": "relatedattorney-15904"
+    },
+    {
+      "directory_name": "Donald R Hageman",
+      "profile_url": "https://www.harnessip.com/people/donald-r-hageman/",
+      "id": "relatedattorney-17977"
+    },
+    {
+      "directory_name": "Hans Haglund",
+      "profile_url": "https://www.harnessip.com/people/hans-haglund/",
+      "id": "relatedattorney-15485"
+    },
+    {
+      "directory_name": "Jason A. Heist",
+      "profile_url": "https://www.harnessip.com/people/jason-a-heist/",
+      "id": "relatedattorney-3863"
+    },
+    {
+      "directory_name": "Paul R. Hoffer",
+      "profile_url": "https://www.harnessip.com/people/paul-r-hoffer/",
+      "id": "relatedattorney-14553"
+    },
+    {
+      "directory_name": "Blair M. Hoyt",
+      "profile_url": "https://www.harnessip.com/people/blair-m-hoyt/",
+      "id": "relatedattorney-3867"
+    },
+    {
+      "directory_name": "Michael P. Kella",
+      "profile_url": "https://www.harnessip.com/people/michael-p-kella/",
+      "id": "relatedattorney-8235"
+    },
+    {
+      "directory_name": "Victor Kernus",
+      "profile_url": "https://www.harnessip.com/people/victor-kernus/",
+      "id": "relatedattorney-15418"
+    },
+    {
+      "directory_name": "Hemant M. Keskar",
+      "profile_url": "https://www.harnessip.com/people/hemant-m-keskar/",
+      "id": "relatedattorney-3871"
+    },
+    {
+      "directory_name": "Sepanta Khoshnoud",
+      "profile_url": "https://www.harnessip.com/people/sepanta-khoshnoud/",
+      "id": "relatedattorney-14414"
+    },
+    {
+      "directory_name": "Paul Kim",
+      "profile_url": "https://www.harnessip.com/people/paul-kim/",
+      "id": "relatedattorney-3872"
+    },
+    {
+      "directory_name": "Sung Pil Kim",
+      "profile_url": "https://www.harnessip.com/people/sung-pil-kim/",
+      "id": "relatedattorney-3873"
+    },
+    {
+      "directory_name": "Daniel D. Kim",
+      "profile_url": "https://www.harnessip.com/people/daniel-d-kim/",
+      "id": "relatedattorney-10851"
+    },
+    {
+      "directory_name": "Hyungseok (Harold) Ko",
+      "profile_url": "https://www.harnessip.com/people/hyungseok-harold-ko/",
+      "id": "relatedattorney-18253"
+    },
+    {
+      "directory_name": "Elisabeth A. Koral",
+      "profile_url": "https://www.harnessip.com/people/elisabeth-koral/",
+      "id": "relatedattorney-3790"
+    },
+    {
+      "directory_name": "Kiyoshi Kozu",
+      "profile_url": "https://www.harnessip.com/people/kiyoshi-kozu/",
+      "id": "relatedattorney-3876"
+    },
+    {
+      "directory_name": "Kisuk Lee",
+      "profile_url": "https://www.harnessip.com/people/kisuk-lee/",
+      "id": "relatedattorney-3878"
+    },
+    {
+      "directory_name": "Matthew Lestina",
+      "profile_url": "https://www.harnessip.com/people/matthew-lestina/",
+      "id": "relatedattorney-18011"
+    },
+    {
+      "directory_name": "Evan F. Liebovitz",
+      "profile_url": "https://www.harnessip.com/people/evan-f-liebovitz/",
+      "id": "relatedattorney-9977"
+    },
+    {
+      "directory_name": "Jeffrey Lin",
+      "profile_url": "https://www.harnessip.com/people/jeffrey-lin/",
+      "id": "relatedattorney-15725"
+    },
+    {
+      "directory_name": "J. Bradley (Brad) Luchsinger",
+      "profile_url": "https://www.harnessip.com/people/j-bradley-brad-luchsinger/",
+      "id": "relatedattorney-3881"
+    },
+    {
+      "directory_name": "Timothy D. MacIntyre",
+      "profile_url": "https://www.harnessip.com/people/timothy-d-macintyre/",
+      "id": "relatedattorney-3882"
+    },
+    {
+      "directory_name": "Michael Malinzak",
+      "profile_url": "https://www.harnessip.com/people/michael-malinzak/",
+      "id": "relatedattorney-3883"
+    },
+    {
+      "directory_name": "Timothy J. Martin",
+      "profile_url": "https://www.harnessip.com/people/timothy-j-martin/",
+      "id": "relatedattorney-3885"
+    },
+    {
+      "directory_name": "Ryan W. Massey",
+      "profile_url": "https://www.harnessip.com/people/ryan-w-massey/",
+      "id": "relatedattorney-3886"
+    },
+    {
+      "directory_name": "Greg W. Meyer",
+      "profile_url": "https://www.harnessip.com/people/greg-w-meyer/",
+      "id": "relatedattorney-3887"
+    },
+    {
+      "directory_name": "Kevin G. Mierzwa",
+      "profile_url": "https://www.harnessip.com/people/kevin-g-mierzwa/",
+      "id": "relatedattorney-3888"
+    },
+    {
+      "directory_name": "Chris K. Miller",
+      "profile_url": "https://www.harnessip.com/people/chris-k-miller/",
+      "id": "relatedattorney-3890"
+    },
+    {
+      "directory_name": "April M. Minarik",
+      "profile_url": "https://www.harnessip.com/people/april-m-minarik/",
+      "id": "relatedattorney-14298"
+    },
+    {
+      "directory_name": "Stephen T. Olson",
+      "profile_url": "https://www.harnessip.com/people/stephen-t-olson/",
+      "id": "relatedattorney-3770"
+    },
+    {
+      "directory_name": "Kanako Onishi",
+      "profile_url": "https://www.harnessip.com/people/kanako-onishi/",
+      "id": "relatedattorney-15793"
+    },
+    {
+      "directory_name": "Douglas W. Owens",
+      "profile_url": "https://www.harnessip.com/people/douglas-w-owens/",
+      "id": "relatedattorney-18094"
+    },
+    {
+      "directory_name": "Brian G. Panka",
+      "profile_url": "https://www.harnessip.com/people/brian-g-panka/",
+      "id": "relatedattorney-3897"
+    },
+    {
+      "directory_name": "Ameya Purohit",
+      "profile_url": "https://www.harnessip.com/people/ameya-purohit/",
+      "id": "relatedattorney-15471"
+    },
+    {
+      "directory_name": "Leanne M. Rakers",
+      "profile_url": "https://www.harnessip.com/people/leanne-m-rakers/",
+      "id": "relatedattorney-2984"
+    },
+    {
+      "directory_name": "Douglas A. Robinson",
+      "profile_url": "https://www.harnessip.com/people/douglas-a-robinson/",
+      "id": "relatedattorney-3802"
+    },
+    {
+      "directory_name": "Jessica S. Sachs",
+      "profile_url": "https://www.harnessip.com/people/jessica-s-sachs/",
+      "id": "relatedattorney-3899"
+    },
+    {
+      "directory_name": "Joel R. Samuels",
+      "profile_url": "https://www.harnessip.com/people/joel-r-samuels/",
+      "id": "relatedattorney-3900"
+    },
+    {
+      "directory_name": "G. Gregory Schivley",
+      "profile_url": "https://www.harnessip.com/people/g-gregory-schivley/",
+      "id": "relatedattorney-3903"
+    },
+    {
+      "directory_name": "Brent G. Seitz",
+      "profile_url": "https://www.harnessip.com/people/brent-g-seitz/",
+      "id": "relatedattorney-3905"
+    },
+    {
+      "directory_name": "Edward S. Shapiro",
+      "profile_url": "https://www.harnessip.com/people/edward-s-shapiro/",
+      "id": "relatedattorney-18414"
+    },
+    {
+      "directory_name": "Colleen N. Shovlin",
+      "profile_url": "https://www.harnessip.com/people/colleen-n-shovlin/",
+      "id": "relatedattorney-13744"
+    },
+    {
+      "directory_name": "Robert M. Siminski",
+      "profile_url": "https://www.harnessip.com/people/robert-m-siminski/",
+      "id": "relatedattorney-3767"
+    },
+    {
+      "directory_name": "Corey E. Smith",
+      "profile_url": "https://www.harnessip.com/people/corey-e-smith/",
+      "id": "relatedattorney-3907"
+    },
+    {
+      "directory_name": "Mark A. Spinelli",
+      "profile_url": "https://www.harnessip.com/people/mark-a-spinelli/",
+      "id": "relatedattorney-6347"
+    },
+    {
+      "directory_name": "David L. Suter",
+      "profile_url": "https://www.harnessip.com/people/david-l-suter/",
+      "id": "relatedattorney-3783"
+    },
+    {
+      "directory_name": "W.R. Duke Taylor",
+      "profile_url": "https://www.harnessip.com/people/w-r-duke-taylor/",
+      "id": "relatedattorney-3910"
+    },
+    {
+      "directory_name": "Michael L. Taylor",
+      "profile_url": "https://www.harnessip.com/people/michael-l-taylor/",
+      "id": "relatedattorney-3911"
+    },
+    {
+      "directory_name": "Michael L. Teich",
+      "profile_url": "https://www.harnessip.com/people/michael-l-teich/",
+      "id": "relatedattorney-3912"
+    },
+    {
+      "directory_name": "Michael J. Thomas",
+      "profile_url": "https://www.harnessip.com/people/michael-j-thomas/",
+      "id": "relatedattorney-4605"
+    },
+    {
+      "directory_name": "David Tucker",
+      "profile_url": "https://www.harnessip.com/people/david-j-tucker/",
+      "id": "relatedattorney-3913"
+    },
+    {
+      "directory_name": "Jennifer R. Turchyn",
+      "profile_url": "https://www.harnessip.com/people/jennifer-r-turchyn/",
+      "id": "relatedattorney-6874"
+    },
+    {
+      "directory_name": "David P. Utykanski",
+      "profile_url": "https://www.harnessip.com/people/david-p-utykanski/",
+      "id": "relatedattorney-3914"
+    },
+    {
+      "directory_name": "Nathan Vielmette",
+      "profile_url": "https://www.harnessip.com/people/nathan-vielmette/",
+      "id": "relatedattorney-17686"
+    },
+    {
+      "directory_name": "Bryant E. Wade",
+      "profile_url": "https://www.harnessip.com/people/bryant-e-wade/",
+      "id": "relatedattorney-3916"
+    },
+    {
+      "directory_name": "Donald G. Walker",
+      "profile_url": "https://www.harnessip.com/people/donald-g-walker/",
+      "id": "relatedattorney-3917"
+    },
+    {
+      "directory_name": "Joseph E. Walsh, Jr.",
+      "profile_url": "https://www.harnessip.com/people/joseph-e-walsh-jr/",
+      "id": "relatedattorney-3918"
+    },
+    {
+      "directory_name": "Steven D. Wangerow",
+      "profile_url": "https://www.harnessip.com/people/steven-d-wangerow/",
+      "id": "relatedattorney-3919"
+    },
+    {
+      "directory_name": "Philip R. Warn",
+      "profile_url": "https://www.harnessip.com/people/philip-warn/",
+      "id": "relatedattorney-17671"
+    },
+    {
+      "directory_name": "Richard W. Warner",
+      "profile_url": "https://www.harnessip.com/people/richard-w-warner/",
+      "id": "relatedattorney-3920"
+    },
+    {
+      "directory_name": "Andrew M. Waxman",
+      "profile_url": "https://www.harnessip.com/people/andrew-m-waxman/",
+      "id": "relatedattorney-3921"
+    },
+    {
+      "directory_name": "Andrew C. Wegman",
+      "profile_url": "https://www.harnessip.com/people/andrew-c-wegman/",
+      "id": "relatedattorney-14087"
+    },
+    {
+      "directory_name": "Bryan K. Wheelock",
+      "profile_url": "https://www.harnessip.com/people/bryan-k-wheelock/",
+      "id": "relatedattorney-3814"
+    },
+    {
+      "directory_name": "John M. White",
+      "profile_url": "https://www.harnessip.com/people/john-m-white/",
+      "id": "relatedattorney-13695"
+    },
+    {
+      "directory_name": "Michael D. Wiggins",
+      "profile_url": "https://www.harnessip.com/people/michael-d-wiggins/",
+      "id": "relatedattorney-3379"
+    },
+    {
+      "directory_name": "Jennifer M. Woodside Wojtala",
+      "profile_url": "https://www.harnessip.com/people/jennifer-m-woodside-wojtala/",
+      "id": "relatedattorney-3789"
+    },
+    {
+      "directory_name": "Robert D. Wulff",
+      "profile_url": "https://www.harnessip.com/people/robert-d-wulff/",
+      "id": "relatedattorney-18298"
+    },
+    {
+      "directory_name": "Scott E. Yackey",
+      "profile_url": "https://www.harnessip.com/people/scott-e-yackey/",
+      "id": "relatedattorney-9179"
+    },
+    {
+      "directory_name": "Gary D. Yacura",
+      "profile_url": "https://www.harnessip.com/people/gary-d-yacura/",
+      "id": "relatedattorney-3923"
+    }
+  ]
+}
