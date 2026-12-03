@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: '22'
       - name: Debug Sidley vCard links and responses
-        run: node .github/scripts/sidley_vcard_debug.mjs 2>&1 | tee sidley/vcard-debug.log
+        run: set -o pipefail && node .github/scripts/sidley_vcard_debug.mjs 2>&1 | tee sidley/vcard-debug.log
       - name: Commit debug evidence
         if: always()
         run: |

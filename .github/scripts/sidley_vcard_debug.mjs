@@ -10,7 +10,7 @@ for (const i of [0,6,7,9,45,46,47]) {
   const matches=[...body.matchAll(/href=["']([^"']*vcard[^"']*)["']/gi)].map(m=>m[1]);
   console.log('PROFILE',row.index,res.status,body.length,'vcard hrefs',matches);
   for (const [j,href] of matches.entries()) {
-    const url=href.replace(/&amp;/g,'&');
+    const url=new URL(href.replace(/&amp;/g,'&'), row.profileUrl).href;
     const v=await fetch(url,{headers:{'user-agent':UA,accept:'*/*'},redirect:'follow',signal:AbortSignal.timeout(60000)});
     const text=await v.text();
     fs.writeFileSync(`sidley/debug/vcard-${row.index}-${j}.txt`,text);
