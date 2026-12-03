@@ -1,0 +1,10 @@
+file:///home/runner/work/firecrawl/firecrawl/.github/scripts/hklaw_extract.mjs:24
+  throw new Error(`${url}: ${last}`);
+        ^
+
+Error: https://www.hklaw.com/en/professionals?practice=97a32dbc-170e-4ef8-ad6d-2cc94a6450ef: HTTP 403
+    at fetchText (file:///home/runner/work/firecrawl/firecrawl/.github/scripts/hklaw_extract.mjs:24:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async file:///home/runner/work/firecrawl/firecrawl/.github/scripts/hklaw_extract.mjs:89:16
+
+Node.js v22.23.5
