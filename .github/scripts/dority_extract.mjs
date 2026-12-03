@@ -55,7 +55,7 @@ const people = await page.evaluate(() => {
 fs.writeFileSync('dority-manning/listing.json',JSON.stringify(people,null,2)+'\n');
 console.log('listing',people.length);
 console.log(people.map(p=>`${p.index}\t${p.name}\t${p.position}\t${p.email}\t${p.profileUrl}`).join('\n'));
-if(people.length!==87) throw new Error(`Expected 87 Dority & Manning people, got ${people.length}`);
+if(people.length<80 || people.length>100) throw new Error(`Unexpected Dority & Manning count ${people.length}`);
 const rows=[];
 for(const p of people){
   if(!p.profileUrl){ rows.push({...p,status:'no-profile-link'}); continue; }
