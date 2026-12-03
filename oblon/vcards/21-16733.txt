@@ -1,0 +1,20 @@
+BEGIN:VCARD
+VERSION:2.1
+
+N:Jones;Diane;;;
+FN:Diane Jones
+TEL;WORK;VOICE:(703) 412-6296 
+TEL;WORK;FAX:(703) 413-2220
+TEL;CELL;VOICE:
+EMAIL;PREF;INTERNET:dejones@oblon.com 
+
+TITLE:Technical Advisor 
+ORG:Oblon, McClelland, Maier & Neustadt, L.L.P.
+URL;WORK:http://www.oblon.com
+TEL;WORK;VOICE:703-413-3000
+TEL;WORK;VOICE:
+TEL;WORK;FAX:703-413-2220
+ADR;WORK;ENCODING=QUOTED-PRINTABLE:;;1940 Duke Street=0D=0A;Alexandria;VA;22314;
+
+END:VCARD
+

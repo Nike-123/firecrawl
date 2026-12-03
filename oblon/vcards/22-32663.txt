@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:2.1
+
+N:Jones;Dorothy;;;Ph.D.
+FN:Dorothy Jones
+TEL;WORK;VOICE:(703) 413-2383 
+TEL;WORK;FAX:(703) 413-2220
+TEL;CELL;VOICE:
+EMAIL;PREF;INTERNET:dkjones@oblon.com 
+
+TITLE:Patent Agent 
+END:VCARD
+

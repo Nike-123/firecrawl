@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:2.1
+
+N:Guo;Xiaohua;(Joyce);;Ph.D.
+FN:Xiaohua (Joyce) Guo
+TEL;WORK;VOICE:(703) 412-1783 
+TEL;WORK;FAX:(703) 413-2220
+TEL;CELL;VOICE:
+EMAIL;PREF;INTERNET:xguo@oblon.com 
+
+TITLE:Technical Counsel 
+END:VCARD
+

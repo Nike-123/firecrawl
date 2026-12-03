@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:2.1
+
+N:Onoe;Yuki;;;
+FN:Yuki Onoe
+TEL;WORK;VOICE:+81-3-6212-0550 
+TEL;CELL;VOICE:
+EMAIL;PREF;INTERNET:yonoe@oblon.com 
+
+TITLE:Partner 
+ORG:Oblon, McClelland, Maier & Neustadt, L.L.P.
+URL;WORK:http://www.oblon.com
+TEL;WORK;VOICE:+81-3-6212-0550
+TEL;WORK;VOICE:
+TEL;WORK;FAX:+81-3-6212-0551
+ADR;WORK;ENCODING=QUOTED-PRINTABLE:;;Marunouchi-Nakadori Building 7th Floor=0D=0A2-3, Marunouchi 2-chome, Chiyoda-ku;Tokyo;;100-0005;
+
+END:VCARD
+

@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:2.1
+
+N:Inglefield;David;;;
+FN:David Inglefield
+TEL;WORK;VOICE:(703) 412-4524 
+TEL;WORK;FAX:(703) 413-2220
+TEL;CELL;VOICE:
+EMAIL;PREF;INTERNET:dinglefield@oblon.com 
+
+TITLE:Patent Agent 
+END:VCARD
+

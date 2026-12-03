@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:2.1
+
+N:West;Frank;J.;;
+FN:Frank J. West
+TEL;WORK;VOICE:(703) 412-7049 
+TEL;CELL;VOICE:
+EMAIL;PREF;INTERNET:fwest@oblon.com 
+
+TITLE:Partner 
+ORG:Oblon, McClelland, Maier & Neustadt, L.L.P.
+URL;WORK:http://www.oblon.com
+TEL;WORK;VOICE:703-413-3000
+TEL;WORK;VOICE:
+TEL;WORK;FAX:703-413-2220
+ADR;WORK;ENCODING=QUOTED-PRINTABLE:;;1940 Duke Street=0D=0A;Alexandria;VA;22314;
+
+END:VCARD
+
