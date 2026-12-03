@@ -181,31 +181,47 @@
   },
   {
     "index": 18,
-    "status": 429,
+    "status": 200,
     "url": "https://slwip.com/wp-content/uploads/2025/04/Bradley-Forrest.vcf",
-    "attempt": 5,
-    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>429 Too M"
+    "file": "slwip/vcards/018-bradley-forrest.txt",
+    "fn": "Bradley Forrest",
+    "n": "Forrest;Bradley",
+    "email": "bforrest@slwip.com",
+    "title": "Principal",
+    "bytes": 10871
   },
   {
     "index": 19,
-    "status": 429,
+    "status": 200,
     "url": "https://slwip.com/wp-content/uploads/2025/04/Gregory-Gorrie.vcf",
-    "attempt": 5,
-    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>429 Too M"
+    "file": "slwip/vcards/019-gregory-gorrie.txt",
+    "fn": "Gregory Gorrie",
+    "n": "Gorrie;Gregory",
+    "email": "ggorrie@slwip.com",
+    "title": "Principal",
+    "bytes": 10910
   },
   {
     "index": 20,
-    "status": 429,
+    "status": 200,
     "url": "https://slwip.com/wp-content/uploads/2025/04/Gall-Gotfried.vcf",
-    "attempt": 5,
-    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>429 Too M"
+    "file": "slwip/vcards/020-gall-gotfried.txt",
+    "fn": "Gall Gotfried",
+    "n": "Gotfried;Gall",
+    "email": "ggotfried@slwip.com",
+    "title": "Satellite Attorney",
+    "bytes": 3015
   },
   {
     "index": 21,
-    "status": 429,
+    "status": 200,
     "url": "https://slwip.com/wp-content/uploads/2025/04/Timothy-Grathwol.vcf",
-    "attempt": 5,
-    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>429 Too M"
+    "file": "slwip/vcards/021-timothy-grathwol.txt",
+    "fn": "Timothy Grathwol",
+    "n": "Grathwol;Timothy",
+    "email": "tgrathwol@slwip.com",
+    "title": "Senior Attorney",
+    "bytes": 30327
   },
   {
     "index": 22,

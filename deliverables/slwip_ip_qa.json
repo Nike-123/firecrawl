@@ -1,0 +1,2290 @@
+{
+  "source": "https://slwip.com/our-people/?_service=patents",
+  "filter": "Patents service (FacetWP query reported 111 matching people; Show All selected)",
+  "reportedTotal": 111,
+  "listingCount": 111,
+  "uniquePeople": 111,
+  "uniqueProfiles": 111,
+  "uniqueEmails": 111,
+  "uniqueNames": 111,
+  "profilePagesVerified": 111,
+  "profileEmailsMatched": 111,
+  "vCardsVerified": 85,
+  "vCardsUnavailable": 26,
+  "vcardEmailConflicts": [
+    {
+      "index": 12,
+      "displayName": "David Cochran",
+      "profileEmail": "dcochran@slwip.com",
+      "vcardEmail": "dbuck@slwip.com",
+      "resolution": "Profile displays David Cochran; linked vCard incorrectly contains David Buck/dbuck@slwip.com."
+    },
+    {
+      "index": 58,
+      "displayName": "Anthony Salmo",
+      "profileEmail": "asalmo@slwip.com",
+      "vcardEmail": "asalmo@slwip,com",
+      "resolution": "Profile uses Anthony Salmo; vCard FN/N uses Tony and contains a comma typo in email. Profile email is correct."
+    },
+    {
+      "index": 108,
+      "displayName": "Justin Wang",
+      "profileEmail": "jywang@slwip.com",
+      "vcardEmail": "jwang@slwip.com",
+      "resolution": "Profile displays Justin Wang with jywang@slwip.com; linked vCard incorrectly contains Joseph Wang/jwang@slwip.com."
+    }
+  ],
+  "vcardContentMismatches": [
+    {
+      "index": 12,
+      "displayName": "David Cochran",
+      "note": "Profile displays David Cochran; linked vCard incorrectly contains David Buck/dbuck@slwip.com."
+    },
+    {
+      "index": 108,
+      "displayName": "Justin Wang",
+      "note": "Profile displays Justin Wang with jywang@slwip.com; linked vCard incorrectly contains Joseph Wang/jwang@slwip.com."
+    }
+  ],
+  "nameSource": "vCard N for valid vCards, otherwise profile display name. Names are cross-checked against profile H1/page email; two wrong vCard attachments are documented and not used.",
+  "missingFields": 0,
+  "duplicateEmails": 0,
+  "duplicateNames": 0,
+  "records": [
+    {
+      "index": 1,
+      "displayName": "Steven Lundberg",
+      "first_name": "Steven",
+      "last_name": "Lundberg",
+      "email": "slundberg@slwip.com",
+      "profileH1": "Steven Lundberg",
+      "profileEmails": [
+        "slundberg@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/steven-lundberg/",
+      "vcardStatus": 200,
+      "vcardFN": "Steven Lundberg",
+      "vcardN": "Lundberg;Steven",
+      "vcardEmail": "slundberg@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 2,
+      "displayName": "Micheal Schwegman",
+      "first_name": "Micheal",
+      "last_name": "Schwegman",
+      "email": "mschwegman@slwip.com",
+      "profileH1": "Micheal Schwegman",
+      "profileEmails": [
+        "mschwegman@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/micheal-schwegman/",
+      "vcardStatus": 200,
+      "vcardFN": "Micheal Schwegman",
+      "vcardN": "Schwegman;Micheal",
+      "vcardEmail": "mschwegman@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 3,
+      "displayName": "Suneel Arora",
+      "first_name": "Suneel",
+      "last_name": "Arora",
+      "email": "sarora@slwip.com",
+      "profileH1": "Suneel Arora",
+      "profileEmails": [
+        "sarora@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/suneel-arora/",
+      "vcardStatus": 200,
+      "vcardFN": "Suneel Arora",
+      "vcardN": "Arora;Suneel",
+      "vcardEmail": "sarora@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 4,
+      "displayName": "Marvin Beekman",
+      "first_name": "Marvin",
+      "last_name": "Beekman",
+      "email": "mbeekman@slwip.com",
+      "profileH1": "Marvin Beekman",
+      "profileEmails": [
+        "mbeekman@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/marvin-beekman/",
+      "vcardStatus": 200,
+      "vcardFN": "Marvin Beekman",
+      "vcardN": "Beekman;Marvin",
+      "vcardEmail": "mbeekman@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 5,
+      "displayName": "Oggie Beremski",
+      "first_name": "Oggie",
+      "last_name": "Beremski",
+      "email": "oberemski@slwip.com",
+      "profileH1": "Oggie Beremski",
+      "profileEmails": [
+        "oberemski@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/oggie-beremski/",
+      "vcardStatus": 200,
+      "vcardFN": "Oggie Beremski",
+      "vcardN": "Beremski;Oggie",
+      "vcardEmail": "oberemski@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 6,
+      "displayName": "Timothy Bianchi",
+      "first_name": "Timothy",
+      "last_name": "Bianchi",
+      "email": "tbianchi@slwip.com",
+      "profileH1": "Timothy Bianchi",
+      "profileEmails": [
+        "tbianchi@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/timothy-bianchi/",
+      "vcardStatus": 200,
+      "vcardFN": "Timothy Bianchi",
+      "vcardN": "Bianchi;Timothy",
+      "vcardEmail": "tbianchi@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 7,
+      "displayName": "Hugo Biermann",
+      "first_name": "Hugo",
+      "last_name": "Biermann",
+      "email": "hbiermann@slwip.com",
+      "profileH1": "Hugo Biermann",
+      "profileEmails": [
+        "hbiermann@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/hugo-biermann/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 8,
+      "displayName": "Piers Blewett",
+      "first_name": "Piers",
+      "last_name": "Blewett",
+      "email": "pblewett@slwip.com",
+      "profileH1": "Piers Blewett",
+      "profileEmails": [
+        "pblewett@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/piers-blewett/",
+      "vcardStatus": 200,
+      "vcardFN": "Piers Blewett",
+      "vcardN": "Blewett;Piers",
+      "vcardEmail": "pblewett@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 9,
+      "displayName": "David Buck",
+      "first_name": "David",
+      "last_name": "Buck",
+      "email": "dbuck@slwip.com",
+      "profileH1": "David Buck",
+      "profileEmails": [
+        "dbuck@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/david-buck/",
+      "vcardStatus": 200,
+      "vcardFN": "David Buck",
+      "vcardN": "Buck;David",
+      "vcardEmail": "dbuck@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 10,
+      "displayName": "Timothy Christman",
+      "first_name": "Timothy",
+      "last_name": "Christman",
+      "email": "tchristman@slwip.com",
+      "profileH1": "Timothy Christman",
+      "profileEmails": [
+        "tchristman@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/timothy-christman/",
+      "vcardStatus": 200,
+      "vcardFN": "Timothy Christman",
+      "vcardN": "Christman;Timothy",
+      "vcardEmail": "tchristman@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 11,
+      "displayName": "Jeffrey Cobia",
+      "first_name": "Jeffrey",
+      "last_name": "Cobia",
+      "email": "jcobia@slwip.com",
+      "profileH1": "Jeffrey Cobia",
+      "profileEmails": [
+        "jcobia@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/jeffrey-cobia/",
+      "vcardStatus": 200,
+      "vcardFN": "Jeffrey Cobia",
+      "vcardN": "Cobia;Jeffrey",
+      "vcardEmail": "jcobia@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 12,
+      "displayName": "David Cochran",
+      "first_name": "David",
+      "last_name": "Cochran",
+      "email": "dcochran@slwip.com",
+      "profileH1": "David Cochran",
+      "profileEmails": [
+        "dcochran@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/david-cochran/",
+      "vcardStatus": 200,
+      "vcardFN": "David Buck",
+      "vcardN": "Buck;David",
+      "vcardEmail": "dbuck@slwip.com",
+      "emailMatchesVCard": false,
+      "nameSource": "profile display name",
+      "note": "Profile displays David Cochran; linked vCard incorrectly contains David Buck/dbuck@slwip.com."
+    },
+    {
+      "index": 13,
+      "displayName": "Ryan Connell",
+      "first_name": "Ryan",
+      "last_name": "Connell",
+      "email": "rconnell@slwip.com",
+      "profileH1": "Ryan Connell",
+      "profileEmails": [
+        "rconnell@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/ryan-j-connell/",
+      "vcardStatus": 200,
+      "vcardFN": "Ryan J. Connell",
+      "vcardN": "Connell;Ryan;J.",
+      "vcardEmail": "rconnell@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 14,
+      "displayName": "Anthony Curtis",
+      "first_name": "Anthony",
+      "last_name": "Curtis",
+      "email": "acurtis@slwip.com",
+      "profileH1": "Anthony Curtis",
+      "profileEmails": [
+        "acurtis@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/anthony-curtis/",
+      "vcardStatus": 200,
+      "vcardFN": "Anthony P. Curtis",
+      "vcardN": "Curtis;Anthony;P.",
+      "vcardEmail": "acurtis@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 15,
+      "displayName": "David D'Zurilla",
+      "first_name": "David",
+      "last_name": "D'Zurilla",
+      "email": "ddzurilla@slwip.com",
+      "profileH1": "David D'Zurilla",
+      "profileEmails": [
+        "ddzurilla@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/david-dzurilla/",
+      "vcardStatus": 200,
+      "vcardFN": "David D'Zurilla",
+      "vcardN": "D'Zurilla;David",
+      "vcardEmail": "ddzurilla@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 16,
+      "displayName": "Nathan Elder",
+      "first_name": "Nathan",
+      "last_name": "Elder",
+      "email": "nelder@slwip.com",
+      "profileH1": "Nathan Elder",
+      "profileEmails": [
+        "nelder@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/nathan-elder/",
+      "vcardStatus": 200,
+      "vcardFN": "Nathan Elder",
+      "vcardN": "Elder;Nathan",
+      "vcardEmail": "nelder@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 17,
+      "displayName": "John Fischer",
+      "first_name": "John",
+      "last_name": "Fischer",
+      "email": "jfischer@slwip.com",
+      "profileH1": "John Fischer",
+      "profileEmails": [
+        "jfischer@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/john-fischer/",
+      "vcardStatus": 200,
+      "vcardFN": "John Fischer",
+      "vcardN": "Fischer;John",
+      "vcardEmail": "jfischer@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 18,
+      "displayName": "Bradley Forrest",
+      "first_name": "Bradley",
+      "last_name": "Forrest",
+      "email": "bforrest@slwip.com",
+      "profileH1": "Bradley Forrest",
+      "profileEmails": [
+        "bforrest@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/bradley-forrest/",
+      "vcardStatus": 200,
+      "vcardFN": "Bradley Forrest",
+      "vcardN": "Forrest;Bradley",
+      "vcardEmail": "bforrest@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 19,
+      "displayName": "Gregory Gorrie",
+      "first_name": "Gregory",
+      "last_name": "Gorrie",
+      "email": "ggorrie@slwip.com",
+      "profileH1": "Gregory Gorrie",
+      "profileEmails": [
+        "ggorrie@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/gregory-gorrie/",
+      "vcardStatus": 200,
+      "vcardFN": "Gregory Gorrie",
+      "vcardN": "Gorrie;Gregory",
+      "vcardEmail": "ggorrie@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 20,
+      "displayName": "Gall Gotfried",
+      "first_name": "Gall",
+      "last_name": "Gotfried",
+      "email": "ggotfried@slwip.com",
+      "profileH1": "Gall Gotfried",
+      "profileEmails": [
+        "ggotfried@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/gall-gotfried/",
+      "vcardStatus": 200,
+      "vcardFN": "Gall Gotfried",
+      "vcardN": "Gotfried;Gall",
+      "vcardEmail": "ggotfried@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 21,
+      "displayName": "Timothy Grathwol",
+      "first_name": "Timothy",
+      "last_name": "Grathwol",
+      "email": "tgrathwol@slwip.com",
+      "profileH1": "Timothy Grathwol",
+      "profileEmails": [
+        "tgrathwol@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/timothy-grathwol/",
+      "vcardStatus": 200,
+      "vcardFN": "Timothy Grathwol",
+      "vcardN": "Grathwol;Timothy",
+      "vcardEmail": "tgrathwol@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 22,
+      "displayName": "Aris Gregorian",
+      "first_name": "Aris",
+      "last_name": "Gregorian",
+      "email": "agregorian@slwip.com",
+      "profileH1": "Aris Gregorian",
+      "profileEmails": [
+        "agregorian@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/aris-gregorian/",
+      "vcardStatus": 200,
+      "vcardFN": "Aris Gregorian",
+      "vcardN": "Gregorian;Aris",
+      "vcardEmail": "agregorian@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 23,
+      "displayName": "Garrett Hall",
+      "first_name": "Garrett",
+      "last_name": "Hall",
+      "email": "ghall@slwip.com",
+      "profileH1": "Garrett Hall",
+      "profileEmails": [
+        "ghall@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/garrett-hall/",
+      "vcardStatus": 200,
+      "vcardFN": "Garrett Hall",
+      "vcardN": "Hall;Garrett",
+      "vcardEmail": "ghall@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 24,
+      "displayName": "Marc Hanish",
+      "first_name": "Marc",
+      "last_name": "Hanish",
+      "email": "mhanish@slwip.com",
+      "profileH1": "Marc Hanish",
+      "profileEmails": [
+        "mhanish@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/marc-hanish/",
+      "vcardStatus": 200,
+      "vcardFN": "Marc Hanish",
+      "vcardN": "Hanish;Marc",
+      "vcardEmail": "mhanish@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 25,
+      "displayName": "Adeel Haroon",
+      "first_name": "Adeel",
+      "last_name": "Haroon",
+      "email": "aharoon@slwip.com",
+      "profileH1": "Adeel Haroon",
+      "profileEmails": [
+        "aharoon@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/adeel-haroon/",
+      "vcardStatus": 200,
+      "vcardFN": "Adeel Haroon",
+      "vcardN": "Haroon;Adeel",
+      "vcardEmail": "aharoon@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 26,
+      "displayName": "Robert Hirning",
+      "first_name": "Robert",
+      "last_name": "Hirning",
+      "email": "rhirning@slwip.com",
+      "profileH1": "Robert Hirning",
+      "profileEmails": [
+        "rhirning@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/robert-hirning/",
+      "vcardStatus": 200,
+      "vcardFN": "Robert Hirning",
+      "vcardN": "Hirning;Robert",
+      "vcardEmail": "rhirning@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 27,
+      "displayName": "Drew Hirshfeld",
+      "first_name": "Drew",
+      "last_name": "Hirshfeld",
+      "email": "ahirshfeld@slwip.com",
+      "profileH1": "Drew Hirshfeld",
+      "profileEmails": [
+        "ahirshfeld@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/drew-hirshfeld/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 28,
+      "displayName": "Lucas Hjelle",
+      "first_name": "Lucas",
+      "last_name": "Hjelle",
+      "email": "lhjelle@slwip.com",
+      "profileH1": "Lucas Hjelle",
+      "profileEmails": [
+        "lhjelle@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/lucas-hjelle/",
+      "vcardStatus": 200,
+      "vcardFN": "Lucas Hjelle",
+      "vcardN": "Hjelle;Lucas",
+      "vcardEmail": "lhjelle@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 29,
+      "displayName": "Domenico Ippolito",
+      "first_name": "Domenico",
+      "last_name": "Ippolito",
+      "email": "dippolito@slwip.com",
+      "profileH1": "Domenico Ippolito",
+      "profileEmails": [
+        "dippolito@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/domenico-ippolito/",
+      "vcardStatus": 200,
+      "vcardFN": "Domenico Ippolito",
+      "vcardN": "Ippolito;Domenico",
+      "vcardEmail": "dippolito@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 30,
+      "displayName": "Kirt Iverson",
+      "first_name": "Kirt",
+      "last_name": "Iverson",
+      "email": "kiverson@slwip.com",
+      "profileH1": "Kirt Iverson",
+      "profileEmails": [
+        "kiverson@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/kirt-iverson/",
+      "vcardStatus": 200,
+      "vcardFN": "Kirt Iverson",
+      "vcardN": "Iverson;Kirt",
+      "vcardEmail": "kiverson@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 31,
+      "displayName": "Tony Josephson",
+      "first_name": "Tony",
+      "last_name": "Josephson",
+      "email": "tjosephson@slwip.com",
+      "profileH1": "Tony Josephson",
+      "profileEmails": [
+        "tjosephson@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/tony-josephson/",
+      "vcardStatus": 200,
+      "vcardFN": "Tony Josephson",
+      "vcardN": "Josephson;Tony",
+      "vcardEmail": "tjosephson@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 32,
+      "displayName": "William Kalweit",
+      "first_name": "William",
+      "last_name": "Kalweit",
+      "email": "wkalweit@slwip.com",
+      "profileH1": "William Kalweit",
+      "profileEmails": [
+        "wkalweit@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/william-kalweit/",
+      "vcardStatus": 200,
+      "vcardFN": "William Kalweit",
+      "vcardN": "Kalweit;William",
+      "vcardEmail": "wkalweit@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 33,
+      "displayName": "Brett Klein",
+      "first_name": "Brett",
+      "last_name": "Klein",
+      "email": "bklein@slwip.com",
+      "profileH1": "Brett Klein",
+      "profileEmails": [
+        "bklein@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/brett-a-klein/",
+      "vcardStatus": 200,
+      "vcardFN": "Brett A. Klein",
+      "vcardN": "Klein;Brett;A.",
+      "vcardEmail": "bklein@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 34,
+      "displayName": "Stephen Komarec",
+      "first_name": "Stephen",
+      "last_name": "Komarec",
+      "email": "skomarec@slwip.com",
+      "profileH1": "Stephen Komarec",
+      "profileEmails": [
+        "skomarec@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/stephen-komarec/",
+      "vcardStatus": 200,
+      "vcardFN": "Stephen M. Komarec",
+      "vcardN": "Komarec;Stephen;M.",
+      "vcardEmail": "skomarec@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 35,
+      "displayName": "Nicholas Lanzatella",
+      "first_name": "Nicholas",
+      "last_name": "Lanzatella",
+      "email": "nlanzatella@slwip.com",
+      "profileH1": "Nicholas Lanzatella",
+      "profileEmails": [
+        "nlanzatella@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/nicholas-lanzatella/",
+      "vcardStatus": 200,
+      "vcardFN": "Nicholas Lanzatella",
+      "vcardN": "Lanzatella;Nicholas",
+      "vcardEmail": "nlanzatella@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 36,
+      "displayName": "Dan Li",
+      "first_name": "Dan",
+      "last_name": "Li",
+      "email": "dli@slwip.com",
+      "profileH1": "Dan Li",
+      "profileEmails": [
+        "dli@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/dan-li/",
+      "vcardStatus": 200,
+      "vcardFN": "Dan Li",
+      "vcardN": "Li;Dan",
+      "vcardEmail": "dli@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 37,
+      "displayName": "Trevor Lind",
+      "first_name": "Trevor",
+      "last_name": "Lind",
+      "email": "tlind@slwip.com",
+      "profileH1": "Trevor Lind",
+      "profileEmails": [
+        "tlind@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/trevor-lind/",
+      "vcardStatus": 200,
+      "vcardFN": "Trevor Lind",
+      "vcardN": "Lind;Trevor",
+      "vcardEmail": "tlind@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 38,
+      "displayName": "Thierry Lo",
+      "first_name": "Thierry",
+      "last_name": "Lo",
+      "email": "tlo@slwip.com",
+      "profileH1": "Thierry Lo",
+      "profileEmails": [
+        "tlo@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/thierry-lo/",
+      "vcardStatus": 200,
+      "vcardFN": "Thierry Lo",
+      "vcardN": "Lo;Thierry",
+      "vcardEmail": "tlo@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 39,
+      "displayName": "Michael Lynch",
+      "first_name": "Michael",
+      "last_name": "Lynch",
+      "email": "mlynch@slwip.com",
+      "profileH1": "Michael Lynch",
+      "profileEmails": [
+        "mlynch@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/michael-lynch/",
+      "vcardStatus": 200,
+      "vcardFN": "Michael Lynch",
+      "vcardN": "Lynch;Michael",
+      "vcardEmail": "mlynch@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 40,
+      "displayName": "John Magluyan",
+      "first_name": "John",
+      "last_name": "Magluyan",
+      "email": "jmagluyan@slwip.com",
+      "profileH1": "John Magluyan",
+      "profileEmails": [
+        "jmagluyan@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/john-magluyan/",
+      "vcardStatus": 200,
+      "vcardFN": "John Magluyan",
+      "vcardN": "Magluyan;John",
+      "vcardEmail": "jmagluyan@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 41,
+      "displayName": "Andre Marais",
+      "first_name": "Andre",
+      "last_name": "Marais",
+      "email": "amarais@slwip.com",
+      "profileH1": "Andre Marais",
+      "profileEmails": [
+        "amarais@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/andre-marais/",
+      "vcardStatus": 200,
+      "vcardFN": "Andre Marais",
+      "vcardN": "Marais;Andre",
+      "vcardEmail": "amarais@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 42,
+      "displayName": "Justin McCarthy",
+      "first_name": "Justin",
+      "last_name": "McCarthy",
+      "email": "jmccarthy@slwip.com",
+      "profileH1": "Justin McCarthy",
+      "profileEmails": [
+        "jmccarthy@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/justin-mccarthy/",
+      "vcardStatus": 200,
+      "vcardFN": "Justin McCarthy",
+      "vcardN": "McCarthy;Justin",
+      "vcardEmail": "jmccarthy@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 43,
+      "displayName": "Jessica McDonald",
+      "first_name": "Jessica",
+      "last_name": "McDonald",
+      "email": "jmcdonald@slwip.com",
+      "profileH1": "Jessica McDonald",
+      "profileEmails": [
+        "jmcdonald@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/jessica-mcdonald/",
+      "vcardStatus": 200,
+      "vcardFN": "Jessica McDonald",
+      "vcardN": "McDonald;Jessica",
+      "vcardEmail": "jmcdonald@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 44,
+      "displayName": "Joseph Mehrle",
+      "first_name": "Joseph",
+      "last_name": "Mehrle",
+      "email": "jmehrle@slwip.com",
+      "profileH1": "Joseph Mehrle",
+      "profileEmails": [
+        "jmehrle@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/joseph-mehrle/",
+      "vcardStatus": 200,
+      "vcardFN": "Joseph Mehrle",
+      "vcardN": "Mehrle;Joseph",
+      "vcardEmail": "jmehrle@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 45,
+      "displayName": "Rigel Menard",
+      "first_name": "Rigel",
+      "last_name": "Menard",
+      "email": "rmenard@slwip.com",
+      "profileH1": "Rigel Menard",
+      "profileEmails": [
+        "rmenard@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/rigel-menard/",
+      "vcardStatus": 200,
+      "vcardFN": "Rigel Menard",
+      "vcardN": "Menard;Rigel",
+      "vcardEmail": "rmenard@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 46,
+      "displayName": "Daniel Mertes",
+      "first_name": "Daniel",
+      "last_name": "Mertes",
+      "email": "dmertes@slwip.com",
+      "profileH1": "Daniel Mertes",
+      "profileEmails": [
+        "dmertes@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/daniel-mertes/",
+      "vcardStatus": 200,
+      "vcardFN": "Daniel Mertes",
+      "vcardN": "Mertes;Daniel",
+      "vcardEmail": "dmertes@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 47,
+      "displayName": "Tyler Nasiedlak",
+      "first_name": "Tyler",
+      "last_name": "Nasiedlak",
+      "email": "tnasiedlak@slwip.com",
+      "profileH1": "Tyler Nasiedlak",
+      "profileEmails": [
+        "tnasiedlak@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/tyler-nasiedlak/",
+      "vcardStatus": 200,
+      "vcardFN": "Tyler Nasiedlak",
+      "vcardN": "Nasiedlak;Tyler",
+      "vcardEmail": "tnasiedlak@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 48,
+      "displayName": "Linh-Han Nguyen",
+      "first_name": "Linh-Han",
+      "last_name": "Nguyen",
+      "email": "lnguyen@slwip.com",
+      "profileH1": "Linh-Han Nguyen",
+      "profileEmails": [
+        "lnguyen@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/linh-han-nguyen/",
+      "vcardStatus": 200,
+      "vcardFN": "Linh-Han Nguyen",
+      "vcardN": "Nguyen;Linh-Han",
+      "vcardEmail": "lnguyen@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 49,
+      "displayName": "Matthew Norwood",
+      "first_name": "Matthew",
+      "last_name": "Norwood",
+      "email": "mnorwood@slwip.com",
+      "profileH1": "Matthew Norwood",
+      "profileEmails": [
+        "mnorwood@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/matthew-norwood/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 50,
+      "displayName": "Jose Nunez",
+      "first_name": "Jose",
+      "last_name": "Nunez",
+      "email": "jnunez@slwip.com",
+      "profileH1": "Jose Nunez",
+      "profileEmails": [
+        "jnunez@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/jose-nunez/",
+      "vcardStatus": 200,
+      "vcardFN": "Jose M. Nunez",
+      "vcardN": "Nunez;Jose;M.",
+      "vcardEmail": "jnunez@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 51,
+      "displayName": "Thomas Obermark",
+      "first_name": "Thomas",
+      "last_name": "Obermark",
+      "email": "tobermark@slwip.com",
+      "profileH1": "Thomas Obermark",
+      "profileEmails": [
+        "tobermark@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/thomas-obermark/",
+      "vcardStatus": 200,
+      "vcardFN": "Thomas Obermark",
+      "vcardN": "Obermark;Thomas",
+      "vcardEmail": "tobermark@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 52,
+      "displayName": "Raquel Pacheco",
+      "first_name": "Raquel",
+      "last_name": "Pacheco",
+      "email": "rpacheco@slwip.com",
+      "profileH1": "Raquel Pacheco",
+      "profileEmails": [
+        "rpacheco@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/raquel-pacheco-2/",
+      "vcardStatus": 200,
+      "vcardFN": "Raquel Pacheco",
+      "vcardN": "Pacheco;Raquel",
+      "vcardEmail": "rpacheco@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 53,
+      "displayName": "Christopher Palmisano",
+      "first_name": "Christopher",
+      "last_name": "Palmisano",
+      "email": "cpalmisano@slwip.com",
+      "profileH1": "Christopher Palmisano",
+      "profileEmails": [
+        "cpalmisano@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/christopher-palmisano/",
+      "vcardStatus": 200,
+      "vcardFN": "Christopher Palmisano",
+      "vcardN": "Palmisano;Christopher",
+      "vcardEmail": "cpalmisano@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 54,
+      "displayName": "Monique Perdok",
+      "first_name": "Monique",
+      "last_name": "Perdok",
+      "email": "mperdok@slwip.com",
+      "profileH1": "Monique Perdok",
+      "profileEmails": [
+        "mperdok@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/monique-perdok/",
+      "vcardStatus": 200,
+      "vcardFN": "Monique Perdok",
+      "vcardN": "Perdok;Monique",
+      "vcardEmail": "mperdok@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 55,
+      "displayName": "Andrew Peret",
+      "first_name": "Andrew",
+      "last_name": "Peret",
+      "email": "aperet@slwip.com",
+      "profileH1": "Andrew Peret",
+      "profileEmails": [
+        "aperet@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/andrew-peret/",
+      "vcardStatus": 200,
+      "vcardFN": "Andy Peret",
+      "vcardN": "Peret;Andy",
+      "vcardEmail": "aperet@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "profile display name",
+      "note": "Profile uses Andrew Peret; vCard uses Andy Peret."
+    },
+    {
+      "index": 56,
+      "displayName": "David Peterson",
+      "first_name": "David",
+      "last_name": "Peterson",
+      "email": "dpeterson@slwip.com",
+      "profileH1": "David Peterson",
+      "profileEmails": [
+        "dpeterson@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/david-peterson/",
+      "vcardStatus": 200,
+      "vcardFN": "David Peterson",
+      "vcardN": "Peterson;David",
+      "vcardEmail": "dpeterson@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 57,
+      "displayName": "Steven Reid",
+      "first_name": "Steven",
+      "last_name": "Reid",
+      "email": "sreid@slwip.com",
+      "profileH1": "Steven Reid",
+      "profileEmails": [
+        "sreid@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/steven-reid/",
+      "vcardStatus": 200,
+      "vcardFN": "Steven Reid",
+      "vcardN": "Reid;Steven",
+      "vcardEmail": "sreid@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 58,
+      "displayName": "Anthony Salmo",
+      "first_name": "Anthony",
+      "last_name": "Salmo",
+      "email": "asalmo@slwip.com",
+      "profileH1": "Anthony Salmo",
+      "profileEmails": [
+        "asalmo@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/anthony-salmo/",
+      "vcardStatus": 200,
+      "vcardFN": "Tony Salmo",
+      "vcardN": "Salmo;Tony;;;",
+      "vcardEmail": "asalmo@slwip,com",
+      "emailMatchesVCard": false,
+      "nameSource": "profile display name",
+      "note": "Profile uses Anthony Salmo; vCard FN/N uses Tony and contains a comma typo in email. Profile email is correct."
+    },
+    {
+      "index": 59,
+      "displayName": "Jim Shands",
+      "first_name": "Jim",
+      "last_name": "Shands",
+      "email": "jshands@slwip.com",
+      "profileH1": "Jim Shands",
+      "profileEmails": [
+        "jshands@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/james-shands/",
+      "vcardStatus": 200,
+      "vcardFN": "James Shands",
+      "vcardN": "Shands;James",
+      "vcardEmail": "jshands@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "profile display name",
+      "note": "Profile display name is Jim Shands; vCard uses formal James."
+    },
+    {
+      "index": 60,
+      "displayName": "Gregory Stark",
+      "first_name": "Gregory",
+      "last_name": "Stark",
+      "email": "gstark@slwip.com",
+      "profileH1": "Gregory Stark",
+      "profileEmails": [
+        "gstark@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/gregory-stark/",
+      "vcardStatus": 200,
+      "vcardFN": "Gregory Stark",
+      "vcardN": "Stark;Gregory",
+      "vcardEmail": "gstark@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 61,
+      "displayName": "Anup Suresh",
+      "first_name": "Anup",
+      "last_name": "Suresh",
+      "email": "asuresh@slwip.com",
+      "profileH1": "Anup Suresh",
+      "profileEmails": [
+        "asuresh@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/anup-suresh/",
+      "vcardStatus": 200,
+      "vcardFN": "Anup A. Suresh",
+      "vcardN": "Suresh;Anup;A.",
+      "vcardEmail": "asuresh@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 62,
+      "displayName": "Paul Urbanski",
+      "first_name": "Paul",
+      "last_name": "Urbanski",
+      "email": "purbanski@slwip.com",
+      "profileH1": "Paul Urbanski",
+      "profileEmails": [
+        "purbanski@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/paul-urbanski/",
+      "vcardStatus": 200,
+      "vcardFN": "Paul Urbanski",
+      "vcardN": "Urbanski;Paul",
+      "vcardEmail": "purbanski@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 63,
+      "displayName": "Garth Vivier",
+      "first_name": "Garth",
+      "last_name": "Vivier",
+      "email": "gvivier@slwip.com",
+      "profileH1": "Garth Vivier",
+      "profileEmails": [
+        "gvivier@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/garth-vivier/",
+      "vcardStatus": 200,
+      "vcardFN": "Garth Vivier",
+      "vcardN": "Vivier;Garth",
+      "vcardEmail": "gvivier@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 64,
+      "displayName": "Joseph Wang",
+      "first_name": "Joseph",
+      "last_name": "Wang",
+      "email": "jwang@slwip.com",
+      "profileH1": "Joseph Wang",
+      "profileEmails": [
+        "jwang@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/joseph-wang/",
+      "vcardStatus": 200,
+      "vcardFN": "Joseph Wang",
+      "vcardN": "Wang;Joseph",
+      "vcardEmail": "jwang@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 65,
+      "displayName": "Joseph Williams",
+      "first_name": "Joseph",
+      "last_name": "Williams",
+      "email": "jwilliams@slwip.com",
+      "profileH1": "Joseph Williams",
+      "profileEmails": [
+        "jwilliams@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/joseph-williams/",
+      "vcardStatus": 200,
+      "vcardFN": "Joseph Williams",
+      "vcardN": "Williams;Joseph",
+      "vcardEmail": "jwilliams@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 66,
+      "displayName": "Aaron R. Wininger / 闻宁阁",
+      "first_name": "Aaron",
+      "last_name": "Wininger",
+      "email": "awininger@slwip.com",
+      "profileH1": "Aaron R. Wininger / 闻宁阁",
+      "profileEmails": [
+        "awininger@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/aaron-r-wininger/",
+      "vcardStatus": 200,
+      "vcardFN": "Aaron R. Wininger",
+      "vcardN": "Wininger;Aaron;R.",
+      "vcardEmail": "awininger@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "profile display name",
+      "note": "Profile display includes Chinese characters; vCard verifies Aaron R. Wininger and email."
+    },
+    {
+      "index": 67,
+      "displayName": "Nathan Witzany",
+      "first_name": "Nathan",
+      "last_name": "Witzany",
+      "email": "nwitzany@slwip.com",
+      "profileH1": "Nathan Witzany",
+      "profileEmails": [
+        "nwitzany@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/nathan-j-witzany/",
+      "vcardStatus": 200,
+      "vcardFN": "Nathan J. Witzany",
+      "vcardN": "Witzany;Nathan;J.",
+      "vcardEmail": "nwitzany@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 68,
+      "displayName": "Christopher Wolfe",
+      "first_name": "Christopher",
+      "last_name": "Wolfe",
+      "email": "cwolfe@slwip.com",
+      "profileH1": "Christopher Wolfe",
+      "profileEmails": [
+        "cwolfe@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/christopher-wolfe/",
+      "vcardStatus": 200,
+      "vcardFN": "Christopher G. Wolfe",
+      "vcardN": "Wolfe;Christopher;G.",
+      "vcardEmail": "cwolfe@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 69,
+      "displayName": "Susan Yee",
+      "first_name": "Susan",
+      "last_name": "Yee",
+      "email": "syee@slwip.com",
+      "profileH1": "Susan Yee",
+      "profileEmails": [
+        "syee@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/susan-yee/",
+      "vcardStatus": 200,
+      "vcardFN": "Susan Yee",
+      "vcardN": "Yee;Susan",
+      "vcardEmail": "syee@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 70,
+      "displayName": "Laurie Young",
+      "first_name": "Laurie",
+      "last_name": "Young",
+      "email": "lyoung@slwip.com",
+      "profileH1": "Laurie Young",
+      "profileEmails": [
+        "lyoung@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/laurie-young/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 71,
+      "displayName": "Alexandra Cavazos",
+      "first_name": "Alexandra",
+      "last_name": "Cavazos",
+      "email": "acavazos@slwip.com",
+      "profileH1": "Alexandra Cavazos",
+      "profileEmails": [
+        "acavazos@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/cavazos-alexandra/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 72,
+      "displayName": "Janet Embretson",
+      "first_name": "Janet",
+      "last_name": "Embretson",
+      "email": "jembretson@slwip.com",
+      "profileH1": "Janet Embretson",
+      "profileEmails": [
+        "jembretson@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/janet-embretson/",
+      "vcardStatus": 200,
+      "vcardFN": "Janet Embretson",
+      "vcardN": "Embretson;Janet",
+      "vcardEmail": "jembretson@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 73,
+      "displayName": "Gregory Grace",
+      "first_name": "Gregory",
+      "last_name": "Grace",
+      "email": "ggrace@slwip.com",
+      "profileH1": "Gregory Grace",
+      "profileEmails": [
+        "ggrace@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/gregory-grace/",
+      "vcardStatus": 200,
+      "vcardFN": "Gregory Grace",
+      "vcardN": "Grace;Gregory",
+      "vcardEmail": "ggrace@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 74,
+      "displayName": "Maureen Kinsler",
+      "first_name": "Maureen",
+      "last_name": "Kinsler",
+      "email": "mkinsler@slwip.com",
+      "profileH1": "Maureen Kinsler",
+      "profileEmails": [
+        "mkinsler@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/maureen-kinsler/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 75,
+      "displayName": "Peter Maki",
+      "first_name": "Peter",
+      "last_name": "Maki",
+      "email": "pmaki@slwip.com",
+      "profileH1": "Peter Maki",
+      "profileEmails": [
+        "pmaki@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/peter-maki/",
+      "vcardStatus": 200,
+      "vcardFN": "Peter Maki",
+      "vcardN": "Maki;Peter",
+      "vcardEmail": "pmaki@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 76,
+      "displayName": "Michael Mischnick",
+      "first_name": "Michael",
+      "last_name": "Mischnick",
+      "email": "mmischnick@slwip.com",
+      "profileH1": "Michael Mischnick",
+      "profileEmails": [
+        "mmischnick@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/michael-mischnick/",
+      "vcardStatus": 200,
+      "vcardFN": "Michael R. Mischnick",
+      "vcardN": "Mischnick;Michael;R.",
+      "vcardEmail": "mmischnick@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 77,
+      "displayName": "Douglas Portnow",
+      "first_name": "Douglas",
+      "last_name": "Portnow",
+      "email": "dportnow@slwip.com",
+      "profileH1": "Douglas Portnow",
+      "profileEmails": [
+        "dportnow@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/douglas-portnow/",
+      "vcardStatus": 200,
+      "vcardFN": "Douglas Portnow",
+      "vcardN": "Portnow;Douglas",
+      "vcardEmail": "dportnow@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 78,
+      "displayName": "Yuchen Qian",
+      "first_name": "Yuchen",
+      "last_name": "Qian",
+      "email": "yqian@slwip.com",
+      "profileH1": "Yuchen Qian",
+      "profileEmails": [
+        "yqian@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/yuchen-qian/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 79,
+      "displayName": "David VanVliet",
+      "first_name": "David",
+      "last_name": "VanVliet",
+      "email": "dvanvliet@slwip.com",
+      "profileH1": "David VanVliet",
+      "profileEmails": [
+        "dvanvliet@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/david-s-vanvliet/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 80,
+      "displayName": "Mark Vatuone",
+      "first_name": "Mark",
+      "last_name": "Vatuone",
+      "email": "mvatuone@slwip.com",
+      "profileH1": "Mark Vatuone",
+      "profileEmails": [
+        "mvatuone@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/mark-vatuone/",
+      "vcardStatus": 200,
+      "vcardFN": "Mark Vatuone",
+      "vcardN": "Vatuone;Mark",
+      "vcardEmail": "mvatuone@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 81,
+      "displayName": "Ricardo Yepez",
+      "first_name": "Ricardo",
+      "last_name": "Yepez",
+      "email": "ryepez@slwip.com",
+      "profileH1": "Ricardo Yepez",
+      "profileEmails": [
+        "ryepez@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/ricardo-yepez/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 82,
+      "displayName": "Frank Cire",
+      "first_name": "Frank",
+      "last_name": "Cire",
+      "email": "fcire@slwip.com",
+      "profileH1": "Frank Cire",
+      "profileEmails": [
+        "fcire@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/frank-leonce-cire/",
+      "vcardStatus": 200,
+      "vcardFN": "Frank Cire",
+      "vcardN": "Cire;Frank",
+      "vcardEmail": "fcire@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 83,
+      "displayName": "Scott Dombroski",
+      "first_name": "Scott",
+      "last_name": "Dombroski",
+      "email": "sdombroski@slwip.com",
+      "profileH1": "Scott Dombroski",
+      "profileEmails": [
+        "sdombroski@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/scott-dombroski/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 84,
+      "displayName": "Mustafa Ergun",
+      "first_name": "Mustafa",
+      "last_name": "Ergun",
+      "email": "mergun@slwip.com",
+      "profileH1": "Mustafa Ergun",
+      "profileEmails": [
+        "mergun@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/mustafa-ergun/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 85,
+      "displayName": "Megha Eswaran",
+      "first_name": "Megha",
+      "last_name": "Eswaran",
+      "email": "mmanjunath@slwip.com",
+      "profileH1": "Megha Eswaran",
+      "profileEmails": [
+        "mmanjunath@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/megha-eswaran/",
+      "vcardStatus": 200,
+      "vcardFN": "Megha Manjunath",
+      "vcardN": "Manjunath;Megha",
+      "vcardEmail": "mmanjunath@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "profile display name",
+      "note": "Profile uses current name Megha Eswaran; vCard uses former name Megha Manjunath with the same email."
+    },
+    {
+      "index": 86,
+      "displayName": "Craig Fischer",
+      "first_name": "Craig",
+      "last_name": "Fischer",
+      "email": "cfischer@slwip.com",
+      "profileH1": "Craig Fischer",
+      "profileEmails": [
+        "cfischer@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/craig-fischer/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 87,
+      "displayName": "Ronald Gerber",
+      "first_name": "Ronald",
+      "last_name": "Gerber",
+      "email": "rgerber@slwip.com",
+      "profileH1": "Ronald Gerber",
+      "profileEmails": [
+        "rgerber@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/ronald-gerber/",
+      "vcardStatus": 200,
+      "vcardFN": "Ronald Gerber",
+      "vcardN": "Gerber;Ronald",
+      "vcardEmail": "rgerber@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 88,
+      "displayName": "Brionna Gidron",
+      "first_name": "Brionna",
+      "last_name": "Gidron",
+      "email": "bhuskey@slwip.com",
+      "profileH1": "Brionna Gidron",
+      "profileEmails": [
+        "bhuskey@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/brionna-gidron/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 89,
+      "displayName": "Jeff Hendricks, PhD",
+      "first_name": "Jeff",
+      "last_name": "Hendricks",
+      "email": "jhendricks@slwip.com",
+      "profileH1": "Jeff Hendricks, PhD",
+      "profileEmails": [
+        "jhendricks@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/jeff-hendricks-phd/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": "Profile display Jeff Hendricks, PhD; no vCard link; credential omitted."
+    },
+    {
+      "index": 90,
+      "displayName": "Ryan Horejsi",
+      "first_name": "Ryan",
+      "last_name": "Horejsi",
+      "email": "rhorejsi@slwip.com",
+      "profileH1": "Ryan Horejsi",
+      "profileEmails": [
+        "rhorejsi@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/ryan-horejsi/",
+      "vcardStatus": 200,
+      "vcardFN": "Ryan Horejsi",
+      "vcardN": "Horejsi;Ryan",
+      "vcardEmail": "rhorejsi@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 91,
+      "displayName": "Mark Kallevig",
+      "first_name": "Mark",
+      "last_name": "Kallevig",
+      "email": "mkallevig@slwip.com",
+      "profileH1": "Mark Kallevig",
+      "profileEmails": [
+        "mkallevig@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/mark-kallevig/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 92,
+      "displayName": "Laura Kinnischtzke",
+      "first_name": "Laura",
+      "last_name": "Kinnischtzke",
+      "email": "lkinnischtzke@slwip.com",
+      "profileH1": "Laura Kinnischtzke",
+      "profileEmails": [
+        "lkinnischtzke@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/laura-kinnischtzke/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 93,
+      "displayName": "Elaine Lee",
+      "first_name": "Elaine",
+      "last_name": "Lee",
+      "email": "elee@slwip.com",
+      "profileH1": "Elaine Lee",
+      "profileEmails": [
+        "elee@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/elaine-lee/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 94,
+      "displayName": "Keith Lim",
+      "first_name": "Keith",
+      "last_name": "Lim",
+      "email": "klim@slwip.com",
+      "profileH1": "Keith Lim",
+      "profileEmails": [
+        "klim@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/keith-lim/",
+      "vcardStatus": 200,
+      "vcardFN": "Keith Lim",
+      "vcardN": "Lim;Keith",
+      "vcardEmail": "klim@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 95,
+      "displayName": "Eric Little",
+      "first_name": "Eric",
+      "last_name": "Little",
+      "email": "elittle@slwip.com",
+      "profileH1": "Eric Little",
+      "profileEmails": [
+        "elittle@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/eric-little/",
+      "vcardStatus": 200,
+      "vcardFN": "Eric Little",
+      "vcardN": "Little;Eric",
+      "vcardEmail": "elittle@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 96,
+      "displayName": "Julianna Major",
+      "first_name": "Julianna",
+      "last_name": "Major",
+      "email": "jmajor@slwip.com",
+      "profileH1": "Julianna Major",
+      "profileEmails": [
+        "jmajor@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/julianna-major/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 97,
+      "displayName": "Carlo Ocampo",
+      "first_name": "Carlo",
+      "last_name": "Ocampo",
+      "email": "cocampo@slwip.com",
+      "profileH1": "Carlo Ocampo",
+      "profileEmails": [
+        "cocampo@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/carlo-ocampo/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 98,
+      "displayName": "Timothy Paul",
+      "first_name": "Timothy",
+      "last_name": "Paul",
+      "email": "tpaul@slwip.com",
+      "profileH1": "Timothy Paul",
+      "profileEmails": [
+        "tpaul@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/timothy-paul/",
+      "vcardStatus": 200,
+      "vcardFN": "Timothy Paul",
+      "vcardN": "Paul;Timothy",
+      "vcardEmail": "tpaul@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 99,
+      "displayName": "Vanessa Pessoa",
+      "first_name": "Vanessa",
+      "last_name": "Pessoa",
+      "email": "vpessoa@slwip.com",
+      "profileH1": "Vanessa Pessoa",
+      "profileEmails": [
+        "vpessoa@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/vanessa-sampaio-pessoa/",
+      "vcardStatus": 200,
+      "vcardFN": "Vanessa Pessoa",
+      "vcardN": "Pessoa;Vanessa",
+      "vcardEmail": "vpessoa@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 100,
+      "displayName": "Eric Phillips",
+      "first_name": "Eric",
+      "last_name": "Phillips",
+      "email": "ephillips@slwip.com",
+      "profileH1": "Eric Phillips",
+      "profileEmails": [
+        "ephillips@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/eric-phillips/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 101,
+      "displayName": "Ashley Jackson (AJ) Rupp",
+      "first_name": "Ashley Jackson (AJ)",
+      "last_name": "Rupp",
+      "email": "arupp@slwip.com",
+      "profileH1": "Ashley Jackson (AJ) Rupp",
+      "profileEmails": [
+        "arupp@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/ashley-jackson-aj-rupp/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": "Profile display name Ashley Jackson (AJ) Rupp; no vCard link."
+    },
+    {
+      "index": 102,
+      "displayName": "Andy Schofield",
+      "first_name": "Andy",
+      "last_name": "Schofield",
+      "email": "aschofield@slwip.com",
+      "profileH1": "Andy Schofield",
+      "profileEmails": [
+        "aschofield@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/andy-schofield/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 103,
+      "displayName": "Michael Sundin",
+      "first_name": "Michael",
+      "last_name": "Sundin",
+      "email": "msundin@slwip.com",
+      "profileH1": "Michael Sundin",
+      "profileEmails": [
+        "msundin@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/michael-sundin/",
+      "vcardStatus": 200,
+      "vcardFN": "Michael Sundin",
+      "vcardN": "Sundin;Michael",
+      "vcardEmail": "msundin@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 104,
+      "displayName": "John Pieter Swart",
+      "first_name": "John Pieter",
+      "last_name": "Swart",
+      "email": "jswart@slwip.com",
+      "profileH1": "John Pieter Swart",
+      "profileEmails": [
+        "jswart@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/john-pieter-swart/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": "Profile display name John Pieter Swart; no vCard link."
+    },
+    {
+      "index": 105,
+      "displayName": "Zhengnian Tang",
+      "first_name": "Zhengnian",
+      "last_name": "Tang",
+      "email": "ztang@slwip.com",
+      "profileH1": "Zhengnian Tang",
+      "profileEmails": [
+        "ztang@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/zhengnian-tang/",
+      "vcardStatus": 200,
+      "vcardFN": "Zhengnian Tang",
+      "vcardN": "Tang;Zhengnian",
+      "vcardEmail": "ztang@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 106,
+      "displayName": "Nick Teo",
+      "first_name": "Nick",
+      "last_name": "Teo",
+      "email": "nteo@slwip.com",
+      "profileH1": "Nick Teo",
+      "profileEmails": [
+        "nteo@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/nick-teo/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 107,
+      "displayName": "Viet Tong",
+      "first_name": "Viet",
+      "last_name": "Tong",
+      "email": "vtong@slwip.com",
+      "profileH1": "Viet Tong",
+      "profileEmails": [
+        "vtong@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/viet-tong/",
+      "vcardStatus": 200,
+      "vcardFN": "Viet Tong",
+      "vcardN": "Tong;Viet",
+      "vcardEmail": "vtong@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 108,
+      "displayName": "Justin Wang",
+      "first_name": "Justin",
+      "last_name": "Wang",
+      "email": "jywang@slwip.com",
+      "profileH1": "Justin Wang",
+      "profileEmails": [
+        "jywang@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/justin-wang/",
+      "vcardStatus": 200,
+      "vcardFN": "Joseph Wang",
+      "vcardN": "Wang;Joseph",
+      "vcardEmail": "jwang@slwip.com",
+      "emailMatchesVCard": false,
+      "nameSource": "profile display name",
+      "note": "Profile displays Justin Wang with jywang@slwip.com; linked vCard incorrectly contains Joseph Wang/jwang@slwip.com."
+    },
+    {
+      "index": 109,
+      "displayName": "Sabine Volkmer Ward",
+      "first_name": "Sabine",
+      "last_name": "Ward",
+      "email": "sward@slwip.com",
+      "profileH1": "Sabine Volkmer Ward",
+      "profileEmails": [
+        "sward@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/sabine-volkmer-ward/",
+      "vcardStatus": 200,
+      "vcardFN": "Sabine Volkmer Ward",
+      "vcardN": "Ward;Sabine;Volkmer",
+      "vcardEmail": "sward@slwip.com",
+      "emailMatchesVCard": true,
+      "nameSource": "vCard N",
+      "note": null
+    },
+    {
+      "index": 110,
+      "displayName": "Kenneth Wright",
+      "first_name": "Kenneth",
+      "last_name": "Wright",
+      "email": "kdwright@slwip.com",
+      "profileH1": "Kenneth Wright",
+      "profileEmails": [
+        "kdwright@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/kenneth-wright/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    },
+    {
+      "index": 111,
+      "displayName": "Sabrina Eaton",
+      "first_name": "Sabrina",
+      "last_name": "Eaton",
+      "email": "seaton@slwip.com",
+      "profileH1": "Sabrina Eaton",
+      "profileEmails": [
+        "seaton@slwip.com"
+      ],
+      "profileContainsEmail": true,
+      "profileUrl": "https://slwip.com/people/sabrina-eaton/",
+      "vcardStatus": "no-vcard-link",
+      "emailMatchesVCard": null,
+      "nameSource": "profile display name",
+      "note": null
+    }
+  ],
+  "generatedAt": "2026-12-03T06:51:23.732Z",
+  "vcardDisplayNameNotes": [
+    {
+      "index": 12,
+      "displayName": "David Cochran",
+      "vcardFN": "David Buck",
+      "delivered": "David Cochran"
+    },
+    {
+      "index": 13,
+      "displayName": "Ryan Connell",
+      "vcardFN": "Ryan J. Connell",
+      "delivered": "Ryan Connell"
+    },
+    {
+      "index": 14,
+      "displayName": "Anthony Curtis",
+      "vcardFN": "Anthony P. Curtis",
+      "delivered": "Anthony Curtis"
+    },
+    {
+      "index": 33,
+      "displayName": "Brett Klein",
+      "vcardFN": "Brett A. Klein",
+      "delivered": "Brett Klein"
+    },
+    {
+      "index": 34,
+      "displayName": "Stephen Komarec",
+      "vcardFN": "Stephen M. Komarec",
+      "delivered": "Stephen Komarec"
+    },
+    {
+      "index": 50,
+      "displayName": "Jose Nunez",
+      "vcardFN": "Jose M. Nunez",
+      "delivered": "Jose Nunez"
+    },
+    {
+      "index": 55,
+      "displayName": "Andrew Peret",
+      "vcardFN": "Andy Peret",
+      "delivered": "Andrew Peret"
+    },
+    {
+      "index": 58,
+      "displayName": "Anthony Salmo",
+      "vcardFN": "Tony Salmo",
+      "delivered": "Anthony Salmo"
+    },
+    {
+      "index": 59,
+      "displayName": "Jim Shands",
+      "vcardFN": "James Shands",
+      "delivered": "Jim Shands"
+    },
+    {
+      "index": 61,
+      "displayName": "Anup Suresh",
+      "vcardFN": "Anup A. Suresh",
+      "delivered": "Anup Suresh"
+    },
+    {
+      "index": 67,
+      "displayName": "Nathan Witzany",
+      "vcardFN": "Nathan J. Witzany",
+      "delivered": "Nathan Witzany"
+    },
+    {
+      "index": 68,
+      "displayName": "Christopher Wolfe",
+      "vcardFN": "Christopher G. Wolfe",
+      "delivered": "Christopher Wolfe"
+    },
+    {
+      "index": 76,
+      "displayName": "Michael Mischnick",
+      "vcardFN": "Michael R. Mischnick",
+      "delivered": "Michael Mischnick"
+    },
+    {
+      "index": 85,
+      "displayName": "Megha Eswaran",
+      "vcardFN": "Megha Manjunath",
+      "delivered": "Megha Eswaran"
+    },
+    {
+      "index": 108,
+      "displayName": "Justin Wang",
+      "vcardFN": "Joseph Wang",
+      "delivered": "Justin Wang"
+    }
+  ]
+}
