@@ -1,0 +1,238 @@
+{
+  "source": "https://www.chambers.law/our-people/",
+  "criteria": "Only people whose own profile describes intellectual-property, trademark, patent, copyright, or closely related IP/brand work. General corporate, iGaming licensing, marketing, accounting, and administrative roles are excluded even when they involve licensing or brand work.",
+  "listingCount": 24,
+  "includedPeople": 1,
+  "excludedPeople": 23,
+  "excluded": [
+    {
+      "index": 1,
+      "name": "Michael Chambers",
+      "position": "Chief Executive Officer",
+      "profileUrl": "https://www.chambers.law/lawyer/michael-chambers/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 2,
+      "name": "Suzanne Makedona",
+      "position": "Chief Operations Officer",
+      "profileUrl": "https://www.chambers.law/lawyer/suzanne-makedona/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 3,
+      "name": "Katie Courtney",
+      "position": "Legal Counsel",
+      "profileUrl": "https://www.chambers.law/lawyer/katie-courtney/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 5,
+      "name": "Dr. Andreas Hadjigeorgiou",
+      "position": "Senior Associate",
+      "profileUrl": "https://www.chambers.law/lawyer/andreas-hadjigeorgiou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 6,
+      "name": "Andreas Xiaris",
+      "position": "Senior Associate",
+      "profileUrl": "https://www.chambers.law/lawyer/andreas-xiaris/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 7,
+      "name": "Tanya Rawat",
+      "position": "Senior Associate",
+      "profileUrl": "https://www.chambers.law/lawyer/tanya-rawat/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 8,
+      "name": "Christina Ioannou",
+      "position": "Legal Counsel",
+      "profileUrl": "https://www.chambers.law/lawyer/christina-ioannou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 9,
+      "name": "Fani Stavrou",
+      "position": "Head of Corporate",
+      "profileUrl": "https://www.chambers.law/lawyer/fani-stavrou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 10,
+      "name": "Elpida Stylianou",
+      "position": "Corporate Administrator",
+      "profileUrl": "https://www.chambers.law/lawyer/elpida-stylianou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 11,
+      "name": "Alexandra Papadimitriou",
+      "position": "Corporate Administrator",
+      "profileUrl": "https://www.chambers.law/lawyer/alexandra-papadimitriou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 12,
+      "name": "Andri Pantelidou",
+      "position": "Corporate Administrator",
+      "profileUrl": "https://www.chambers.law/lawyer/andri-pantelidou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 13,
+      "name": "Rafaella Miroslavova",
+      "position": "Executive Business Development",
+      "profileUrl": "https://www.chambers.law/lawyer/rafaella-miroslavova/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 14,
+      "name": "Marina Gregoriadou",
+      "position": "Banking Relationship Manager",
+      "profileUrl": "https://www.chambers.law/lawyer/marina-gregoriadou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 15,
+      "name": "Amalia Christofi",
+      "position": "Head of Accounting",
+      "profileUrl": "https://www.chambers.law/lawyer/amalia-christofi/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 16,
+      "name": "Rafaella Neofytou",
+      "position": "Accountant",
+      "profileUrl": "https://www.chambers.law/lawyer/rafaella-neofytou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 17,
+      "name": "Katerina Platriti",
+      "position": "Accountant",
+      "profileUrl": "https://www.chambers.law/lawyer/katerina-platriti/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 18,
+      "name": "Sofia Sialou",
+      "position": "Accountant",
+      "profileUrl": "https://www.chambers.law/lawyer/sofia-sialou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 19,
+      "name": "Savvas Loumakos",
+      "position": "Chief Marketing & Technology Officer",
+      "profileUrl": "https://www.chambers.law/lawyer/savvas-loumakos/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 20,
+      "name": "Marios Kallis",
+      "position": "Marketing Specialist",
+      "profileUrl": "https://www.chambers.law/lawyer/marios-kallis/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 21,
+      "name": "Annita Gianni",
+      "position": "Marketing Specialist",
+      "profileUrl": "https://www.chambers.law/lawyer/annita-gianni/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 22,
+      "name": "Elina Kyriakou",
+      "position": "Receptionist - Office Administrator",
+      "profileUrl": "https://www.chambers.law/lawyer/elina-kyriakou/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 23,
+      "name": "Maya Baroud",
+      "position": "Head of Operations - Curaçao",
+      "profileUrl": "https://www.chambers.law/lawyer/maya-baroud/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    },
+    {
+      "index": 24,
+      "name": "Josenne Mambre",
+      "position": "Operations Officer",
+      "profileUrl": "https://www.chambers.law/lawyer/josenne-mambre/",
+      "reason": "No intellectual-property, trademark, patent, copyright, or related IP/brand practice stated in the profile."
+    }
+  ],
+  "uniqueNames": 1,
+  "uniqueEmails": 1,
+  "screening": {
+    "profileTextsScreened": 24,
+    "rawProfileHtmlCrossCheck": true,
+    "rawHtmlNavigationFalsePositiveDetected": true,
+    "method": "Profile-level visible body text was screened. An additional raw-HTML pass showed that the global website navigation includes an \"Intellectual Property Litigation\" practice-area link on all 24 pages. That shared navigation was excluded; only the selected profile contains intellectual-property experience in the lawyer biography.",
+    "excludedSharedNavMatches": 23
+  },
+  "profilesHttp200": 1,
+  "profileNamesMatched": 1,
+  "profileEmailsMatched": 1,
+  "personalEmailsPublished": 0,
+  "sharedFirmEmailOnly": 1,
+  "vCardsFound": 0,
+  "missingFields": 0,
+  "duplicateEmails": [],
+  "duplicateNames": 0,
+  "nameSource": "Listing and profile heading.",
+  "emailSource": "The firm-wide info@chambers.law address is the only address published on the selected profile and in its raw HTML/metadata. Targeted exact-name searches did not yield a direct address. No address inferred from an email pattern.",
+  "googleSheet": {
+    "title": "Chambers IP People",
+    "spreadsheetId": "1ZjLzHSS3fjOP_kQBZpsnneSQINNE8nXkXNYuAnks4h0",
+    "url": "https://docs.google.com/spreadsheets/d/1ZjLzHSS3fjOP_kQBZpsnneSQINNE8nXkXNYuAnks4h0/edit",
+    "tab": "People",
+    "range": "People!A1:C2",
+    "header": [
+      "first_name",
+      "last_name",
+      "email"
+    ],
+    "rows": 1,
+    "verified": true,
+    "readbackRows": 2,
+    "readbackCells": 6,
+    "note": "Readback exactly matches the one-record CSV. Only Konstantina Diola was included; 23 other people were excluded for lack of IP/trademark practice evidence. The email is the firm-wide shared address, not a personal email."
+  },
+  "generatedAt": "2026-12-03T08:28:02.998Z",
+  "records": [
+    {
+      "index": 4,
+      "displayName": "Konstantina Diola",
+      "first_name": "Konstantina",
+      "last_name": "Diola",
+      "email": "info@chambers.law",
+      "emailStatus": "shared_firm",
+      "emailSource": "firm-wide email in profile page",
+      "position": "Senior Associate",
+      "profileUrl": "https://www.chambers.law/lawyer/konstantina-diola/",
+      "profileHttpStatus": 200,
+      "profileH1": "Konstantina Diola",
+      "profileTitle": "Konstantina Diola - Senior Associate at Michael Chambers & Co. LLC",
+      "profileNameMatched": true,
+      "ipEvidence": {
+        "matches": [
+          "intellectual property"
+        ],
+        "excerpt": "nstantina Diola Senior Associate Konstantina Diola is a litigation lawyer with experience in a wide range of contentious and advisory matters, particularly in civil, employment, intellectual property, and family law. She has appeared before Courts throughout Cyprus, representing both private individuals and corporate clients in complex disputes. Konstantina advises clients on family, employment, intellectual property, and civil law matters, providing practical and strategic legal solutions tailored to each clien"
+      },
+      "profileEmails": [
+        "info@chambers.law"
+      ],
+      "profileEmail": true,
+      "vcardStatus": "no-vcard-link",
+      "vcardLinks": [],
+      "note": "The profile publishes only the firm-wide info@chambers.law address. No person-specific address was found on the profile, in its raw HTML/metadata, or in targeted exact-name searches; the shared address is retained and flagged rather than inferring a personal email."
+    }
+  ]
+}
