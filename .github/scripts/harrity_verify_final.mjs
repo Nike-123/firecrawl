@@ -16,7 +16,10 @@ for(const p of people){
   const name=p.first_name+' '+p.last_name;
   let email=null,evidence=null;
   const prev=byName.get(key);
-  if(prev?.verified){email=prev.chosen;evidence={type:'smtp',source:prev.candidates.find(c=>c.email===prev.chosen),from:'initial-verification'};}
+  const pub=published[key];
+  const pubVerified=(pub&&((prev?.candidates||[]).some(c=>c.email===pub[0]&&c.code===250)||(variants[name]||[]).some(c=>c.email===pub[0]&&c.code===250)));
+  if(pubVerified){email=pub[0];evidence={type:'smtp',source:(prev?.candidates||[]).find(c=>c.email===pub[0])||(variants[name]||[]).find(c=>c.email===pub[0]),from:'published-verified'};}
+  if(!email&&prev?.verified){email=prev.chosen;evidence={type:'smtp',source:prev.candidates.find(c=>c.email===prev.chosen),from:'initial-verification'};}
   if(!email && variants[name]){
     const v=variants[name].find(x=>x.code===250);
     if(v){email=v.email;evidence={type:'smtp',source:v,from:'variant-verification'};}
@@ -60,11 +63,18 @@ for(let i=0;i<selected.length;i++){
   if(!p.email){results.push({...p,verification:null,verified:false});continue;}
   if(smtp.closed)await smtp.connect();
   let r;try{r=await smtp.rcpt(p.email);}catch(e){await smtp.quit();await smtp.connect();r=await smtp.rcpt(p.email);}
-  results.push({...p,verification:{host,checkedAt:new Date().toISOString(),...r},verified:r.code===250});
+  let transient=(r.code===550&&/5\.7\.1|Service unavailable|blocked/i.test(r.line))||[421,450,451,452].includes(r.code);
+  for(let attempt=0;attempt<4&&transient;attempt++){
+    console.log('TRANSIENT',p.email,r.line,'retry',attempt+1);
+    await smtp.quit();await new Promise(r=>setTimeout(r,10000*(attempt+1)));await smtp.connect();
+    try{r=await smtp.rcpt(p.email);}catch(e){await smtp.quit();await smtp.connect();r=await smtp.rcpt(p.email);}
+    transient=(r.code===550&&/5\.7\.1|Service unavailable|blocked/i.test(r.line))||[421,450,451,452].includes(r.code);
+  }
+  results.push({...p,verification:{host,checkedAt:new Date().toISOString(),...r,transient},verified:r.code===250});
   console.log('VERIFY',p.first_name,p.last_name,p.email,r.code);
   if(i%25===24){await smtp.quit();await new Promise(r=>setTimeout(r,1500));await smtp.connect();}
   await new Promise(r=>setTimeout(r,350));
   fs.writeFileSync('harrity/final-email-verification.json',JSON.stringify({host,checkedAt:new Date().toISOString(),controls,results},null,2)+'\n');
 }
 await smtp.quit();
-console.log('FINAL VERIFIED',results.filter(r=>r.verified).length,'OF',results.length);
+console.log('FINAL VERIFIED',results.filter(r=>r.verified).length,'OF',results.length,'TRANSIENT',results.filter(r=>r.verification?.transient).length);
