@@ -1,0 +1,1944 @@
+{
+  "host": "mx1-us1.ppe-hosted.com",
+  "checkedAt": "2026-12-03T09:06:14.067Z",
+  "results": [
+    {
+      "first_name": "Derek",
+      "last_name": "Abeyta",
+      "published": [],
+      "candidates": [
+        {
+          "email": "dabeyta@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "dabeyta@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Andre",
+      "last_name": "Adkins",
+      "published": [],
+      "candidates": [
+        {
+          "email": "aadkins@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "aadkins@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Gabriella",
+      "last_name": "Alfano",
+      "published": [],
+      "candidates": [
+        {
+          "email": "galfano@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "galfano@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jafar",
+      "last_name": "Ali",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jali@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jali@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Matthew",
+      "last_name": "Allen",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mallen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mallen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Rachel",
+      "last_name": "Wideman Allen",
+      "published": [],
+      "candidates": [
+        {
+          "email": "rallen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        },
+        {
+          "email": "rwidemanallen@harrityllp.com",
+          "code": 550,
+          "line": "550 5.1.1 <rwidemanallen@harrityllp.com>: Recipient address rejected: User unknown",
+          "published": false
+        }
+      ],
+      "chosen": "rallen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Ferrell",
+      "last_name": "Alman",
+      "published": [],
+      "candidates": [
+        {
+          "email": "falman@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "falman@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Robert",
+      "last_name": "Aragona",
+      "published": [],
+      "candidates": [
+        {
+          "email": "raragona@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "raragona@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Kim",
+      "last_name": "Ashwell",
+      "published": [],
+      "candidates": [
+        {
+          "email": "kashwell@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "kashwell@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Rebecca",
+      "last_name": "Bachner",
+      "published": [],
+      "candidates": [
+        {
+          "email": "rbachner@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "rbachner@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Robert",
+      "last_name": "Bean",
+      "published": [],
+      "candidates": [
+        {
+          "email": "rbean@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "rbean@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Rocky",
+      "last_name": "Berndsen",
+      "published": [
+        "rberndsen@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "rberndsen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "rberndsen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jeffrey",
+      "last_name": "Boomer",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jboomer@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jboomer@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Steven",
+      "last_name": "Bouknight",
+      "published": [],
+      "candidates": [
+        {
+          "email": "sbouknight@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "sbouknight@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Christian",
+      "last_name": "Bowersox",
+      "published": [
+        "cbowersox@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "cbowersox@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "cbowersox@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "LaTia",
+      "last_name": "Kimmel Brand",
+      "published": [
+        "tbrand@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "tbrand@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        },
+        {
+          "email": "lbrand@harrityllp.com",
+          "code": 550,
+          "line": "550 5.1.1 <lbrand@harrityllp.com>: Recipient address rejected: User unknown",
+          "published": false
+        },
+        {
+          "email": "lkimmelbrand@harrityllp.com",
+          "code": 550,
+          "line": "550 5.1.1 <lkimmelbrand@harrityllp.com>: Recipient address rejected: User unknown",
+          "published": false
+        }
+      ],
+      "chosen": "tbrand@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Clarissa",
+      "last_name": "Brandt",
+      "published": [],
+      "candidates": [
+        {
+          "email": "cbrandt@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "cbrandt@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Yolanda",
+      "last_name": "Brewington",
+      "published": [],
+      "candidates": [
+        {
+          "email": "ybrewington@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "ybrewington@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Walli",
+      "last_name": "Butt",
+      "published": [],
+      "candidates": [
+        {
+          "email": "wbutt@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "wbutt@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Yuanmin",
+      "last_name": "Cai",
+      "published": [],
+      "candidates": [
+        {
+          "email": "ycai@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "ycai@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jake",
+      "last_name": "Christensen",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jchristensen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jchristensen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Ho",
+      "last_name": "Chung",
+      "published": [],
+      "candidates": [
+        {
+          "email": "hchung@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "hchung@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jesse",
+      "last_name": "Coulson",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jcoulson@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jcoulson@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Anthony",
+      "last_name": "Curro",
+      "published": [],
+      "candidates": [
+        {
+          "email": "acurro@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "acurro@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Chris",
+      "last_name": "Dawson",
+      "published": [],
+      "candidates": [
+        {
+          "email": "cdawson@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "cdawson@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Lucas",
+      "last_name": "Dibelius",
+      "published": [],
+      "candidates": [
+        {
+          "email": "ldibelius@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "ldibelius@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Steven",
+      "last_name": "DiPasquo",
+      "published": [],
+      "candidates": [
+        {
+          "email": "sdipasquo@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "sdipasquo@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Scott",
+      "last_name": "Dobson",
+      "published": [],
+      "candidates": [
+        {
+          "email": "sdobson@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "sdobson@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Sara",
+      "last_name": "Dodge",
+      "published": [
+        "sdodge@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "sdodge@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "sdodge@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Flo",
+      "last_name": "Doval",
+      "published": [],
+      "candidates": [
+        {
+          "email": "fdoval@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "fdoval@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jacqueline",
+      "last_name": "Tapia Duenas",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jduenas@harrityllp.com",
+          "code": 550,
+          "line": "550 5.1.1 <jduenas@harrityllp.com>: Recipient address rejected: User unknown",
+          "published": false
+        },
+        {
+          "email": "jtapiaduenas@harrityllp.com",
+          "code": 550,
+          "line": "550 5.1.1 <jtapiaduenas@harrityllp.com>: Recipient address rejected: User unknown",
+          "published": false
+        }
+      ],
+      "chosen": null,
+      "verified": false
+    },
+    {
+      "first_name": "Meggan",
+      "last_name": "Duffy",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mduffy@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mduffy@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Patricia",
+      "last_name": "Feighan",
+      "published": [],
+      "candidates": [
+        {
+          "email": "pfeighan@harrityllp.com",
+          "code": 550,
+          "line": "550 5.1.1 <pfeighan@harrityllp.com>: Recipient address rejected: User unknown",
+          "published": false
+        }
+      ],
+      "chosen": null,
+      "verified": false
+    },
+    {
+      "first_name": "Bethany",
+      "last_name": "Fitzpatrick",
+      "published": [],
+      "candidates": [
+        {
+          "email": "bfitzpatrick@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "bfitzpatrick@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Erika",
+      "last_name": "Flores",
+      "published": [],
+      "candidates": [
+        {
+          "email": "eflores@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "eflores@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Robin",
+      "last_name": "Galusha",
+      "published": [],
+      "candidates": [
+        {
+          "email": "rgalusha@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "rgalusha@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Gavin",
+      "last_name": "Giraud",
+      "published": [],
+      "candidates": [
+        {
+          "email": "ggiraud@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "ggiraud@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Peter",
+      "last_name": "Glaser",
+      "published": [],
+      "candidates": [
+        {
+          "email": "pglaser@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "pglaser@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Ashley",
+      "last_name": "Greco",
+      "published": [],
+      "candidates": [
+        {
+          "email": "agreco@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "agreco@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Nathan",
+      "last_name": "Gundlach",
+      "published": [],
+      "candidates": [
+        {
+          "email": "ngundlach@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "ngundlach@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Paul",
+      "last_name": "Gurzo",
+      "published": [
+        "pgurzo@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "pgurzo@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "pgurzo@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Patrick",
+      "last_name": "Hansen",
+      "published": [],
+      "candidates": [
+        {
+          "email": "phansen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "phansen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Ethan",
+      "last_name": "Harris",
+      "published": [],
+      "candidates": [
+        {
+          "email": "eharris@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "eharris@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "John",
+      "last_name": "Harrity",
+      "published": [
+        "jharrity@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "jharrity@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "jharrity@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Paul",
+      "last_name": "Harrity",
+      "published": [],
+      "candidates": [
+        {
+          "email": "pharrity@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "pharrity@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Joshua",
+      "last_name": "Hauser",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jhauser@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jhauser@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Ryan",
+      "last_name": "Heavener",
+      "published": [],
+      "candidates": [
+        {
+          "email": "rheavener@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "rheavener@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "George",
+      "last_name": "Howarah",
+      "published": [],
+      "candidates": [
+        {
+          "email": "ghowarah@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "ghowarah@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Allison",
+      "last_name": "Howard",
+      "published": [],
+      "candidates": [
+        {
+          "email": "ahoward@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "ahoward@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jeffrey",
+      "last_name": "Ingalls",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jingalls@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jingalls@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Julie",
+      "last_name": "Kapp",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jkapp@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jkapp@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Neil",
+      "last_name": "Kardos",
+      "published": [],
+      "candidates": [
+        {
+          "email": "nkardos@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "nkardos@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jeff",
+      "last_name": "Kelly",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jkelly@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jkelly@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Edward",
+      "last_name": "Kim",
+      "published": [],
+      "candidates": [
+        {
+          "email": "ekim@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "ekim@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Stephen",
+      "last_name": "Kontos",
+      "published": [],
+      "candidates": [
+        {
+          "email": "skontos@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "skontos@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Lauren",
+      "last_name": "Larson",
+      "published": [],
+      "candidates": [
+        {
+          "email": "llarson@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "llarson@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Joseph",
+      "last_name": "Lentivech",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jlentivech@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jlentivech@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Suzanne",
+      "last_name": "Lombardo",
+      "published": [],
+      "candidates": [
+        {
+          "email": "slombardo@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "slombardo@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Marisa",
+      "last_name": "Lucchesi",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mlucchesi@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mlucchesi@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Anna",
+      "last_name": "Maddalena",
+      "published": [],
+      "candidates": [
+        {
+          "email": "amaddalena@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "amaddalena@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Teddi",
+      "last_name": "Maranzano",
+      "published": [],
+      "candidates": [
+        {
+          "email": "tmaranzano@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "tmaranzano@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "David",
+      "last_name": "Mattheis",
+      "published": [],
+      "candidates": [
+        {
+          "email": "dmattheis@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "dmattheis@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Pattilyn",
+      "last_name": "McLaughlin",
+      "published": [],
+      "candidates": [
+        {
+          "email": "pmclaughlin@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "pmclaughlin@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Gregory",
+      "last_name": "Melnick",
+      "published": [],
+      "candidates": [
+        {
+          "email": "gmelnick@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "gmelnick@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Liz",
+      "last_name": "Montano",
+      "published": [],
+      "candidates": [
+        {
+          "email": "lmontano@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "lmontano@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Randy",
+      "last_name": "Montgomery",
+      "published": [],
+      "candidates": [
+        {
+          "email": "rmontgomery@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "rmontgomery@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Matthew",
+      "last_name": "Morales",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mmorales@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mmorales@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "Morano",
+      "published": [
+        "mmorano@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "mmorano@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "mmorano@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Lily",
+      "last_name": "Neff",
+      "published": [],
+      "candidates": [
+        {
+          "email": "lneff@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "lneff@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Ted",
+      "last_name": "Nissly",
+      "published": [],
+      "candidates": [
+        {
+          "email": "tnissly@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "tnissly@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Nelson",
+      "last_name": "Nolte",
+      "published": [],
+      "candidates": [
+        {
+          "email": "nnolte@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "nnolte@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "O’Keefe",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mokeefe@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mokeefe@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "James",
+      "last_name": "L. Olsen",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jolsen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        },
+        {
+          "email": "jlolsen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jolsen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "James",
+      "last_name": "M. Olsen",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jolsen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        },
+        {
+          "email": "jmolsen@harrityllp.com",
+          "code": 550,
+          "line": "550 5.1.1 <jmolsen@harrityllp.com>: Recipient address rejected: User unknown",
+          "published": false
+        }
+      ],
+      "chosen": "jolsen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Maria",
+      "last_name": "Ortiz",
+      "published": [
+        "mortiz@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "mortiz@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "mortiz@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jan",
+      "last_name": "Owen",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jowen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jowen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Nancy",
+      "last_name": "Padilla-Valles",
+      "published": [],
+      "candidates": [
+        {
+          "email": "npadillavalles@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "npadillavalles@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Anthony",
+      "last_name": "Pallone",
+      "published": [],
+      "candidates": [
+        {
+          "email": "apallone@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "apallone@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Rachel",
+      "last_name": "Palmerini",
+      "published": [],
+      "candidates": [
+        {
+          "email": "rpalmerini@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "rpalmerini@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Shyam",
+      "last_name": "Pandula",
+      "published": [],
+      "candidates": [
+        {
+          "email": "spandula@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "spandula@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Feny",
+      "last_name": "Pandya",
+      "published": [],
+      "candidates": [
+        {
+          "email": "fpandya@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "fpandya@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Natalie",
+      "last_name": "Parcell",
+      "published": [
+        "nparcell@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "nparcell@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "nparcell@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Keyur",
+      "last_name": "Parikh",
+      "published": [],
+      "candidates": [
+        {
+          "email": "kparikh@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "kparikh@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Ram",
+      "last_name": "Patel",
+      "published": [],
+      "candidates": [
+        {
+          "email": "rpatel@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "rpatel@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Bryce",
+      "last_name": "Persichetti",
+      "published": [],
+      "candidates": [
+        {
+          "email": "bpersichetti@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "bpersichetti@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "Petrocelli",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mpetrocelli@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mpetrocelli@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Dan",
+      "last_name": "Petrykowski",
+      "published": [],
+      "candidates": [
+        {
+          "email": "dpetrykowski@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "dpetrykowski@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Mike",
+      "last_name": "Pick",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mpick@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mpick@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Aaron",
+      "last_name": "Pontikos",
+      "published": [],
+      "candidates": [
+        {
+          "email": "apontikos@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "apontikos@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Madhu",
+      "last_name": "Ramanujam",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mramanujam@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mramanujam@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Alberto",
+      "last_name": "Ramirez",
+      "published": [
+        "aramirez@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "aramirez@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "aramirez@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Kris",
+      "last_name": "Rhu",
+      "published": [],
+      "candidates": [
+        {
+          "email": "krhu@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "krhu@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Kimberly",
+      "last_name": "Robinson",
+      "published": [],
+      "candidates": [
+        {
+          "email": "krobinson@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "krobinson@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jenny",
+      "last_name": "Rosenfeld",
+      "published": [
+        "jrosenfeld@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "jrosenfeld@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "jrosenfeld@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Stosch",
+      "last_name": "Sabo",
+      "published": [],
+      "candidates": [
+        {
+          "email": "ssabo@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "ssabo@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jordan",
+      "last_name": "Schiller",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jschiller@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jschiller@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Lee",
+      "last_name": "Schmelzel",
+      "published": [
+        "lschmelzel@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "lschmelzel@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "lschmelzel@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jessica",
+      "last_name": "Schulze",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jschulze@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jschulze@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jazmine",
+      "last_name": "Settle",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jsettle@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jsettle@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Malika",
+      "last_name": "Ash Shakur",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mshakur@harrityllp.com",
+          "code": 550,
+          "line": "550 5.1.1 <mshakur@harrityllp.com>: Recipient address rejected: User unknown",
+          "published": false
+        },
+        {
+          "email": "mashshakur@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mashshakur@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Tiffany",
+      "last_name": "Shelton",
+      "published": [],
+      "candidates": [
+        {
+          "email": "tshelton@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "tshelton@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Elliott",
+      "last_name": "Shine",
+      "published": [],
+      "candidates": [
+        {
+          "email": "eshine@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "eshine@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Alex",
+      "last_name": "Skripnikov",
+      "published": [],
+      "candidates": [
+        {
+          "email": "askripnikov@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "askripnikov@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Elaine",
+      "last_name": "Spector",
+      "published": [
+        "espector@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "espector@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "espector@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Nicholas",
+      "last_name": "Stango",
+      "published": [],
+      "candidates": [
+        {
+          "email": "nstango@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "nstango@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "N’Dea",
+      "last_name": "Stewart-Coltrane",
+      "published": [
+        "nstewart-coltrane@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "nstewart-coltrane@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        },
+        {
+          "email": "nstewartcoltrane@harrityllp.com",
+          "code": 550,
+          "line": "550 5.1.1 <nstewartcoltrane@harrityllp.com>: Recipient address rejected: User unknown",
+          "published": false
+        }
+      ],
+      "chosen": "nstewart-coltrane@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Erin",
+      "last_name": "Swagler",
+      "published": [],
+      "candidates": [
+        {
+          "email": "eswagler@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "eswagler@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Julie",
+      "last_name": "Swartz",
+      "published": [
+        "jswartz@harrityllp.com"
+      ],
+      "candidates": [
+        {
+          "email": "jswartz@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": true
+        }
+      ],
+      "chosen": "jswartz@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Ryan",
+      "last_name": "Thelen",
+      "published": [],
+      "candidates": [
+        {
+          "email": "rthelen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "rthelen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jeffrey",
+      "last_name": "Tom",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jtom@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jtom@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Mike",
+      "last_name": "Tonkinson",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mtonkinson@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mtonkinson@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Steven",
+      "last_name": "Underwood",
+      "published": [],
+      "candidates": [
+        {
+          "email": "sunderwood@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "sunderwood@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Autumn",
+      "last_name": "Vanatta",
+      "published": [],
+      "candidates": [
+        {
+          "email": "avanatta@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "avanatta@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Joy",
+      "last_name": "Waters",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jwaters@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jwaters@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Joshua",
+      "last_name": "Watkins",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jwatkins@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jwatkins@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Jim",
+      "last_name": "Weixel",
+      "published": [],
+      "candidates": [
+        {
+          "email": "jweixel@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "jweixel@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Brittany",
+      "last_name": "Wells",
+      "published": [],
+      "candidates": [
+        {
+          "email": "bwells@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "bwells@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Chris",
+      "last_name": "Wen",
+      "published": [],
+      "candidates": [
+        {
+          "email": "cwen@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "cwen@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Stephanie",
+      "last_name": "Whelpley",
+      "published": [],
+      "candidates": [
+        {
+          "email": "swhelpley@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "swhelpley@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Caleb",
+      "last_name": "Wilkes",
+      "published": [],
+      "candidates": [
+        {
+          "email": "cwilkes@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "cwilkes@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Michael",
+      "last_name": "Woodward",
+      "published": [],
+      "candidates": [
+        {
+          "email": "mwoodward@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "mwoodward@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Stephen",
+      "last_name": "Yoder",
+      "published": [],
+      "candidates": [
+        {
+          "email": "syoder@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "syoder@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "Alexander",
+      "last_name": "Zajac",
+      "published": [],
+      "candidates": [
+        {
+          "email": "azajac@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "azajac@harrityllp.com",
+      "verified": true
+    },
+    {
+      "first_name": "David",
+      "last_name": "Zuckerman",
+      "published": [],
+      "candidates": [
+        {
+          "email": "dzuckerman@harrityllp.com",
+          "code": 250,
+          "line": "250 2.1.5 Ok",
+          "published": false
+        }
+      ],
+      "chosen": "dzuckerman@harrityllp.com",
+      "verified": true
+    }
+  ]
+}
