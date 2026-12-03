@@ -1,0 +1,31 @@
+name: Sughrue IP extraction
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/db4c6ab3-firecrawl]
+    paths:
+      - .github/workflows/sughrue-ip-extract.yml
+      - .github/scripts/sughrue_extract.mjs
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Extract all Sughrue IP results and profiles
+        run: |
+          set -euo pipefail
+          mkdir -p sughrue/pages sughrue/profiles
+          node .github/scripts/sughrue_extract.mjs 2>&1 | tee sughrue/extraction-run.log
+      - name: Commit Sughrue evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f sughrue
+          git commit -m 'Add Sughrue IP extraction evidence' || echo 'No changes'
+          git pull --rebase origin arena/db4c6ab3-firecrawl
+          git push origin HEAD:arena/db4c6ab3-firecrawl
