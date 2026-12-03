@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//Mac OS X 10.15.4//EN
+N:Nakamura;Jun;;;
+FN:Jun Nakamura
+ORG:Birch\, Stewart\, Kolasch & Birch\, LLP;
+TITLE:Registered Patent Agent
+EMAIL;type=INTERNET;type=pref:jn@BSKB.com
+TEL;type=WORK;type=VOICE;type=pref:(703) 205-8030
+ADR;type=WORK;type=pref:;;8110 Gatehouse Road\, Suite 100 East;Falls Church;VA 22042;;
+item1.ADR:;;;;;;
+item1.X-ABLabel:POSTAL
+END:VCARD

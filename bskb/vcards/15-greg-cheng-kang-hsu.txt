@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//Mac OS X 10.15.4//EN
+N:Hsu;Greg (Cheng-Kang);;;
+FN:Greg (Cheng-Kang) Hsu
+ORG:Birch\, Stewart\, Kolasch & Birch\, LLP;
+TITLE:Partner
+item1.EMAIL;type=INTERNET;type=pref:gh@bskb.com
+item1.X-ABLabel:CHARSET
+TEL;type=WORK;type=VOICE;type=pref:1-703-205-8000
+TEL;type=WORK;type=FAX:1-703-205-8050
+ADR;type=WORK;type=pref:;;8110 Gatehouse Road\nSuite 100 East;Falls Church;VA;22042;
+END:VCARD
