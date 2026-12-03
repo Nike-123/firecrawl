@@ -13,6 +13,9 @@ await page.goto(base,{waitUntil:'networkidle2',timeout:120000});
 await sleep(2000);
 const html=await page.content();
 fs.writeFileSync('wnlaw/listing.html',html);
+const allHrefs=await page.evaluate(()=>[...document.querySelectorAll('a')].map(a=>a.href).slice(0,40));
+console.log('ANCHOR_SAMPLE',JSON.stringify(allHrefs));
+console.log('ANCHOR_COUNT',await page.evaluate(()=>document.querySelectorAll('a').length));
 const listing=await page.evaluate(()=>{
   const out=[];
   for(const a of document.querySelectorAll('a[href*="/professional/"]')){
