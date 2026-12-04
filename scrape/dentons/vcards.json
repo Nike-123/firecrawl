@@ -1049,5 +1049,53 @@
   "state": "Pennsylvania",
   "email": "lisa.orucevic@dentons.com",
   "source": "vcard"
+ },
+ "mark-gibb": {
+  "family": "Gibb",
+  "given": "J. Mark",
+  "middle": "",
+  "suffix": "",
+  "fn": "J. Mark Gibb",
+  "title": "Shareholder",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "mark.gibb@dentons.com",
+  "source": "vcard"
+ },
+ "matt-coryell": {
+  "family": "Coryell",
+  "given": "Matthew",
+  "middle": "W.",
+  "suffix": "Ph.D.",
+  "fn": "Matthew W. Coryell, PhD",
+  "title": "Shareholder",
+  "city": "Des Moines",
+  "state": "Iowa",
+  "email": "matt.coryell@dentons.com",
+  "source": "vcard"
+ },
+ "matt-orme": {
+  "family": "Orme",
+  "given": "Matthew",
+  "middle": "J.",
+  "suffix": "",
+  "fn": "Matthew J. Orme",
+  "title": "Shareholder, Board of Directors",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "matt.orme@dentons.com",
+  "source": "vcard"
+ },
+ "meaghan-haller": {
+  "family": "Haller",
+  "given": "Meaghan",
+  "middle": "Klem",
+  "suffix": "",
+  "fn": "Meaghan Klem Haller",
+  "title": "Partner",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "meaghan.haller@dentons.com",
+  "source": "vcard"
  }
 }

@@ -1093,15 +1093,15 @@
   },
   {
     "slug": "mark-gibb",
-    "first_name": "J.",
-    "middle_name": "Mark",
+    "first_name": "J. Mark",
+    "middle_name": "",
     "last_name": "Gibb",
     "suffix": "",
-    "email": "",
+    "email": "mark.gibb@dentons.com",
     "title": "Shareholder",
     "office": "Salt Lake City",
     "profile_url": "https://www.dentons.com/en/mark-gibb",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "mark-grundy",
@@ -1133,11 +1133,11 @@
     "middle_name": "W.",
     "last_name": "Coryell",
     "suffix": "Ph.D.",
-    "email": "",
+    "email": "matt.coryell@dentons.com",
     "title": "Shareholder",
     "office": "Des Moines",
     "profile_url": "https://www.dentons.com/en/matt-coryell",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "matt-orme",
@@ -1145,11 +1145,11 @@
     "middle_name": "J.",
     "last_name": "Orme",
     "suffix": "",
-    "email": "",
+    "email": "matt.orme@dentons.com",
     "title": "Shareholder, Board of Directors",
     "office": "Salt Lake City",
     "profile_url": "https://www.dentons.com/en/matt-orme",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "matt-troyer",
@@ -1181,11 +1181,11 @@
     "middle_name": "Klem",
     "last_name": "Haller",
     "suffix": "",
-    "email": "",
+    "email": "meaghan.haller@dentons.com",
     "title": "Partner",
     "office": "Indianapolis",
     "profile_url": "https://www.dentons.com/en/meaghan-haller",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "michael-dorelli",
