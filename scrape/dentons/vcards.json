@@ -1253,5 +1253,53 @@
   "state": "New York",
   "email": "monica.richman@dentons.com",
   "source": "vcard"
+ },
+ "nadzeya-kukhta": {
+  "family": "Kukhta",
+  "given": "Nadzeya",
+  "middle": "",
+  "suffix": "",
+  "fn": "Nadzeya Kukhta",
+  "title": "Patent Agent",
+  "city": "Oakland",
+  "state": "California",
+  "email": "nadzeya.kukhta@dentons.com",
+  "source": "vcard"
+ },
+ "natalie-beshock": {
+  "family": "Beshock",
+  "given": "Natalie",
+  "middle": "",
+  "suffix": "",
+  "fn": "Natalie Beshock",
+  "title": "Associate",
+  "city": "Lexington",
+  "state": "Kentucky",
+  "email": "natalie.beshock@dentons.com",
+  "source": "vcard"
+ },
+ "natalie-hoeper": {
+  "family": "Hoeper",
+  "given": "Natalie",
+  "middle": "",
+  "suffix": "",
+  "fn": "Natalie Hoeper",
+  "title": "Partner",
+  "city": "New York",
+  "state": "New York",
+  "email": "natalie.hoeper@dentons.com",
+  "source": "vcard"
+ },
+ "natalie-limber": {
+  "family": "Limber",
+  "given": "Natalie",
+  "middle": "M.",
+  "suffix": "",
+  "fn": "Natalie M. Limber",
+  "title": "Partner",
+  "city": "Los Angeles",
+  "state": "California",
+  "email": "natalie.limber@dentons.com",
+  "source": "vcard"
  }
 }
