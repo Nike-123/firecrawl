@@ -18,8 +18,8 @@
   },
   "qa": {
     "rows": 155,
-    "emails_verified_from_vcard": 43,
-    "emails_pending": 112,
+    "emails_verified_from_vcard": 45,
+    "emails_pending": 110,
     "duplicate_slugs": 0,
     "duplicate_emails": 0,
     "duplicate_emails_casefold": 0,
@@ -41,5 +41,5 @@
     "email_policy": "full verbatim from each person's own vCard; never pattern-derived"
   },
   "verification_method": "/en/<slug> -> Download vCard guid -> /vcard/generate-vcard.aspx?guid= -> EMAIL;PREF;INTERNET:",
-  "status": "IN PROGRESS - roster complete (155/156), emails 43/155 verified"
+  "status": "IN PROGRESS - roster complete (155/156), emails 45/155 verified"
 }
