@@ -21,20 +21,21 @@ jobs:
         env:
           PUPPETEER_CACHE_DIR: /tmp/browser/cache
         run: npm install --prefix /tmp/browser puppeteer@24
-      - name: Extract MBHB directory and profiles
+      - name: Extract BSKB professionals and verify IP profiles
         env:
           PUPPETEER_CACHE_DIR: /tmp/browser/cache
           PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
         run: |
           set -euo pipefail
-          mkdir -p mbhb/pages mbhb/profiles
-          node .github/scripts/mbhb_extract.mjs 2>&1 | tee mbhb/extraction.log
+          mkdir -p bskb/pages bskb/profiles
+          node .github/scripts/bskb_ip_extract.mjs 2>&1 | tee bskb/extraction-run.log
+          node .github/scripts/bskb_vcards.mjs 2>&1 | tee bskb/vcard-run.log
       - name: Commit BSKB evidence
         if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f mbhb
-          git commit -m 'Add MBHB extraction evidence' || echo 'No changes'
+          git add -f bskb
+          git commit -m 'Add BSKB IP extraction evidence' || echo 'No changes'
           git pull --rebase origin arena/db4c6ab3-firecrawl
           git push origin HEAD:arena/db4c6ab3-firecrawl
