@@ -1,0 +1,16 @@
+{
+  "source": "https://www.rothwellfigg.com/professionals",
+  "directoryRecords": 47,
+  "uniqueEmails": 47,
+  "listingRange": "All results from four rendered source chunks",
+  "googleSheet": {
+    "spreadsheetId": "1od8EK2Uti9qALrqf9Cy3b6gLHPc5snYeeDQ3dXH5jXI",
+    "url": "https://docs.google.com/spreadsheets/d/1od8EK2Uti9qALrqf9Cy3b6gLHPc5snYeeDQ3dXH5jXI/edit",
+    "tab": "People",
+    "range": "People!A1:C48",
+    "rowsIncludingHeader": 48,
+    "columns": 3,
+    "readBackVerified": true,
+    "basicFilterEnabled": true
+  }
+}

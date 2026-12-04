@@ -1,0 +1,25 @@
+{
+  "source": "https://www.rothwellfigg.com/professionals",
+  "sourceMethod": "Public Search Our Legal Team directory; all four rendered content chunks, each listing direct mailto links.",
+  "directoryRecords": 47,
+  "includedRecords": 47,
+  "uniqueEmails": 47,
+  "fields": [
+    "first_name",
+    "last_name",
+    "email"
+  ],
+  "nameHandling": "Omitted middle initials and credentials; retained first-name compound forms where apparent.",
+  "scope": "All current entries in Rothwell Figg legal team directory; boutique practices intellectual property, litigation, and technology.",
+  "validation": "ROTHWELL_FIGG_47_RECORDS_VALIDATED",
+  "googleSheet": {
+    "spreadsheetId": "1od8EK2Uti9qALrqf9Cy3b6gLHPc5snYeeDQ3dXH5jXI",
+    "url": "https://docs.google.com/spreadsheets/d/1od8EK2Uti9qALrqf9Cy3b6gLHPc5snYeeDQ3dXH5jXI/edit",
+    "tab": "People",
+    "range": "People!A1:C48",
+    "rowsIncludingHeader": 48,
+    "columns": 3,
+    "readBackVerified": true,
+    "basicFilterEnabled": true
+  }
+}
