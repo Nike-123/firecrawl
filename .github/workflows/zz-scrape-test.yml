@@ -1,0 +1,25 @@
+name: scrape-test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/zz-scrape-test.yml'
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe network
+        run: |
+          set -euo pipefail
+          echo "probe ok $(date -u)"
+          curl -sS -m 30 -o /tmp/p.html -w "HTTP %{http_code} size=%{size_download}\n" \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" \
+            "https://www.hsfkramer.com/en_US/our-people?service=intellectual-property&page=1"
+          grep -o "Total [0-9]* Results" /tmp/p.html | head -3
+          mkdir -p scrape/probe && cp /tmp/p.html scrape/probe/page1.html
+          git config user.name "scrape-bot"
+          git config user.email "scrape-bot@users.noreply.github.com"
+          git add scrape/probe && git commit -m "probe: page1" && git push
