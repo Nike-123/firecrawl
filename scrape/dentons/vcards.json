@@ -953,5 +953,53 @@
   "state": "District of Columbia",
   "email": "kevin.greenleaf@dentons.com",
   "source": "vcard"
+ },
+ "jonathan-braunstein": {
+  "family": "Braunstein",
+  "given": "Jonathan",
+  "middle": "",
+  "suffix": "",
+  "fn": "Jonathan Braunstein",
+  "title": "Partner",
+  "city": "Oakland",
+  "state": "California",
+  "email": "jonathan.braunstein@dentons.com",
+  "source": "vcard"
+ },
+ "kirk-ruthenberg": {
+  "family": "Ruthenberg",
+  "given": "Kirk",
+  "middle": "R.",
+  "suffix": "",
+  "fn": "Kirk R. Ruthenberg",
+  "title": "Partner",
+  "city": "Washington, DC",
+  "state": "District of Columbia",
+  "email": "kirk.ruthenberg@dentons.com",
+  "source": "vcard"
+ },
+ "kristi-wilson": {
+  "family": "Wilson",
+  "given": "Kristi",
+  "middle": "D.",
+  "suffix": "",
+  "fn": "Kristi D. Wilson",
+  "title": "Patent Agent",
+  "city": "Dallas",
+  "state": "Texas",
+  "email": "kristi.wilson@dentons.com",
+  "source": "vcard"
+ },
+ "kyle-miller": {
+  "family": "Miller",
+  "given": "Kyle",
+  "middle": "W.",
+  "suffix": "",
+  "fn": "Kyle W. Miller",
+  "title": "Partner",
+  "city": "Louisville",
+  "state": "Kentucky",
+  "email": "kyle.miller@dentons.com",
+  "source": "vcard"
  }
 }
