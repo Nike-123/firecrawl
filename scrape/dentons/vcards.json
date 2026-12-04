@@ -161,5 +161,77 @@
   "state": "California",
   "email": "blake.osborn@dentons.com",
   "source": "vcard"
+ },
+ "brad-maurer": {
+  "family": "Maurer",
+  "given": "Brad",
+  "middle": "R.",
+  "suffix": "",
+  "fn": "Brad R. Maurer",
+  "title": "Partner",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "brad.maurer@dentons.com",
+  "source": "vcard"
+ },
+ "brian-baggott": {
+  "family": "Baggott",
+  "given": "Brian",
+  "middle": "",
+  "suffix": "",
+  "fn": "Brian Baggott",
+  "title": "Partner",
+  "city": "Kansas City",
+  "state": "Missouri",
+  "email": "brian.baggott@dentons.com",
+  "source": "vcard"
+ },
+ "brian-chellgren": {
+  "family": "Chellgren",
+  "given": "Brian",
+  "middle": "W.",
+  "suffix": "Ph.D.",
+  "fn": "Brian W. Chellgren, Ph.D.",
+  "title": "Partner",
+  "city": "Lexington",
+  "state": "Kentucky",
+  "email": "brian.chellgren@dentons.com",
+  "source": "vcard"
+ },
+ "brian-mcginley": {
+  "family": "McGinley",
+  "given": "Brian",
+  "middle": "R.",
+  "suffix": "",
+  "fn": "Brian R. McGinley",
+  "title": "Partner",
+  "city": "Kansas City",
+  "state": "Missouri",
+  "email": "brian.mcginley@dentons.com",
+  "source": "vcard"
+ },
+ "briana-clark": {
+  "family": "Clark",
+  "given": "Briana",
+  "middle": "",
+  "suffix": "",
+  "fn": "Briana Clark",
+  "title": "Partner",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "briana.clark@dentons.com",
+  "source": "vcard"
+ },
+ "bryan-wein": {
+  "family": "Wein",
+  "given": "Bryan",
+  "middle": "",
+  "suffix": "",
+  "fn": "Bryan Wein",
+  "title": "Managing Associate",
+  "city": "New York",
+  "state": "New York",
+  "email": "bryan.wein@dentons.com",
+  "source": "vcard"
  }
 }

@@ -41,3 +41,17 @@
 ## User decisions (this session)
 - Emails: FULL VERBATIM (no pattern derivation). Sample-verify then pattern was REJECTED.
 - Roster scope: KEEP ALL 156 (Law Clerk, Patent Agents included).
+
+## RESUME INSTRUCTIONS (next turn)
+- Progress: roster 155 names complete; vCard emails 19/155 verified.
+- Vaults: scrape/dentons/roster_harvested.json (names/titles/offices), scrape/dentons/guids.json (19), scrape/dentons/vcards.json (19 full records).
+- Loop: pick next slug from queue.txt not in vcards.json ->
+    fetch https://www.dentons.com/en/<slug> chunk 0 -> grab guid from
+    "Download vCard ... guid=<TOKEN>" -> fetch
+    https://www.dentons.com/vcard/generate-vcard.aspx?guid=<TOKEN> ->
+    append to vcards.json (family,given,middle,suffix,fn,title,city,state,email).
+- NOTE: guid contains + / = chars; paste VERBATIM, do not URL-encode.
+- Recomputed after each batch: python3 build_dentons_dataset.py
+- 156-vs-155: site counters are internally inconsistent (j bucket totals 22 but only 20
+  cards render; per-letter totals sum 161 while headline says 156). 155 unique profiles
+  identified; the residual 1 is behind JS-only "Load more" (page/pageSize params ignored).

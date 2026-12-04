@@ -1,0 +1,41 @@
+{
+  "source": {
+    "site": "https://www.dentons.com/en/our-professionals/people-search-results.aspx",
+    "practice_filter": "Intellectual Property and Technology (4D67D32FINTEL)",
+    "country_filter": "United States (18723A47UNITE)",
+    "site_reported_total": "156",
+    "rows_delivered": 155,
+    "delta_vs_site_total": 1,
+    "delta_explanation": "Site counters are internally inconsistent. Per-letter subtotals sum to 161, the 'j' bucket claims 22 results but renders only 20 cards, and page/pageSize/PageNum parameters are ignored server-side. 155 unique profiles were enumerable; the residual 1 is behind the JS-only 'Load more professionals' control, which cannot be reached without a browser.",
+    "partition_method": "LastNameStartsWith=<a-z>&isFiltered=1 (lowercase; matches substring, so buckets overlap and were deduped by profile URL)",
+    "robots_txt_disallows": [
+      "/vcard/",
+      "/*.aspx",
+      "/sitecore/",
+      "/*?pdf=1",
+      "/rss-feeds/"
+    ]
+  },
+  "qa": {
+    "rows": 155,
+    "emails_verified_from_vcard": 19,
+    "emails_pending": 136,
+    "duplicate_slugs": 0,
+    "duplicate_emails": 0,
+    "invalid_email_format": 0,
+    "empty_last_name": 0,
+    "empty_first_name": 0,
+    "suffixes": {
+      "Ph.D.": 3,
+      "Jr.": 3,
+      "II": 1,
+      "Jr., P.C.": 1,
+      "P.C.": 3
+    },
+    "offices": 27,
+    "line_endings": "LF",
+    "email_policy": "full verbatim from each person's own vCard; no pattern derivation, ever"
+  },
+  "verification_method": "profile /en/<slug> -> Download vCard guid -> /vcard/generate-vcard.aspx?guid= -> EMAIL;PREF;INTERNET:",
+  "status": "PARTIAL - roster complete (155/156), email harvest in progress (19/155 verified)"
+}
