@@ -6,8 +6,8 @@
     "site_reported_total": "156",
     "rows_delivered": 155,
     "delta_vs_site_total": 1,
-    "delta_explanation": "Site counters are internally inconsistent. Per-letter subtotals sum to 161, the 'j' bucket claims 22 results but renders only 20 cards, and page/pageSize/PageNum parameters are ignored server-side. 155 unique profiles were enumerable; the residual 1 is behind the JS-only 'Load more professionals' control, which cannot be reached without a browser.",
-    "partition_method": "LastNameStartsWith=<a-z>&isFiltered=1 (lowercase; matches substring, so buckets overlap and were deduped by profile URL)",
+    "delta_explanation": "Site counters are internally inconsistent: per-letter subtotals sum to 161, the 'j' bucket reports 22 but renders only 20 cards, and page/pageSize/PageNum are ignored server-side. 155 unique profiles were enumerable; the residual 1 sits behind the JS-only 'Load more professionals' control.",
+    "partition_method": "LastNameStartsWith=<a-z>&isFiltered=1 (lowercase, substring match -> buckets overlap, deduped by profile URL)",
     "robots_txt_disallows": [
       "/vcard/",
       "/*.aspx",
@@ -18,13 +18,17 @@
   },
   "qa": {
     "rows": 155,
-    "emails_verified_from_vcard": 19,
-    "emails_pending": 136,
+    "emails_verified_from_vcard": 39,
+    "emails_pending": 116,
     "duplicate_slugs": 0,
     "duplicate_emails": 0,
+    "duplicate_emails_casefold": 0,
     "invalid_email_format": 0,
-    "empty_last_name": 0,
+    "mixed_case_emails": [
+      "Daniel.panasenko@dentons.com"
+    ],
     "empty_first_name": 0,
+    "empty_last_name": 0,
     "suffixes": {
       "Ph.D.": 3,
       "Jr.": 3,
@@ -32,10 +36,10 @@
       "Jr., P.C.": 1,
       "P.C.": 3
     },
-    "offices": 27,
+    "offices": 29,
     "line_endings": "LF",
-    "email_policy": "full verbatim from each person's own vCard; no pattern derivation, ever"
+    "email_policy": "full verbatim from each person's own vCard; never pattern-derived"
   },
-  "verification_method": "profile /en/<slug> -> Download vCard guid -> /vcard/generate-vcard.aspx?guid= -> EMAIL;PREF;INTERNET:",
-  "status": "PARTIAL - roster complete (155/156), email harvest in progress (19/155 verified)"
+  "verification_method": "/en/<slug> -> Download vCard guid -> /vcard/generate-vcard.aspx?guid= -> EMAIL;PREF;INTERNET:",
+  "status": "IN PROGRESS - roster complete (155/156), emails 39/155 verified"
 }
