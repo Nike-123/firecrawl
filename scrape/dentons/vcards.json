@@ -857,5 +857,53 @@
   "state": "New Jersey",
   "email": "joel.bock@dentons.com",
   "source": "vcard"
+ },
+ "john-daniluck": {
+  "family": "Daniluck",
+  "given": "John",
+  "middle": "V.",
+  "suffix": "",
+  "fn": "John V. Daniluck",
+  "title": "Partner",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "john.daniluck@dentons.com",
+  "source": "vcard"
+ },
+ "johnny-richardson": {
+  "family": "Richardson",
+  "given": "Johnny",
+  "middle": "",
+  "suffix": "",
+  "fn": "Johnny Richardson",
+  "title": "Associate",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "johnny.richardson@dentons.com",
+  "source": "vcard"
+ },
+ "jon-salomon": {
+  "family": "Salomon",
+  "given": "Jon",
+  "middle": "",
+  "suffix": "",
+  "fn": "Jon Salomon",
+  "title": "Partner",
+  "city": "Louisville",
+  "state": "Kentucky",
+  "email": "jon.salomon@dentons.com",
+  "source": "vcard"
+ },
+ "justin-kattan": {
+  "family": "Kattan",
+  "given": "Justin",
+  "middle": "N.",
+  "suffix": "",
+  "fn": "Justin N. Kattan",
+  "title": "Partner",
+  "city": "New York",
+  "state": "New York",
+  "email": "justin.kattan@dentons.com",
+  "source": "vcard"
  }
 }
