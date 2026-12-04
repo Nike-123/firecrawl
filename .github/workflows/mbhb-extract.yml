@@ -1,0 +1,36 @@
+name: MBHB people extraction
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/db4c6ab3-firecrawl]
+    paths:
+      - .github/workflows/mbhb-extract.yml
+      - .github/scripts/mbhb_extract.mjs
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+        run: npm install --prefix /tmp/browser puppeteer@24
+      - name: Extract directory and profiles
+        env:
+          PUPPETEER_CACHE_DIR: /tmp/browser/cache
+          PUPPETEER_PATH: /tmp/browser/node_modules/puppeteer
+        run: node .github/scripts/mbhb_extract.mjs 2>&1 | tee mbhb/extraction.log
+      - name: Preserve evidence
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f mbhb
+          git commit -m 'Add MBHB people extraction evidence' || echo 'No evidence changes'
+          git pull --rebase origin arena/db4c6ab3-firecrawl
+          git push origin HEAD:arena/db4c6ab3-firecrawl
