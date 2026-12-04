@@ -1541,5 +1541,53 @@
   "state": "California",
   "email": "robert.scoular@dentons.com",
   "source": "vcard"
+ },
+ "robert-wasnofski": {
+  "family": "Wasnofski",
+  "given": "Robert",
+  "middle": "M.",
+  "suffix": "Jr.",
+  "fn": "Robert M. Wasnofski",
+  "title": "Partner and Global Co-Chair, Intellectual Property & Technology",
+  "city": "New York",
+  "state": "New York",
+  "email": "robert.wasnofski@dentons.com",
+  "source": "vcard"
+ },
+ "roman-tsibulevskiy": {
+  "family": "Tsibulevskiy",
+  "given": "Roman",
+  "middle": "",
+  "suffix": "",
+  "fn": "Roman Tsibulevskiy",
+  "title": "Counsel",
+  "city": "Short Hills",
+  "state": "New Jersey",
+  "email": "roman.tsibulevskiy@dentons.com",
+  "source": "vcard"
+ },
+ "rosemary-gullikson": {
+  "family": "Gullikson",
+  "given": "Rosemary",
+  "middle": "L.",
+  "suffix": "",
+  "fn": "Rosemary L. Gullikson",
+  "title": "Senior Counsel",
+  "city": "Chicago",
+  "state": "Illinois",
+  "email": "rosemary.gullikson@dentons.com",
+  "source": "vcard"
+ },
+ "ross-docksey": {
+  "family": "Docksey",
+  "given": "Ross",
+  "middle": "",
+  "suffix": "",
+  "fn": "Ross Docksey",
+  "title": "Partner",
+  "city": "Chicago",
+  "state": "Illinois",
+  "email": "ross.docksey@dentons.com",
+  "source": "vcard"
  }
 }
