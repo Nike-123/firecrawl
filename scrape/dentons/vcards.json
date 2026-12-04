@@ -1097,5 +1097,53 @@
   "state": "Indiana",
   "email": "meaghan.haller@dentons.com",
   "source": "vcard"
+ },
+ "louise-ing": {
+  "family": "Ing",
+  "given": "Louise",
+  "middle": "K.Y.",
+  "suffix": "",
+  "fn": "Louise K.Y. Ing",
+  "title": "Partner",
+  "city": "Honolulu",
+  "state": "Hawaii",
+  "email": "louise.ing@dentons.com",
+  "source": "vcard"
+ },
+ "lyndon-bradshaw": {
+  "family": "Bradshaw",
+  "given": "Lyndon",
+  "middle": "R.",
+  "suffix": "",
+  "fn": "Lyndon R. Bradshaw",
+  "title": "Shareholder",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "lyndon.bradshaw@dentons.com",
+  "source": "vcard"
+ },
+ "lyndsey-wajert": {
+  "family": "Wajert",
+  "given": "Lyndsey",
+  "middle": "",
+  "suffix": "",
+  "fn": "Lyndsey Wajert",
+  "title": "Managing Associate",
+  "city": "Chicago",
+  "state": "Illinois",
+  "email": "lyndsey.wajert@dentons.com",
+  "source": "vcard"
+ },
+ "maile-osika": {
+  "family": "Osika",
+  "given": "Maile",
+  "middle": "",
+  "suffix": "",
+  "fn": "Maile Osika",
+  "title": "Partner",
+  "city": "Honolulu",
+  "state": "Hawaii",
+  "email": "maile.osika@dentons.com",
+  "source": "vcard"
  }
 }
