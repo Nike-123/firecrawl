@@ -1585,15 +1585,15 @@
   },
   {
     "slug": "rusty-denton",
-    "first_name": "Rusty",
-    "middle_name": "(Duane)",
+    "first_name": "Duane",
+    "middle_name": "",
     "last_name": "Denton",
     "suffix": "",
-    "email": "",
+    "email": "rusty.denton@dentons.com",
     "title": "Partner",
     "office": "Indianapolis",
     "profile_url": "https://www.dentons.com/en/rusty-denton",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "samuel-fifer",
@@ -1601,11 +1601,11 @@
     "middle_name": "",
     "last_name": "Fifer",
     "suffix": "",
-    "email": "",
+    "email": "samuel.fifer@dentons.com",
     "title": "Partner",
     "office": "Chicago",
     "profile_url": "https://www.dentons.com/en/samuel-fifer",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "sara-gates",
@@ -1613,11 +1613,11 @@
     "middle_name": "",
     "last_name": "Gates",
     "suffix": "",
-    "email": "",
+    "email": "Sara.gates@dentons.com",
     "title": "Senior Managing Associate",
     "office": "New York",
     "profile_url": "https://www.dentons.com/en/sara-gates",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "sarah-matthews",
@@ -1625,11 +1625,11 @@
     "middle_name": "W.",
     "last_name": "Matthews",
     "suffix": "",
-    "email": "",
+    "email": "sarah.matthews@dentons.com",
     "title": "Shareholder, Board of Directors, Executive Committee",
     "office": "Salt Lake City",
     "profile_url": "https://www.dentons.com/en/sarah-matthews",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "shanice-scantlebury",

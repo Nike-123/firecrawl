@@ -1589,5 +1589,53 @@
   "state": "Illinois",
   "email": "ross.docksey@dentons.com",
   "source": "vcard"
+ },
+ "rusty-denton": {
+  "family": "Denton",
+  "given": "Duane",
+  "middle": "",
+  "suffix": "",
+  "fn": "Rusty (Duane) Denton",
+  "title": "Partner",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "rusty.denton@dentons.com",
+  "source": "vcard"
+ },
+ "samuel-fifer": {
+  "family": "Fifer",
+  "given": "Samuel",
+  "middle": "",
+  "suffix": "",
+  "fn": "Samuel Fifer",
+  "title": "Partner",
+  "city": "Chicago",
+  "state": "Illinois",
+  "email": "samuel.fifer@dentons.com",
+  "source": "vcard"
+ },
+ "sara-gates": {
+  "family": "Gates",
+  "given": "Sara",
+  "middle": "",
+  "suffix": "",
+  "fn": "Sara Gates",
+  "title": "Senior Managing Associate",
+  "city": "New York",
+  "state": "New York",
+  "email": "Sara.gates@dentons.com",
+  "source": "vcard"
+ },
+ "sarah-matthews": {
+  "family": "Matthews",
+  "given": "Sarah",
+  "middle": "W.",
+  "suffix": "",
+  "fn": "Sarah W. Matthews",
+  "title": "Shareholder, Board of Directors, Executive Committee",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "sarah.matthews@dentons.com",
+  "source": "vcard"
  }
 }
