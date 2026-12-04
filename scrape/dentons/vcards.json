@@ -1781,5 +1781,53 @@
   "state": "Texas",
   "email": "thomas.hiesberger@dentons.com",
   "source": "vcard"
+ },
+ "tim-knight": {
+  "family": "Knight",
+  "given": "Tim",
+  "middle": "",
+  "suffix": "",
+  "fn": "Tim Knight",
+  "title": "Associate",
+  "city": "Des Moines",
+  "state": "Iowa",
+  "email": "tim.knight@dentons.com",
+  "source": "vcard"
+ },
+ "todd-daubert": {
+  "family": "Daubert",
+  "given": "Todd",
+  "middle": "D.",
+  "suffix": "",
+  "fn": "Todd D. Daubert",
+  "title": "Partner",
+  "city": "Washington, DC",
+  "state": "District of Columbia",
+  "email": "todd.daubert@dentons.com",
+  "source": "vcard"
+ },
+ "tomasita-sherer": {
+  "family": "Sherer",
+  "given": "Tomasita",
+  "middle": "Luz",
+  "suffix": "",
+  "fn": "Tomasita Luz Sherer",
+  "title": "Partner",
+  "city": "New York",
+  "state": "New York",
+  "email": "tomasita.sherer@dentons.com",
+  "source": "vcard"
+ },
+ "trey-rothell": {
+  "family": "Rothell",
+  "given": "Trey",
+  "middle": "A.",
+  "suffix": "",
+  "fn": "Trey A. Rothell",
+  "title": "Associate",
+  "city": "Las Vegas",
+  "state": "Nevada",
+  "email": "trey.rothell@dentons.com",
+  "source": "vcard"
  }
 }
