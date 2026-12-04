@@ -1685,5 +1685,53 @@
   "state": "District of Columbia",
   "email": "simon.steel@dentons.com",
   "source": "vcard"
+ },
+ "sophia-sterling": {
+  "family": "Sterling",
+  "given": "Sophia",
+  "middle": "",
+  "suffix": "",
+  "fn": "Sophia Sterling",
+  "title": "Law Clerk",
+  "city": "Washington, DC",
+  "state": "District of Columbia",
+  "email": "sophia.sterling@dentons.com",
+  "source": "vcard"
+ },
+ "stafford-matthews": {
+  "family": "Matthews",
+  "given": "Stafford",
+  "middle": "",
+  "suffix": "",
+  "fn": "Stafford Matthews",
+  "title": "Senior Counsel",
+  "city": "Mountain View",
+  "state": "California",
+  "email": "stafford.matthews@dentons.com",
+  "source": "vcard"
+ },
+ "stephanie-abrutyn": {
+  "family": "Abrutyn",
+  "given": "Stephanie",
+  "middle": "",
+  "suffix": "",
+  "fn": "Stephanie Abrutyn",
+  "title": "Counsel",
+  "city": "New York",
+  "state": "New York",
+  "email": "stephanie.abrutyn@dentons.com",
+  "source": "vcard"
+ },
+ "stephen-rovak": {
+  "family": "Rovak",
+  "given": "Stephen",
+  "middle": "H",
+  "suffix": "",
+  "fn": "Stephen H Rovak",
+  "title": "Partner",
+  "city": "St. Louis",
+  "state": "Missouri",
+  "email": "stephen.rovak@dentons.com",
+  "source": "vcard"
  }
 }

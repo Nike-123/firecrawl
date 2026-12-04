@@ -1685,11 +1685,11 @@
     "middle_name": "",
     "last_name": "Sterling",
     "suffix": "",
-    "email": "",
+    "email": "sophia.sterling@dentons.com",
     "title": "Law Clerk",
-    "office": "Washington DC",
+    "office": "Washington, DC",
     "profile_url": "https://www.dentons.com/en/sophia-sterling",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "stafford-matthews",
@@ -1697,11 +1697,11 @@
     "middle_name": "",
     "last_name": "Matthews",
     "suffix": "",
-    "email": "",
+    "email": "stafford.matthews@dentons.com",
     "title": "Senior Counsel",
-    "office": "Silicon Valley",
+    "office": "Mountain View",
     "profile_url": "https://www.dentons.com/en/stafford-matthews",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "stephanie-abrutyn",
@@ -1709,11 +1709,11 @@
     "middle_name": "",
     "last_name": "Abrutyn",
     "suffix": "",
-    "email": "",
+    "email": "stephanie.abrutyn@dentons.com",
     "title": "Counsel",
     "office": "New York",
     "profile_url": "https://www.dentons.com/en/stephanie-abrutyn",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "stephen-rovak",
@@ -1721,11 +1721,11 @@
     "middle_name": "H",
     "last_name": "Rovak",
     "suffix": "",
-    "email": "",
+    "email": "stephen.rovak@dentons.com",
     "title": "Partner",
     "office": "St. Louis",
     "profile_url": "https://www.dentons.com/en/stephen-rovak",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "stephen-yang",
