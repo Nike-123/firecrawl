@@ -1301,11 +1301,11 @@
     "middle_name": "J.",
     "last_name": "Spears",
     "suffix": "",
-    "email": "",
+    "email": "natalie.spears@dentons.com",
     "title": "Partner",
     "office": "Chicago",
     "profile_url": "https://www.dentons.com/en/natalie-spears",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "nathan-garroway",
@@ -1313,11 +1313,11 @@
     "middle_name": "L.",
     "last_name": "Garroway",
     "suffix": "",
-    "email": "",
+    "email": "nathan.garroway@dentons.com",
     "title": "Partner",
     "office": "Atlanta",
     "profile_url": "https://www.dentons.com/en/nathan-garroway",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "ned-bassen",
@@ -1325,11 +1325,11 @@
     "middle_name": "H.",
     "last_name": "Bassen",
     "suffix": "",
-    "email": "",
+    "email": "ned.bassen@dentons.com",
     "title": "Counsel",
     "office": "New York",
     "profile_url": "https://www.dentons.com/en/ned-bassen",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "nicholas-jackson",
@@ -1337,11 +1337,11 @@
     "middle_name": "",
     "last_name": "Jackson",
     "suffix": "",
-    "email": "",
+    "email": "nicholas.jackson@dentons.com",
     "title": "Partner",
-    "office": "Washington DC",
+    "office": "Washington, DC",
     "profile_url": "https://www.dentons.com/en/nicholas-jackson",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "nick-janda",

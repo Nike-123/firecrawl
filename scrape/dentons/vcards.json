@@ -1301,5 +1301,53 @@
   "state": "California",
   "email": "natalie.limber@dentons.com",
   "source": "vcard"
+ },
+ "natalie-spears": {
+  "family": "Spears",
+  "given": "Natalie",
+  "middle": "J.",
+  "suffix": "",
+  "fn": "Natalie J. Spears",
+  "title": "Partner",
+  "city": "Chicago",
+  "state": "Illinois",
+  "email": "natalie.spears@dentons.com",
+  "source": "vcard"
+ },
+ "nathan-garroway": {
+  "family": "Garroway",
+  "given": "Nathan",
+  "middle": "L.",
+  "suffix": "",
+  "fn": "Nathan L. Garroway",
+  "title": "Partner",
+  "city": "Atlanta",
+  "state": "Georgia",
+  "email": "nathan.garroway@dentons.com",
+  "source": "vcard"
+ },
+ "ned-bassen": {
+  "family": "Bassen",
+  "given": "Ned",
+  "middle": "H.",
+  "suffix": "",
+  "fn": "Ned H. Bassen",
+  "title": "Counsel",
+  "city": "New York",
+  "state": "New York",
+  "email": "ned.bassen@dentons.com",
+  "source": "vcard"
+ },
+ "nicholas-jackson": {
+  "family": "Jackson",
+  "given": "Nicholas",
+  "middle": "",
+  "suffix": "",
+  "fn": "Nicholas Jackson",
+  "title": "Partner",
+  "city": "Washington, DC",
+  "state": "District of Columbia",
+  "email": "nicholas.jackson@dentons.com",
+  "source": "vcard"
  }
 }
