@@ -1,0 +1,781 @@
+{
+ "_note": "Dentons IP&T United States. Key=profile slug. Harvested from LastNameStartsWith letter buckets (substring match, NOT prefix -> buckets overlap). Dedupe by slug.",
+ "count": 155,
+ "people": {
+  "anthony-cillo": {
+   "name": "Anthony Cillo",
+   "title": "Shareholder",
+   "office": "Pittsburgh"
+  },
+  "amy-dunstan": {
+   "name": "Amy Dunstan, Ph.D.",
+   "title": "Senior Patent Agent",
+   "office": "Dallas"
+  },
+  "andrew-gruber": {
+   "name": "Andy (Andrew) Gruber",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "alex-gude": {
+   "name": "Alex Gude",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "aditya-mishra": {
+   "name": "Aditya (Adi) Mishra",
+   "title": "Associate",
+   "office": "Dallas"
+  },
+  "anthony-ullman": {
+   "name": "Anthony B. Ullman",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "abigail-zeller": {
+   "name": "Abby Zeller",
+   "title": "Attorney",
+   "office": "St. Louis"
+  },
+  "brian-baggott": {
+   "name": "Brian Baggott",
+   "title": "Partner",
+   "office": "Kansas City"
+  },
+  "brian-chellgren": {
+   "name": "Brian W. Chellgren, Ph.D.",
+   "title": "Partner",
+   "office": "Lexington"
+  },
+  "caroline-bailey": {
+   "name": "Caroline G. Bailey",
+   "title": "Associate",
+   "office": "Pittsburgh"
+  },
+  "claire-black": {
+   "name": "Claire Wong Black",
+   "title": "Partner",
+   "office": "Honolulu"
+  },
+  "christina-carroll": {
+   "name": "Christina M. Carroll",
+   "title": "Partner",
+   "office": "Washington DC"
+  },
+  "clinton-duke": {
+   "name": "Clinton E. Duke",
+   "title": "Shareholder",
+   "office": "Salt Lake City"
+  },
+  "cassidy-grunninger": {
+   "name": "Cassidy J. Grunninger",
+   "title": "Attorney",
+   "office": "Washington DC"
+  },
+  "cameron-kates": {
+   "name": "Cameron Kates",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "christin-kim": {
+   "name": "Christin Kim",
+   "title": "Managing Associate",
+   "office": "San Francisco/Oakland"
+  },
+  "cianan-rodencorrent": {
+   "name": "Cianan Roden-Corrent",
+   "title": "Managing Associate",
+   "office": "Indianapolis"
+  },
+  "christopher-schardon": {
+   "name": "Christopher Schardon",
+   "title": "Patent Agent",
+   "office": "Dallas"
+  },
+  "curtis-woods": {
+   "name": "Curtis E. Woods",
+   "title": "Partner",
+   "office": "Kansas City"
+  },
+  "derek-auito": {
+   "name": "Derek A. Auito",
+   "title": "Partner",
+   "office": "Washington DC"
+  },
+  "daniel-boots": {
+   "name": "Daniel L. Boots",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "dan-byron": {
+   "name": "Daniel Byron",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "rusty-denton": {
+   "name": "Rusty (Duane) Denton",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "denzel-gregg": {
+   "name": "Denzel Gregg",
+   "title": "Associate",
+   "office": "Pittsburgh"
+  },
+  "david-hibler": {
+   "name": "David Hibler",
+   "title": "Senior Patent Agent",
+   "office": "Dallas"
+  },
+  "doug-janicik": {
+   "name": "Doug Janicik",
+   "title": "Counsel",
+   "office": "Phoenix"
+  },
+  "daniel-panasenko": {
+   "name": "Daniel Panasenko",
+   "title": "Patent Technical Specialist",
+   "office": "San Francisco/Oakland"
+  },
+  "david-tufts": {
+   "name": "David W. Tufts",
+   "title": "Shareholder",
+   "office": "Salt Lake City"
+  },
+  "erika-amatore": {
+   "name": "Erika L. Amatore",
+   "title": "Partner",
+   "office": "Honolulu"
+  },
+  "eric-brunngraber": {
+   "name": "Eric H. Brunngraber",
+   "title": "Of Counsel",
+   "office": "Indianapolis"
+  },
+  "ernie-cochran": {
+   "name": "Ernie L. Cochran II",
+   "title": "Office Managing Partner",
+   "office": "Charleston"
+  },
+  "emily-harris": {
+   "name": "Emily E. Harris",
+   "title": "Special Counsel",
+   "office": "Des Moines"
+  },
+  "evelyn-yu": {
+   "name": "Evelyn Yu",
+   "title": "Associate",
+   "office": "New York"
+  },
+  "frank-benjamin": {
+   "name": "Frank S. Benjamin",
+   "title": "Partner",
+   "office": "Atlanta"
+  },
+  "francois-chateau": {
+   "name": "François M. Chateau",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "forrest-gothia": {
+   "name": "Forrest D. Gothia",
+   "title": "Managing Associate",
+   "office": "Dallas"
+  },
+  "nick-palmieri": {
+   "name": "Nicholas F. Palmieri",
+   "title": "Senior Managing Associate",
+   "office": "New York"
+  },
+  "fred-shrayber": {
+   "name": "Fridrikh V. Shrayber",
+   "title": "Shareholder",
+   "office": "Pittsburgh"
+  },
+  "glenn-ballard": {
+   "name": "Glenn A. Ballard, JR. PC",
+   "title": "Partner",
+   "office": "Houston"
+  },
+  "gap-bono": {
+   "name": "Gaspare J. Bono",
+   "title": "Partner",
+   "office": "Washington DC"
+  },
+  "greg-johnson": {
+   "name": "Greg Johnson",
+   "title": "Shareholder",
+   "office": "Salt Lake City"
+  },
+  "glenn-melchinger": {
+   "name": "Glenn T. Melchinger",
+   "title": "Counsel",
+   "office": "Honolulu"
+  },
+  "gregory-naron": {
+   "name": "Gregory R. Naron",
+   "title": "Counsel",
+   "office": "Chicago"
+  },
+  "greg-neibarger": {
+   "name": "Gregory (Greg) A. Neibarger",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "grace-rawlins": {
+   "name": "Grace A. Rawlins",
+   "title": "Associate",
+   "office": "New York"
+  },
+  "gerald-roberts": {
+   "name": "Gerald W. Roberts",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "gretta-spendlove": {
+   "name": "Gretta C. Spendlove",
+   "title": "Senior Counsel",
+   "office": "Salt Lake City"
+  },
+  "haley-grissom": {
+   "name": "Haley S. Eastham",
+   "title": "Senior Managing Associate",
+   "office": "Dallas"
+  },
+  "ian-kinghorn": {
+   "name": "Ian Kinghorn",
+   "title": "Associate",
+   "office": "Salt Lake City"
+  },
+  "ibrahim-nazir": {
+   "name": "Ibrahim Nazir",
+   "title": "Associate",
+   "office": "Washington DC"
+  },
+  "jessica-bartolacci": {
+   "name": "Jessica F. Bartolacci",
+   "title": "Associate",
+   "office": "Pittsburgh"
+  },
+  "jeffrey-baumel": {
+   "name": "Jeffrey A. Baumel",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "joel-beus": {
+   "name": "Joel D. Beus",
+   "title": "Shareholder",
+   "office": "Lehi"
+  },
+  "joel-bock": {
+   "name": "Joel N. Bock",
+   "title": "Partner",
+   "office": "Short Hills"
+  },
+  "jonathan-braunstein": {
+   "name": "Jonathan Braunstein",
+   "title": "Partner",
+   "office": "San Francisco/Oakland"
+  },
+  "joshua-concannon": {
+   "name": "Joshua (Josh) Concannon",
+   "title": "Associate",
+   "office": "Chicago"
+  },
+  "john-daniluck": {
+   "name": "John V. Daniluck",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "jared-debona": {
+   "name": "Jared M. DeBona",
+   "title": "Associate",
+   "office": "Pittsburgh"
+  },
+  "james-eaves": {
+   "name": "James C. Eaves, Jr.",
+   "title": "Partner",
+   "office": "Louisville"
+  },
+  "mark-gibb": {
+   "name": "J. Mark Gibb",
+   "title": "Shareholder",
+   "office": "Salt Lake City"
+  },
+  "james-gilson": {
+   "name": "James D. Gilson",
+   "title": "Shareholder and General Counsel",
+   "office": "Salt Lake City"
+  },
+  "mark-grundy": {
+   "name": "J. Mark Grundy",
+   "title": "Partner",
+   "office": "Louisville"
+  },
+  "joe-guagliardo": {
+   "name": "Joseph C. Guagliardo",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "james-hinshaw": {
+   "name": "James M. Hinshaw",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "justin-kattan": {
+   "name": "Justin N. Kattan",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "james-larson": {
+   "name": "James A. Larson",
+   "title": "Of Counsel",
+   "office": "Lehi"
+  },
+  "jae-park": {
+   "name": "Jae K. Park",
+   "title": "Office Managing Partner",
+   "office": "San Diego"
+  },
+  "johnny-richardson": {
+   "name": "Johnny Richardson",
+   "title": "Associate",
+   "office": "Salt Lake City"
+  },
+  "jon-salomon": {
+   "name": "Jon Salomon",
+   "title": "Partner",
+   "office": "Louisville"
+  },
+  "joe-schneiders": {
+   "name": "Joseph P. Schneiders",
+   "title": "Associate",
+   "office": "Des Moines"
+  },
+  "kevin-greenleaf": {
+   "name": "Kevin Greenleaf",
+   "title": "Counsel",
+   "office": "Washington DC"
+  },
+  "kyle-miller": {
+   "name": "Kyle W. Miller",
+   "title": "Partner",
+   "office": "Louisville"
+  },
+  "lyndon-bradshaw": {
+   "name": "Lyndon R. Bradshaw",
+   "title": "Shareholder",
+   "office": "Salt Lake City"
+  },
+  "leah-bruno": {
+   "name": "Leah R. Bruno",
+   "title": "Office Managing Partner",
+   "office": "Chicago"
+  },
+  "matt-coryell": {
+   "name": "Matthew W. Coryell, PhD",
+   "title": "Shareholder",
+   "office": "Des Moines"
+  },
+  "michael-dorelli": {
+   "name": "Michael Dorelli",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "ned-bassen": {
+   "name": "Ned H. Bassen",
+   "title": "Counsel",
+   "office": "New York"
+  },
+  "natalie-beshock": {
+   "name": "Natalie Beshock",
+   "title": "Associate",
+   "office": "Lexington"
+  },
+  "priya-desai": {
+   "name": "Priya Desai",
+   "title": "Associate",
+   "office": "Pittsburgh"
+  },
+  "peter-donaldson": {
+   "name": "Peter Donaldson",
+   "title": "Shareholder",
+   "office": "Salt Lake City"
+  },
+  "robert-baugh": {
+   "name": "Robert Baugh",
+   "title": "Shareholder",
+   "office": "Birmingham"
+  },
+  "rachel-bennett": {
+   "name": "Rachel Bennett",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "stephanie-abrutyn": {
+   "name": "Stephanie Abrutyn",
+   "title": "Counsel",
+   "office": "New York"
+  },
+  "samuel-fifer": {
+   "name": "Samuel Fifer",
+   "title": "Partner",
+   "office": "Chicago"
+  },
+  "sara-gates": {
+   "name": "Sara Gates",
+   "title": "Senior Managing Associate",
+   "office": "New York"
+  },
+  "sarah-matthews": {
+   "name": "Sarah W. Matthews",
+   "title": "Shareholder, Board of Directors, Executive Committee",
+   "office": "Salt Lake City"
+  },
+  "stafford-matthews": {
+   "name": "Stafford Matthews",
+   "title": "Senior Counsel",
+   "office": "Silicon Valley"
+  },
+  "shelton-owen": {
+   "name": "Shelton Owen",
+   "title": "Associate",
+   "office": "Lexington"
+  },
+  "stephen-rovak": {
+   "name": "Stephen H Rovak",
+   "title": "Partner",
+   "office": "St. Louis"
+  },
+  "shanice-scantlebury": {
+   "name": "Shanice T. Scantlebury",
+   "title": "Associate",
+   "office": "New York"
+  },
+  "simon-steel": {
+   "name": "Simon Steel",
+   "title": "Partner",
+   "office": "Washington DC"
+  },
+  "sophia-sterling": {
+   "name": "Sophia Sterling",
+   "title": "Law Clerk",
+   "office": "Washington DC"
+  },
+  "sheila-walker": {
+   "name": "Sheila B. Walker",
+   "title": "Patent Agent",
+   "office": "Dallas"
+  },
+  "stephen-yang": {
+   "name": "Stephen Yang",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "todd-daubert": {
+   "name": "Todd D. Daubert",
+   "title": "Partner",
+   "office": "Washington DC"
+  },
+  "thomas-hiesberger": {
+   "name": "Thomas Hiesberger, P.C.",
+   "title": "Partner",
+   "office": "Dallas"
+  },
+  "victor-boyajian": {
+   "name": "Victor H. Boyajian",
+   "title": "Global Chair, Venture Technology and Emerging Growth Companies",
+   "office": "New York"
+  },
+  "victor-johnson": {
+   "name": "Victor C. Johnson, P.C.",
+   "title": "Partner",
+   "office": "Dallas"
+  },
+  "bill-kaiser": {
+   "name": "Bill (William) J. Kaiser Jr.",
+   "title": "Office Managing Partner",
+   "office": "Jasper"
+  },
+  "kelly-nash": {
+   "name": "Wm. Kelly Nash",
+   "title": "Shareholder",
+   "office": "Lehi"
+  },
+  "lauren-chauncey": {
+   "name": "Lauren N. Chauncey",
+   "title": "Associate",
+   "office": "Lehi"
+  },
+  "lilly-godfrey": {
+   "name": "Lilly Godfrey",
+   "title": "Associate",
+   "office": "Salt Lake City"
+  },
+  "louise-ing": {
+   "name": "Louise K.Y. Ing",
+   "title": "Partner",
+   "office": "Honolulu"
+  },
+  "lisa-orucevic": {
+   "name": "Lisa Orucevic",
+   "title": "Associate",
+   "office": "Pittsburgh"
+  },
+  "lyndsey-wajert": {
+   "name": "Lyndsey Wajert",
+   "title": "Managing Associate",
+   "office": "Chicago"
+  },
+  "michael-dukes": {
+   "name": "Michael E. Dukes",
+   "title": "Shareholder and Co-Leader, Intellectual Property National Practice Group",
+   "office": "Pittsburgh"
+  },
+  "michael-duvall": {
+   "name": "Michael J. Duvall",
+   "title": "Partner and Co-Chair, Global ESG Steering Committee",
+   "office": "Los Angeles"
+  },
+  "meaghan-haller": {
+   "name": "Meaghan Klem Haller",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "mary-mathew": {
+   "name": "Mary Mathew",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "michael-mcgee": {
+   "name": "Michael J. McGee",
+   "title": "Partner",
+   "office": "Louisville"
+  },
+  "matt-orme": {
+   "name": "Matthew J. Orme",
+   "title": "Shareholder, Board of Directors",
+   "office": "Salt Lake City"
+  },
+  "maile-osika": {
+   "name": "Maile Osika",
+   "title": "Partner",
+   "office": "Honolulu"
+  },
+  "monica-richman": {
+   "name": "Monica B. Richman",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "matt-troyer": {
+   "name": "Matthew Troyer",
+   "title": "Of Counsel",
+   "office": "Indianapolis"
+  },
+  "matt-warner-blankenship": {
+   "name": "Matthew A. Warner-Blankenship",
+   "title": "Shareholder & Director",
+   "office": "Des Moines"
+  },
+  "nathan-garroway": {
+   "name": "Nathan L. Garroway",
+   "title": "Partner",
+   "office": "Atlanta"
+  },
+  "natalie-hoeper": {
+   "name": "Natalie Hoeper",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "nicholas-jackson": {
+   "name": "Nicholas Jackson",
+   "title": "Partner",
+   "office": "Washington DC"
+  },
+  "nick-janda": {
+   "name": "Nick Janda",
+   "title": "Counsel",
+   "office": "Los Angeles"
+  },
+  "nadzeya-kukhta": {
+   "name": "Nadzeya Kukhta",
+   "title": "Patent Agent",
+   "office": "San Francisco/Oakland"
+  },
+  "natalie-limber": {
+   "name": "Natalie M. Limber",
+   "title": "Partner",
+   "office": "Los Angeles"
+  },
+  "natalie-spears": {
+   "name": "Natalie J. Spears",
+   "title": "Partner",
+   "office": "Chicago"
+  },
+  "peter-hardin": {
+   "name": "Peter Hardin",
+   "title": "Shareholder",
+   "office": "Birmingham"
+  },
+  "patrick-rasche": {
+   "name": "Patrick W. Rasche",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "rich-christiansen": {
+   "name": "Rich Christiansen",
+   "title": "Shareholder",
+   "office": "Salt Lake City"
+  },
+  "ross-docksey": {
+   "name": "Ross Docksey",
+   "title": "Partner",
+   "office": "Chicago"
+  },
+  "robert-downs": {
+   "name": "Robert Downs",
+   "title": "Patent Agent",
+   "office": "Washington DC"
+  },
+  "rosemary-gullikson": {
+   "name": "Rosemary L. Gullikson",
+   "title": "Senior Counsel",
+   "office": "Chicago"
+  },
+  "robert-hanson": {
+   "name": "Robert E. Hanson, P.C.",
+   "title": "Partner",
+   "office": "Dallas"
+  },
+  "richard-hill": {
+   "name": "Richard L. Hill",
+   "title": "Shareholder",
+   "office": "Lehi"
+  },
+  "robert-linn": {
+   "name": "Robert M. Linn",
+   "title": "Shareholder",
+   "office": "Pittsburgh"
+  },
+  "rebeccahughes-parker": {
+   "name": "Rebecca Hughes Parker",
+   "title": "Counsel",
+   "office": "New York"
+  },
+  "robert-scoular": {
+   "name": "Robert F. Scoular",
+   "title": "Partner",
+   "office": "Los Angeles"
+  },
+  "rod-steakley": {
+   "name": "Roderic Steakley",
+   "title": "Shareholder",
+   "office": "Huntsville"
+  },
+  "roman-tsibulevskiy": {
+   "name": "Roman Tsibulevskiy",
+   "title": "Counsel",
+   "office": "Short Hills"
+  },
+  "robert-wasnofski": {
+   "name": "Robert M. Wasnofski, Jr.",
+   "title": "Partner and Global Co-Chair, Intellectual Property & Technology",
+   "office": "New York"
+  },
+  "tadiana-jones": {
+   "name": "Tadiana W. Jones",
+   "title": "Shareholder",
+   "office": "Lehi"
+  },
+  "tim-knight": {
+   "name": "Tim Knight",
+   "title": "Associate",
+   "office": "Des Moines"
+  },
+  "trey-rothell": {
+   "name": "Trey A. Rothell",
+   "title": "Associate",
+   "office": "Las Vegas"
+  },
+  "tomasita-sherer": {
+   "name": "Tomasita Luz Sherer",
+   "title": "Partner",
+   "office": "New York"
+  },
+  "tara-sliva": {
+   "name": "Tara Reedy Sliva",
+   "title": "Counsel",
+   "office": "Chicago"
+  },
+  "briana-clark": {
+   "name": "Bri (Briana) Clark",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "brett-dorman": {
+   "name": "Brett Dorman",
+   "title": "Partner",
+   "office": "Los Angeles"
+  },
+  "benjamin-harbuck": {
+   "name": "Benjamin P. Harbuck",
+   "title": "Counsel",
+   "office": "St. Louis"
+  },
+  "bety-javidzad": {
+   "name": "Bety Javidzad",
+   "title": "Partner",
+   "office": "Los Angeles"
+  },
+  "ben-lewis": {
+   "name": "Ben J. Lewis",
+   "title": "Partner",
+   "office": "Louisville"
+  },
+  "brad-maurer": {
+   "name": "Brad R. Maurer",
+   "title": "Partner",
+   "office": "Indianapolis"
+  },
+  "brian-mcginley": {
+   "name": "Brian R. McGinley",
+   "title": "Partner",
+   "office": "Kansas City"
+  },
+  "blake-osborn": {
+   "name": "Blake L. Osborn",
+   "title": "Partner",
+   "office": "Los Angeles"
+  },
+  "bryan-wein": {
+   "name": "Bryan Wein",
+   "title": "Managing Associate",
+   "office": "New York"
+  },
+  "kassie-rittmer": {
+   "name": "Kassie Rittmer",
+   "title": "Special Counsel",
+   "office": "Des Moines"
+  },
+  "kirk-ruthenberg": {
+   "name": "Kirk R. Ruthenberg",
+   "title": "Partner",
+   "office": "Washington DC"
+  },
+  "kristi-wilson": {
+   "name": "Kristi D. Wilson",
+   "title": "Patent Agent",
+   "office": "Dallas"
+  },
+  "wei-yu": {
+   "name": "Wei Yu",
+   "title": "Counsel",
+   "office": "Pittsburgh"
+  },
+  "jerome-wolf": {
+   "name": "Jerome T. Wolf",
+   "title": "Senior Counsel",
+   "office": "Kansas City"
+  }
+ }
+}
