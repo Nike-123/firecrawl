@@ -2,136 +2,163 @@
   {
     "first_name": "Margie",
     "last_name": "Aoki",
-    "email": "margie.aoki@cojk.com"
+    "email": "margie.aoki@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Matthew",
     "last_name": "Balint",
-    "email": "matt.balint@cojk.com"
+    "email": "matt.balint@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Sara",
     "last_name": "Beck",
-    "email": "sara.beck@cojk.com"
+    "email": "sara.beck@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Peter",
     "last_name": "Becker",
-    "email": "peter.becker@cojk.com"
+    "email": "peter.becker@cojk.com",
+    "classification": "Trademark"
   },
   {
     "first_name": "Sangeeta",
     "last_name": "Cheema",
-    "email": "sangeeta.cheema@cojk.com"
+    "email": "sangeeta.cheema@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Cory",
     "last_name": "Claassen",
-    "email": "cory.claassen@cojk.com"
+    "email": "cory.claassen@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Makiko",
     "last_name": "Coffland",
-    "email": "makiko.coffland@cojk.com"
+    "email": "makiko.coffland@cojk.com",
+    "classification": "Both"
   },
   {
     "first_name": "Kelsey",
     "last_name": "Coplan",
-    "email": "kelsey.coplan@cojk.com"
+    "email": "kelsey.coplan@cojk.com",
+    "classification": "Trademark"
   },
   {
     "first_name": "John",
     "last_name": "Denkenberger",
-    "email": "john.denkenberger@cojk.com"
+    "email": "john.denkenberger@cojk.com",
+    "classification": "Both"
   },
   {
     "first_name": "Taylor",
     "last_name": "Fairchild",
-    "email": "taylor.fairchild@cojk.com"
+    "email": "taylor.fairchild@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Jake",
     "last_name": "Ferderer",
-    "email": "jake.ferderer@cojk.com"
+    "email": "jake.ferderer@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Casey",
     "last_name": "Fitzpatrick",
-    "email": "casey.fitzpatrick@cojk.com"
+    "email": "casey.fitzpatrick@cojk.com",
+    "classification": "Both"
   },
   {
     "first_name": "Colleen",
     "last_name": "Hui",
-    "email": "colleen.hui@cojk.com"
+    "email": "colleen.hui@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Jessica",
     "last_name": "Johnson",
-    "email": "jessica.johnson@cojk.com"
+    "email": "jessica.johnson@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Andrew",
     "last_name": "Laughlin",
-    "email": "andrew.laughlin@cojk.com"
+    "email": "andrew.laughlin@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Rhys",
     "last_name": "Lawson",
-    "email": "rhys.lawson@cojk.com"
+    "email": "rhys.lawson@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Jeffrey",
     "last_name": "McIntyre",
-    "email": "jeffrey.mcintyre@cojk.com"
+    "email": "jeffrey.mcintyre@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Adrian",
     "last_name": "Mihailovic",
-    "email": "adrian.mihailovic@cojk.com"
+    "email": "adrian.mihailovic@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Maximilian",
     "last_name": "Mizono",
-    "email": "max.mizono@cojk.com"
+    "email": "max.mizono@cojk.com",
+    "classification": "Both"
   },
   {
     "first_name": "Jerald",
     "last_name": "Nagae",
-    "email": "jerry.nagae@cojk.com"
+    "email": "jerry.nagae@cojk.com",
+    "classification": "Both"
   },
   {
     "first_name": "Melissa",
     "last_name": "Nowak",
-    "email": "melissa.nowak@cojk.com"
+    "email": "melissa.nowak@cojk.com",
+    "classification": "Both"
   },
   {
     "first_name": "Brian",
     "last_name": "Poor",
-    "email": "brian.poor@cojk.com"
+    "email": "brian.poor@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "George",
     "last_name": "Renzoni",
-    "email": "george.renzoni@cojk.com"
+    "email": "george.renzoni@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "Matthew",
     "last_name": "Ruppel",
-    "email": "matthew.ruppel@cojk.com"
+    "email": "matthew.ruppel@cojk.com",
+    "classification": "Patent"
   },
   {
     "first_name": "David",
     "last_name": "Sheldon",
-    "email": "david.sheldon@cojk.com"
+    "email": "david.sheldon@cojk.com",
+    "classification": "Both"
   },
   {
     "first_name": "Brandon",
     "last_name": "Stallman",
-    "email": "brandon.stallman@cojk.com"
+    "email": "brandon.stallman@cojk.com",
+    "classification": "Both"
   },
   {
     "first_name": "John",
     "last_name": "Whitaker",
-    "email": "john.whitaker@cojk.com"
+    "email": "john.whitaker@cojk.com",
+    "classification": "Both"
   }
 ]

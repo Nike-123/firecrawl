@@ -10,5 +10,11 @@
     "rowsIncludingHeader": 28,
     "readBackVerified": true,
     "filterEnabled": true
-  }
+  },
+  "classificationCounts": {
+    "Patent": 16,
+    "Trademark": 2,
+    "Both": 9
+  },
+  "sheetRange": "People!A1:D28"
 }

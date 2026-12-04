@@ -7,7 +7,8 @@
   "fields": [
     "first_name",
     "last_name",
-    "email"
+    "email",
+    "classification"
   ],
   "namePolicy": "Middle initials and credentials omitted; first and last names retained.",
   "scope": "All current people entries on the firm team directory. COJK states its work is in intellectual property law.",
@@ -20,5 +21,47 @@
     "rowsIncludingHeader": 28,
     "readBackVerified": true,
     "filterEnabled": true
-  }
+  },
+  "classificationRule": "Reviewed each person profile overview and explicit service/practice text. Patent when profile describes patent-related work only; Trademark when trademark-related work only; Both when profile describes both patent and trademark work. Incidental patent mentions in representative matters do not by themselves classify a trademark-focused person as Both.",
+  "classificationCounts": {
+    "Patent": 16,
+    "Trademark": 2,
+    "Both": 9
+  },
+  "classificationEvidence": {
+    "Patent": [
+      "Margie Aoki",
+      "Matthew Balint",
+      "Sara Beck",
+      "Sangeeta Cheema",
+      "Cory Claassen",
+      "Taylor Fairchild",
+      "Jake Ferderer",
+      "Colleen Hui",
+      "Jessica Johnson",
+      "Andrew Laughlin",
+      "Rhys Lawson",
+      "Jeffrey McIntyre",
+      "Adrian Mihailovic",
+      "Brian Poor",
+      "George Renzoni",
+      "Matthew Ruppel"
+    ],
+    "Trademark": [
+      "Peter Becker",
+      "Kelsey Coplan"
+    ],
+    "Both": [
+      "Makiko Coffland",
+      "John Denkenberger",
+      "Casey Fitzpatrick",
+      "Maximilian Mizono",
+      "Jerald Nagae",
+      "Melissa Nowak",
+      "David Sheldon",
+      "Brandon Stallman",
+      "John Whitaker"
+    ]
+  },
+  "classificationSource": "Individual COJK profile pages linked from https://www.cojk.com/team; profile text for all 27 directory records reviewed."
 }
