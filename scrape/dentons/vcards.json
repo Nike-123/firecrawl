@@ -617,5 +617,101 @@
   "state": "Hawaii",
   "email": "glenn.melchinger@dentons.com",
   "source": "vcard"
+ },
+ "grace-rawlins": {
+  "family": "Rawlins",
+  "given": "Grace",
+  "middle": "A.",
+  "suffix": "",
+  "fn": "Grace A. Rawlins",
+  "title": "Associate",
+  "city": "New York",
+  "state": "New York",
+  "email": "grace.rawlins@dentons.com",
+  "source": "vcard"
+ },
+ "greg-johnson": {
+  "family": "Johnson",
+  "given": "Greg",
+  "middle": "",
+  "suffix": "",
+  "fn": "Greg Johnson",
+  "title": "Shareholder",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "greg.johnson@dentons.com",
+  "source": "vcard"
+ },
+ "greg-neibarger": {
+  "family": "Neibarger",
+  "given": "Greg",
+  "middle": "A.",
+  "suffix": "",
+  "fn": "Greg A. Neibarger",
+  "title": "Partner",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "greg.neibarger@dentons.com",
+  "source": "vcard"
+ },
+ "gregory-naron": {
+  "family": "Naron",
+  "given": "Gregory",
+  "middle": "R.",
+  "suffix": "",
+  "fn": "Gregory R. Naron",
+  "title": "Counsel",
+  "city": "Chicago",
+  "state": "Illinois",
+  "email": "gregory.naron@dentons.com",
+  "source": "vcard"
+ },
+ "gretta-spendlove": {
+  "family": "Spendlove",
+  "given": "Gretta",
+  "middle": "C.",
+  "suffix": "",
+  "fn": "Gretta C. Spendlove",
+  "title": "Senior Counsel",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "gretta.spendlove@dentons.com",
+  "source": "vcard"
+ },
+ "haley-grissom": {
+  "family": "Eastham",
+  "given": "Haley",
+  "middle": "S.",
+  "suffix": "",
+  "fn": "Haley S. Eastham",
+  "title": "Senior Managing Associate",
+  "city": "Dallas",
+  "state": "Texas",
+  "email": "haley.grissom@dentons.com",
+  "source": "vcard"
+ },
+ "ian-kinghorn": {
+  "family": "Kinghorn",
+  "given": "Ian",
+  "middle": "",
+  "suffix": "",
+  "fn": "Ian Kinghorn",
+  "title": "Associate",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "Ian.kinghorn@dentons.com",
+  "source": "vcard"
+ },
+ "ibrahim-nazir": {
+  "family": "Nazir",
+  "given": "Ibrahim",
+  "middle": "",
+  "suffix": "",
+  "fn": "Ibrahim Nazir",
+  "title": "Associate",
+  "city": "Washington, DC",
+  "state": "District of Columbia",
+  "email": "ibrahim.nazir@dentons.com",
+  "source": "vcard"
  }
 }

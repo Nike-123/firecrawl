@@ -605,11 +605,11 @@
     "middle_name": "A.",
     "last_name": "Rawlins",
     "suffix": "",
-    "email": "",
+    "email": "grace.rawlins@dentons.com",
     "title": "Associate",
     "office": "New York",
     "profile_url": "https://www.dentons.com/en/grace-rawlins",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "greg-johnson",
@@ -617,23 +617,23 @@
     "middle_name": "",
     "last_name": "Johnson",
     "suffix": "",
-    "email": "",
+    "email": "greg.johnson@dentons.com",
     "title": "Shareholder",
     "office": "Salt Lake City",
     "profile_url": "https://www.dentons.com/en/greg-johnson",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "greg-neibarger",
-    "first_name": "Gregory",
-    "middle_name": "(Greg) A.",
+    "first_name": "Greg",
+    "middle_name": "A.",
     "last_name": "Neibarger",
     "suffix": "",
-    "email": "",
+    "email": "greg.neibarger@dentons.com",
     "title": "Partner",
     "office": "Indianapolis",
     "profile_url": "https://www.dentons.com/en/greg-neibarger",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "gregory-naron",
@@ -641,11 +641,11 @@
     "middle_name": "R.",
     "last_name": "Naron",
     "suffix": "",
-    "email": "",
+    "email": "gregory.naron@dentons.com",
     "title": "Counsel",
     "office": "Chicago",
     "profile_url": "https://www.dentons.com/en/gregory-naron",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "gretta-spendlove",
@@ -653,11 +653,11 @@
     "middle_name": "C.",
     "last_name": "Spendlove",
     "suffix": "",
-    "email": "",
+    "email": "gretta.spendlove@dentons.com",
     "title": "Senior Counsel",
     "office": "Salt Lake City",
     "profile_url": "https://www.dentons.com/en/gretta-spendlove",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "haley-grissom",
@@ -665,11 +665,11 @@
     "middle_name": "S.",
     "last_name": "Eastham",
     "suffix": "",
-    "email": "",
+    "email": "haley.grissom@dentons.com",
     "title": "Senior Managing Associate",
     "office": "Dallas",
     "profile_url": "https://www.dentons.com/en/haley-grissom",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "ian-kinghorn",
@@ -677,11 +677,11 @@
     "middle_name": "",
     "last_name": "Kinghorn",
     "suffix": "",
-    "email": "",
+    "email": "Ian.kinghorn@dentons.com",
     "title": "Associate",
     "office": "Salt Lake City",
     "profile_url": "https://www.dentons.com/en/ian-kinghorn",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "ibrahim-nazir",
@@ -689,11 +689,11 @@
     "middle_name": "",
     "last_name": "Nazir",
     "suffix": "",
-    "email": "",
+    "email": "ibrahim.nazir@dentons.com",
     "title": "Associate",
-    "office": "Washington DC",
+    "office": "Washington, DC",
     "profile_url": "https://www.dentons.com/en/ibrahim-nazir",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "jae-park",
