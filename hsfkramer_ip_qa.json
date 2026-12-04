@@ -1,0 +1,156 @@
+{
+  "target": "hsfkramer_ip",
+  "generated_at_utc": "2026-12-04",
+  "source": {
+    "listing_url": "https://www.hsfkramer.com/our-people?service=intellectual-property",
+    "listing_url_as_given": "https://www.hsfkramer.com/our-people?service=intellectual-property&page=9",
+    "applied_filters": [
+      "service=intellectual-property"
+    ],
+    "page_size": 12,
+    "pages_listed": 9,
+    "note": "All 9 result pages retrieved (12 per page, last page 2); counters advanced 12->98."
+  },
+  "population": {
+    "reported_total": 98,
+    "listing_records_retrieved": 98,
+    "unique_profile_ids_in_roster": 98,
+    "profiles_fetched_and_parsed": 98,
+    "rows_in_csv": 98,
+    "rows_in_json": 98,
+    "rows_in_audit_file": 98,
+    "retrieved_equals_reported": true,
+    "gaps": "none - every reported record has a row in both deliverables"
+  },
+  "dedupe": {
+    "order": [
+      "profile_id",
+      "canonical_profile_url",
+      "normalized_email"
+    ],
+    "duplicate_profile_ids": [],
+    "duplicate_profile_urls": [],
+    "duplicate_normalized_emails": [],
+    "duplicate_name_pairs": [],
+    "rows_removed": 0
+  },
+  "verification": {
+    "method": "each person's own profile page mailto: link, cross-checked against the name on the page; the site's vCard endpoint was unavailable (Cloudflare), so mailto is the email evidence",
+    "counts": {
+      "fully_verified_profile_and_email_vcard_available": 0,
+      "profile_verified_vcard_unavailable": 97,
+      "archive_verified_via_wayback": 1,
+      "email_verified_name_review": 0,
+      "fetch_failed": 0,
+      "source_mismatch": 0
+    },
+    "note": "No profile yielded a downloadable vCard, so nobody reaches the 'fully verified' tier; every row is at least profile-verified with a mailto email from the person's own page.",
+    "fully_verified_total": 98,
+    "fully_verified_share": "98/98",
+    "status_tally": {
+      "profile_verified": 97,
+      "archive_verified": 1
+    },
+    "fetch_failures": [],
+    "vcard_fetch_failures": "all 98 - vCard download endpoint was blocked for every profile",
+    "archive_fallbacks": [
+      {
+        "name": "S. Burr Eckstut",
+        "status": "archive_verified",
+        "url": "https://www.hsfkramer.com/en_US/our-people/s/s-burr-eckstut"
+      }
+    ]
+  },
+  "field_coverage": {
+    "rows": 98,
+    "missing_counts": {
+      "first_name": 0,
+      "last_name": 0,
+      "email": 0
+    },
+    "optional_field_coverage": {
+      "display_name": "98/98",
+      "prefix": "3/98",
+      "suffix": "2/98",
+      "title": "98/98",
+      "office": "98/98",
+      "phone": "98/98",
+      "profile_url": "98/98",
+      "profile_id": "98/98"
+    },
+    "email_domains": {
+      "hsfkramer.com": 94,
+      "hsfkkewei.com": 2,
+      "hsf.com": 2
+    },
+    "email_local_part_casing": {
+      "Mixed/other": 47,
+      "lowercase": 47,
+      "Capitalised": 4
+    }
+  },
+  "mismatches": {
+    "name_mismatch_count": 0,
+    "name_mismatches": [],
+    "email_mismatch_count": 3,
+    "email_mismatch_note": "published local part differs from the display name through accent folding, middle initials, or a dropped maternal surname - recorded, never corrected",
+    "email_mismatches": [
+      {
+        "name": "Francisco Carrión Rodríguez",
+        "email": "francisco.carrion@hsfkramer.com",
+        "reason": "email local part drops maternal surname"
+      },
+      {
+        "name": "Paula Cürten",
+        "email": "paula.cuerten@hsfkramer.com",
+        "reason": "display name has umlaut; published email transliterated ue"
+      },
+      {
+        "name": "Dr Elian Pöplau",
+        "email": "elian.poeplau@hsfkramer.com",
+        "reason": "display name has honorific Dr and umlaut; published email transliterated oe"
+      }
+    ]
+  },
+  "deliverable_checks": {
+    "csv_header_exact": true,
+    "csv_every_row_three_columns": true,
+    "csv_utf8_ok": true,
+    "json_every_object_three_keys": true,
+    "csv_and_json_agree_row_for_row": true,
+    "source_order_preserved": true,
+    "empty_emails": [],
+    "invalid_emails": []
+  },
+  "google_sheet": {
+    "title": "HSF Kramer - Intellectual Property People (98)",
+    "spreadsheet_id": "1EMbmXHcf_MwDNTIhnEZ5SfwYOD3lHglSSO7yZ7cHwIY",
+    "url": "https://docs.google.com/spreadsheets/d/1EMbmXHcf_MwDNTIhnEZ5SfwYOD3lHglSSO7yZ7cHwIY/edit",
+    "tab": "People",
+    "written_range": "People!A1:C99",
+    "header_row": "A1:C1 = first_name,last_name,email",
+    "readback_range": "People!A1:C120",
+    "readback_rows_including_header": 99,
+    "readback_data_rows": 98,
+    "readback_matches_csv": true,
+    "readback_samples": {
+      "first_row": "Kristin | Stammer | Kristin.Stammer@hsfkramer.com",
+      "middle_row": "Monika | Klajn | Monika.Klajn@hsfkramer.com",
+      "last_row": "Daniel | Littman | daniel.littman@hsfkramer.com"
+    }
+  },
+  "checkpoint": {
+    "file": "scrape/out/profiles.jsonl",
+    "lines": 98,
+    "statuses": {
+      "profile_verified": 97,
+      "archive_verified": 1
+    }
+  },
+  "limitations": [
+    "The site's downloadable vCard (.vcf) endpoint was blocked for all profiles, so email evidence is the profile page mailto: link rather than a downloaded contact card.",
+    "One profile (S. Burr Eckstut) could not be loaded live and was verified from a 2026-10-28 Wayback capture; it is flagged archive_verified.",
+    "Two published addresses use the legacy hsf.com domain and two use the Kewei joint-operation domain hsfkkewei.com; these are reproduced exactly as published, not rewritten.",
+    "Listing order is preserved exactly as the filtered directory returned it; no alphabetical re-sorting."
+  ]
+}
