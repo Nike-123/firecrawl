@@ -1493,5 +1493,53 @@
   "state": "Alabama",
   "email": "rod.steakley@dentons.com",
   "source": "vcard"
+ },
+ "rebeccahughes-parker": {
+  "family": "Parker",
+  "given": "Rebecca",
+  "middle": "Hughes",
+  "suffix": "",
+  "fn": "Rebecca Hughes Parker",
+  "title": "Counsel",
+  "city": "New York",
+  "state": "New York",
+  "email": "rebeccahughes.parker@dentons.com",
+  "source": "vcard"
+ },
+ "robert-hanson": {
+  "family": "Hanson",
+  "given": "Robert",
+  "middle": "E.",
+  "suffix": "P.C.",
+  "fn": "Robert E. Hanson",
+  "title": "Partner",
+  "city": "Dallas",
+  "state": "Texas",
+  "email": "robert.hanson@dentons.com",
+  "source": "vcard"
+ },
+ "robert-linn": {
+  "family": "Linn",
+  "given": "Robert",
+  "middle": "M.",
+  "suffix": "",
+  "fn": "Robert M. Linn",
+  "title": "Shareholder",
+  "city": "Pittsburgh",
+  "state": "Pennsylvania",
+  "email": "robert.linn@dentons.com",
+  "source": "vcard"
+ },
+ "robert-scoular": {
+  "family": "Scoular",
+  "given": "Robert",
+  "middle": "F.",
+  "suffix": "",
+  "fn": "Robert F. Scoular",
+  "title": "Partner",
+  "city": "Los Angeles",
+  "state": "California",
+  "email": "robert.scoular@dentons.com",
+  "source": "vcard"
  }
 }
