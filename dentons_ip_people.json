@@ -1105,15 +1105,15 @@
   },
   {
     "slug": "mark-grundy",
-    "first_name": "J.",
-    "middle_name": "Mark",
+    "first_name": "J. Mark",
+    "middle_name": "",
     "last_name": "Grundy",
     "suffix": "",
-    "email": "",
+    "email": "mark.grundy@dentons.com",
     "title": "Partner",
     "office": "Louisville",
     "profile_url": "https://www.dentons.com/en/mark-grundy",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "mary-mathew",
@@ -1121,11 +1121,11 @@
     "middle_name": "",
     "last_name": "Mathew",
     "suffix": "",
-    "email": "",
+    "email": "mary.mathew@dentons.com",
     "title": "Partner",
     "office": "New York",
     "profile_url": "https://www.dentons.com/en/mary-mathew",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "matt-coryell",
@@ -1157,11 +1157,11 @@
     "middle_name": "",
     "last_name": "Troyer",
     "suffix": "",
-    "email": "",
+    "email": "matt.troyer@dentons.com",
     "title": "Of Counsel",
     "office": "Indianapolis",
     "profile_url": "https://www.dentons.com/en/matt-troyer",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "matt-warner-blankenship",
@@ -1169,11 +1169,11 @@
     "middle_name": "A.",
     "last_name": "Warner-Blankenship",
     "suffix": "",
-    "email": "",
+    "email": "matt.warner-blankenship@dentons.com",
     "title": "Shareholder & Director",
     "office": "Des Moines",
     "profile_url": "https://www.dentons.com/en/matt-warner-blankenship",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "meaghan-haller",
