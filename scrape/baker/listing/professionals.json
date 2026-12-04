@@ -1,0 +1,1702 @@
+{
+ "source_url": "https://www.bakerlaw.com/professionals/?practice=Intellectual+Property",
+ "applied_filters": [
+  "practice=Intellectual+Property"
+ ],
+ "page_size": 24,
+ "pages": 5,
+ "reported_total": null,
+ "collected_at_utc": "2026-12-04",
+ "notes": "Pages 1-5 fetched in order (24,24,24,24,13 = 109), each page re-fetched and transcribed verbatim after an earlier pass dropped ', Ph.D.' from some display names. The listing renders no 'x of N results' counter; page 5 has 13 cards and no next link, i.e. end of the filtered set. Cards carry name, title, office(s), phone(s) and a mailto: email.",
+ "records": [
+  {
+   "pos": 1,
+   "page": 1,
+   "display_name": "Roberto M. Albin",
+   "title": "Staff Attorney",
+   "offices": [
+    "Orlando"
+   ],
+   "phones": [
+    "+1.407.649.3998"
+   ],
+   "email": "ralbin@bakerlaw.com",
+   "slug": "roberto-m-albin",
+   "profile_url": "https://www.bakerlaw.com/professionals/roberto-m-albin/"
+  },
+  {
+   "pos": 2,
+   "page": 1,
+   "display_name": "Christopher M. Arena",
+   "title": "Partner",
+   "offices": [
+    "Atlanta"
+   ],
+   "phones": [
+    "+1.404.459.5644"
+   ],
+   "email": "carena@bakerlaw.com",
+   "slug": "christopher-m-arena",
+   "profile_url": "https://www.bakerlaw.com/professionals/christopher-m-arena/"
+  },
+  {
+   "pos": 3,
+   "page": 1,
+   "display_name": "Mark I. Bentley",
+   "title": "Partner",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.8804"
+   ],
+   "email": "mbentley@bakerlaw.com",
+   "slug": "mark-i-bentley",
+   "profile_url": "https://www.bakerlaw.com/professionals/mark-i-bentley/"
+  },
+  {
+   "pos": 4,
+   "page": 1,
+   "display_name": "William C. Bergmann",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1549"
+   ],
+   "email": "wbergmann@bakerlaw.com",
+   "slug": "william-c-bergmann",
+   "profile_url": "https://www.bakerlaw.com/professionals/william-c-bergmann/"
+  },
+  {
+   "pos": 5,
+   "page": 1,
+   "display_name": "Benjamin J. Bolin",
+   "title": "Associate",
+   "offices": [
+    "Dallas"
+   ],
+   "phones": [
+    "+1.214.210.1182"
+   ],
+   "email": "bbolin@bakerlaw.com",
+   "slug": "benjamin-j-bolin",
+   "profile_url": "https://www.bakerlaw.com/professionals/benjamin-j-bolin/"
+  },
+  {
+   "pos": 6,
+   "page": 1,
+   "display_name": "Kevin M. Bovard",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.2727"
+   ],
+   "email": "kbovard@bakerlaw.com",
+   "slug": "kevin-m-bovard",
+   "profile_url": "https://www.bakerlaw.com/professionals/kevin-m-bovard/"
+  },
+  {
+   "pos": 7,
+   "page": 1,
+   "display_name": "Mary Kate Brennan",
+   "title": "Counsel",
+   "offices": [
+    "New York"
+   ],
+   "phones": [
+    "+1.212.271.2040"
+   ],
+   "email": "mkbrennan@bakerlaw.com",
+   "slug": "mary-kate-brennan",
+   "profile_url": "https://www.bakerlaw.com/professionals/mary-kate-brennan/"
+  },
+  {
+   "pos": 8,
+   "page": 1,
+   "display_name": "Michael Patrick Brown",
+   "title": "Associate",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1505"
+   ],
+   "email": "mpbrown@bakerlaw.com",
+   "slug": "michael-patrick-brown",
+   "profile_url": "https://www.bakerlaw.com/professionals/michael-patrick-brown/"
+  },
+  {
+   "pos": 9,
+   "page": 1,
+   "display_name": "Elizabeth A. Browning, Ph.D.",
+   "title": "Patent Agent",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.2514"
+   ],
+   "email": "ebrowning@bakerlaw.com",
+   "slug": "elizabeth-a-browning",
+   "profile_url": "https://www.bakerlaw.com/professionals/elizabeth-a-browning/"
+  },
+  {
+   "pos": 10,
+   "page": 1,
+   "display_name": "Paul Bruene",
+   "title": "Associate",
+   "offices": [
+    "Seattle"
+   ],
+   "phones": [
+    "+1.206.566.7113"
+   ],
+   "email": "pbruene@bakerlaw.com",
+   "slug": "paul-bruene",
+   "profile_url": "https://www.bakerlaw.com/professionals/paul-bruene/"
+  },
+  {
+   "pos": 11,
+   "page": 1,
+   "display_name": "Daniel Bucca, Ph.D.",
+   "title": "Counsel",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1575"
+   ],
+   "email": "dbucca@bakerlaw.com",
+   "slug": "daniel-bucca",
+   "profile_url": "https://www.bakerlaw.com/professionals/daniel-bucca/"
+  },
+  {
+   "pos": 12,
+   "page": 1,
+   "display_name": "Laura R. Carlson, Ph.D.",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.2587"
+   ],
+   "email": "lcarlson@bakerlaw.com",
+   "slug": "laura-r-gordon",
+   "profile_url": "https://www.bakerlaw.com/professionals/laura-r-gordon/"
+  },
+  {
+   "pos": 13,
+   "page": 1,
+   "display_name": "Charles C. Carson",
+   "title": "Counsel",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1771"
+   ],
+   "email": "ccarson@bakerlaw.com",
+   "slug": "charles-c-carson",
+   "profile_url": "https://www.bakerlaw.com/professionals/charles-c-carson/"
+  },
+  {
+   "pos": 14,
+   "page": 1,
+   "display_name": "Timothy D. Casey",
+   "title": "Partner",
+   "offices": [
+    "Seattle"
+   ],
+   "phones": [
+    "+1.206.332.1107"
+   ],
+   "email": "tcasey@bakerlaw.com",
+   "slug": "timothy-d-casey",
+   "profile_url": "https://www.bakerlaw.com/professionals/timothy-d-casey/"
+  },
+  {
+   "pos": 15,
+   "page": 1,
+   "display_name": "Jeremy K. Chai",
+   "title": "Associate",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+714.966.8864"
+   ],
+   "email": "jchai@bakerlaw.com",
+   "slug": "jeremy-k-chai",
+   "profile_url": "https://www.bakerlaw.com/professionals/jeremy-k-chai/"
+  },
+  {
+   "pos": 16,
+   "page": 1,
+   "display_name": "Brendan E. Clark",
+   "title": "Partner",
+   "offices": [
+    "Cleveland"
+   ],
+   "phones": [
+    "+1.216.861.6488"
+   ],
+   "email": "bclark@bakerlaw.com",
+   "slug": "brendan-e-clark",
+   "profile_url": "https://www.bakerlaw.com/professionals/brendan-e-clark/"
+  },
+  {
+   "pos": 17,
+   "page": 1,
+   "display_name": "Lisa N. Collins",
+   "title": "Partner",
+   "offices": [
+    "Atlanta"
+   ],
+   "phones": [
+    "+1.404.256.8231"
+   ],
+   "email": "LNCollins@bakerlaw.com",
+   "slug": "lisa-n-collins",
+   "profile_url": "https://www.bakerlaw.com/professionals/lisa-n-collins/"
+  },
+  {
+   "pos": 18,
+   "page": 1,
+   "display_name": "Scott R. Conley, Ph.D.",
+   "title": "Counsel",
+   "offices": [
+    "Cincinnati"
+   ],
+   "phones": [
+    "+1.513.852.2611"
+   ],
+   "email": "sconley@bakerlaw.com",
+   "slug": "scott-r-conley",
+   "profile_url": "https://www.bakerlaw.com/professionals/scott-r-conley/"
+  },
+  {
+   "pos": 19,
+   "page": 1,
+   "display_name": "Erdal R. Dervis",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1744"
+   ],
+   "email": "edervis@bakerlaw.com",
+   "slug": "erdal-r-dervis",
+   "profile_url": "https://www.bakerlaw.com/professionals/erdal-r-dervis/"
+  },
+  {
+   "pos": 20,
+   "page": 1,
+   "display_name": "Katharine Y. Domitrovich",
+   "title": "Associate",
+   "offices": [
+    "New York"
+   ],
+   "phones": [
+    "+1.212.271.2036"
+   ],
+   "email": "kdomitrovich@bakerlaw.com",
+   "slug": "katharine-y-domitrovich",
+   "profile_url": "https://www.bakerlaw.com/professionals/katharine-y-domitrovich/"
+  },
+  {
+   "pos": 21,
+   "page": 1,
+   "display_name": "Timothy J. Doyle, Ph.D.",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.1412"
+   ],
+   "email": "tdoyle@bakerlaw.com",
+   "slug": "timothy-j-doyle",
+   "profile_url": "https://www.bakerlaw.com/professionals/timothy-j-doyle/"
+  },
+  {
+   "pos": 22,
+   "page": 1,
+   "display_name": "Michael G. Dreznes",
+   "title": "Partner",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.8806"
+   ],
+   "email": "mdreznes@bakerlaw.com",
+   "slug": "michael-g-dreznes",
+   "profile_url": "https://www.bakerlaw.com/professionals/michael-g-dreznes/"
+  },
+  {
+   "pos": 23,
+   "page": 1,
+   "display_name": "Chad Eimers",
+   "title": "Associate",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.8825"
+   ],
+   "email": "ceimers@bakerlaw.com",
+   "slug": "chad-eimers",
+   "profile_url": "https://www.bakerlaw.com/professionals/chad-eimers/"
+  },
+  {
+   "pos": 24,
+   "page": 1,
+   "display_name": "Mark S. Einsiedel",
+   "title": "Counsel",
+   "offices": [
+    "Columbus"
+   ],
+   "phones": [
+    "+1.614.462.4709"
+   ],
+   "email": "meinsiedel@bakerlaw.com",
+   "slug": "mark-s-einsiedel",
+   "profile_url": "https://www.bakerlaw.com/professionals/mark-s-einsiedel/"
+  },
+  {
+   "pos": 25,
+   "page": 2,
+   "display_name": "Harrison A. Enright",
+   "title": "Associate",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.3258"
+   ],
+   "email": "henright@bakerlaw.com",
+   "slug": "harrison-a-enright",
+   "profile_url": "https://www.bakerlaw.com/professionals/harrison-a-enright/"
+  },
+  {
+   "pos": 26,
+   "page": 2,
+   "display_name": "David N. Farsiou",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.8984"
+   ],
+   "email": "dfarsiou@bakerlaw.com",
+   "slug": "david-n-farsiou",
+   "profile_url": "https://www.bakerlaw.com/professionals/david-n-farsiou/"
+  },
+  {
+   "pos": 27,
+   "page": 2,
+   "display_name": "Scott Feldmann",
+   "title": "Partner",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.8862"
+   ],
+   "email": "sfeldmann@bakerlaw.com",
+   "slug": "r-scott-feldmann",
+   "profile_url": "https://www.bakerlaw.com/professionals/r-scott-feldmann/"
+  },
+  {
+   "pos": 28,
+   "page": 2,
+   "display_name": "Kevin P. Flynn",
+   "title": "Counsel",
+   "offices": [
+    "Cincinnati"
+   ],
+   "phones": [
+    "+1.513.852.2627"
+   ],
+   "email": "kflynn@bakerlaw.com",
+   "slug": "kevin-p-flynn",
+   "profile_url": "https://www.bakerlaw.com/professionals/kevin-p-flynn/"
+  },
+  {
+   "pos": 29,
+   "page": 2,
+   "display_name": "Michael D. Gannon",
+   "title": "Partner",
+   "offices": [
+    "Chicago"
+   ],
+   "phones": [
+    "+1.312.416.6294"
+   ],
+   "email": "mgannon@bakerlaw.com",
+   "slug": "michael-d-gannon",
+   "profile_url": "https://www.bakerlaw.com/professionals/michael-d-gannon/"
+  },
+  {
+   "pos": 30,
+   "page": 2,
+   "display_name": "Lisa Bollinger Gehman",
+   "title": "Associate",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.2684"
+   ],
+   "email": "lgehman@bakerlaw.com",
+   "slug": "lisa-bollinger-gehman",
+   "profile_url": "https://www.bakerlaw.com/professionals/lisa-bollinger-gehman/"
+  },
+  {
+   "pos": 31,
+   "page": 2,
+   "display_name": "Daniel J. Goettle",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia",
+    "Wilmington"
+   ],
+   "phones": [
+    "+1.215.564.8974",
+    "+1.302.407.4215"
+   ],
+   "email": "dgoettle@bakerlaw.com",
+   "slug": "daniel-j-goettle",
+   "profile_url": "https://www.bakerlaw.com/professionals/daniel-j-goettle/"
+  },
+  {
+   "pos": 32,
+   "page": 2,
+   "display_name": "Rolando González",
+   "title": "Counsel",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.3507"
+   ],
+   "email": "rgonzalez@bakerlaw.com",
+   "slug": "rolando-gonzalez",
+   "profile_url": "https://www.bakerlaw.com/professionals/rolando-gonzalez/"
+  },
+  {
+   "pos": 33,
+   "page": 2,
+   "display_name": "Aaron B. Goodman",
+   "title": "Counsel",
+   "offices": [
+    "Chicago"
+   ],
+   "phones": [
+    "+1.312.416.8186"
+   ],
+   "email": "agoodman@bakerlaw.com",
+   "slug": "aaron-b-goodman",
+   "profile_url": "https://www.bakerlaw.com/professionals/aaron-b-goodman/"
+  },
+  {
+   "pos": 34,
+   "page": 2,
+   "display_name": "Douglas A. Grady",
+   "title": "Partner",
+   "offices": [
+    "Seattle"
+   ],
+   "phones": [
+    "+1.206.566.7120"
+   ],
+   "email": "dgrady@bakerlaw.com",
+   "slug": "douglas-a-grady",
+   "profile_url": "https://www.bakerlaw.com/professionals/douglas-a-grady/"
+  },
+  {
+   "pos": 35,
+   "page": 2,
+   "display_name": "Felicity E. Groth",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.8978"
+   ],
+   "email": "fgroth@bakerlaw.com",
+   "slug": "felicity-e-groth",
+   "profile_url": "https://www.bakerlaw.com/professionals/felicity-e-groth/"
+  },
+  {
+   "pos": 36,
+   "page": 2,
+   "display_name": "Troy L. Gwartney",
+   "title": "Patent Attorney",
+   "offices": [
+    "Dallas"
+   ],
+   "phones": [
+    "+1.214.210.1177"
+   ],
+   "email": "tgwartney@bakerlaw.com",
+   "slug": "troy-l-gwartney",
+   "profile_url": "https://www.bakerlaw.com/professionals/troy-l-gwartney/"
+  },
+  {
+   "pos": 37,
+   "page": 2,
+   "display_name": "Robert L. Hails Jr.",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1692"
+   ],
+   "email": "rhails@bakerlaw.com",
+   "slug": "robert-l-hails",
+   "profile_url": "https://www.bakerlaw.com/professionals/robert-l-hails/"
+  },
+  {
+   "pos": 38,
+   "page": 2,
+   "display_name": "Julia N. Hanson",
+   "title": "Associate",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.3500"
+   ],
+   "email": "jhanson@bakerlaw.com",
+   "slug": "julia-n-hanson",
+   "profile_url": "https://www.bakerlaw.com/professionals/julia-n-hanson/"
+  },
+  {
+   "pos": 39,
+   "page": 2,
+   "display_name": "Stephanie M. Hatzikyriakou",
+   "title": "Counsel",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.3058"
+   ],
+   "email": "shatzikyriakou@bakerlaw.com",
+   "slug": "stephanie-m-hatzikyriakou",
+   "profile_url": "https://www.bakerlaw.com/professionals/stephanie-m-hatzikyriakou/"
+  },
+  {
+   "pos": 40,
+   "page": 2,
+   "display_name": "Toni-Junell Herbert",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1578"
+   ],
+   "email": "therbert@bakerlaw.com",
+   "slug": "toni-junell-herbert",
+   "profile_url": "https://www.bakerlaw.com/professionals/toni-junell-herbert/"
+  },
+  {
+   "pos": 41,
+   "page": 2,
+   "display_name": "John S. Hilten",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1516"
+   ],
+   "email": "JHilten@bakerlaw.com",
+   "slug": "john-s-hilten",
+   "profile_url": "https://www.bakerlaw.com/professionals/john-s-hilten/"
+  },
+  {
+   "pos": 42,
+   "page": 2,
+   "display_name": "David B. Hoffman",
+   "title": "Counsel",
+   "offices": [
+    "Chicago"
+   ],
+   "phones": [
+    "+1.312.416.6296"
+   ],
+   "email": "dbhoffman@bakerlaw.com",
+   "slug": "david-b-hoffman",
+   "profile_url": "https://www.bakerlaw.com/professionals/david-b-hoffman/"
+  },
+  {
+   "pos": 43,
+   "page": 2,
+   "display_name": "Jason F. Hoffman",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1657"
+   ],
+   "email": "jhoffman@bakerlaw.com",
+   "slug": "jason-f-hoffman",
+   "profile_url": "https://www.bakerlaw.com/professionals/jason-f-hoffman/"
+  },
+  {
+   "pos": 44,
+   "page": 2,
+   "display_name": "Mark J. Itri",
+   "title": "Partner",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.8814"
+   ],
+   "email": "mitri@bakerlaw.com",
+   "slug": "mark-j-itri",
+   "profile_url": "https://www.bakerlaw.com/professionals/mark-j-itri/"
+  },
+  {
+   "pos": 45,
+   "page": 2,
+   "display_name": "Alyssa R. Kaufman",
+   "title": "Associate",
+   "offices": [
+    "Los Angeles"
+   ],
+   "phones": [
+    "+1.310.979.8474"
+   ],
+   "email": "akaufman@bakerlaw.com",
+   "slug": "alyssa-r-kaufman",
+   "profile_url": "https://www.bakerlaw.com/professionals/alyssa-r-kaufman/"
+  },
+  {
+   "pos": 46,
+   "page": 2,
+   "display_name": "Susan M. Kayser",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C.",
+    "New York"
+   ],
+   "phones": [
+    "+1.202.861.1574"
+   ],
+   "email": "skayser@bakerlaw.com",
+   "slug": "susan-m-kayser",
+   "profile_url": "https://www.bakerlaw.com/professionals/susan-m-kayser/"
+  },
+  {
+   "pos": 47,
+   "page": 2,
+   "display_name": "William P.W. Kehoe",
+   "title": "Associate",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.8979"
+   ],
+   "email": "wkehoe@bakerlaw.com",
+   "slug": "william-p-w-kehoe",
+   "profile_url": "https://www.bakerlaw.com/professionals/william-p-w-kehoe/"
+  },
+  {
+   "pos": 48,
+   "page": 2,
+   "display_name": "Ronald C. Kern Jr., Ph.D.",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.1669"
+   ],
+   "email": "rkern@bakerlaw.com",
+   "slug": "ronald-c-kern",
+   "profile_url": "https://www.bakerlaw.com/professionals/ronald-c-kern/"
+  },
+  {
+   "pos": 49,
+   "page": 3,
+   "display_name": "Jung W. Kim",
+   "title": "Counsel",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.3519"
+   ],
+   "email": "jwkim@bakerlaw.com",
+   "slug": "jung-w-kim",
+   "profile_url": "https://www.bakerlaw.com/professionals/jung-w-kim/"
+  },
+  {
+   "pos": 50,
+   "page": 3,
+   "display_name": "Kevin W. Kirsch",
+   "title": "Partner",
+   "offices": [
+    "Columbus",
+    "Austin"
+   ],
+   "phones": [
+    "+1.614.462.2673"
+   ],
+   "email": "kkirsch@bakerlaw.com",
+   "slug": "kevin-w-kirsch",
+   "profile_url": "https://www.bakerlaw.com/professionals/kevin-w-kirsch/"
+  },
+  {
+   "pos": 51,
+   "page": 3,
+   "display_name": "David M. Klecyngier",
+   "title": "Associate",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1502"
+   ],
+   "email": "dklecyngier@bakerlaw.com",
+   "slug": "david-m-klecyngier",
+   "profile_url": "https://www.bakerlaw.com/professionals/david-m-klecyngier/"
+  },
+  {
+   "pos": 52,
+   "page": 3,
+   "display_name": "Mollie R. Kraus",
+   "title": "Associate",
+   "offices": [
+    "Los Angeles"
+   ],
+   "phones": [
+    "+1.310.442.8809"
+   ],
+   "email": "mkraus@bakerlaw.com",
+   "slug": "mollie-r-kraus",
+   "profile_url": "https://www.bakerlaw.com/professionals/mollie-r-kraus/"
+  },
+  {
+   "pos": 53,
+   "page": 3,
+   "display_name": "Mark H. Krietzman",
+   "title": "Partner",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.8834"
+   ],
+   "email": "mkrietzman@bakerlaw.com",
+   "slug": "mark-h-krietzman",
+   "profile_url": "https://www.bakerlaw.com/professionals/mark-h-krietzman/"
+  },
+  {
+   "pos": 54,
+   "page": 3,
+   "display_name": "Jennifer M. Kurcz",
+   "title": "Partner",
+   "offices": [
+    "Chicago"
+   ],
+   "phones": [
+    "+1.312.416.6282"
+   ],
+   "email": "jkurcz@bakerlaw.com",
+   "slug": "jennifer-m-kurcz",
+   "profile_url": "https://www.bakerlaw.com/professionals/jennifer-m-kurcz/"
+  },
+  {
+   "pos": 55,
+   "page": 3,
+   "display_name": "Alaina J. Lakawicz",
+   "title": "Counsel",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.2576"
+   ],
+   "email": "alakawicz@bakerlaw.com",
+   "slug": "alaina-j-lakawicz",
+   "profile_url": "https://www.bakerlaw.com/professionals/alaina-j-lakawicz/"
+  },
+  {
+   "pos": 56,
+   "page": 3,
+   "display_name": "Eric W. Lee",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1583"
+   ],
+   "email": "elee@bakerlaw.com",
+   "slug": "eric-w-lee",
+   "profile_url": "https://www.bakerlaw.com/professionals/eric-w-lee/"
+  },
+  {
+   "pos": 57,
+   "page": 3,
+   "display_name": "Paul A. Leicht",
+   "title": "Patent Attorney",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.1661"
+   ],
+   "email": "pleicht@bakerlaw.com",
+   "slug": "paul-a-leicht",
+   "profile_url": "https://www.bakerlaw.com/professionals/paul-a-leicht/"
+  },
+  {
+   "pos": 58,
+   "page": 3,
+   "display_name": "Jeffrey W. Lesovitz",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.2406"
+   ],
+   "email": "JLesovitz@bakerlaw.com",
+   "slug": "jeffrey-w-lesovitz",
+   "profile_url": "https://www.bakerlaw.com/professionals/jeffrey-w-lesovitz/"
+  },
+  {
+   "pos": 59,
+   "page": 3,
+   "display_name": "John S. Letchinger",
+   "title": "Partner",
+   "offices": [
+    "Chicago"
+   ],
+   "phones": [
+    "+1.312.416.6206"
+   ],
+   "email": "jletchinger@bakerlaw.com",
+   "slug": "john-s-letchinger",
+   "profile_url": "https://www.bakerlaw.com/professionals/john-s-letchinger/"
+  },
+  {
+   "pos": 60,
+   "page": 3,
+   "display_name": "Louis Levenson, Ph.D.",
+   "title": "Patent Agent",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.8809"
+   ],
+   "email": "llevenson@bakerlaw.com",
+   "slug": "louis-levenson",
+   "profile_url": "https://www.bakerlaw.com/professionals/louis-levenson/"
+  },
+  {
+   "pos": 61,
+   "page": 3,
+   "display_name": "Stephanie A. Lodise, Ph.D.",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.8918"
+   ],
+   "email": "SLodise@bakerlaw.com",
+   "slug": "stephanie-a-lodise",
+   "profile_url": "https://www.bakerlaw.com/professionals/stephanie-a-lodise/"
+  },
+  {
+   "pos": 62,
+   "page": 3,
+   "display_name": "Jonathan G. Lombardo",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.8989"
+   ],
+   "email": "jlombardo@bakerlaw.com",
+   "slug": "jonathan-g-lombardo",
+   "profile_url": "https://www.bakerlaw.com/professionals/jonathan-g-lombardo/"
+  },
+  {
+   "pos": 63,
+   "page": 3,
+   "display_name": "Carrie A. Longstaff",
+   "title": "Partner",
+   "offices": [
+    "New York"
+   ],
+   "phones": [
+    "+1.212.589.4697"
+   ],
+   "email": "clongstaff@bakerlaw.com",
+   "slug": "carrie-a-longstaff",
+   "profile_url": "https://www.bakerlaw.com/professionals/carrie-a-longstaff/"
+  },
+  {
+   "pos": 64,
+   "page": 3,
+   "display_name": "Joseph Lucci",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.8370"
+   ],
+   "email": "JLucci@bakerlaw.com",
+   "slug": "joseph-lucci",
+   "profile_url": "https://www.bakerlaw.com/professionals/joseph-lucci/"
+  },
+  {
+   "pos": 65,
+   "page": 3,
+   "display_name": "David A. Mancino",
+   "title": "Partner",
+   "offices": [
+    "Cincinnati"
+   ],
+   "phones": [
+    "+1.513.929.3495"
+   ],
+   "email": "dmancino@bakerlaw.com",
+   "slug": "david-a-mancino",
+   "profile_url": "https://www.bakerlaw.com/professionals/david-a-mancino/"
+  },
+  {
+   "pos": 66,
+   "page": 3,
+   "display_name": "Aman K. Mann",
+   "title": "Patent Agent",
+   "offices": [
+    "Dallas"
+   ],
+   "phones": [
+    "+1.214.210.1131"
+   ],
+   "email": "akmann@bakerlaw.com",
+   "slug": "aman-k-mann",
+   "profile_url": "https://www.bakerlaw.com/professionals/aman-k-mann/"
+  },
+  {
+   "pos": 67,
+   "page": 3,
+   "display_name": "Anthony R. McCain Jr.",
+   "title": "Patent Attorney",
+   "offices": [
+    "Dallas"
+   ],
+   "phones": [
+    "+1.214.210.1179"
+   ],
+   "email": "amccain@bakerlaw.com",
+   "slug": "anthony-r-mccain",
+   "profile_url": "https://www.bakerlaw.com/professionals/anthony-r-mccain/"
+  },
+  {
+   "pos": 68,
+   "page": 3,
+   "display_name": "Kate McMorrow",
+   "title": "Partner",
+   "offices": [
+    "Los Angeles"
+   ],
+   "phones": [
+    "+1.310.442.8811"
+   ],
+   "email": "kmcmorrow@bakerlaw.com",
+   "slug": "kate-mcmorrow",
+   "profile_url": "https://www.bakerlaw.com/professionals/kate-mcmorrow/"
+  },
+  {
+   "pos": 69,
+   "page": 3,
+   "display_name": "Rakesh H. Mehta, Ph.D.",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia",
+    "Wilmington"
+   ],
+   "phones": [
+    "+1.215.564.3023",
+    "+1.302.407.4216"
+   ],
+   "email": "rmehta@bakerlaw.com",
+   "slug": "rakesh-h-mehta",
+   "profile_url": "https://www.bakerlaw.com/professionals/rakesh-h-mehta/"
+  },
+  {
+   "pos": 70,
+   "page": 3,
+   "display_name": "Jerome M. Miller",
+   "title": "Associate",
+   "offices": [
+    "Atlanta"
+   ],
+   "phones": [
+    "+1.404.682.2298"
+   ],
+   "email": "jmmiller@bakerlaw.com",
+   "slug": "jerome-m-miller",
+   "profile_url": "https://www.bakerlaw.com/professionals/jerome-m-miller/"
+  },
+  {
+   "pos": 71,
+   "page": 3,
+   "display_name": "Megan Mischler",
+   "title": "Associate",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1533"
+   ],
+   "email": "mmischler@bakerlaw.com",
+   "slug": "megan-mischler",
+   "profile_url": "https://www.bakerlaw.com/professionals/megan-mischler/"
+  },
+  {
+   "pos": 72,
+   "page": 3,
+   "display_name": "Kyle Morse",
+   "title": "Partner",
+   "offices": [
+    "New York"
+   ],
+   "phones": [
+    "+1.212.589.4628"
+   ],
+   "email": "kbmorse@bakerlaw.com",
+   "slug": "kyle-morse",
+   "profile_url": "https://www.bakerlaw.com/professionals/kyle-morse/"
+  },
+  {
+   "pos": 73,
+   "page": 4,
+   "display_name": "Christina J. Moser",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Cleveland",
+    "Los Angeles"
+   ],
+   "phones": [
+    "+1.216.861.7818",
+    "+1.310.442.8837"
+   ],
+   "email": "cmoser@bakerlaw.com",
+   "slug": "christina-j-moser",
+   "profile_url": "https://www.bakerlaw.com/professionals/christina-j-moser/"
+  },
+  {
+   "pos": 74,
+   "page": 4,
+   "display_name": "John M. Mueller",
+   "name_suffix": "",
+   "title": "Counsel",
+   "offices": [
+    "Cincinnati"
+   ],
+   "phones": [
+    "+1.513.929.3413"
+   ],
+   "email": "jmueller@bakerlaw.com",
+   "slug": "john-m-mueller",
+   "profile_url": "https://www.bakerlaw.com/professionals/john-m-mueller/"
+  },
+  {
+   "pos": 75,
+   "page": 4,
+   "display_name": "Susan M. Natland",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Orange County",
+    "Los Angeles"
+   ],
+   "phones": [
+    "+1.714.966.3506",
+    "+1.310.442.8877"
+   ],
+   "email": "snatland@bakerlaw.com",
+   "slug": "susan-m-natland",
+   "profile_url": "https://www.bakerlaw.com/professionals/susan-m-natland/"
+  },
+  {
+   "pos": 76,
+   "page": 4,
+   "display_name": "Cory N. Nesemann",
+   "name_suffix": "",
+   "title": "Patent Attorney",
+   "offices": [
+    "Orlando"
+   ],
+   "phones": [
+    "+1.407.649.3920"
+   ],
+   "email": "cnesemann@bakerlaw.com",
+   "slug": "cory-n-nesemann",
+   "profile_url": "https://www.bakerlaw.com/professionals/cory-n-nesemann/"
+  },
+  {
+   "pos": 77,
+   "page": 4,
+   "display_name": "Tracy U. Palovich, Ph.D.",
+   "name_suffix": "Ph.D.",
+   "title": "Patent Agent",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.2776"
+   ],
+   "email": "tpalovich@bakerlaw.com",
+   "slug": "tracy-u-palovich",
+   "profile_url": "https://www.bakerlaw.com/professionals/tracy-u-palovich/"
+  },
+  {
+   "pos": 78,
+   "page": 4,
+   "display_name": "Tayan B. Patel",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C.",
+    "New York"
+   ],
+   "phones": [
+    "+1.202.861.1798",
+    "+1.212.589.4619"
+   ],
+   "email": "tpatel@bakerlaw.com",
+   "slug": "tayan-b-patel",
+   "profile_url": "https://www.bakerlaw.com/professionals/tayan-b-patel/"
+  },
+  {
+   "pos": 79,
+   "page": 4,
+   "display_name": "Naomi Price",
+   "name_suffix": "",
+   "title": "Associate",
+   "offices": [
+    "Columbus"
+   ],
+   "phones": [
+    "+1.614.462.5154"
+   ],
+   "email": "nprice@bakerlaw.com",
+   "slug": "naomi-price",
+   "profile_url": "https://www.bakerlaw.com/professionals/naomi-price/"
+  },
+  {
+   "pos": 80,
+   "page": 4,
+   "display_name": "Aaron B. Rabinowitz",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.8965"
+   ],
+   "email": "ARabinowitz@bakerlaw.com",
+   "slug": "aaron-b-rabinowitz",
+   "profile_url": "https://www.bakerlaw.com/professionals/aaron-b-rabinowitz/"
+  },
+  {
+   "pos": 81,
+   "page": 4,
+   "display_name": "Terrance D. Roberts",
+   "name_suffix": "",
+   "title": "Associate",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1560"
+   ],
+   "email": "tdroberts@bakerlaw.com",
+   "slug": "terrance-d-roberts",
+   "profile_url": "https://www.bakerlaw.com/professionals/terrance-d-roberts/"
+  },
+  {
+   "pos": 82,
+   "page": 4,
+   "display_name": "John E. Robertson",
+   "name_suffix": "",
+   "title": "Associate",
+   "offices": [
+    "Cleveland"
+   ],
+   "phones": [
+    "+1.216.861.7196"
+   ],
+   "email": "jrobertson@bakerlaw.com",
+   "slug": "john-e-robertson",
+   "profile_url": "https://www.bakerlaw.com/professionals/john-e-robertson/"
+  },
+  {
+   "pos": 83,
+   "page": 4,
+   "display_name": "Morgan E. Robertson",
+   "name_suffix": "",
+   "title": "Associate",
+   "offices": [
+    "New York"
+   ],
+   "phones": [
+    "+1.212.271.2033"
+   ],
+   "email": "merobertson@bakerlaw.com",
+   "slug": "morgan-e-robertson",
+   "profile_url": "https://www.bakerlaw.com/professionals/morgan-e-robertson/"
+  },
+  {
+   "pos": 84,
+   "page": 4,
+   "display_name": "Jeff Rosedale, Ph.D.",
+   "name_suffix": "Ph.D.",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.8969"
+   ],
+   "email": "JRosedale@bakerlaw.com",
+   "slug": "jeffrey-h-rosedale",
+   "profile_url": "https://www.bakerlaw.com/professionals/jeffrey-h-rosedale/"
+  },
+  {
+   "pos": 85,
+   "page": 4,
+   "display_name": "Chad A. Rutkowski",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.8910"
+   ],
+   "email": "CRutkowski@bakerlaw.com",
+   "slug": "chad-a-rutkowski",
+   "profile_url": "https://www.bakerlaw.com/professionals/chad-a-rutkowski/"
+  },
+  {
+   "pos": 86,
+   "page": 4,
+   "display_name": "Andrew E. Samuels",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Columbus",
+    "Austin"
+   ],
+   "phones": [
+    "+1.614.462.2699"
+   ],
+   "email": "asamuels@bakerlaw.com",
+   "slug": "andrew-e-samuels",
+   "profile_url": "https://www.bakerlaw.com/professionals/andrew-e-samuels/"
+  },
+  {
+   "pos": 87,
+   "page": 4,
+   "display_name": "Steven B. Samuels",
+   "name_suffix": "",
+   "title": "Of Counsel",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.0564"
+   ],
+   "email": "SSamuels@bakerlaw.com",
+   "slug": "steven-b-samuels",
+   "profile_url": "https://www.bakerlaw.com/professionals/steven-b-samuels/"
+  },
+  {
+   "pos": 88,
+   "page": 4,
+   "display_name": "Nikki L. Sanford",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Seattle"
+   ],
+   "phones": [
+    "+1.206.332.1399"
+   ],
+   "email": "nsanford@bakerlaw.com",
+   "slug": "nikki-l-sanford",
+   "profile_url": "https://www.bakerlaw.com/professionals/nikki-l-sanford/"
+  },
+  {
+   "pos": 89,
+   "page": 4,
+   "display_name": "S. Anna Sargsyan, Ph.D.",
+   "name_suffix": "Ph.D.",
+   "title": "Patent Agent",
+   "offices": [
+    "Atlanta"
+   ],
+   "phones": [
+    "+1.404.256.8235"
+   ],
+   "email": "asargsyan@bakerlaw.com",
+   "slug": "s-anna-sargsyan",
+   "profile_url": "https://www.bakerlaw.com/professionals/s-anna-sargsyan/"
+  },
+  {
+   "pos": 90,
+   "page": 4,
+   "display_name": "Donald V. Scaltrito, Ph.D.",
+   "name_suffix": "Ph.D.",
+   "title": "Patent Agent",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1747"
+   ],
+   "email": "dscaltrito@bakerlaw.com",
+   "slug": "donald-v-scaltrito",
+   "profile_url": "https://www.bakerlaw.com/professionals/donald-v-scaltrito/"
+  },
+  {
+   "pos": 91,
+   "page": 4,
+   "display_name": "Rebecca Schrote",
+   "name_suffix": "",
+   "title": "Associate",
+   "offices": [
+    "Columbus"
+   ],
+   "phones": [
+    "+1.614.462.4714"
+   ],
+   "email": "rschrote@bakerlaw.com",
+   "slug": "rebecca-schrote",
+   "profile_url": "https://www.bakerlaw.com/professionals/rebecca-schrote/"
+  },
+  {
+   "pos": 92,
+   "page": 4,
+   "display_name": "Michael Schwartz, Ph.D.",
+   "name_suffix": "Ph.D.",
+   "title": "Associate",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.3237"
+   ],
+   "email": "mschwartz@bakerlaw.com",
+   "slug": "michael-schwartz",
+   "profile_url": "https://www.bakerlaw.com/professionals/michael-schwartz/"
+  },
+  {
+   "pos": 93,
+   "page": 4,
+   "display_name": "Jessica Sganga",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Los Angeles"
+   ],
+   "phones": [
+    "+1.310.442.8812"
+   ],
+   "email": "jsganga@bakerlaw.com",
+   "slug": "jessica-sganga",
+   "profile_url": "https://www.bakerlaw.com/professionals/jessica-sganga/"
+  },
+  {
+   "pos": 94,
+   "page": 4,
+   "display_name": "Eric Shreiner",
+   "name_suffix": "",
+   "title": "Patent Attorney",
+   "offices": [
+    "Seattle"
+   ],
+   "phones": [
+    "+1.206.332.1381"
+   ],
+   "email": "eshreiner@bakerlaw.com",
+   "slug": "eric-shreiner",
+   "profile_url": "https://www.bakerlaw.com/professionals/eric-shreiner/"
+  },
+  {
+   "pos": 95,
+   "page": 4,
+   "display_name": "Leif R. Sigmond Jr.",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Chicago",
+    "New York"
+   ],
+   "phones": [
+    "+1.312.416.6275",
+    "+1.212.847.7095"
+   ],
+   "email": "lsigmond@bakerlaw.com",
+   "slug": "leif-r-sigmond",
+   "profile_url": "https://www.bakerlaw.com/professionals/leif-r-sigmond/"
+  },
+  {
+   "pos": 96,
+   "page": 4,
+   "display_name": "Scott A. Skiles",
+   "name_suffix": "",
+   "title": "Associate",
+   "offices": [
+    "Cincinnati"
+   ],
+   "phones": [
+    "+1.513.929.3408"
+   ],
+   "email": "sskiles@bakerlaw.com",
+   "slug": "scott-a-skiles",
+   "profile_url": "https://www.bakerlaw.com/professionals/scott-a-skiles/"
+  },
+  {
+   "pos": 97,
+   "page": 5,
+   "display_name": "Timothy M. Swan",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Cincinnati"
+   ],
+   "phones": [
+    "+1.513.929.3405"
+   ],
+   "email": "tswan@bakerlaw.com",
+   "slug": "timothy-m-swan",
+   "profile_url": "https://www.bakerlaw.com/professionals/timothy-m-swan/"
+  },
+  {
+   "pos": 98,
+   "page": 5,
+   "display_name": "Michael J. Swope",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Seattle"
+   ],
+   "phones": [
+    "+1.206.332.1386"
+   ],
+   "email": "MSwope@bakerlaw.com",
+   "slug": "michael-j-swope",
+   "profile_url": "https://www.bakerlaw.com/professionals/michael-j-swope/"
+  },
+  {
+   "pos": 99,
+   "page": 5,
+   "display_name": "Mary R. Szurgot, Ph.D.",
+   "name_suffix": "Ph.D.",
+   "title": "Associate",
+   "offices": [
+    "Philadelphia"
+   ],
+   "phones": [
+    "+1.215.564.1458"
+   ],
+   "email": "mszurgot@bakerlaw.com",
+   "slug": "mary-r-szurgot-ph-d",
+   "profile_url": "https://www.bakerlaw.com/professionals/mary-r-szurgot-ph-d/"
+  },
+  {
+   "pos": 100,
+   "page": 5,
+   "display_name": "Mark H. Tidman",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1670"
+   ],
+   "email": "mtidman@bakerlaw.com",
+   "slug": "mark-h-tidman",
+   "profile_url": "https://www.bakerlaw.com/professionals/mark-h-tidman/"
+  },
+  {
+   "pos": 101,
+   "page": 5,
+   "display_name": "Monica S. Verma",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Cleveland"
+   ],
+   "phones": [
+    "+1.216.861.7370"
+   ],
+   "email": "MVerma@bakerlaw.com",
+   "slug": "monica-s-verma",
+   "profile_url": "https://www.bakerlaw.com/professionals/monica-s-verma/"
+  },
+  {
+   "pos": 102,
+   "page": 5,
+   "display_name": "Miranda Aiqing Wang",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Seattle"
+   ],
+   "phones": [
+    "+1.206.903.2473"
+   ],
+   "email": "MWang@bakerlaw.com",
+   "slug": "miranda-aiqing-wang",
+   "profile_url": "https://www.bakerlaw.com/professionals/miranda-aiqing-wang/"
+  },
+  {
+   "pos": 103,
+   "page": 5,
+   "display_name": "Theresa M. Weisenberger",
+   "name_suffix": "",
+   "title": "Partner",
+   "offices": [
+    "Atlanta"
+   ],
+   "phones": [
+    "+1.404.256.6689"
+   ],
+   "email": "tweisenberger@bakerlaw.com",
+   "slug": "theresa-m-weisenberger",
+   "profile_url": "https://www.bakerlaw.com/professionals/theresa-m-weisenberger/"
+  },
+  {
+   "pos": 104,
+   "page": 5,
+   "display_name": "Kristin E. Wells",
+   "name_suffix": "",
+   "title": "Associate",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1545"
+   ],
+   "email": "kwells@bakerlaw.com",
+   "slug": "kristin-e-wells",
+   "profile_url": "https://www.bakerlaw.com/professionals/kristin-e-wells/"
+  },
+  {
+   "pos": 105,
+   "page": 5,
+   "display_name": "Jonathan S. Werner",
+   "name_suffix": "",
+   "title": "Patent Counsel",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1669"
+   ],
+   "email": "jwerner@bakerlaw.com",
+   "slug": "jonathan-s-werner",
+   "profile_url": "https://www.bakerlaw.com/professionals/jonathan-s-werner/"
+  },
+  {
+   "pos": 106,
+   "page": 5,
+   "display_name": "Daniel P. Wicklund",
+   "name_suffix": "",
+   "title": "Associate",
+   "offices": [
+    "Washington, D.C."
+   ],
+   "phones": [
+    "+1.202.861.1766"
+   ],
+   "email": "dwicklund@bakerlaw.com",
+   "slug": "daniel-p-wicklund",
+   "profile_url": "https://www.bakerlaw.com/professionals/daniel-p-wicklund/"
+  },
+  {
+   "pos": 107,
+   "page": 5,
+   "display_name": "Timothy A. Worrall, Ph.D.",
+   "name_suffix": "Ph.D.",
+   "title": "Partner",
+   "offices": [
+    "Denver",
+    "San Francisco"
+   ],
+   "phones": [
+    "+1.303.764.4050",
+    "+1.415.659.2655"
+   ],
+   "email": "tworrall@bakerlaw.com",
+   "slug": "timothy-a-worrall",
+   "profile_url": "https://www.bakerlaw.com/professionals/timothy-a-worrall/"
+  },
+  {
+   "pos": 108,
+   "page": 5,
+   "display_name": "Rong Yang, Ph.D.",
+   "name_suffix": "Ph.D.",
+   "title": "Patent Agent",
+   "offices": [
+    "Orange County"
+   ],
+   "phones": [
+    "+1.714.966.3508"
+   ],
+   "email": "royang@bakerlaw.com",
+   "slug": "rong-yang-ph-d",
+   "profile_url": "https://www.bakerlaw.com/professionals/rong-yang-ph-d/"
+  },
+  {
+   "pos": 109,
+   "page": 5,
+   "display_name": "Lingling Zhao",
+   "name_suffix": "",
+   "title": "Patent Agent",
+   "offices": [
+    "Atlanta"
+   ],
+   "phones": [
+    "+1.404.682.2308"
+   ],
+   "email": "lzhao@bakerlaw.com",
+   "slug": "lingling-zhao",
+   "profile_url": "https://www.bakerlaw.com/professionals/lingling-zhao/"
+  }
+ ]
+}

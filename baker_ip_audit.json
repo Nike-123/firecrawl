@@ -1,0 +1,2526 @@
+[
+ {
+  "source_position": 1,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/roberto-m-albin/",
+  "profile_slug": "roberto-m-albin",
+  "display_name": "Roberto M. Albin",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Roberto M.",
+  "last_name": "Albin",
+  "email": "ralbin@bakerlaw.com",
+  "email_normalized": "ralbin@bakerlaw.com",
+  "title": "Staff Attorney",
+  "offices": [
+   "Orlando"
+  ],
+  "phones": [
+   "+1.407.649.3998"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 2,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/christopher-m-arena/",
+  "profile_slug": "christopher-m-arena",
+  "display_name": "Christopher M. Arena",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Christopher M.",
+  "last_name": "Arena",
+  "email": "carena@bakerlaw.com",
+  "email_normalized": "carena@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Atlanta"
+  ],
+  "phones": [
+   "+1.404.459.5644"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 3,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/mark-i-bentley/",
+  "profile_slug": "mark-i-bentley",
+  "display_name": "Mark I. Bentley",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Mark I.",
+  "last_name": "Bentley",
+  "email": "mbentley@bakerlaw.com",
+  "email_normalized": "mbentley@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.8804"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 4,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/william-c-bergmann/",
+  "profile_slug": "william-c-bergmann",
+  "display_name": "William C. Bergmann",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "William C.",
+  "last_name": "Bergmann",
+  "email": "wbergmann@bakerlaw.com",
+  "email_normalized": "wbergmann@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1549"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 5,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/benjamin-j-bolin/",
+  "profile_slug": "benjamin-j-bolin",
+  "display_name": "Benjamin J. Bolin",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Benjamin J.",
+  "last_name": "Bolin",
+  "email": "bbolin@bakerlaw.com",
+  "email_normalized": "bbolin@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Dallas"
+  ],
+  "phones": [
+   "+1.214.210.1182"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 6,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/kevin-m-bovard/",
+  "profile_slug": "kevin-m-bovard",
+  "display_name": "Kevin M. Bovard",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Kevin M.",
+  "last_name": "Bovard",
+  "email": "kbovard@bakerlaw.com",
+  "email_normalized": "kbovard@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.2727"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 7,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/mary-kate-brennan/",
+  "profile_slug": "mary-kate-brennan",
+  "display_name": "Mary Kate Brennan",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Mary Kate",
+  "last_name": "Brennan",
+  "email": "mkbrennan@bakerlaw.com",
+  "email_normalized": "mkbrennan@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "New York"
+  ],
+  "phones": [
+   "+1.212.271.2040"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 8,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/michael-patrick-brown/",
+  "profile_slug": "michael-patrick-brown",
+  "display_name": "Michael Patrick Brown",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Michael Patrick",
+  "last_name": "Brown",
+  "email": "mpbrown@bakerlaw.com",
+  "email_normalized": "mpbrown@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1505"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 9,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/elizabeth-a-browning/",
+  "profile_slug": "elizabeth-a-browning",
+  "display_name": "Elizabeth A. Browning, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Elizabeth A.",
+  "last_name": "Browning",
+  "email": "ebrowning@bakerlaw.com",
+  "email_normalized": "ebrowning@bakerlaw.com",
+  "title": "Patent Agent",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.2514"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 10,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/paul-bruene/",
+  "profile_slug": "paul-bruene",
+  "display_name": "Paul Bruene",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Paul",
+  "last_name": "Bruene",
+  "email": "pbruene@bakerlaw.com",
+  "email_normalized": "pbruene@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Seattle"
+  ],
+  "phones": [
+   "+1.206.566.7113"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 11,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/daniel-bucca/",
+  "profile_slug": "daniel-bucca",
+  "display_name": "Daniel Bucca, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Daniel",
+  "last_name": "Bucca",
+  "email": "dbucca@bakerlaw.com",
+  "email_normalized": "dbucca@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1575"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 12,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/laura-r-gordon/",
+  "profile_slug": "laura-r-gordon",
+  "display_name": "Laura R. Carlson, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Laura R.",
+  "last_name": "Carlson",
+  "email": "lcarlson@bakerlaw.com",
+  "email_normalized": "lcarlson@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.2587"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 13,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/charles-c-carson/",
+  "profile_slug": "charles-c-carson",
+  "display_name": "Charles C. Carson",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Charles C.",
+  "last_name": "Carson",
+  "email": "ccarson@bakerlaw.com",
+  "email_normalized": "ccarson@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1771"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 14,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/timothy-d-casey/",
+  "profile_slug": "timothy-d-casey",
+  "display_name": "Timothy D. Casey",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Timothy D.",
+  "last_name": "Casey",
+  "email": "tcasey@bakerlaw.com",
+  "email_normalized": "tcasey@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Seattle"
+  ],
+  "phones": [
+   "+1.206.332.1107"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 15,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/jeremy-k-chai/",
+  "profile_slug": "jeremy-k-chai",
+  "display_name": "Jeremy K. Chai",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Jeremy K.",
+  "last_name": "Chai",
+  "email": "jchai@bakerlaw.com",
+  "email_normalized": "jchai@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+714.966.8864"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 16,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/brendan-e-clark/",
+  "profile_slug": "brendan-e-clark",
+  "display_name": "Brendan E. Clark",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Brendan E.",
+  "last_name": "Clark",
+  "email": "bclark@bakerlaw.com",
+  "email_normalized": "bclark@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Cleveland"
+  ],
+  "phones": [
+   "+1.216.861.6488"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 17,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/lisa-n-collins/",
+  "profile_slug": "lisa-n-collins",
+  "display_name": "Lisa N. Collins",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Lisa N.",
+  "last_name": "Collins",
+  "email": "LNCollins@bakerlaw.com",
+  "email_normalized": "lncollins@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Atlanta"
+  ],
+  "phones": [
+   "+1.404.256.8231"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 18,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/scott-r-conley/",
+  "profile_slug": "scott-r-conley",
+  "display_name": "Scott R. Conley, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Scott R.",
+  "last_name": "Conley",
+  "email": "sconley@bakerlaw.com",
+  "email_normalized": "sconley@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Cincinnati"
+  ],
+  "phones": [
+   "+1.513.852.2611"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 19,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/erdal-r-dervis/",
+  "profile_slug": "erdal-r-dervis",
+  "display_name": "Erdal R. Dervis",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Erdal R.",
+  "last_name": "Dervis",
+  "email": "edervis@bakerlaw.com",
+  "email_normalized": "edervis@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1744"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 20,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/katharine-y-domitrovich/",
+  "profile_slug": "katharine-y-domitrovich",
+  "display_name": "Katharine Y. Domitrovich",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Katharine Y.",
+  "last_name": "Domitrovich",
+  "email": "kdomitrovich@bakerlaw.com",
+  "email_normalized": "kdomitrovich@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "New York"
+  ],
+  "phones": [
+   "+1.212.271.2036"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 21,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/timothy-j-doyle/",
+  "profile_slug": "timothy-j-doyle",
+  "display_name": "Timothy J. Doyle, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Timothy J.",
+  "last_name": "Doyle",
+  "email": "tdoyle@bakerlaw.com",
+  "email_normalized": "tdoyle@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.1412"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 22,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/michael-g-dreznes/",
+  "profile_slug": "michael-g-dreznes",
+  "display_name": "Michael G. Dreznes",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Michael G.",
+  "last_name": "Dreznes",
+  "email": "mdreznes@bakerlaw.com",
+  "email_normalized": "mdreznes@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.8806"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 23,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/chad-eimers/",
+  "profile_slug": "chad-eimers",
+  "display_name": "Chad Eimers",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Chad",
+  "last_name": "Eimers",
+  "email": "ceimers@bakerlaw.com",
+  "email_normalized": "ceimers@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.8825"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 24,
+  "source_page": 1,
+  "profile_url": "https://www.bakerlaw.com/professionals/mark-s-einsiedel/",
+  "profile_slug": "mark-s-einsiedel",
+  "display_name": "Mark S. Einsiedel",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Mark S.",
+  "last_name": "Einsiedel",
+  "email": "meinsiedel@bakerlaw.com",
+  "email_normalized": "meinsiedel@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Columbus"
+  ],
+  "phones": [
+   "+1.614.462.4709"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 25,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/harrison-a-enright/",
+  "profile_slug": "harrison-a-enright",
+  "display_name": "Harrison A. Enright",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Harrison A.",
+  "last_name": "Enright",
+  "email": "henright@bakerlaw.com",
+  "email_normalized": "henright@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.3258"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 26,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/david-n-farsiou/",
+  "profile_slug": "david-n-farsiou",
+  "display_name": "David N. Farsiou",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "David N.",
+  "last_name": "Farsiou",
+  "email": "dfarsiou@bakerlaw.com",
+  "email_normalized": "dfarsiou@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.8984"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 27,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/r-scott-feldmann/",
+  "profile_slug": "r-scott-feldmann",
+  "display_name": "Scott Feldmann",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Scott",
+  "last_name": "Feldmann",
+  "email": "sfeldmann@bakerlaw.com",
+  "email_normalized": "sfeldmann@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.8862"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 28,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/kevin-p-flynn/",
+  "profile_slug": "kevin-p-flynn",
+  "display_name": "Kevin P. Flynn",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Kevin P.",
+  "last_name": "Flynn",
+  "email": "kflynn@bakerlaw.com",
+  "email_normalized": "kflynn@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Cincinnati"
+  ],
+  "phones": [
+   "+1.513.852.2627"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 29,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/michael-d-gannon/",
+  "profile_slug": "michael-d-gannon",
+  "display_name": "Michael D. Gannon",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Michael D.",
+  "last_name": "Gannon",
+  "email": "mgannon@bakerlaw.com",
+  "email_normalized": "mgannon@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Chicago"
+  ],
+  "phones": [
+   "+1.312.416.6294"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 30,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/lisa-bollinger-gehman/",
+  "profile_slug": "lisa-bollinger-gehman",
+  "display_name": "Lisa Bollinger Gehman",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Lisa Bollinger",
+  "last_name": "Gehman",
+  "email": "lgehman@bakerlaw.com",
+  "email_normalized": "lgehman@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.2684"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 31,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/daniel-j-goettle/",
+  "profile_slug": "daniel-j-goettle",
+  "display_name": "Daniel J. Goettle",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Daniel J.",
+  "last_name": "Goettle",
+  "email": "dgoettle@bakerlaw.com",
+  "email_normalized": "dgoettle@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia",
+   "Wilmington"
+  ],
+  "phones": [
+   "+1.215.564.8974",
+   "+1.302.407.4215"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 32,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/rolando-gonzalez/",
+  "profile_slug": "rolando-gonzalez",
+  "display_name": "Rolando González",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Rolando",
+  "last_name": "González",
+  "email": "rgonzalez@bakerlaw.com",
+  "email_normalized": "rgonzalez@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.3507"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 33,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/aaron-b-goodman/",
+  "profile_slug": "aaron-b-goodman",
+  "display_name": "Aaron B. Goodman",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Aaron B.",
+  "last_name": "Goodman",
+  "email": "agoodman@bakerlaw.com",
+  "email_normalized": "agoodman@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Chicago"
+  ],
+  "phones": [
+   "+1.312.416.8186"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 34,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/douglas-a-grady/",
+  "profile_slug": "douglas-a-grady",
+  "display_name": "Douglas A. Grady",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Douglas A.",
+  "last_name": "Grady",
+  "email": "dgrady@bakerlaw.com",
+  "email_normalized": "dgrady@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Seattle"
+  ],
+  "phones": [
+   "+1.206.566.7120"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 35,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/felicity-e-groth/",
+  "profile_slug": "felicity-e-groth",
+  "display_name": "Felicity E. Groth",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Felicity E.",
+  "last_name": "Groth",
+  "email": "fgroth@bakerlaw.com",
+  "email_normalized": "fgroth@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.8978"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 36,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/troy-l-gwartney/",
+  "profile_slug": "troy-l-gwartney",
+  "display_name": "Troy L. Gwartney",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Troy L.",
+  "last_name": "Gwartney",
+  "email": "tgwartney@bakerlaw.com",
+  "email_normalized": "tgwartney@bakerlaw.com",
+  "title": "Patent Attorney",
+  "offices": [
+   "Dallas"
+  ],
+  "phones": [
+   "+1.214.210.1177"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 37,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/robert-l-hails/",
+  "profile_slug": "robert-l-hails",
+  "display_name": "Robert L. Hails Jr.",
+  "name_suffix": "Jr.",
+  "name_split_rule": "family = last token | generational suffix moved to suffix",
+  "first_name": "Robert L.",
+  "last_name": "Hails",
+  "email": "rhails@bakerlaw.com",
+  "email_normalized": "rhails@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1692"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 38,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/julia-n-hanson/",
+  "profile_slug": "julia-n-hanson",
+  "display_name": "Julia N. Hanson",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Julia N.",
+  "last_name": "Hanson",
+  "email": "jhanson@bakerlaw.com",
+  "email_normalized": "jhanson@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.3500"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 39,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/stephanie-m-hatzikyriakou/",
+  "profile_slug": "stephanie-m-hatzikyriakou",
+  "display_name": "Stephanie M. Hatzikyriakou",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Stephanie M.",
+  "last_name": "Hatzikyriakou",
+  "email": "shatzikyriakou@bakerlaw.com",
+  "email_normalized": "shatzikyriakou@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.3058"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 40,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/toni-junell-herbert/",
+  "profile_slug": "toni-junell-herbert",
+  "display_name": "Toni-Junell Herbert",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Toni-Junell",
+  "last_name": "Herbert",
+  "email": "therbert@bakerlaw.com",
+  "email_normalized": "therbert@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1578"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 41,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/john-s-hilten/",
+  "profile_slug": "john-s-hilten",
+  "display_name": "John S. Hilten",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "John S.",
+  "last_name": "Hilten",
+  "email": "JHilten@bakerlaw.com",
+  "email_normalized": "jhilten@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1516"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 42,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/david-b-hoffman/",
+  "profile_slug": "david-b-hoffman",
+  "display_name": "David B. Hoffman",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "David B.",
+  "last_name": "Hoffman",
+  "email": "dbhoffman@bakerlaw.com",
+  "email_normalized": "dbhoffman@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Chicago"
+  ],
+  "phones": [
+   "+1.312.416.6296"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 43,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/jason-f-hoffman/",
+  "profile_slug": "jason-f-hoffman",
+  "display_name": "Jason F. Hoffman",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Jason F.",
+  "last_name": "Hoffman",
+  "email": "jhoffman@bakerlaw.com",
+  "email_normalized": "jhoffman@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1657"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 44,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/mark-j-itri/",
+  "profile_slug": "mark-j-itri",
+  "display_name": "Mark J. Itri",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Mark J.",
+  "last_name": "Itri",
+  "email": "mitri@bakerlaw.com",
+  "email_normalized": "mitri@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.8814"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 45,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/alyssa-r-kaufman/",
+  "profile_slug": "alyssa-r-kaufman",
+  "display_name": "Alyssa R. Kaufman",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Alyssa R.",
+  "last_name": "Kaufman",
+  "email": "akaufman@bakerlaw.com",
+  "email_normalized": "akaufman@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Los Angeles"
+  ],
+  "phones": [
+   "+1.310.979.8474"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 46,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/susan-m-kayser/",
+  "profile_slug": "susan-m-kayser",
+  "display_name": "Susan M. Kayser",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Susan M.",
+  "last_name": "Kayser",
+  "email": "skayser@bakerlaw.com",
+  "email_normalized": "skayser@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C.",
+   "New York"
+  ],
+  "phones": [
+   "+1.202.861.1574"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 47,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/william-p-w-kehoe/",
+  "profile_slug": "william-p-w-kehoe",
+  "display_name": "William P.W. Kehoe",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "William P.W.",
+  "last_name": "Kehoe",
+  "email": "wkehoe@bakerlaw.com",
+  "email_normalized": "wkehoe@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.8979"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 48,
+  "source_page": 2,
+  "profile_url": "https://www.bakerlaw.com/professionals/ronald-c-kern/",
+  "profile_slug": "ronald-c-kern",
+  "display_name": "Ronald C. Kern Jr., Ph.D.",
+  "name_suffix": "Jr., Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix | generational suffix moved to suffix",
+  "first_name": "Ronald C.",
+  "last_name": "Kern",
+  "email": "rkern@bakerlaw.com",
+  "email_normalized": "rkern@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.1669"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 49,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/jung-w-kim/",
+  "profile_slug": "jung-w-kim",
+  "display_name": "Jung W. Kim",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Jung W.",
+  "last_name": "Kim",
+  "email": "jwkim@bakerlaw.com",
+  "email_normalized": "jwkim@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.3519"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 50,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/kevin-w-kirsch/",
+  "profile_slug": "kevin-w-kirsch",
+  "display_name": "Kevin W. Kirsch",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Kevin W.",
+  "last_name": "Kirsch",
+  "email": "kkirsch@bakerlaw.com",
+  "email_normalized": "kkirsch@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Columbus",
+   "Austin"
+  ],
+  "phones": [
+   "+1.614.462.2673"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 51,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/david-m-klecyngier/",
+  "profile_slug": "david-m-klecyngier",
+  "display_name": "David M. Klecyngier",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "David M.",
+  "last_name": "Klecyngier",
+  "email": "dklecyngier@bakerlaw.com",
+  "email_normalized": "dklecyngier@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1502"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 52,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/mollie-r-kraus/",
+  "profile_slug": "mollie-r-kraus",
+  "display_name": "Mollie R. Kraus",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Mollie R.",
+  "last_name": "Kraus",
+  "email": "mkraus@bakerlaw.com",
+  "email_normalized": "mkraus@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Los Angeles"
+  ],
+  "phones": [
+   "+1.310.442.8809"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 53,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/mark-h-krietzman/",
+  "profile_slug": "mark-h-krietzman",
+  "display_name": "Mark H. Krietzman",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Mark H.",
+  "last_name": "Krietzman",
+  "email": "mkrietzman@bakerlaw.com",
+  "email_normalized": "mkrietzman@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.8834"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 54,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/jennifer-m-kurcz/",
+  "profile_slug": "jennifer-m-kurcz",
+  "display_name": "Jennifer M. Kurcz",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Jennifer M.",
+  "last_name": "Kurcz",
+  "email": "jkurcz@bakerlaw.com",
+  "email_normalized": "jkurcz@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Chicago"
+  ],
+  "phones": [
+   "+1.312.416.6282"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 55,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/alaina-j-lakawicz/",
+  "profile_slug": "alaina-j-lakawicz",
+  "display_name": "Alaina J. Lakawicz",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Alaina J.",
+  "last_name": "Lakawicz",
+  "email": "alakawicz@bakerlaw.com",
+  "email_normalized": "alakawicz@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.2576"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 56,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/eric-w-lee/",
+  "profile_slug": "eric-w-lee",
+  "display_name": "Eric W. Lee",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Eric W.",
+  "last_name": "Lee",
+  "email": "elee@bakerlaw.com",
+  "email_normalized": "elee@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1583"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 57,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/paul-a-leicht/",
+  "profile_slug": "paul-a-leicht",
+  "display_name": "Paul A. Leicht",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Paul A.",
+  "last_name": "Leicht",
+  "email": "pleicht@bakerlaw.com",
+  "email_normalized": "pleicht@bakerlaw.com",
+  "title": "Patent Attorney",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.1661"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 58,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/jeffrey-w-lesovitz/",
+  "profile_slug": "jeffrey-w-lesovitz",
+  "display_name": "Jeffrey W. Lesovitz",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Jeffrey W.",
+  "last_name": "Lesovitz",
+  "email": "JLesovitz@bakerlaw.com",
+  "email_normalized": "jlesovitz@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.2406"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 59,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/john-s-letchinger/",
+  "profile_slug": "john-s-letchinger",
+  "display_name": "John S. Letchinger",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "John S.",
+  "last_name": "Letchinger",
+  "email": "jletchinger@bakerlaw.com",
+  "email_normalized": "jletchinger@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Chicago"
+  ],
+  "phones": [
+   "+1.312.416.6206"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 60,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/louis-levenson/",
+  "profile_slug": "louis-levenson",
+  "display_name": "Louis Levenson, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Louis",
+  "last_name": "Levenson",
+  "email": "llevenson@bakerlaw.com",
+  "email_normalized": "llevenson@bakerlaw.com",
+  "title": "Patent Agent",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.8809"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 61,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/stephanie-a-lodise/",
+  "profile_slug": "stephanie-a-lodise",
+  "display_name": "Stephanie A. Lodise, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Stephanie A.",
+  "last_name": "Lodise",
+  "email": "SLodise@bakerlaw.com",
+  "email_normalized": "slodise@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.8918"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 62,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/jonathan-g-lombardo/",
+  "profile_slug": "jonathan-g-lombardo",
+  "display_name": "Jonathan G. Lombardo",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Jonathan G.",
+  "last_name": "Lombardo",
+  "email": "jlombardo@bakerlaw.com",
+  "email_normalized": "jlombardo@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.8989"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 63,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/carrie-a-longstaff/",
+  "profile_slug": "carrie-a-longstaff",
+  "display_name": "Carrie A. Longstaff",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Carrie A.",
+  "last_name": "Longstaff",
+  "email": "clongstaff@bakerlaw.com",
+  "email_normalized": "clongstaff@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "New York"
+  ],
+  "phones": [
+   "+1.212.589.4697"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 64,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/joseph-lucci/",
+  "profile_slug": "joseph-lucci",
+  "display_name": "Joseph Lucci",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Joseph",
+  "last_name": "Lucci",
+  "email": "JLucci@bakerlaw.com",
+  "email_normalized": "jlucci@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.8370"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 65,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/david-a-mancino/",
+  "profile_slug": "david-a-mancino",
+  "display_name": "David A. Mancino",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "David A.",
+  "last_name": "Mancino",
+  "email": "dmancino@bakerlaw.com",
+  "email_normalized": "dmancino@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Cincinnati"
+  ],
+  "phones": [
+   "+1.513.929.3495"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 66,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/aman-k-mann/",
+  "profile_slug": "aman-k-mann",
+  "display_name": "Aman K. Mann",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Aman K.",
+  "last_name": "Mann",
+  "email": "akmann@bakerlaw.com",
+  "email_normalized": "akmann@bakerlaw.com",
+  "title": "Patent Agent",
+  "offices": [
+   "Dallas"
+  ],
+  "phones": [
+   "+1.214.210.1131"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 67,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/anthony-r-mccain/",
+  "profile_slug": "anthony-r-mccain",
+  "display_name": "Anthony R. McCain Jr.",
+  "name_suffix": "Jr.",
+  "name_split_rule": "family = last token | generational suffix moved to suffix",
+  "first_name": "Anthony R.",
+  "last_name": "McCain",
+  "email": "amccain@bakerlaw.com",
+  "email_normalized": "amccain@bakerlaw.com",
+  "title": "Patent Attorney",
+  "offices": [
+   "Dallas"
+  ],
+  "phones": [
+   "+1.214.210.1179"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 68,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/kate-mcmorrow/",
+  "profile_slug": "kate-mcmorrow",
+  "display_name": "Kate McMorrow",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Kate",
+  "last_name": "McMorrow",
+  "email": "kmcmorrow@bakerlaw.com",
+  "email_normalized": "kmcmorrow@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Los Angeles"
+  ],
+  "phones": [
+   "+1.310.442.8811"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 69,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/rakesh-h-mehta/",
+  "profile_slug": "rakesh-h-mehta",
+  "display_name": "Rakesh H. Mehta, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Rakesh H.",
+  "last_name": "Mehta",
+  "email": "rmehta@bakerlaw.com",
+  "email_normalized": "rmehta@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia",
+   "Wilmington"
+  ],
+  "phones": [
+   "+1.215.564.3023",
+   "+1.302.407.4216"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 70,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/jerome-m-miller/",
+  "profile_slug": "jerome-m-miller",
+  "display_name": "Jerome M. Miller",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Jerome M.",
+  "last_name": "Miller",
+  "email": "jmmiller@bakerlaw.com",
+  "email_normalized": "jmmiller@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Atlanta"
+  ],
+  "phones": [
+   "+1.404.682.2298"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 71,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/megan-mischler/",
+  "profile_slug": "megan-mischler",
+  "display_name": "Megan Mischler",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Megan",
+  "last_name": "Mischler",
+  "email": "mmischler@bakerlaw.com",
+  "email_normalized": "mmischler@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1533"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 72,
+  "source_page": 3,
+  "profile_url": "https://www.bakerlaw.com/professionals/kyle-morse/",
+  "profile_slug": "kyle-morse",
+  "display_name": "Kyle Morse",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Kyle",
+  "last_name": "Morse",
+  "email": "kbmorse@bakerlaw.com",
+  "email_normalized": "kbmorse@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "New York"
+  ],
+  "phones": [
+   "+1.212.589.4628"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 73,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/christina-j-moser/",
+  "profile_slug": "christina-j-moser",
+  "display_name": "Christina J. Moser",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Christina J.",
+  "last_name": "Moser",
+  "email": "cmoser@bakerlaw.com",
+  "email_normalized": "cmoser@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Cleveland",
+   "Los Angeles"
+  ],
+  "phones": [
+   "+1.216.861.7818",
+   "+1.310.442.8837"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 74,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/john-m-mueller/",
+  "profile_slug": "john-m-mueller",
+  "display_name": "John M. Mueller",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "John M.",
+  "last_name": "Mueller",
+  "email": "jmueller@bakerlaw.com",
+  "email_normalized": "jmueller@bakerlaw.com",
+  "title": "Counsel",
+  "offices": [
+   "Cincinnati"
+  ],
+  "phones": [
+   "+1.513.929.3413"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 75,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/susan-m-natland/",
+  "profile_slug": "susan-m-natland",
+  "display_name": "Susan M. Natland",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Susan M.",
+  "last_name": "Natland",
+  "email": "snatland@bakerlaw.com",
+  "email_normalized": "snatland@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Orange County",
+   "Los Angeles"
+  ],
+  "phones": [
+   "+1.714.966.3506",
+   "+1.310.442.8877"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 76,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/cory-n-nesemann/",
+  "profile_slug": "cory-n-nesemann",
+  "display_name": "Cory N. Nesemann",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Cory N.",
+  "last_name": "Nesemann",
+  "email": "cnesemann@bakerlaw.com",
+  "email_normalized": "cnesemann@bakerlaw.com",
+  "title": "Patent Attorney",
+  "offices": [
+   "Orlando"
+  ],
+  "phones": [
+   "+1.407.649.3920"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 77,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/tracy-u-palovich/",
+  "profile_slug": "tracy-u-palovich",
+  "display_name": "Tracy U. Palovich, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Tracy U.",
+  "last_name": "Palovich",
+  "email": "tpalovich@bakerlaw.com",
+  "email_normalized": "tpalovich@bakerlaw.com",
+  "title": "Patent Agent",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.2776"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 78,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/tayan-b-patel/",
+  "profile_slug": "tayan-b-patel",
+  "display_name": "Tayan B. Patel",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Tayan B.",
+  "last_name": "Patel",
+  "email": "tpatel@bakerlaw.com",
+  "email_normalized": "tpatel@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C.",
+   "New York"
+  ],
+  "phones": [
+   "+1.202.861.1798",
+   "+1.212.589.4619"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 79,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/naomi-price/",
+  "profile_slug": "naomi-price",
+  "display_name": "Naomi Price",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Naomi",
+  "last_name": "Price",
+  "email": "nprice@bakerlaw.com",
+  "email_normalized": "nprice@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Columbus"
+  ],
+  "phones": [
+   "+1.614.462.5154"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 80,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/aaron-b-rabinowitz/",
+  "profile_slug": "aaron-b-rabinowitz",
+  "display_name": "Aaron B. Rabinowitz",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Aaron B.",
+  "last_name": "Rabinowitz",
+  "email": "ARabinowitz@bakerlaw.com",
+  "email_normalized": "arabinowitz@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.8965"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 81,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/terrance-d-roberts/",
+  "profile_slug": "terrance-d-roberts",
+  "display_name": "Terrance D. Roberts",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Terrance D.",
+  "last_name": "Roberts",
+  "email": "tdroberts@bakerlaw.com",
+  "email_normalized": "tdroberts@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1560"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 82,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/john-e-robertson/",
+  "profile_slug": "john-e-robertson",
+  "display_name": "John E. Robertson",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "John E.",
+  "last_name": "Robertson",
+  "email": "jrobertson@bakerlaw.com",
+  "email_normalized": "jrobertson@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Cleveland"
+  ],
+  "phones": [
+   "+1.216.861.7196"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 83,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/morgan-e-robertson/",
+  "profile_slug": "morgan-e-robertson",
+  "display_name": "Morgan E. Robertson",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Morgan E.",
+  "last_name": "Robertson",
+  "email": "merobertson@bakerlaw.com",
+  "email_normalized": "merobertson@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "New York"
+  ],
+  "phones": [
+   "+1.212.271.2033"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 84,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/jeffrey-h-rosedale/",
+  "profile_slug": "jeffrey-h-rosedale",
+  "display_name": "Jeff Rosedale, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Jeff",
+  "last_name": "Rosedale",
+  "email": "JRosedale@bakerlaw.com",
+  "email_normalized": "jrosedale@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.8969"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 85,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/chad-a-rutkowski/",
+  "profile_slug": "chad-a-rutkowski",
+  "display_name": "Chad A. Rutkowski",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Chad A.",
+  "last_name": "Rutkowski",
+  "email": "CRutkowski@bakerlaw.com",
+  "email_normalized": "crutkowski@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.8910"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 86,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/andrew-e-samuels/",
+  "profile_slug": "andrew-e-samuels",
+  "display_name": "Andrew E. Samuels",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Andrew E.",
+  "last_name": "Samuels",
+  "email": "asamuels@bakerlaw.com",
+  "email_normalized": "asamuels@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Columbus",
+   "Austin"
+  ],
+  "phones": [
+   "+1.614.462.2699"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 87,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/steven-b-samuels/",
+  "profile_slug": "steven-b-samuels",
+  "display_name": "Steven B. Samuels",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Steven B.",
+  "last_name": "Samuels",
+  "email": "SSamuels@bakerlaw.com",
+  "email_normalized": "ssamuels@bakerlaw.com",
+  "title": "Of Counsel",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.0564"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 88,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/nikki-l-sanford/",
+  "profile_slug": "nikki-l-sanford",
+  "display_name": "Nikki L. Sanford",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Nikki L.",
+  "last_name": "Sanford",
+  "email": "nsanford@bakerlaw.com",
+  "email_normalized": "nsanford@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Seattle"
+  ],
+  "phones": [
+   "+1.206.332.1399"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 89,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/s-anna-sargsyan/",
+  "profile_slug": "s-anna-sargsyan",
+  "display_name": "S. Anna Sargsyan, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "S. Anna",
+  "last_name": "Sargsyan",
+  "email": "asargsyan@bakerlaw.com",
+  "email_normalized": "asargsyan@bakerlaw.com",
+  "title": "Patent Agent",
+  "offices": [
+   "Atlanta"
+  ],
+  "phones": [
+   "+1.404.256.8235"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 90,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/donald-v-scaltrito/",
+  "profile_slug": "donald-v-scaltrito",
+  "display_name": "Donald V. Scaltrito, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Donald V.",
+  "last_name": "Scaltrito",
+  "email": "dscaltrito@bakerlaw.com",
+  "email_normalized": "dscaltrito@bakerlaw.com",
+  "title": "Patent Agent",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1747"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 91,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/rebecca-schrote/",
+  "profile_slug": "rebecca-schrote",
+  "display_name": "Rebecca Schrote",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Rebecca",
+  "last_name": "Schrote",
+  "email": "rschrote@bakerlaw.com",
+  "email_normalized": "rschrote@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Columbus"
+  ],
+  "phones": [
+   "+1.614.462.4714"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 92,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/michael-schwartz/",
+  "profile_slug": "michael-schwartz",
+  "display_name": "Michael Schwartz, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Michael",
+  "last_name": "Schwartz",
+  "email": "mschwartz@bakerlaw.com",
+  "email_normalized": "mschwartz@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.3237"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 93,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/jessica-sganga/",
+  "profile_slug": "jessica-sganga",
+  "display_name": "Jessica Sganga",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Jessica",
+  "last_name": "Sganga",
+  "email": "jsganga@bakerlaw.com",
+  "email_normalized": "jsganga@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Los Angeles"
+  ],
+  "phones": [
+   "+1.310.442.8812"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 94,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/eric-shreiner/",
+  "profile_slug": "eric-shreiner",
+  "display_name": "Eric Shreiner",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Eric",
+  "last_name": "Shreiner",
+  "email": "eshreiner@bakerlaw.com",
+  "email_normalized": "eshreiner@bakerlaw.com",
+  "title": "Patent Attorney",
+  "offices": [
+   "Seattle"
+  ],
+  "phones": [
+   "+1.206.332.1381"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 95,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/leif-r-sigmond/",
+  "profile_slug": "leif-r-sigmond",
+  "display_name": "Leif R. Sigmond Jr.",
+  "name_suffix": "Jr.",
+  "name_split_rule": "family = last token | generational suffix moved to suffix",
+  "first_name": "Leif R.",
+  "last_name": "Sigmond",
+  "email": "lsigmond@bakerlaw.com",
+  "email_normalized": "lsigmond@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Chicago",
+   "New York"
+  ],
+  "phones": [
+   "+1.312.416.6275",
+   "+1.212.847.7095"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 96,
+  "source_page": 4,
+  "profile_url": "https://www.bakerlaw.com/professionals/scott-a-skiles/",
+  "profile_slug": "scott-a-skiles",
+  "display_name": "Scott A. Skiles",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Scott A.",
+  "last_name": "Skiles",
+  "email": "sskiles@bakerlaw.com",
+  "email_normalized": "sskiles@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Cincinnati"
+  ],
+  "phones": [
+   "+1.513.929.3408"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 97,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/timothy-m-swan/",
+  "profile_slug": "timothy-m-swan",
+  "display_name": "Timothy M. Swan",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Timothy M.",
+  "last_name": "Swan",
+  "email": "tswan@bakerlaw.com",
+  "email_normalized": "tswan@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Cincinnati"
+  ],
+  "phones": [
+   "+1.513.929.3405"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 98,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/michael-j-swope/",
+  "profile_slug": "michael-j-swope",
+  "display_name": "Michael J. Swope",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Michael J.",
+  "last_name": "Swope",
+  "email": "MSwope@bakerlaw.com",
+  "email_normalized": "mswope@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Seattle"
+  ],
+  "phones": [
+   "+1.206.332.1386"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 99,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/mary-r-szurgot-ph-d/",
+  "profile_slug": "mary-r-szurgot-ph-d",
+  "display_name": "Mary R. Szurgot, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Mary R.",
+  "last_name": "Szurgot",
+  "email": "mszurgot@bakerlaw.com",
+  "email_normalized": "mszurgot@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Philadelphia"
+  ],
+  "phones": [
+   "+1.215.564.1458"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 100,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/mark-h-tidman/",
+  "profile_slug": "mark-h-tidman",
+  "display_name": "Mark H. Tidman",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Mark H.",
+  "last_name": "Tidman",
+  "email": "mtidman@bakerlaw.com",
+  "email_normalized": "mtidman@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1670"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 101,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/monica-s-verma/",
+  "profile_slug": "monica-s-verma",
+  "display_name": "Monica S. Verma",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Monica S.",
+  "last_name": "Verma",
+  "email": "MVerma@bakerlaw.com",
+  "email_normalized": "mverma@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Cleveland"
+  ],
+  "phones": [
+   "+1.216.861.7370"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 102,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/miranda-aiqing-wang/",
+  "profile_slug": "miranda-aiqing-wang",
+  "display_name": "Miranda Aiqing Wang",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Miranda Aiqing",
+  "last_name": "Wang",
+  "email": "MWang@bakerlaw.com",
+  "email_normalized": "mwang@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Seattle"
+  ],
+  "phones": [
+   "+1.206.903.2473"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "mixed"
+ },
+ {
+  "source_position": 103,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/theresa-m-weisenberger/",
+  "profile_slug": "theresa-m-weisenberger",
+  "display_name": "Theresa M. Weisenberger",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Theresa M.",
+  "last_name": "Weisenberger",
+  "email": "tweisenberger@bakerlaw.com",
+  "email_normalized": "tweisenberger@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Atlanta"
+  ],
+  "phones": [
+   "+1.404.256.6689"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 104,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/kristin-e-wells/",
+  "profile_slug": "kristin-e-wells",
+  "display_name": "Kristin E. Wells",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Kristin E.",
+  "last_name": "Wells",
+  "email": "kwells@bakerlaw.com",
+  "email_normalized": "kwells@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1545"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 105,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/jonathan-s-werner/",
+  "profile_slug": "jonathan-s-werner",
+  "display_name": "Jonathan S. Werner",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Jonathan S.",
+  "last_name": "Werner",
+  "email": "jwerner@bakerlaw.com",
+  "email_normalized": "jwerner@bakerlaw.com",
+  "title": "Patent Counsel",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1669"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 106,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/daniel-p-wicklund/",
+  "profile_slug": "daniel-p-wicklund",
+  "display_name": "Daniel P. Wicklund",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Daniel P.",
+  "last_name": "Wicklund",
+  "email": "dwicklund@bakerlaw.com",
+  "email_normalized": "dwicklund@bakerlaw.com",
+  "title": "Associate",
+  "offices": [
+   "Washington, D.C."
+  ],
+  "phones": [
+   "+1.202.861.1766"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 107,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/timothy-a-worrall/",
+  "profile_slug": "timothy-a-worrall",
+  "display_name": "Timothy A. Worrall, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Timothy A.",
+  "last_name": "Worrall",
+  "email": "tworrall@bakerlaw.com",
+  "email_normalized": "tworrall@bakerlaw.com",
+  "title": "Partner",
+  "offices": [
+   "Denver",
+   "San Francisco"
+  ],
+  "phones": [
+   "+1.303.764.4050",
+   "+1.415.659.2655"
+  ],
+  "verification_method": "mailto: link on the IP-filtered listing card",
+  "verification_status": "listing_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 108,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/rong-yang-ph-d/",
+  "profile_slug": "rong-yang-ph-d",
+  "display_name": "Rong Yang, Ph.D.",
+  "name_suffix": "Ph.D.",
+  "name_split_rule": "family = last token | post-nominal moved to suffix",
+  "first_name": "Rong",
+  "last_name": "Yang",
+  "email": "royang@bakerlaw.com",
+  "email_normalized": "royang@bakerlaw.com",
+  "title": "Patent Agent",
+  "offices": [
+   "Orange County"
+  ],
+  "phones": [
+   "+1.714.966.3508"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ },
+ {
+  "source_position": 109,
+  "source_page": 5,
+  "profile_url": "https://www.bakerlaw.com/professionals/lingling-zhao/",
+  "profile_slug": "lingling-zhao",
+  "display_name": "Lingling Zhao",
+  "name_suffix": "",
+  "name_split_rule": "family = last token",
+  "first_name": "Lingling",
+  "last_name": "Zhao",
+  "email": "lzhao@bakerlaw.com",
+  "email_normalized": "lzhao@bakerlaw.com",
+  "title": "Patent Agent",
+  "offices": [
+   "Atlanta"
+  ],
+  "phones": [
+   "+1.404.682.2308"
+  ],
+  "verification_method": "own profile page",
+  "verification_status": "profile_verified",
+  "email_published_casing": "lowercase"
+ }
+]

@@ -1,0 +1,552 @@
+[
+ [
+  "first_name",
+  "last_name",
+  "email"
+ ],
+ [
+  "Roberto M.",
+  "Albin",
+  "ralbin@bakerlaw.com"
+ ],
+ [
+  "Christopher M.",
+  "Arena",
+  "carena@bakerlaw.com"
+ ],
+ [
+  "Mark I.",
+  "Bentley",
+  "mbentley@bakerlaw.com"
+ ],
+ [
+  "William C.",
+  "Bergmann",
+  "wbergmann@bakerlaw.com"
+ ],
+ [
+  "Benjamin J.",
+  "Bolin",
+  "bbolin@bakerlaw.com"
+ ],
+ [
+  "Kevin M.",
+  "Bovard",
+  "kbovard@bakerlaw.com"
+ ],
+ [
+  "Mary Kate",
+  "Brennan",
+  "mkbrennan@bakerlaw.com"
+ ],
+ [
+  "Michael Patrick",
+  "Brown",
+  "mpbrown@bakerlaw.com"
+ ],
+ [
+  "Elizabeth A.",
+  "Browning",
+  "ebrowning@bakerlaw.com"
+ ],
+ [
+  "Paul",
+  "Bruene",
+  "pbruene@bakerlaw.com"
+ ],
+ [
+  "Daniel",
+  "Bucca",
+  "dbucca@bakerlaw.com"
+ ],
+ [
+  "Laura R.",
+  "Carlson",
+  "lcarlson@bakerlaw.com"
+ ],
+ [
+  "Charles C.",
+  "Carson",
+  "ccarson@bakerlaw.com"
+ ],
+ [
+  "Timothy D.",
+  "Casey",
+  "tcasey@bakerlaw.com"
+ ],
+ [
+  "Jeremy K.",
+  "Chai",
+  "jchai@bakerlaw.com"
+ ],
+ [
+  "Brendan E.",
+  "Clark",
+  "bclark@bakerlaw.com"
+ ],
+ [
+  "Lisa N.",
+  "Collins",
+  "LNCollins@bakerlaw.com"
+ ],
+ [
+  "Scott R.",
+  "Conley",
+  "sconley@bakerlaw.com"
+ ],
+ [
+  "Erdal R.",
+  "Dervis",
+  "edervis@bakerlaw.com"
+ ],
+ [
+  "Katharine Y.",
+  "Domitrovich",
+  "kdomitrovich@bakerlaw.com"
+ ],
+ [
+  "Timothy J.",
+  "Doyle",
+  "tdoyle@bakerlaw.com"
+ ],
+ [
+  "Michael G.",
+  "Dreznes",
+  "mdreznes@bakerlaw.com"
+ ],
+ [
+  "Chad",
+  "Eimers",
+  "ceimers@bakerlaw.com"
+ ],
+ [
+  "Mark S.",
+  "Einsiedel",
+  "meinsiedel@bakerlaw.com"
+ ],
+ [
+  "Harrison A.",
+  "Enright",
+  "henright@bakerlaw.com"
+ ],
+ [
+  "David N.",
+  "Farsiou",
+  "dfarsiou@bakerlaw.com"
+ ],
+ [
+  "Scott",
+  "Feldmann",
+  "sfeldmann@bakerlaw.com"
+ ],
+ [
+  "Kevin P.",
+  "Flynn",
+  "kflynn@bakerlaw.com"
+ ],
+ [
+  "Michael D.",
+  "Gannon",
+  "mgannon@bakerlaw.com"
+ ],
+ [
+  "Lisa Bollinger",
+  "Gehman",
+  "lgehman@bakerlaw.com"
+ ],
+ [
+  "Daniel J.",
+  "Goettle",
+  "dgoettle@bakerlaw.com"
+ ],
+ [
+  "Rolando",
+  "González",
+  "rgonzalez@bakerlaw.com"
+ ],
+ [
+  "Aaron B.",
+  "Goodman",
+  "agoodman@bakerlaw.com"
+ ],
+ [
+  "Douglas A.",
+  "Grady",
+  "dgrady@bakerlaw.com"
+ ],
+ [
+  "Felicity E.",
+  "Groth",
+  "fgroth@bakerlaw.com"
+ ],
+ [
+  "Troy L.",
+  "Gwartney",
+  "tgwartney@bakerlaw.com"
+ ],
+ [
+  "Robert L.",
+  "Hails",
+  "rhails@bakerlaw.com"
+ ],
+ [
+  "Julia N.",
+  "Hanson",
+  "jhanson@bakerlaw.com"
+ ],
+ [
+  "Stephanie M.",
+  "Hatzikyriakou",
+  "shatzikyriakou@bakerlaw.com"
+ ],
+ [
+  "Toni-Junell",
+  "Herbert",
+  "therbert@bakerlaw.com"
+ ],
+ [
+  "John S.",
+  "Hilten",
+  "JHilten@bakerlaw.com"
+ ],
+ [
+  "David B.",
+  "Hoffman",
+  "dbhoffman@bakerlaw.com"
+ ],
+ [
+  "Jason F.",
+  "Hoffman",
+  "jhoffman@bakerlaw.com"
+ ],
+ [
+  "Mark J.",
+  "Itri",
+  "mitri@bakerlaw.com"
+ ],
+ [
+  "Alyssa R.",
+  "Kaufman",
+  "akaufman@bakerlaw.com"
+ ],
+ [
+  "Susan M.",
+  "Kayser",
+  "skayser@bakerlaw.com"
+ ],
+ [
+  "William P.W.",
+  "Kehoe",
+  "wkehoe@bakerlaw.com"
+ ],
+ [
+  "Ronald C.",
+  "Kern",
+  "rkern@bakerlaw.com"
+ ],
+ [
+  "Jung W.",
+  "Kim",
+  "jwkim@bakerlaw.com"
+ ],
+ [
+  "Kevin W.",
+  "Kirsch",
+  "kkirsch@bakerlaw.com"
+ ],
+ [
+  "David M.",
+  "Klecyngier",
+  "dklecyngier@bakerlaw.com"
+ ],
+ [
+  "Mollie R.",
+  "Kraus",
+  "mkraus@bakerlaw.com"
+ ],
+ [
+  "Mark H.",
+  "Krietzman",
+  "mkrietzman@bakerlaw.com"
+ ],
+ [
+  "Jennifer M.",
+  "Kurcz",
+  "jkurcz@bakerlaw.com"
+ ],
+ [
+  "Alaina J.",
+  "Lakawicz",
+  "alakawicz@bakerlaw.com"
+ ],
+ [
+  "Eric W.",
+  "Lee",
+  "elee@bakerlaw.com"
+ ],
+ [
+  "Paul A.",
+  "Leicht",
+  "pleicht@bakerlaw.com"
+ ],
+ [
+  "Jeffrey W.",
+  "Lesovitz",
+  "JLesovitz@bakerlaw.com"
+ ],
+ [
+  "John S.",
+  "Letchinger",
+  "jletchinger@bakerlaw.com"
+ ],
+ [
+  "Louis",
+  "Levenson",
+  "llevenson@bakerlaw.com"
+ ],
+ [
+  "Stephanie A.",
+  "Lodise",
+  "SLodise@bakerlaw.com"
+ ],
+ [
+  "Jonathan G.",
+  "Lombardo",
+  "jlombardo@bakerlaw.com"
+ ],
+ [
+  "Carrie A.",
+  "Longstaff",
+  "clongstaff@bakerlaw.com"
+ ],
+ [
+  "Joseph",
+  "Lucci",
+  "JLucci@bakerlaw.com"
+ ],
+ [
+  "David A.",
+  "Mancino",
+  "dmancino@bakerlaw.com"
+ ],
+ [
+  "Aman K.",
+  "Mann",
+  "akmann@bakerlaw.com"
+ ],
+ [
+  "Anthony R.",
+  "McCain",
+  "amccain@bakerlaw.com"
+ ],
+ [
+  "Kate",
+  "McMorrow",
+  "kmcmorrow@bakerlaw.com"
+ ],
+ [
+  "Rakesh H.",
+  "Mehta",
+  "rmehta@bakerlaw.com"
+ ],
+ [
+  "Jerome M.",
+  "Miller",
+  "jmmiller@bakerlaw.com"
+ ],
+ [
+  "Megan",
+  "Mischler",
+  "mmischler@bakerlaw.com"
+ ],
+ [
+  "Kyle",
+  "Morse",
+  "kbmorse@bakerlaw.com"
+ ],
+ [
+  "Christina J.",
+  "Moser",
+  "cmoser@bakerlaw.com"
+ ],
+ [
+  "John M.",
+  "Mueller",
+  "jmueller@bakerlaw.com"
+ ],
+ [
+  "Susan M.",
+  "Natland",
+  "snatland@bakerlaw.com"
+ ],
+ [
+  "Cory N.",
+  "Nesemann",
+  "cnesemann@bakerlaw.com"
+ ],
+ [
+  "Tracy U.",
+  "Palovich",
+  "tpalovich@bakerlaw.com"
+ ],
+ [
+  "Tayan B.",
+  "Patel",
+  "tpatel@bakerlaw.com"
+ ],
+ [
+  "Naomi",
+  "Price",
+  "nprice@bakerlaw.com"
+ ],
+ [
+  "Aaron B.",
+  "Rabinowitz",
+  "ARabinowitz@bakerlaw.com"
+ ],
+ [
+  "Terrance D.",
+  "Roberts",
+  "tdroberts@bakerlaw.com"
+ ],
+ [
+  "John E.",
+  "Robertson",
+  "jrobertson@bakerlaw.com"
+ ],
+ [
+  "Morgan E.",
+  "Robertson",
+  "merobertson@bakerlaw.com"
+ ],
+ [
+  "Jeff",
+  "Rosedale",
+  "JRosedale@bakerlaw.com"
+ ],
+ [
+  "Chad A.",
+  "Rutkowski",
+  "CRutkowski@bakerlaw.com"
+ ],
+ [
+  "Andrew E.",
+  "Samuels",
+  "asamuels@bakerlaw.com"
+ ],
+ [
+  "Steven B.",
+  "Samuels",
+  "SSamuels@bakerlaw.com"
+ ],
+ [
+  "Nikki L.",
+  "Sanford",
+  "nsanford@bakerlaw.com"
+ ],
+ [
+  "S. Anna",
+  "Sargsyan",
+  "asargsyan@bakerlaw.com"
+ ],
+ [
+  "Donald V.",
+  "Scaltrito",
+  "dscaltrito@bakerlaw.com"
+ ],
+ [
+  "Rebecca",
+  "Schrote",
+  "rschrote@bakerlaw.com"
+ ],
+ [
+  "Michael",
+  "Schwartz",
+  "mschwartz@bakerlaw.com"
+ ],
+ [
+  "Jessica",
+  "Sganga",
+  "jsganga@bakerlaw.com"
+ ],
+ [
+  "Eric",
+  "Shreiner",
+  "eshreiner@bakerlaw.com"
+ ],
+ [
+  "Leif R.",
+  "Sigmond",
+  "lsigmond@bakerlaw.com"
+ ],
+ [
+  "Scott A.",
+  "Skiles",
+  "sskiles@bakerlaw.com"
+ ],
+ [
+  "Timothy M.",
+  "Swan",
+  "tswan@bakerlaw.com"
+ ],
+ [
+  "Michael J.",
+  "Swope",
+  "MSwope@bakerlaw.com"
+ ],
+ [
+  "Mary R.",
+  "Szurgot",
+  "mszurgot@bakerlaw.com"
+ ],
+ [
+  "Mark H.",
+  "Tidman",
+  "mtidman@bakerlaw.com"
+ ],
+ [
+  "Monica S.",
+  "Verma",
+  "MVerma@bakerlaw.com"
+ ],
+ [
+  "Miranda Aiqing",
+  "Wang",
+  "MWang@bakerlaw.com"
+ ],
+ [
+  "Theresa M.",
+  "Weisenberger",
+  "tweisenberger@bakerlaw.com"
+ ],
+ [
+  "Kristin E.",
+  "Wells",
+  "kwells@bakerlaw.com"
+ ],
+ [
+  "Jonathan S.",
+  "Werner",
+  "jwerner@bakerlaw.com"
+ ],
+ [
+  "Daniel P.",
+  "Wicklund",
+  "dwicklund@bakerlaw.com"
+ ],
+ [
+  "Timothy A.",
+  "Worrall",
+  "tworrall@bakerlaw.com"
+ ],
+ [
+  "Rong",
+  "Yang",
+  "royang@bakerlaw.com"
+ ],
+ [
+  "Lingling",
+  "Zhao",
+  "lzhao@bakerlaw.com"
+ ]
+]

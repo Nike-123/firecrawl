@@ -1,0 +1,271 @@
+{
+ "target": "baker_ip",
+ "firm": "BakerHostetler",
+ "generated_at_utc": "2026-12-04",
+ "source": {
+  "listing_url": "https://www.bakerlaw.com/professionals/?practice=Intellectual+Property",
+  "applied_filters": [
+   "practice=Intellectual+Property"
+  ],
+  "page_size": 24,
+  "pages_listed": 5,
+  "page_breakdown": {
+   "1": 24,
+   "2": 24,
+   "3": 24,
+   "4": 24,
+   "5": 13
+  },
+  "note": "Pages 1-5 fetched in order (24,24,24,24,13 = 109), each page re-fetched and transcribed verbatim after an earlier pass dropped ', Ph.D.' from some display names. The listing renders no 'x of N results' counter; page 5 has 13 cards and no next link, i.e. end of the filtered set. Cards carry name, title, office(s), phone(s) and a mailto: email.",
+  "reported_total": null,
+  "why_no_reported_total": "The professionals listing renders no 'showing X of N' counter; the end of the filtered set is established by page 5 holding 13 cards with no 'next' link, and by the 24-per-page pagination being full on pages 1-4."
+ },
+ "population": {
+  "listing_records_retrieved": 109,
+  "unique_profile_slugs": 109,
+  "rows_in_csv": 109,
+  "rows_in_json": 109,
+  "rows_in_audit_file": 109,
+  "pages_fetched": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "gaps": "none - every listing card produced exactly one row in each deliverable"
+ },
+ "dedupe": {
+  "order": [
+   "profile_slug",
+   "normalized_email",
+   "name_pair"
+  ],
+  "duplicate_profile_slugs": [],
+  "duplicate_normalized_emails": [],
+  "duplicate_name_pairs": [],
+  "rows_removed": 0
+ },
+ "emails": {
+  "total": 109,
+  "syntactically_valid": 109,
+  "invalid": [],
+  "domains": {
+   "bakerlaw.com": 109
+  },
+  "published_local_part_casing": {
+   "lowercase": 97,
+   "mixed": 12
+  },
+  "casing_policy": "reproduced verbatim from the published mailto: link - no lowercasing, no canonicalisation",
+  "mixed_case_examples": [
+   "LNCollins@bakerlaw.com",
+   "JHilten@bakerlaw.com",
+   "JLesovitz@bakerlaw.com",
+   "SLodise@bakerlaw.com",
+   "JLucci@bakerlaw.com",
+   "ARabinowitz@bakerlaw.com",
+   "JRosedale@bakerlaw.com",
+   "CRutkowski@bakerlaw.com",
+   "SSamuels@bakerlaw.com",
+   "MSwope@bakerlaw.com",
+   "MVerma@bakerlaw.com",
+   "MWang@bakerlaw.com"
+  ]
+ },
+ "verification": {
+  "method": "every record's email comes from the mailto: link published on the IP-filtered listing card for that person; additionally 30 records - all mixed-case-email, Jr./Ph.D., diacritic, display-name-vs-slug-mismatch cases plus a spread of ordinary records - were opened on their own profile page and name/title/email were compared field by field",
+  "status_tally": {
+   "profile_verified": 30,
+   "listing_verified": 79
+  },
+  "profiles_opened": 30,
+  "field_mismatches": [],
+  "mismatch_count": 0,
+  "vcard_note": "the site exposes a machine-readable vCard at admin.bakerlaw.com/wp-json/cpwebpilot/v1/vcards/<slug>, but bulk fetching was not possible from the sandbox (only the page-fetch tool has network access), so vCards were used only as a spot check, not as the email source"
+ },
+ "name_handling": {
+  "rule": "family name = final token; given tokens and middle initials stay in first_name; Jr./Sr./III and Ph.D. are moved to a separate suffix field, never into first_name/last_name",
+  "suffix_counts": {
+   "Ph.D.": 16,
+   "Jr.": 3,
+   "Jr., Ph.D.": 1
+  },
+  "suffixed_people": [
+   {
+    "display_name": "Elizabeth A. Browning, Ph.D.",
+    "first_name": "Elizabeth A.",
+    "last_name": "Browning",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Daniel Bucca, Ph.D.",
+    "first_name": "Daniel",
+    "last_name": "Bucca",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Laura R. Carlson, Ph.D.",
+    "first_name": "Laura R.",
+    "last_name": "Carlson",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Scott R. Conley, Ph.D.",
+    "first_name": "Scott R.",
+    "last_name": "Conley",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Timothy J. Doyle, Ph.D.",
+    "first_name": "Timothy J.",
+    "last_name": "Doyle",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Robert L. Hails Jr.",
+    "first_name": "Robert L.",
+    "last_name": "Hails",
+    "suffix": "Jr."
+   },
+   {
+    "display_name": "Ronald C. Kern Jr., Ph.D.",
+    "first_name": "Ronald C.",
+    "last_name": "Kern",
+    "suffix": "Jr., Ph.D."
+   },
+   {
+    "display_name": "Louis Levenson, Ph.D.",
+    "first_name": "Louis",
+    "last_name": "Levenson",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Stephanie A. Lodise, Ph.D.",
+    "first_name": "Stephanie A.",
+    "last_name": "Lodise",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Anthony R. McCain Jr.",
+    "first_name": "Anthony R.",
+    "last_name": "McCain",
+    "suffix": "Jr."
+   },
+   {
+    "display_name": "Rakesh H. Mehta, Ph.D.",
+    "first_name": "Rakesh H.",
+    "last_name": "Mehta",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Tracy U. Palovich, Ph.D.",
+    "first_name": "Tracy U.",
+    "last_name": "Palovich",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Jeff Rosedale, Ph.D.",
+    "first_name": "Jeff",
+    "last_name": "Rosedale",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "S. Anna Sargsyan, Ph.D.",
+    "first_name": "S. Anna",
+    "last_name": "Sargsyan",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Donald V. Scaltrito, Ph.D.",
+    "first_name": "Donald V.",
+    "last_name": "Scaltrito",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Michael Schwartz, Ph.D.",
+    "first_name": "Michael",
+    "last_name": "Schwartz",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Leif R. Sigmond Jr.",
+    "first_name": "Leif R.",
+    "last_name": "Sigmond",
+    "suffix": "Jr."
+   },
+   {
+    "display_name": "Mary R. Szurgot, Ph.D.",
+    "first_name": "Mary R.",
+    "last_name": "Szurgot",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Timothy A. Worrall, Ph.D.",
+    "first_name": "Timothy A.",
+    "last_name": "Worrall",
+    "suffix": "Ph.D."
+   },
+   {
+    "display_name": "Rong Yang, Ph.D.",
+    "first_name": "Rong",
+    "last_name": "Yang",
+    "suffix": "Ph.D."
+   }
+  ],
+  "multi_token_last_names": [],
+  "diacritics_preserved": [
+   "Rolando González"
+  ]
+ },
+ "consistency": {
+  "csv_equals_json": true,
+  "display_name_roundtrip": true,
+  "display_name_roundtrip_failures": []
+ },
+ "titles": {
+  "Partner": 55,
+  "Associate": 25,
+  "Counsel": 13,
+  "Patent Agent": 8,
+  "Patent Attorney": 5,
+  "Staff Attorney": 1,
+  "Of Counsel": 1,
+  "Patent Counsel": 1
+ },
+ "offices": {
+  "Philadelphia": 26,
+  "Washington, D.C.": 20,
+  "Orange County": 13,
+  "New York": 8,
+  "Seattle": 7,
+  "Atlanta": 6,
+  "Cincinnati": 6,
+  "Chicago": 6,
+  "Los Angeles": 6,
+  "Columbus": 5,
+  "Dallas": 4,
+  "Cleveland": 4,
+  "Orlando": 2,
+  "Wilmington": 2,
+  "Austin": 2,
+  "Denver": 1,
+  "San Francisco": 1
+ },
+ "google_sheet": {
+  "spreadsheet_id": "1Ng1Y0EZX1MMovgkrRMMi5LJ515q2HwUn6km6suCHRlw",
+  "url": "https://docs.google.com/spreadsheets/d/1Ng1Y0EZX1MMovgkrRMMi5LJ515q2HwUn6km6suCHRlw/edit",
+  "title": "BakerHostetler IP People (109)",
+  "tab": "People",
+  "written_ranges": [
+   "People!A1:C56",
+   "People!A57:C110"
+  ],
+  "value_input_option": "RAW",
+  "rows_written": 110,
+  "readback_range": "People!A1:C115",
+  "readback_rows": 110,
+  "readback_equals_csv": true,
+  "note": "Read back after writing: A1:C110 holds the header plus all 109 people and is row-for-row identical to baker_ip_people.csv."
+ }
+}

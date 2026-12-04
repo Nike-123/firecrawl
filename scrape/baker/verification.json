@@ -1,0 +1,276 @@
+{
+ "note": "Direct, individual verification of each record's own profile page. Every other record relies on the mailto: email published on the filtered listing card for that person.",
+ "profiles_checked": 30,
+ "profiles": {
+  "roberto-m-albin": {
+   "slug": "roberto-m-albin",
+   "profile_url": "https://www.bakerlaw.com/professionals/roberto-m-albin/",
+   "observed_name": "Roberto M. Albin",
+   "observed_title": "Staff Attorney",
+   "observed_email": "ralbin@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "christopher-m-arena": {
+   "slug": "christopher-m-arena",
+   "profile_url": "https://www.bakerlaw.com/professionals/christopher-m-arena/",
+   "observed_name": "Christopher M. Arena",
+   "observed_title": "Partner",
+   "observed_email": "carena@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "mary-r-szurgot-ph-d": {
+   "slug": "mary-r-szurgot-ph-d",
+   "profile_url": "https://www.bakerlaw.com/professionals/mary-r-szurgot-ph-d/",
+   "observed_name": "Mary R. Szurgot, Ph.D.",
+   "observed_title": "Associate",
+   "observed_email": "mszurgot@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "laura-r-gordon": {
+   "slug": "laura-r-gordon",
+   "profile_url": "https://www.bakerlaw.com/professionals/laura-r-gordon/",
+   "observed_name": "Laura R. Carlson, Ph.D.",
+   "observed_title": "Partner",
+   "observed_email": "lcarlson@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "lisa-n-collins": {
+   "slug": "lisa-n-collins",
+   "profile_url": "https://www.bakerlaw.com/professionals/lisa-n-collins/",
+   "observed_name": "Lisa N. Collins",
+   "observed_title": "Partner",
+   "observed_email": "LNCollins@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "rolando-gonzalez": {
+   "slug": "rolando-gonzalez",
+   "profile_url": "https://www.bakerlaw.com/professionals/rolando-gonzalez/",
+   "observed_name": "Rolando González",
+   "observed_title": "Counsel",
+   "observed_email": "rgonzalez@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "john-s-hilten": {
+   "slug": "john-s-hilten",
+   "profile_url": "https://www.bakerlaw.com/professionals/john-s-hilten/",
+   "observed_name": "John S. Hilten",
+   "observed_title": "Partner",
+   "observed_email": "JHilten@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "jeffrey-w-lesovitz": {
+   "slug": "jeffrey-w-lesovitz",
+   "profile_url": "https://www.bakerlaw.com/professionals/jeffrey-w-lesovitz/",
+   "observed_name": "Jeffrey W. Lesovitz",
+   "observed_title": "Partner",
+   "observed_email": "JLesovitz@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "stephanie-a-lodise": {
+   "slug": "stephanie-a-lodise",
+   "profile_url": "https://www.bakerlaw.com/professionals/stephanie-a-lodise/",
+   "observed_name": "Stephanie A. Lodise, Ph.D.",
+   "observed_title": "Partner",
+   "observed_email": "SLodise@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "joseph-lucci": {
+   "slug": "joseph-lucci",
+   "profile_url": "https://www.bakerlaw.com/professionals/joseph-lucci/",
+   "observed_name": "Joseph Lucci",
+   "observed_title": "Partner",
+   "observed_email": "JLucci@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "aaron-b-rabinowitz": {
+   "slug": "aaron-b-rabinowitz",
+   "profile_url": "https://www.bakerlaw.com/professionals/aaron-b-rabinowitz/",
+   "observed_name": "Aaron B. Rabinowitz",
+   "observed_title": "Partner",
+   "observed_email": "ARabinowitz@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "jeffrey-h-rosedale": {
+   "slug": "jeffrey-h-rosedale",
+   "profile_url": "https://www.bakerlaw.com/professionals/jeffrey-h-rosedale/",
+   "observed_name": "Jeff Rosedale, Ph.D.",
+   "observed_title": "Partner",
+   "observed_email": "JRosedale@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "chad-a-rutkowski": {
+   "slug": "chad-a-rutkowski",
+   "profile_url": "https://www.bakerlaw.com/professionals/chad-a-rutkowski/",
+   "observed_name": "Chad A. Rutkowski",
+   "observed_title": "Partner",
+   "observed_email": "CRutkowski@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "steven-b-samuels": {
+   "slug": "steven-b-samuels",
+   "profile_url": "https://www.bakerlaw.com/professionals/steven-b-samuels/",
+   "observed_name": "Steven B. Samuels",
+   "observed_title": "Of Counsel",
+   "observed_email": "SSamuels@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "michael-j-swope": {
+   "slug": "michael-j-swope",
+   "profile_url": "https://www.bakerlaw.com/professionals/michael-j-swope/",
+   "observed_name": "Michael J. Swope",
+   "observed_title": "Partner",
+   "observed_email": "MSwope@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "monica-s-verma": {
+   "slug": "monica-s-verma",
+   "profile_url": "https://www.bakerlaw.com/professionals/monica-s-verma/",
+   "observed_name": "Monica S. Verma",
+   "observed_title": "Partner",
+   "observed_email": "MVerma@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "miranda-aiqing-wang": {
+   "slug": "miranda-aiqing-wang",
+   "profile_url": "https://www.bakerlaw.com/professionals/miranda-aiqing-wang/",
+   "observed_name": "Miranda Aiqing Wang",
+   "observed_title": "Partner",
+   "observed_email": "MWang@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "r-scott-feldmann": {
+   "slug": "r-scott-feldmann",
+   "profile_url": "https://www.bakerlaw.com/professionals/r-scott-feldmann/",
+   "observed_name": "Scott Feldmann",
+   "observed_title": "Partner",
+   "observed_email": "sfeldmann@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "robert-l-hails": {
+   "slug": "robert-l-hails",
+   "profile_url": "https://www.bakerlaw.com/professionals/robert-l-hails/",
+   "observed_name": "Robert L. Hails Jr.",
+   "observed_title": "Partner",
+   "observed_email": "rhails@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "ronald-c-kern": {
+   "slug": "ronald-c-kern",
+   "profile_url": "https://www.bakerlaw.com/professionals/ronald-c-kern/",
+   "observed_name": "Ronald C. Kern Jr., Ph.D.",
+   "observed_title": "Partner",
+   "observed_email": "rkern@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "anthony-r-mccain": {
+   "slug": "anthony-r-mccain",
+   "profile_url": "https://www.bakerlaw.com/professionals/anthony-r-mccain/",
+   "observed_name": "Anthony R. McCain Jr.",
+   "observed_title": "Patent Attorney",
+   "observed_email": "amccain@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "leif-r-sigmond": {
+   "slug": "leif-r-sigmond",
+   "profile_url": "https://www.bakerlaw.com/professionals/leif-r-sigmond/",
+   "observed_name": "Leif R. Sigmond Jr.",
+   "observed_title": "Partner",
+   "observed_email": "lsigmond@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "william-p-w-kehoe": {
+   "slug": "william-p-w-kehoe",
+   "profile_url": "https://www.bakerlaw.com/professionals/william-p-w-kehoe/",
+   "observed_name": "William P.W. Kehoe",
+   "observed_title": "Associate",
+   "observed_email": "wkehoe@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "rong-yang-ph-d": {
+   "slug": "rong-yang-ph-d",
+   "profile_url": "https://www.bakerlaw.com/professionals/rong-yang-ph-d/",
+   "observed_name": "Rong Yang, Ph.D.",
+   "observed_title": "Patent Agent",
+   "observed_email": "royang@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "benjamin-j-bolin": {
+   "slug": "benjamin-j-bolin",
+   "profile_url": "https://www.bakerlaw.com/professionals/benjamin-j-bolin/",
+   "observed_name": "Benjamin J. Bolin",
+   "observed_title": "Associate",
+   "observed_email": "bbolin@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "mary-kate-brennan": {
+   "slug": "mary-kate-brennan",
+   "profile_url": "https://www.bakerlaw.com/professionals/mary-kate-brennan/",
+   "observed_name": "Mary Kate Brennan",
+   "observed_title": "Counsel",
+   "observed_email": "mkbrennan@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "daniel-bucca": {
+   "slug": "daniel-bucca",
+   "profile_url": "https://www.bakerlaw.com/professionals/daniel-bucca/",
+   "observed_name": "Daniel Bucca, Ph.D.",
+   "observed_title": "Counsel",
+   "observed_email": "dbucca@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "harrison-a-enright": {
+   "slug": "harrison-a-enright",
+   "profile_url": "https://www.bakerlaw.com/professionals/harrison-a-enright/",
+   "observed_name": "Harrison A. Enright",
+   "observed_title": "Associate",
+   "observed_email": "henright@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "jung-w-kim": {
+   "slug": "jung-w-kim",
+   "profile_url": "https://www.bakerlaw.com/professionals/jung-w-kim/",
+   "observed_name": "Jung W. Kim",
+   "observed_title": "Counsel",
+   "observed_email": "jwkim@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  },
+  "lingling-zhao": {
+   "slug": "lingling-zhao",
+   "profile_url": "https://www.bakerlaw.com/professionals/lingling-zhao/",
+   "observed_name": "Lingling Zhao",
+   "observed_title": "Patent Agent",
+   "observed_email": "lzhao@bakerlaw.com",
+   "method": "profile page read (h1 name, title line, mailto: email)",
+   "checked_at_utc": "2026-12-04"
+  }
+ }
+}
