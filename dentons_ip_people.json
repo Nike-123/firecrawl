@@ -901,15 +901,15 @@
   },
   {
     "slug": "joshua-concannon",
-    "first_name": "Joshua",
-    "middle_name": "(Josh)",
+    "first_name": "Joshua (Josh)",
+    "middle_name": "",
     "last_name": "Concannon",
     "suffix": "",
-    "email": "",
+    "email": "joshua.concannon@dentons.com",
     "title": "Associate",
     "office": "Chicago",
     "profile_url": "https://www.dentons.com/en/joshua-concannon",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "justin-kattan",
@@ -929,11 +929,11 @@
     "middle_name": "",
     "last_name": "Rittmer",
     "suffix": "",
-    "email": "",
+    "email": "kassie.rittmer@dentons.com",
     "title": "Special Counsel",
     "office": "Des Moines",
     "profile_url": "https://www.dentons.com/en/kassie-rittmer",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "kelly-nash",
@@ -941,11 +941,11 @@
     "middle_name": "Kelly",
     "last_name": "Nash",
     "suffix": "",
-    "email": "",
+    "email": "kelly.nash@dentons.com",
     "title": "Shareholder",
     "office": "Lehi",
     "profile_url": "https://www.dentons.com/en/kelly-nash",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "kevin-greenleaf",
@@ -953,11 +953,11 @@
     "middle_name": "",
     "last_name": "Greenleaf",
     "suffix": "",
-    "email": "",
+    "email": "kevin.greenleaf@dentons.com",
     "title": "Counsel",
-    "office": "Washington DC",
+    "office": "Washington, DC",
     "profile_url": "https://www.dentons.com/en/kevin-greenleaf",
-    "email_source": "pending"
+    "email_source": "vcard"
   },
   {
     "slug": "kirk-ruthenberg",

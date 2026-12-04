@@ -905,5 +905,53 @@
   "state": "New York",
   "email": "justin.kattan@dentons.com",
   "source": "vcard"
+ },
+ "joshua-concannon": {
+  "family": "Concannon",
+  "given": "Joshua (Josh)",
+  "middle": "",
+  "suffix": "",
+  "fn": "Joshua (Josh) Concannon",
+  "title": "Associate",
+  "city": "Chicago",
+  "state": "Illinois",
+  "email": "joshua.concannon@dentons.com",
+  "source": "vcard"
+ },
+ "kassie-rittmer": {
+  "family": "Rittmer",
+  "given": "Kassie",
+  "middle": "",
+  "suffix": "",
+  "fn": "Kassie Rittmer",
+  "title": "Special Counsel",
+  "city": "Des Moines",
+  "state": "Iowa",
+  "email": "kassie.rittmer@dentons.com",
+  "source": "vcard"
+ },
+ "kelly-nash": {
+  "family": "Nash",
+  "given": "Wm.",
+  "middle": "Kelly",
+  "suffix": "",
+  "fn": "Wm. Kelly Nash",
+  "title": "Shareholder",
+  "city": "Lehi",
+  "state": "Utah",
+  "email": "kelly.nash@dentons.com",
+  "source": "vcard"
+ },
+ "kevin-greenleaf": {
+  "family": "Greenleaf",
+  "given": "Kevin",
+  "middle": "",
+  "suffix": "",
+  "fn": "Kevin Greenleaf",
+  "title": "Counsel",
+  "city": "Washington, DC",
+  "state": "District of Columbia",
+  "email": "kevin.greenleaf@dentons.com",
+  "source": "vcard"
  }
 }
