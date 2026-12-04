@@ -1,0 +1,24 @@
+{
+  "source": "https://www.cojk.com/team",
+  "method": "Public team directory listing, all rendered result content across both page chunks; directory roles include members, associates, of counsel, and law clerks.",
+  "directoryCount": 27,
+  "recordsIncluded": 27,
+  "uniqueEmails": 27,
+  "fields": [
+    "first_name",
+    "last_name",
+    "email"
+  ],
+  "namePolicy": "Middle initials and credentials omitted; first and last names retained.",
+  "scope": "All current people entries on the firm team directory. COJK states its work is in intellectual property law.",
+  "validation": "COJK_27_RECORDS_VALIDATED",
+  "googleSheet": {
+    "spreadsheetId": "1Q9R43NJ742xf6dSg_F3JbQTeS0eyoQ2wPZTdDa5nwMU",
+    "url": "https://docs.google.com/spreadsheets/d/1Q9R43NJ742xf6dSg_F3JbQTeS0eyoQ2wPZTdDa5nwMU/edit",
+    "tab": "People",
+    "range": "People!A1:C28",
+    "rowsIncludingHeader": 28,
+    "readBackVerified": true,
+    "filterEnabled": true
+  }
+}

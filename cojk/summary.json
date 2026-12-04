@@ -1,0 +1,14 @@
+{
+  "source": "https://www.cojk.com/team",
+  "directoryCount": 27,
+  "uniqueEmails": 27,
+  "sheet": {
+    "spreadsheetId": "1Q9R43NJ742xf6dSg_F3JbQTeS0eyoQ2wPZTdDa5nwMU",
+    "url": "https://docs.google.com/spreadsheets/d/1Q9R43NJ742xf6dSg_F3JbQTeS0eyoQ2wPZTdDa5nwMU/edit",
+    "tab": "People",
+    "range": "People!A1:C28",
+    "rowsIncludingHeader": 28,
+    "readBackVerified": true,
+    "filterEnabled": true
+  }
+}
