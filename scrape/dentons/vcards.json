@@ -809,5 +809,53 @@
   "state": "Pennsylvania",
   "email": "jessica.bartolacci@dentons.com",
   "source": "vcard"
+ },
+ "joe-guagliardo": {
+  "family": "Guagliardo",
+  "given": "Joseph",
+  "middle": "C.",
+  "suffix": "",
+  "fn": "Joseph C. Guagliardo",
+  "title": "Partner",
+  "city": "New York",
+  "state": "New York",
+  "email": "joe.guagliardo@dentons.com",
+  "source": "vcard"
+ },
+ "joe-schneiders": {
+  "family": "Schneiders",
+  "given": "Joseph",
+  "middle": "P.",
+  "suffix": "",
+  "fn": "Joseph P. Schneiders",
+  "title": "Associate",
+  "city": "Des Moines",
+  "state": "Iowa",
+  "email": "joe.schneiders@dentons.com",
+  "source": "vcard"
+ },
+ "joel-beus": {
+  "family": "Beus",
+  "given": "Joel",
+  "middle": "D.",
+  "suffix": "",
+  "fn": "Joel D. Beus",
+  "title": "Shareholder",
+  "city": "Lehi",
+  "state": "Utah",
+  "email": "joel.beus@dentons.com",
+  "source": "vcard"
+ },
+ "joel-bock": {
+  "family": "Bock",
+  "given": "Joel",
+  "middle": "N.",
+  "suffix": "",
+  "fn": "Joel N. Bock",
+  "title": "Partner",
+  "city": "Short Hills",
+  "state": "New Jersey",
+  "email": "joel.bock@dentons.com",
+  "source": "vcard"
  }
 }
