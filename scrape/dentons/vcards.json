@@ -713,5 +713,101 @@
   "state": "District of Columbia",
   "email": "ibrahim.nazir@dentons.com",
   "source": "vcard"
+ },
+ "jae-park": {
+  "family": "Park",
+  "given": "Jae",
+  "middle": "K.",
+  "suffix": "",
+  "fn": "Jae K. Park",
+  "title": "Office Managing Partner",
+  "city": "San Diego",
+  "state": "California",
+  "email": "jae.park@dentons.com",
+  "source": "vcard"
+ },
+ "james-eaves": {
+  "family": "Eaves",
+  "given": "James",
+  "middle": "C.",
+  "suffix": "Jr.",
+  "fn": "James C. Eaves",
+  "title": "Partner",
+  "city": "Louisville",
+  "state": "Kentucky",
+  "email": "james.eaves@dentons.com",
+  "source": "vcard"
+ },
+ "james-gilson": {
+  "family": "Gilson",
+  "given": "James",
+  "middle": "D.",
+  "suffix": "",
+  "fn": "James D. Gilson",
+  "title": "Shareholder and General Counsel",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "james.gilson@dentons.com",
+  "source": "vcard"
+ },
+ "james-hinshaw": {
+  "family": "Hinshaw",
+  "given": "James",
+  "middle": "M.",
+  "suffix": "",
+  "fn": "James M. Hinshaw",
+  "title": "Partner",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "james.hinshaw@dentons.com",
+  "source": "vcard"
+ },
+ "james-larson": {
+  "family": "Larson",
+  "given": "James",
+  "middle": "A.",
+  "suffix": "",
+  "fn": "James A. Larson",
+  "title": "Of Counsel",
+  "city": "Lehi",
+  "state": "Utah",
+  "email": "james.larson@dentons.com",
+  "source": "vcard"
+ },
+ "jared-debona": {
+  "family": "DeBona",
+  "given": "Jared",
+  "middle": "M.",
+  "suffix": "",
+  "fn": "Jared M. DeBona",
+  "title": "Associate",
+  "city": "Pittsburgh",
+  "state": "Pennsylvania",
+  "email": "jared.debona@dentons.com",
+  "source": "vcard"
+ },
+ "jeffrey-baumel": {
+  "family": "Baumel",
+  "given": "Jeffrey",
+  "middle": "A.",
+  "suffix": "",
+  "fn": "Jeffrey A. Baumel",
+  "title": "Partner",
+  "city": "New York",
+  "state": "New York",
+  "email": "jeffrey.baumel@dentons.com",
+  "source": "vcard"
+ },
+ "jessica-bartolacci": {
+  "family": "Bartolacci",
+  "given": "Jessica",
+  "middle": "F.",
+  "suffix": "",
+  "fn": "Jessica F. Bartolacci",
+  "title": "Associate",
+  "city": "Pittsburgh",
+  "state": "Pennsylvania",
+  "email": "jessica.bartolacci@dentons.com",
+  "source": "vcard"
  }
 }
