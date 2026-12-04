@@ -545,5 +545,77 @@
   "state": "New York",
   "email": "francois.chateau@dentons.com",
   "source": "vcard"
+ },
+ "frank-benjamin": {
+  "family": "Benjamin",
+  "given": "Frank",
+  "middle": "S.",
+  "suffix": "",
+  "fn": "Frank S. Benjamin",
+  "title": "Partner",
+  "city": "Atlanta",
+  "state": "Georgia",
+  "email": "Frank.Benjamin@dentons.com",
+  "source": "vcard"
+ },
+ "fred-shrayber": {
+  "family": "Shrayber",
+  "given": "Fridrikh",
+  "middle": "V.",
+  "suffix": "",
+  "fn": "Fridrikh V. Shrayber",
+  "title": "Shareholder",
+  "city": "Pittsburgh",
+  "state": "Pennsylvania",
+  "email": "fred.shrayber@dentons.com",
+  "source": "vcard"
+ },
+ "gap-bono": {
+  "family": "Bono",
+  "given": "Gaspare",
+  "middle": "J.",
+  "suffix": "",
+  "fn": "Gaspare J. Bono",
+  "title": "Partner",
+  "city": "Washington, DC",
+  "state": "District of Columbia",
+  "email": "gap.bono@dentons.com",
+  "source": "vcard"
+ },
+ "gerald-roberts": {
+  "family": "Roberts",
+  "given": "Gerald",
+  "middle": "W.",
+  "suffix": "",
+  "fn": "Gerald W. Roberts",
+  "title": "Partner",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "gerald.roberts@dentons.com",
+  "source": "vcard"
+ },
+ "glenn-ballard": {
+  "family": "Ballard",
+  "given": "Glenn",
+  "middle": "A.",
+  "suffix": "JR. PC",
+  "fn": "Glenn A. Ballard",
+  "title": "Partner",
+  "city": "Houston",
+  "state": "Texas",
+  "email": "glenn.ballard@dentons.com",
+  "source": "vcard"
+ },
+ "glenn-melchinger": {
+  "family": "Melchinger",
+  "given": "Glenn",
+  "middle": "T.",
+  "suffix": "",
+  "fn": "Glenn T. Melchinger",
+  "title": "Counsel",
+  "city": "Honolulu",
+  "state": "Hawaii",
+  "email": "glenn.melchinger@dentons.com",
+  "source": "vcard"
  }
 }

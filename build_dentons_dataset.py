@@ -22,8 +22,23 @@ SUFFIX_RE = re.compile(
 
 
 def norm_suffix(raw):
-    t = (raw or '').strip().rstrip(',').strip()
-    return SUFFIX_MAP.get(t.lower().replace(' ', ''), t)
+    """Canonicalise one or more credentials in a single field.
+
+    vCard N 5th fields arrive compounded ("JR. PC"), so split on commas and
+    whitespace, canonicalise each token, then rejoin in the usual "Jr., P.C."
+    style instead of passing the raw string through.
+    """
+    raw = (raw or '').strip()
+    if not raw:
+        return ''
+    out = []
+    for tok in re.split(r'[,\s]+', raw):
+        tok = tok.strip().rstrip(',').strip()
+        if not tok:
+            continue
+        key = tok.lower().replace(' ', '')
+        out.append(SUFFIX_MAP.get(key, tok))
+    return ', '.join(out)
 
 
 def peel_suffixes(text):
