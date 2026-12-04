@@ -1001,5 +1001,53 @@
   "state": "Kentucky",
   "email": "kyle.miller@dentons.com",
   "source": "vcard"
+ },
+ "lauren-chauncey": {
+  "family": "Chauncey",
+  "given": "Lauren",
+  "middle": "N.",
+  "suffix": "",
+  "fn": "Lauren N. Chauncey",
+  "title": "Associate",
+  "city": "Lehi",
+  "state": "Utah",
+  "email": "lauren.chauncey@dentons.com",
+  "source": "vcard"
+ },
+ "leah-bruno": {
+  "family": "Bruno",
+  "given": "Leah",
+  "middle": "R.",
+  "suffix": "",
+  "fn": "Leah R. Bruno",
+  "title": "Office Managing Partner",
+  "city": "Chicago",
+  "state": "Illinois",
+  "email": "leah.bruno@dentons.com",
+  "source": "vcard"
+ },
+ "lilly-godfrey": {
+  "family": "Godfrey",
+  "given": "Lilly",
+  "middle": "",
+  "suffix": "",
+  "fn": "Lilly Godfrey",
+  "title": "Associate",
+  "city": "Salt Lake City",
+  "state": "Utah",
+  "email": "lilly.godfrey@dentons.com",
+  "source": "vcard"
+ },
+ "lisa-orucevic": {
+  "family": "Orucevic",
+  "given": "Lisa",
+  "middle": "",
+  "suffix": "",
+  "fn": "Lisa Orucevic",
+  "title": "Associate",
+  "city": "Pittsburgh",
+  "state": "Pennsylvania",
+  "email": "lisa.orucevic@dentons.com",
+  "source": "vcard"
  }
 }
