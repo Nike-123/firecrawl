@@ -1193,5 +1193,65 @@
   "state": "Iowa",
   "email": "matt.warner-blankenship@dentons.com",
   "source": "vcard"
+ },
+ "michael-dorelli": {
+  "family": "Dorelli",
+  "given": "Michael",
+  "middle": "",
+  "suffix": "",
+  "fn": "Michael Dorelli",
+  "title": "Partner",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "michael.dorelli@dentons.com",
+  "source": "vcard"
+ },
+ "michael-dukes": {
+  "family": "Dukes",
+  "given": "Michael",
+  "middle": "E.",
+  "suffix": "",
+  "fn": "Michael E. Dukes",
+  "title": "Shareholder and Co-Leader, Intellectual Property National Practice Group",
+  "city": "Pittsburgh",
+  "state": "Pennsylvania",
+  "email": "michael.dukes@dentons.com",
+  "source": "vcard"
+ },
+ "michael-duvall": {
+  "family": "Duvall",
+  "given": "Michael",
+  "middle": "J.",
+  "suffix": "",
+  "fn": "Michael J. Duvall",
+  "title": "Partner and Co-Chair, Global ESG Steering Committee",
+  "city": "Los Angeles",
+  "state": "California",
+  "email": "michael.duvall@dentons.com",
+  "source": "vcard"
+ },
+ "michael-mcgee": {
+  "family": "McGee",
+  "given": "Michael",
+  "middle": "J.",
+  "suffix": "",
+  "fn": "Michael J. McGee",
+  "title": "Partner",
+  "city": "Louisville",
+  "state": "Kentucky",
+  "email": "michael.mcgee@dentons.com",
+  "source": "vcard"
+ },
+ "monica-richman": {
+  "family": "Richman",
+  "given": "Monica",
+  "middle": "B.",
+  "suffix": "",
+  "fn": "Monica B. Richman",
+  "title": "Partner",
+  "city": "New York",
+  "state": "New York",
+  "email": "monica.richman@dentons.com",
+  "source": "vcard"
  }
 }
