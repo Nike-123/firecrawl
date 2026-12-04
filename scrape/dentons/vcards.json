@@ -1637,5 +1637,53 @@
   "state": "Utah",
   "email": "sarah.matthews@dentons.com",
   "source": "vcard"
+ },
+ "shanice-scantlebury": {
+  "family": "Scantlebury",
+  "given": "Shanice",
+  "middle": "T.",
+  "suffix": "",
+  "fn": "Shanice T. Scantlebury",
+  "title": "Associate",
+  "city": "New York",
+  "state": "New York",
+  "email": "shanice.scantlebury@dentons.com",
+  "source": "vcard"
+ },
+ "sheila-walker": {
+  "family": "Walker",
+  "given": "Sheila",
+  "middle": "B.",
+  "suffix": "",
+  "fn": "Sheila B. Walker",
+  "title": "Patent Agent",
+  "city": "Dallas",
+  "state": "Texas",
+  "email": "sheila.walker@dentons.com",
+  "source": "vcard"
+ },
+ "shelton-owen": {
+  "family": "Owen",
+  "given": "Shelton",
+  "middle": "",
+  "suffix": "",
+  "fn": "Shelton Owen",
+  "title": "Associate",
+  "city": "Lexington",
+  "state": "Kentucky",
+  "email": "shelton.owen@dentons.com",
+  "source": "vcard"
+ },
+ "simon-steel": {
+  "family": "Steel",
+  "given": "Simon",
+  "middle": "",
+  "suffix": "",
+  "fn": "Simon Steel",
+  "title": "Partner",
+  "city": "Washington, DC",
+  "state": "District of Columbia",
+  "email": "simon.steel@dentons.com",
+  "source": "vcard"
  }
 }
