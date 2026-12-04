@@ -1829,5 +1829,41 @@
   "state": "Nevada",
   "email": "trey.rothell@dentons.com",
   "source": "vcard"
+ },
+ "victor-boyajian": {
+  "family": "Boyajian",
+  "given": "Victor",
+  "middle": "H.",
+  "suffix": "",
+  "fn": "Victor H. Boyajian",
+  "title": "Global Chair, Venture Technology and Emerging Growth Companies",
+  "city": "New York",
+  "state": "New York",
+  "email": "victor.boyajian@dentons.com",
+  "source": "vcard"
+ },
+ "victor-johnson": {
+  "family": "Johnson, P.C.",
+  "given": "Victor",
+  "middle": "C.",
+  "suffix": "",
+  "fn": "Victor C. Johnson, P.C.",
+  "title": "Partner",
+  "city": "Dallas",
+  "state": "Texas",
+  "email": "victor.johnson@dentons.com",
+  "source": "vcard"
+ },
+ "wei-yu": {
+  "family": "Yu",
+  "given": "Wei",
+  "middle": "",
+  "suffix": "",
+  "fn": "Wei Yu",
+  "title": "Counsel",
+  "city": "Pittsburgh",
+  "state": "Pennsylvania",
+  "email": "wei.yu@dentons.com",
+  "source": "vcard"
  }
 }
