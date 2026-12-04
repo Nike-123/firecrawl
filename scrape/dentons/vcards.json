@@ -473,5 +473,77 @@
   "state": "Iowa",
   "email": "emily.harris@dentons.com",
   "source": "vcard"
+ },
+ "eric-brunngraber": {
+  "family": "Brunngraber",
+  "given": "Eric",
+  "middle": "H.",
+  "suffix": "",
+  "fn": "Eric H. Brunngraber",
+  "title": "Of Counsel",
+  "city": "Indianapolis",
+  "state": "Indiana",
+  "email": "eric.brunngraber@dentons.com",
+  "source": "vcard"
+ },
+ "erika-amatore": {
+  "family": "Amatore",
+  "given": "Erika",
+  "middle": "L.",
+  "suffix": "",
+  "fn": "Erika L. Amatore",
+  "title": "Partner",
+  "city": "Honolulu",
+  "state": "Hawaii",
+  "email": "erika.amatore@dentons.com",
+  "source": "vcard"
+ },
+ "ernie-cochran": {
+  "family": "Cochran II",
+  "given": "Ernie",
+  "middle": "L.",
+  "suffix": "",
+  "fn": "Ernie L. Cochran II",
+  "title": "Office Managing Partner",
+  "city": "Charleston",
+  "state": "South Carolina",
+  "email": "ernie.cochran@dentons.com",
+  "source": "vcard"
+ },
+ "evelyn-yu": {
+  "family": "Yu",
+  "given": "Evelyn",
+  "middle": "",
+  "suffix": "",
+  "fn": "Evelyn Yu",
+  "title": "Associate",
+  "city": "New York",
+  "state": "New York",
+  "email": "evelyn.yu@dentons.com",
+  "source": "vcard"
+ },
+ "forrest-gothia": {
+  "family": "Gothia",
+  "given": "Forrest",
+  "middle": "D.",
+  "suffix": "",
+  "fn": "Forrest D. Gothia",
+  "title": "Managing Associate",
+  "city": "Dallas",
+  "state": "Texas",
+  "email": "forrest.gothia@dentons.com",
+  "source": "vcard"
+ },
+ "francois-chateau": {
+  "family": "Chateau",
+  "given": "François",
+  "middle": "M.",
+  "suffix": "",
+  "fn": "François M. Chateau",
+  "title": "Partner",
+  "city": "New York",
+  "state": "New York",
+  "email": "francois.chateau@dentons.com",
+  "source": "vcard"
  }
 }
