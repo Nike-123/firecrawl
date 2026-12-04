@@ -1733,5 +1733,53 @@
   "state": "Missouri",
   "email": "stephen.rovak@dentons.com",
   "source": "vcard"
+ },
+ "stephen-yang": {
+  "family": "Yang",
+  "given": "Stephen",
+  "middle": "",
+  "suffix": "",
+  "fn": "Stephen Yang",
+  "title": "Partner",
+  "city": "New York",
+  "state": "New York",
+  "email": "stephen.yang@dentons.com",
+  "source": "vcard"
+ },
+ "tadiana-jones": {
+  "family": "Jones",
+  "given": "Tadiana",
+  "middle": "W.",
+  "suffix": "",
+  "fn": "Tadiana W. Jones",
+  "title": "Shareholder",
+  "city": "Lehi",
+  "state": "Utah",
+  "email": "tadiana.jones@dentons.com",
+  "source": "vcard"
+ },
+ "tara-sliva": {
+  "family": "Sliva",
+  "given": "Tara",
+  "middle": "Reedy",
+  "suffix": "",
+  "fn": "Tara Reedy Sliva",
+  "title": "Counsel",
+  "city": "Chicago",
+  "state": "Illinois",
+  "email": "tara.sliva@dentons.com",
+  "source": "vcard"
+ },
+ "thomas-hiesberger": {
+  "family": "Hiesberger",
+  "given": "Thomas",
+  "middle": "",
+  "suffix": "P.C.",
+  "fn": "Thomas Hiesberger",
+  "title": "Partner",
+  "city": "Dallas",
+  "state": "Texas",
+  "email": "thomas.hiesberger@dentons.com",
+  "source": "vcard"
  }
 }
