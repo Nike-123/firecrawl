@@ -96,6 +96,43 @@ def parse_name(display, slug):
     return first, " ".join(mid_clean), last, suffix
 
 
+# Practice-area membership comes from each group page's "Connect with a Professional"
+# widget (Patent / Trademark and Copyright / IP Litigation). Five IP-department staff
+# (paralegals) appear on no group page, so they are classified from their own
+# profile Overview text -- see practice_groups.json:manual_profile_classification.
+_PG_PATH = os.path.join(HERE, "scrape", "honigman", "practice_groups.json")
+_PG = json.load(open(_PG_PATH, encoding="utf-8")) if os.path.exists(_PG_PATH) else {}
+PAT, TM, LIT = set(_PG.get("patent", [])), set(_PG.get("trademark", [])), set(_PG.get("ip_litigation", []))
+
+
+def classify_practice(slug):
+    """Primary practice-area label for the row (user-facing)."""
+    p, t, l = slug in PAT, slug in TM, slug in LIT
+    if p and t:
+        return "Patent & Trademark"
+    if p and l:
+        return "Patent & IP Litigation"
+    if p:
+        return "Patent"
+    if t:
+        return "Trademark"
+    if l:
+        return "IP Litigation"
+    return "Intellectual Property"
+
+
+def practice_groups(slug):
+    """Full membership list, semicolon-separated (a person can sit in more than one)."""
+    g = []
+    if slug in PAT:
+        g.append("Patent")
+    if slug in TM:
+        g.append("Trademark & Copyright")
+    if slug in LIT:
+        g.append("IP Litigation")
+    return "; ".join(g) or "Intellectual Property"
+
+
 def office_from_phone(phone):
     m = re.match(r"(\d{3})", (phone or "").strip())
     return AREA_CODE_OFFICE.get(m.group(1), "") if m else ""
@@ -105,6 +142,7 @@ def main():
     roster = json.load(open(os.path.join(HERE, "scrape", "honigman", "roster.json"), encoding="utf-8"))
     emap_path = os.path.join(HERE, "email_map.json")
     emap = json.load(open(emap_path, encoding="utf-8")) if os.path.exists(emap_path) else {}
+
 
     rows, missing = [], []
     for r in roster:
@@ -123,6 +161,8 @@ def main():
             "suffix": suffix,
             "email": email,
             "title": info.get("title", ""),
+            "practice_area": classify_practice(slug),
+            "practice_groups": practice_groups(slug),
             "office": info.get("office") or office_from_phone(info.get("phone", "")),
             "phone": info.get("phone", ""),
             "profile_url": f"{BASE}/professionals-{slug}",
@@ -141,13 +181,15 @@ def main():
     with open(os.path.join(HERE, "honigman_ip_people.json"), "w", encoding="utf-8") as f:
         json.dump(uniq, f, indent=2, ensure_ascii=False)
 
-    cols = ["First Name", "Middle", "Last Name", "Suffix", "Email", "Title", "Office", "Profile URL"]
+    cols = ["First Name", "Middle", "Last Name", "Suffix", "Email", "Title",
+            "Practice Area", "Practice Groups", "Office", "Profile URL"]
     with open(os.path.join(HERE, "honigman_ip_people.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(cols)
         for r in uniq:
             w.writerow([r["first_name"], r["middle_name"], r["last_name"], r["suffix"],
-                        r["email"], r["title"], r["office"], r["profile_url"]])
+                        r["email"], r["title"], r["practice_area"], r["practice_groups"],
+                        r["office"], r["profile_url"]])
 
     with open(os.path.join(HERE, "honigman_ip_contacts.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
