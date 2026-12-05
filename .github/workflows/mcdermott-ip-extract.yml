@@ -1,4 +1,5 @@
 name: McDermott IP extraction
+# Trigger extraction on working branch updates to scripts or workflow
 on:
   push:
     branches: [arena/e22ef5c6-firecrawl]
