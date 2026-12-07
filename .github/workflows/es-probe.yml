@@ -1,6 +1,9 @@
 name: es-probe
 
 on:
+  push:
+    paths:
+      - ".github/workflows/es-probe.yml"
   workflow_dispatch:
 
 jobs:
