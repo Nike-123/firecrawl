@@ -1,0 +1,362 @@
+[
+  {
+    "first_name": "Alexander O.",
+    "last_name": "Canizares",
+    "email": "acanizares@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "Government Contracts and Government Investigations & White Collar Criminal Defense",
+    "offices": "Washington, DC",
+    "ip_practices": "federal-circuit-appeals"
+  },
+  {
+    "first_name": "Corbin",
+    "last_name": "Cessna",
+    "email": "ccessna@velaw.com",
+    "classification": "Patent",
+    "title": "Senior Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Austin",
+    "ip_practices": "patent-litigation; trademark-litigation; copyright-litigation; trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Alexa",
+    "last_name": "Chally",
+    "email": "achally@velaw.com",
+    "classification": "IP Related",
+    "title": "Senior Associate",
+    "practice": "Corporate",
+    "offices": "New York",
+    "ip_practices": "intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
+  },
+  {
+    "first_name": "Stephen M.",
+    "last_name": "Cohen",
+    "email": "scohen@velaw.com",
+    "classification": "Trademark",
+    "title": "Counsel",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Washington, DC",
+    "ip_practices": "trademark-litigation"
+  },
+  {
+    "first_name": "Sean",
+    "last_name": "Dao",
+    "email": "sdao@velaw.com",
+    "classification": "IP Related",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "Dallas",
+    "ip_practices": "intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
+  },
+  {
+    "first_name": "Michael S.",
+    "last_name": "Dry",
+    "email": "mdry@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Government Investigations & White Collar Criminal Defense",
+    "offices": "Washington, DC",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Ryan J.",
+    "last_name": "Frankel",
+    "email": "rfrankel@velaw.com",
+    "classification": "IP Related",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Houston",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Cate",
+    "last_name": "Gillham",
+    "email": "cgillham@velaw.com",
+    "classification": "IP Related",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "New York",
+    "ip_practices": "intellectual-property-counseling"
+  },
+  {
+    "first_name": "Jeffrey",
+    "last_name": "Han",
+    "email": "jhan@velaw.com",
+    "classification": "Patent",
+    "title": "Counsel",
+    "practice": "Intellectual Property",
+    "offices": "Austin",
+    "ip_practices": "patent-litigation; licensing-technology-transfer; federal-circuit-appeals"
+  },
+  {
+    "first_name": "Benjamin N.",
+    "last_name": "Heriaud",
+    "email": "bheriaud@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Capital Markets and Mergers & Acquisitions",
+    "offices": "New York; Austin",
+    "ip_practices": "technology-transactions"
+  },
+  {
+    "first_name": "Michael C.",
+    "last_name": "Holmes",
+    "email": "mholmes@velaw.com",
+    "classification": "IP Related",
+    "title": "Vice Chair",
+    "practice": "",
+    "offices": "Dallas; Houston",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Adam L.",
+    "last_name": "Hudes",
+    "email": "ahudes@velaw.com",
+    "classification": "Trademark",
+    "title": "Partner",
+    "practice": "Antitrust",
+    "offices": "Washington, DC",
+    "ip_practices": "trademark-litigation"
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "Jay",
+    "email": "mjay@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "Intellectual Property",
+    "offices": "Los Angeles",
+    "ip_practices": "patent-litigation; patent-post-grant-proceedings; trademark-litigation; copyright-litigation; intellectual-property-counseling; licensing-technology-transfer; trade-secrets-unfair-competition; international-trade-commission-litigation"
+  },
+  {
+    "first_name": "Joshua S.",
+    "last_name": "Johnson",
+    "email": "joshjohnson@velaw.com",
+    "classification": "Patent",
+    "title": "Counsel",
+    "practice": "Appellate",
+    "offices": "Washington, DC",
+    "ip_practices": "federal-circuit-appeals"
+  },
+  {
+    "first_name": "Sarah",
+    "last_name": "Kamran",
+    "email": "skamran@velaw.com",
+    "classification": "Patent",
+    "title": "Associate",
+    "practice": "",
+    "offices": "Los Angeles",
+    "ip_practices": "patent-litigation; trademark-litigation; copyright-litigation; trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Tigist",
+    "last_name": "Kassahun",
+    "email": "tkassahun@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Technology Transactions & Intellectual Property",
+    "offices": "New York",
+    "ip_practices": "intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
+  },
+  {
+    "first_name": "Eric Joseph",
+    "last_name": "Klein",
+    "email": "eklein@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "Intellectual Property",
+    "offices": "Dallas",
+    "ip_practices": "patent-litigation; patent-post-grant-proceedings; trademark-litigation; trade-secrets-unfair-competition; international-trade-commission-litigation"
+  },
+  {
+    "first_name": "James",
+    "last_name": "Leader Jr.",
+    "email": "jleader@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Houston",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "James G.",
+    "last_name": "McGovern",
+    "email": "jmcgovern@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Government Investigations & White Collar Criminal Defense",
+    "offices": "New York",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Steven D.",
+    "last_name": "Moore",
+    "email": "stevemoore@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "Intellectual Property",
+    "offices": "San Francisco",
+    "ip_practices": "patent-litigation; patent-post-grant-proceedings; trademark-litigation; intellectual-property-counseling; licensing-technology-transfer; trade-secrets-unfair-competition; federal-circuit-appeals; international-trade-commission-litigation"
+  },
+  {
+    "first_name": "Michael A.",
+    "last_name": "Nguyen",
+    "email": "michaelnguyen@velaw.com",
+    "classification": "IP Related",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "New York",
+    "ip_practices": "intellectual-property-counseling; licensing-technology-transfer"
+  },
+  {
+    "first_name": "Rajesh D.",
+    "last_name": "Patel",
+    "email": "rdpatel@velaw.com",
+    "classification": "Patent",
+    "title": "Counsel",
+    "practice": "Technology Transactions & Intellectual Property",
+    "offices": "Houston",
+    "ip_practices": "patent-prosecution; intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
+  },
+  {
+    "first_name": "Christopher V.",
+    "last_name": "Popov",
+    "email": "cpopov@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Houston",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Hilary L.",
+    "last_name": "Preston",
+    "email": "hpreston@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "",
+    "offices": "New York; Austin",
+    "ip_practices": "patent-litigation; intellectual-property-counseling; licensing-technology-transfer; technology-transactions; federal-circuit-appeals"
+  },
+  {
+    "first_name": "Cecelia",
+    "last_name": "Rivera",
+    "email": "crivera@velaw.com",
+    "classification": "Patent",
+    "title": "Associate",
+    "practice": "",
+    "offices": "San Francisco",
+    "ip_practices": "patent-litigation; trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Michael W.",
+    "last_name": "Scarborough",
+    "email": "mscarborough@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Antitrust",
+    "offices": "San Francisco; Washington, DC",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Erik C.",
+    "last_name": "Shallman",
+    "email": "eshallman@velaw.com",
+    "classification": "Patent",
+    "title": "Counsel",
+    "practice": "Intellectual Property",
+    "offices": "Austin",
+    "ip_practices": "patent-litigation; trademark-litigation; copyright-litigation; intellectual-property-counseling; trade-secrets-unfair-competition; international-trade-commission-litigation"
+  },
+  {
+    "first_name": "Sarah",
+    "last_name": "Smati",
+    "email": "ssmati@velaw.com",
+    "classification": "Trademark",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Houston",
+    "ip_practices": "trademark-prosecution"
+  },
+  {
+    "first_name": "Jeffrey R.",
+    "last_name": "Swigart",
+    "email": "jswigart@velaw.com",
+    "classification": "Patent",
+    "title": "Counsel",
+    "practice": "Intellectual Property",
+    "offices": "Dallas",
+    "ip_practices": "patent-litigation; patent-post-grant-proceedings; trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "E. Phileda",
+    "last_name": "Tennant",
+    "email": "eptennant@velaw.com",
+    "classification": "IP Related",
+    "title": "Counsel",
+    "practice": "Labor & Employment",
+    "offices": "Houston",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "G. Zachary",
+    "last_name": "Terwilliger",
+    "email": "zterwilliger@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Government Investigations & White Collar Criminal Defense",
+    "offices": "Washington, DC",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Haley",
+    "last_name": "Titcomb",
+    "email": "htitcomb@velaw.com",
+    "classification": "Patent",
+    "title": "Senior Associate",
+    "practice": "Corporate",
+    "offices": "Austin",
+    "ip_practices": "patent-prosecution; intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
+  },
+  {
+    "first_name": "Hill",
+    "last_name": "Wellford",
+    "email": "hwellford@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Antitrust",
+    "offices": "Washington, DC",
+    "ip_practices": "intellectual-property-counseling"
+  },
+  {
+    "first_name": "Greg",
+    "last_name": "Wells",
+    "email": "gregwells@velaw.com",
+    "classification": "IP Related",
+    "title": "Counsel",
+    "practice": "Antitrust",
+    "offices": "Washington, DC",
+    "ip_practices": "intellectual-property-counseling"
+  },
+  {
+    "first_name": "Ephraim (Fry)",
+    "last_name": "Wernick",
+    "email": "ewernick@velaw.com",
+    "classification": "IP Related",
+    "title": "Partner",
+    "practice": "Government Investigations & White Collar Criminal Defense",
+    "offices": "Washington, DC; Dallas",
+    "ip_practices": "trade-secrets-unfair-competition"
+  },
+  {
+    "first_name": "Paige H.",
+    "last_name": "Wright",
+    "email": "pwright@velaw.com",
+    "classification": "Patent",
+    "title": "Senior Associate",
+    "practice": "Intellectual Property",
+    "offices": "Dallas",
+    "ip_practices": "patent-litigation; patent-prosecution; trade-secrets-unfair-competition"
+  }
+]
