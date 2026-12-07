@@ -1,0 +1,12 @@
+name: zz foley test
+on:
+  push:
+    branches: [arena/0607f745-firecrawl]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
