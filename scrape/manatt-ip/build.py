@@ -77,14 +77,10 @@ with open(os.path.join(OUT, "manatt_ip_people.csv"), "w", newline="", encoding="
     for r in rows:
         w.writerow([r["first_name"], r["last_name"], r["email"], r["classification"]])
 
-# ---------- detailed ----------
-DETAIL_COLS = ["first_name", "last_name", "full_name", "title", "email", "phone",
-               "office", "classification", "badge_practice", "evidence", "profile_url"]
-with open(os.path.join(OUT, "manatt_ip_people_detailed.csv"), "w", newline="", encoding="utf-8") as fh:
-    w = csv.writer(fh)
-    w.writerow(DETAIL_COLS)
-    for r in rows:
-        w.writerow([r[c] for c in DETAIL_COLS])
+# ---------- 4-column JSON (same shape as the simple CSV) ----------
+json.dump([{k: r[k] for k in ("first_name", "last_name", "email", "classification")} for r in rows],
+          open(os.path.join(OUT, "manatt_ip_people.json"), "w", encoding="utf-8"),
+          indent=2, ensure_ascii=False)
 
 # ---------- QA ----------
 emails = [r["email"].lower() for r in rows if r["email"]]
@@ -175,7 +171,6 @@ qa = {
                           "general IP counselling (Cooke)."),
 }
 json.dump(qa, open(os.path.join(OUT, "qa.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
-json.dump(rows, open(os.path.join(OUT, "manatt_ip_people.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
 
 print("rows:", len(rows))
 print("by class:", qa["by_classification"])
