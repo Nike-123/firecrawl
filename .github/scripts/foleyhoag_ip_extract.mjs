@@ -329,3 +329,5 @@ fs.writeFileSync(`${OUT}/profiles-index.json`, JSON.stringify(profiles.map(p => 
 fs.writeFileSync(`${OUT}/summary.json`, JSON.stringify(summary, null, 2));
 console.log('\nDONE');
 await browser.close();
+
+// nudge to trigger workflow registration
