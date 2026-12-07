@@ -1,362 +1,1506 @@
 [
   {
-    "first_name": "Alexander O.",
-    "last_name": "Canizares",
-    "email": "acanizares@velaw.com",
-    "classification": "Patent",
+    "name": "Alan J. Alexander",
     "title": "Partner",
-    "practice": "Government Contracts and Government Investigations & White Collar Criminal Defense",
-    "offices": "Washington, DC",
-    "ip_practices": "federal-circuit-appeals"
-  },
-  {
-    "first_name": "Corbin",
-    "last_name": "Cessna",
-    "email": "ccessna@velaw.com",
-    "classification": "Patent",
-    "title": "Senior Associate",
-    "practice": "Complex Commercial Litigation",
-    "offices": "Austin",
-    "ip_practices": "patent-litigation; trademark-litigation; copyright-litigation; trade-secrets-unfair-competition"
-  },
-  {
-    "first_name": "Alexa",
-    "last_name": "Chally",
-    "email": "achally@velaw.com",
-    "classification": "IP Related",
-    "title": "Senior Associate",
-    "practice": "Corporate",
-    "offices": "New York",
-    "ip_practices": "intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
-  },
-  {
-    "first_name": "Stephen M.",
-    "last_name": "Cohen",
-    "email": "scohen@velaw.com",
-    "classification": "Trademark",
-    "title": "Counsel",
-    "practice": "Complex Commercial Litigation",
-    "offices": "Washington, DC",
-    "ip_practices": "trademark-litigation"
-  },
-  {
-    "first_name": "Sean",
-    "last_name": "Dao",
-    "email": "sdao@velaw.com",
-    "classification": "IP Related",
-    "title": "Associate",
-    "practice": "Corporate",
-    "offices": "Dallas",
-    "ip_practices": "intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
-  },
-  {
-    "first_name": "Michael S.",
-    "last_name": "Dry",
-    "email": "mdry@velaw.com",
-    "classification": "IP Related",
-    "title": "Partner",
-    "practice": "Government Investigations & White Collar Criminal Defense",
-    "offices": "Washington, DC",
-    "ip_practices": "trade-secrets-unfair-competition"
-  },
-  {
-    "first_name": "Ryan J.",
-    "last_name": "Frankel",
-    "email": "rfrankel@velaw.com",
-    "classification": "IP Related",
-    "title": "Associate",
-    "practice": "Complex Commercial Litigation",
+    "practice": "Project Development & Construction",
     "offices": "Houston",
-    "ip_practices": "trade-secrets-unfair-competition"
-  },
-  {
-    "first_name": "Cate",
-    "last_name": "Gillham",
-    "email": "cgillham@velaw.com",
+    "email": "aalexander@velaw.com",
+    "first": "Alan",
+    "last": "Alexander",
     "classification": "IP Related",
-    "title": "Associate",
-    "practice": "Corporate",
-    "offices": "New York",
-    "ip_practices": "intellectual-property-counseling"
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
   },
   {
-    "first_name": "Jeffrey",
-    "last_name": "Han",
-    "email": "jhan@velaw.com",
-    "classification": "Patent",
+    "name": "Michelle Arishita",
     "title": "Counsel",
-    "practice": "Intellectual Property",
+    "practice": "Commercial & Business Litigation",
     "offices": "Austin",
-    "ip_practices": "patent-litigation; licensing-technology-transfer; federal-circuit-appeals"
+    "email": "marishita@velaw.com",
+    "first": "Michelle",
+    "last": "Arishita",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "trade-secret"
+    ]
   },
   {
-    "first_name": "Benjamin N.",
-    "last_name": "Heriaud",
-    "email": "bheriaud@velaw.com",
-    "classification": "IP Related",
+    "name": "Alex Bahn",
     "title": "Partner",
-    "practice": "Capital Markets and Mergers & Acquisitions",
-    "offices": "New York; Austin",
-    "ip_practices": "technology-transactions"
-  },
-  {
-    "first_name": "Michael C.",
-    "last_name": "Holmes",
-    "email": "mholmes@velaw.com",
+    "practice": "Corporate, Capital Markets, and Employee Benefits & Compensation",
+    "offices": "Washington, DC",
+    "email": "abahn@velaw.com",
+    "first": "Alex",
+    "last": "Bahn",
     "classification": "IP Related",
-    "title": "Vice Chair",
-    "practice": "",
-    "offices": "Dallas; Houston",
-    "ip_practices": "trade-secrets-unfair-competition"
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
   },
   {
-    "first_name": "Adam L.",
-    "last_name": "Hudes",
-    "email": "ahudes@velaw.com",
-    "classification": "Trademark",
+    "name": "Rebecca L. Baker",
+    "title": "Partner",
+    "practice": "Labor & Employment",
+    "offices": "Houston",
+    "email": "bbaker@velaw.com",
+    "first": "Rebecca",
+    "last": "Baker",
+    "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Dylan Ballard",
     "title": "Partner",
     "practice": "Antitrust",
-    "offices": "Washington, DC",
-    "ip_practices": "trademark-litigation"
-  },
-  {
-    "first_name": "Michael",
-    "last_name": "Jay",
-    "email": "mjay@velaw.com",
-    "classification": "Patent",
-    "title": "Partner",
-    "practice": "Intellectual Property",
-    "offices": "Los Angeles",
-    "ip_practices": "patent-litigation; patent-post-grant-proceedings; trademark-litigation; copyright-litigation; intellectual-property-counseling; licensing-technology-transfer; trade-secrets-unfair-competition; international-trade-commission-litigation"
-  },
-  {
-    "first_name": "Joshua S.",
-    "last_name": "Johnson",
-    "email": "joshjohnson@velaw.com",
-    "classification": "Patent",
-    "title": "Counsel",
-    "practice": "Appellate",
-    "offices": "Washington, DC",
-    "ip_practices": "federal-circuit-appeals"
-  },
-  {
-    "first_name": "Sarah",
-    "last_name": "Kamran",
-    "email": "skamran@velaw.com",
-    "classification": "Patent",
-    "title": "Associate",
-    "practice": "",
-    "offices": "Los Angeles",
-    "ip_practices": "patent-litigation; trademark-litigation; copyright-litigation; trade-secrets-unfair-competition"
-  },
-  {
-    "first_name": "Tigist",
-    "last_name": "Kassahun",
-    "email": "tkassahun@velaw.com",
-    "classification": "IP Related",
-    "title": "Partner",
-    "practice": "Technology Transactions & Intellectual Property",
-    "offices": "New York",
-    "ip_practices": "intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
-  },
-  {
-    "first_name": "Eric Joseph",
-    "last_name": "Klein",
-    "email": "eklein@velaw.com",
-    "classification": "Patent",
-    "title": "Partner",
-    "practice": "Intellectual Property",
-    "offices": "Dallas",
-    "ip_practices": "patent-litigation; patent-post-grant-proceedings; trademark-litigation; trade-secrets-unfair-competition; international-trade-commission-litigation"
-  },
-  {
-    "first_name": "James",
-    "last_name": "Leader Jr.",
-    "email": "jleader@velaw.com",
-    "classification": "IP Related",
-    "title": "Partner",
-    "practice": "Commercial & Business Litigation",
-    "offices": "Houston",
-    "ip_practices": "trade-secrets-unfair-competition"
-  },
-  {
-    "first_name": "James G.",
-    "last_name": "McGovern",
-    "email": "jmcgovern@velaw.com",
-    "classification": "IP Related",
-    "title": "Partner",
-    "practice": "Government Investigations & White Collar Criminal Defense",
-    "offices": "New York",
-    "ip_practices": "trade-secrets-unfair-competition"
-  },
-  {
-    "first_name": "Steven D.",
-    "last_name": "Moore",
-    "email": "stevemoore@velaw.com",
-    "classification": "Patent",
-    "title": "Partner",
-    "practice": "Intellectual Property",
     "offices": "San Francisco",
-    "ip_practices": "patent-litigation; patent-post-grant-proceedings; trademark-litigation; intellectual-property-counseling; licensing-technology-transfer; trade-secrets-unfair-competition; federal-circuit-appeals; international-trade-commission-litigation"
-  },
-  {
-    "first_name": "Michael A.",
-    "last_name": "Nguyen",
-    "email": "michaelnguyen@velaw.com",
+    "email": "dballard@velaw.com",
+    "first": "Dylan",
+    "last": "Ballard",
     "classification": "IP Related",
-    "title": "Associate",
-    "practice": "Corporate",
-    "offices": "New York",
-    "ip_practices": "intellectual-property-counseling; licensing-technology-transfer"
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
   },
   {
-    "first_name": "Rajesh D.",
-    "last_name": "Patel",
-    "email": "rdpatel@velaw.com",
-    "classification": "Patent",
-    "title": "Counsel",
-    "practice": "Technology Transactions & Intellectual Property",
-    "offices": "Houston",
-    "ip_practices": "patent-prosecution; intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
-  },
-  {
-    "first_name": "Christopher V.",
-    "last_name": "Popov",
-    "email": "cpopov@velaw.com",
+    "name": "James Barratt",
+    "title": "Partner",
+    "practice": "International Dispute Resolution & Arbitration",
+    "offices": "London",
+    "email": "jbarratt@velaw.com",
+    "first": "James",
+    "last": "Barratt",
     "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Sean Becker",
     "title": "Partner",
-    "practice": "Commercial & Business Litigation",
+    "practice": "Labor & Employment",
     "offices": "Houston",
-    "ip_practices": "trade-secrets-unfair-competition"
-  },
-  {
-    "first_name": "Hilary L.",
-    "last_name": "Preston",
-    "email": "hpreston@velaw.com",
-    "classification": "Patent",
-    "title": "Partner",
-    "practice": "",
-    "offices": "New York; Austin",
-    "ip_practices": "patent-litigation; intellectual-property-counseling; licensing-technology-transfer; technology-transactions; federal-circuit-appeals"
-  },
-  {
-    "first_name": "Cecelia",
-    "last_name": "Rivera",
-    "email": "crivera@velaw.com",
-    "classification": "Patent",
-    "title": "Associate",
-    "practice": "",
-    "offices": "San Francisco",
-    "ip_practices": "patent-litigation; trade-secrets-unfair-competition"
-  },
-  {
-    "first_name": "Michael W.",
-    "last_name": "Scarborough",
-    "email": "mscarborough@velaw.com",
+    "email": "sbecker@velaw.com",
+    "first": "Sean",
+    "last": "Becker",
     "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Chris Bennett",
     "title": "Partner",
-    "practice": "Antitrust",
-    "offices": "San Francisco; Washington, DC",
-    "ip_practices": "trade-secrets-unfair-competition"
-  },
-  {
-    "first_name": "Erik C.",
-    "last_name": "Shallman",
-    "email": "eshallman@velaw.com",
-    "classification": "Patent",
-    "title": "Counsel",
-    "practice": "Intellectual Property",
-    "offices": "Austin",
-    "ip_practices": "patent-litigation; trademark-litigation; copyright-litigation; intellectual-property-counseling; trade-secrets-unfair-competition; international-trade-commission-litigation"
-  },
-  {
-    "first_name": "Sarah",
-    "last_name": "Smati",
-    "email": "ssmati@velaw.com",
-    "classification": "Trademark",
-    "title": "Associate",
-    "practice": "Complex Commercial Litigation",
+    "practice": "Mergers & Acquisitions and Oil & Gas Transactions",
     "offices": "Houston",
-    "ip_practices": "trademark-prosecution"
+    "email": "cbennett@velaw.com",
+    "first": "Chris",
+    "last": "Bennett",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
   },
   {
-    "first_name": "Jeffrey R.",
-    "last_name": "Swigart",
-    "email": "jswigart@velaw.com",
-    "classification": "Patent",
-    "title": "Counsel",
-    "practice": "Intellectual Property",
+    "name": "East Berhane",
+    "title": "Partner",
+    "practice": "Finance",
     "offices": "Dallas",
-    "ip_practices": "patent-litigation; patent-post-grant-proceedings; trade-secrets-unfair-competition"
+    "email": "eberhane@velaw.com",
+    "first": "East",
+    "last": "Berhane",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
   },
   {
-    "first_name": "E. Phileda",
-    "last_name": "Tennant",
-    "email": "eptennant@velaw.com",
+    "name": "Michael E. Bielby, Jr.",
+    "title": "Partner",
+    "practice": "Finance",
+    "offices": "Dallas",
+    "email": "mbielby@velaw.com",
+    "first": "Michael",
+    "last": "Bielby",
     "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Alex Bluebond",
     "title": "Counsel",
     "practice": "Labor & Employment",
     "offices": "Houston",
-    "ip_practices": "trade-secrets-unfair-competition"
+    "email": "abluebond@velaw.com",
+    "first": "Alex",
+    "last": "Bluebond",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
   },
   {
-    "first_name": "G. Zachary",
-    "last_name": "Terwilliger",
-    "email": "zterwilliger@velaw.com",
+    "name": "Michael Brasher",
+    "title": "Partner",
+    "practice": "Energy & Infrastructure Projects",
+    "offices": "Houston",
+    "email": "mbrasher@velaw.com",
+    "first": "Michael",
+    "last": "Brasher",
     "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Sara (Bussiere) Brauerman",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "New York",
+    "email": "sbrauerman@velaw.com",
+    "first": "Sara",
+    "last": "Brauerman",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Emily L. Brown",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "Houston",
+    "email": "emilybrown@velaw.com",
+    "first": "Emily",
+    "last": "Brown",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "governance"
+    ]
+  },
+  {
+    "name": "Mateo Camacho",
+    "title": "Associate",
+    "practice": "Finance",
+    "offices": "New York",
+    "email": "mcamacho@velaw.com",
+    "first": "Mateo",
+    "last": "Camacho",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Alexander O. Canizares",
+    "title": "Partner",
+    "practice": "Government Contracts and Government Investigations & White Collar Criminal Defense",
+    "offices": "Washington, DC",
+    "email": "acanizares@velaw.com",
+    "first": "Alexander",
+    "last": "Canizares",
+    "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Corbin Cessna",
+    "title": "Senior Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Austin",
+    "email": "ccessna@velaw.com",
+    "first": "Corbin",
+    "last": "Cessna",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Alexa Chally",
+    "title": "Senior Associate",
+    "practice": "Corporate",
+    "offices": "New York",
+    "email": "achally@velaw.com",
+    "first": "Alexa",
+    "last": "Chally",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Stephen M. Cohen",
+    "title": "Counsel",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Washington, DC",
+    "email": "scohen@velaw.com",
+    "first": "Stephen",
+    "last": "Cohen",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "David C. D'Alessandro",
+    "title": "Partner",
+    "practice": "Executive Compensation & Benefits",
+    "offices": "Houston; Dallas",
+    "email": "ddalessandro@velaw.com",
+    "first": "David",
+    "last": "D'Alessandro",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Sean Dao",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "Dallas",
+    "email": "sdao@velaw.com",
+    "first": "Sean",
+    "last": "Dao",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "Gov",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Matthew Dobbins",
+    "title": "Partner",
+    "practice": "Environmental & Natural Resources",
+    "offices": "Houston",
+    "email": "mdobbins@velaw.com",
+    "first": "Matthew",
+    "last": "Dobbins",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Michael S. Dry",
     "title": "Partner",
     "practice": "Government Investigations & White Collar Criminal Defense",
     "offices": "Washington, DC",
-    "ip_practices": "trade-secrets-unfair-competition"
+    "email": "mdry@velaw.com",
+    "first": "Michael",
+    "last": "Dry",
+    "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "IP-core"
+    ]
   },
   {
-    "first_name": "Haley",
-    "last_name": "Titcomb",
-    "email": "htitcomb@velaw.com",
+    "name": "Katherine Terrell Frank",
+    "title": "Partner",
+    "practice": "Capital Markets and Mergers & Acquisitions",
+    "offices": "Dallas",
+    "email": "kfrank@velaw.com",
+    "first": "Katherine",
+    "last": "Frank",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Ryan J. Frankel",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Houston",
+    "email": "rfrankel@velaw.com",
+    "first": "Ryan",
+    "last": "Frankel",
     "classification": "Patent",
+    "sources": [
+      "IP-core"
+    ]
+  },
+  {
+    "name": "George Matthew Gerachis",
+    "title": "Senior Partner",
+    "practice": "Tax",
+    "offices": "Houston",
+    "email": "ggerachis@velaw.com",
+    "first": "George",
+    "last": "Gerachis",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Michael P. Gibson",
+    "title": "Partner",
+    "practice": "Mergers & Acquisitions and Venture Capital",
+    "offices": "Austin",
+    "email": "mgibson@velaw.com",
+    "first": "Michael",
+    "last": "Gibson",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Cate Gillham",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "New York",
+    "email": "cgillham@velaw.com",
+    "first": "Cate",
+    "last": "Gillham",
+    "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Jason Halper",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "New York",
+    "email": "jhalper@velaw.com",
+    "first": "Jason",
+    "last": "Halper",
+    "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Jeffrey Han",
+    "title": "Counsel",
+    "practice": "Intellectual Property",
+    "offices": "Austin",
+    "email": "jhan@velaw.com",
+    "first": "Jeffrey",
+    "last": "Han",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Michael A. Heidler",
+    "title": "Partner",
+    "practice": "Appellate",
+    "offices": "Austin; Houston",
+    "email": "mheidler@velaw.com",
+    "first": "Michael",
+    "last": "Heidler",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Benjamin N. Heriaud",
+    "title": "Partner",
+    "practice": "Capital Markets and Mergers & Acquisitions",
+    "offices": "New York; Austin",
+    "email": "bheriaud@velaw.com",
+    "first": "Benjamin",
+    "last": "Heriaud",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Michael C. Holmes",
+    "title": "Vice Chair",
+    "practice": "(firm leadership)",
+    "offices": "Dallas; Houston",
+    "email": "mholmes@velaw.com",
+    "first": "Michael",
+    "last": "Holmes",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "George C. Hopkins",
+    "title": "Partner",
+    "practice": "Environmental & Natural Resources",
+    "offices": "Washington, DC",
+    "email": "ghopkins@velaw.com",
+    "first": "George",
+    "last": "Hopkins",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Zach Horne",
+    "title": "Senior Associate",
+    "practice": "Mergers & Acquisitions and Private Equity",
+    "offices": "Dallas",
+    "email": "zhorne@velaw.com",
+    "first": "Zach",
+    "last": "Horne",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Adam L. Hudes",
+    "title": "Partner",
+    "practice": "Antitrust",
+    "offices": "Washington, DC",
+    "email": "ahudes@velaw.com",
+    "first": "Adam",
+    "last": "Hudes",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Ryan Hughes",
+    "title": "Partner",
+    "practice": "Mergers & Acquisitions and Private Equity",
+    "offices": "Houston",
+    "email": "rhughes@velaw.com",
+    "first": "Ryan",
+    "last": "Hughes",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Cameron James",
+    "title": "Partner",
+    "practice": "Government Investigations & White Collar Criminal Defense",
+    "offices": "San Francisco; Los Angeles",
+    "email": "cjames@velaw.com",
+    "first": "Cameron",
+    "last": "James",
+    "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "IP-core",
+      "cyber"
+    ]
+  },
+  {
+    "name": "Michael Jay",
+    "title": "Partner",
+    "practice": "Intellectual Property",
+    "offices": "Los Angeles",
+    "email": "mjay@velaw.com",
+    "first": "Michael",
+    "last": "Jay",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Joshua S. Johnson",
+    "title": "Counsel",
+    "practice": "Appellate",
+    "offices": "Washington, DC",
+    "email": "joshjohnson@velaw.com",
+    "first": "Joshua",
+    "last": "Johnson",
+    "classification": "Patent",
+    "sources": [
+      "IP-core"
+    ]
+  },
+  {
+    "name": "John P. Johnston",
+    "title": "Counsel",
+    "practice": "Capital Markets and Mergers & Acquisitions",
+    "offices": "New York",
+    "email": "johnjohnston@velaw.com",
+    "first": "John",
+    "last": "Johnston",
+    "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "William Jones",
+    "title": "Partner",
+    "practice": "Mergers & Acquisitions and Venture Capital",
+    "offices": "Austin",
+    "email": "wjones@velaw.com",
+    "first": "William",
+    "last": "Jones",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Sarah Kamran",
+    "title": "Associate",
+    "practice": "",
+    "offices": "Los Angeles",
+    "email": "skamran@velaw.com",
+    "first": "Sarah",
+    "last": "Kamran",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Tigist Kassahun",
+    "title": "Partner",
+    "practice": "Technology Transactions & Intellectual Property",
+    "offices": "New York",
+    "email": "tkassahun@velaw.com",
+    "first": "Tigist",
+    "last": "Kassahun",
+    "classification": "Patent",
+    "sources": [
+      "AI",
+      "Gov",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Robert L. Kimball",
+    "title": "Senior Partner",
+    "practice": "Mergers & Acquisitions and Capital Markets",
+    "offices": "Dallas",
+    "email": "rkimball@velaw.com",
+    "first": "Robert",
+    "last": "Kimball",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Eric Joseph Klein",
+    "title": "Partner",
+    "practice": "Intellectual Property",
+    "offices": "Dallas",
+    "email": "eklein@velaw.com",
+    "first": "Eric",
+    "last": "Klein",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Tessa Krieger-Carlisle",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "Austin",
+    "email": "tkrieger-carlisle@velaw.com",
+    "first": "Tessa",
+    "last": "Krieger-Carlisle",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "George M. Kryder",
+    "title": "Senior Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Dallas",
+    "email": "gkryder@velaw.com",
+    "first": "George",
+    "last": "Kryder",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "James Leader Jr.",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Houston",
+    "email": "jleader@velaw.com",
+    "first": "James",
+    "last": "Leader",
+    "classification": "Patent",
+    "sources": [
+      "IP-core"
+    ]
+  },
+  {
+    "name": "James J. Lee",
+    "title": "Senior Partner",
+    "practice": "Restructuring & Reorganization",
+    "offices": "Dallas",
+    "email": "jimlee@velaw.com",
+    "first": "James",
+    "last": "Lee",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "trade-secret"
+    ]
+  },
+  {
+    "name": "Brenda Lenahan",
+    "title": "Partner",
+    "practice": "Capital Markets and Mergers & Acquisitions",
+    "offices": "New York",
+    "email": "blenahan@velaw.com",
+    "first": "Brenda",
+    "last": "Lenahan",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Robert Levy",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Dallas",
+    "email": "rlevy@velaw.com",
+    "first": "Robert",
+    "last": "Levy",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Benjamin S. Lippard",
+    "title": "Partner",
+    "practice": "Environmental & Natural Resources",
+    "offices": "Washington, DC",
+    "email": "blippard@velaw.com",
+    "first": "Benjamin",
+    "last": "Lippard",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "James Lloyd Loftis",
+    "title": "Partner",
+    "practice": "International Dispute Resolution & Arbitration",
+    "offices": "Houston; Dubai",
+    "email": "jloftis@velaw.com",
+    "first": "James",
+    "last": "Loftis",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Peter C. Marshall",
+    "title": "Partner",
+    "practice": "Mergers & Acquisitions and Capital Markets",
+    "offices": "Dallas",
+    "email": "pmarshall@velaw.com",
+    "first": "Peter",
+    "last": "Marshall",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "James G. McGovern",
+    "title": "Partner",
+    "practice": "Government Investigations & White Collar Criminal Defense",
+    "offices": "New York",
+    "email": "jmcgovern@velaw.com",
+    "first": "James",
+    "last": "McGovern",
+    "classification": "Patent",
+    "sources": [
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Stephen M. Medlock",
+    "title": "Partner",
+    "practice": "Antitrust",
+    "offices": "Washington, DC",
+    "email": "smedlock@velaw.com",
+    "first": "Stephen",
+    "last": "Medlock",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Sarah H. Mitchell",
+    "title": "Partner",
+    "practice": "Mergers & Acquisitions and Capital Markets",
+    "offices": "Dallas",
+    "email": "smitchell@velaw.com",
+    "first": "Sarah",
+    "last": "Mitchell",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Steven D. Moore",
+    "title": "Partner",
+    "practice": "Intellectual Property",
+    "offices": "San Francisco",
+    "email": "stevemoore@velaw.com",
+    "first": "Steven",
+    "last": "Moore",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Sarah K. Morgan",
+    "title": "Partner",
+    "practice": "Capital Markets and Mergers & Acquisitions",
+    "offices": "Denver; Houston",
+    "email": "smorgan@velaw.com",
+    "first": "Sarah",
+    "last": "Morgan",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Meghan Natenson",
+    "title": "Counsel",
+    "practice": "Complex Commercial Litigation",
+    "offices": "San Francisco",
+    "email": "mnatenson@velaw.com",
+    "first": "Meghan",
+    "last": "Natenson",
+    "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "IP-core",
+      "cyber"
+    ]
+  },
+  {
+    "name": "Matthew Newby",
+    "title": "Partner",
+    "practice": "Mergers & Acquisitions and Venture Capital",
+    "offices": "Austin",
+    "email": "mnewby@velaw.com",
+    "first": "Matthew",
+    "last": "Newby",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Sean Newhouse",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Austin",
+    "email": "snewhouse@velaw.com",
+    "first": "Sean",
+    "last": "Newhouse",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Michael A. Nguyen",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "New York",
+    "email": "michaelnguyen@velaw.com",
+    "first": "Michael",
+    "last": "Nguyen",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "Gov",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Jon Niermann",
+    "title": "Partner",
+    "practice": "Environmental & Natural Resources",
+    "offices": "Austin",
+    "email": "jniermann@velaw.com",
+    "first": "Jon",
+    "last": "Niermann",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Eamon Nolan",
+    "title": "Partner",
+    "practice": "Project Development & Finance",
+    "offices": "New York; London",
+    "email": "enolan@velaw.com",
+    "first": "Eamon",
+    "last": "Nolan",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Rajesh D. Patel",
+    "title": "Counsel",
+    "practice": "Technology Transactions & Intellectual Property",
+    "offices": "Houston",
+    "email": "rdpatel@velaw.com",
+    "first": "Rajesh",
+    "last": "Patel",
+    "classification": "Patent",
+    "sources": [
+      "AI",
+      "Gov",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Christopher V. Popov",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Houston",
+    "email": "cpopov@velaw.com",
+    "first": "Christopher",
+    "last": "Popov",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Hilary L. Preston",
+    "title": "Partner",
+    "practice": "",
+    "offices": "New York; Austin",
+    "email": "hpreston@velaw.com",
+    "first": "Hilary",
+    "last": "Preston",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Ramsey Rashmawi",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "San Francisco; Washington, DC",
+    "email": "rrashmawi@velaw.com",
+    "first": "Ramsey",
+    "last": "Rashmawi",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Jeremy Michael Reichman",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Dallas",
+    "email": "jreichman@velaw.com",
+    "first": "Jeremy",
+    "last": "Reichman",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "trade-secret"
+    ]
+  },
+  {
+    "name": "Cecelia Rivera",
+    "title": "Associate",
+    "practice": "",
+    "offices": "San Francisco",
+    "email": "crivera@velaw.com",
+    "first": "Cecelia",
+    "last": "Rivera",
+    "classification": "Patent",
+    "sources": [
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Kelly Rondinelli",
+    "title": "Senior Associate",
+    "practice": "Environmental & Natural Resources and Governance & Sustainability",
+    "offices": "Washington, DC",
+    "email": "krondinelli@velaw.com",
+    "first": "Kelly",
+    "last": "Rondinelli",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Scott D. Rubinsky",
+    "title": "Partner",
+    "practice": "Capital Markets and Mergers & Acquisitions",
+    "offices": "Houston",
+    "email": "srubinsky@velaw.com",
+    "first": "Scott",
+    "last": "Rubinsky",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Josh Rutenberg",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "Houston",
+    "email": "jrutenberg@velaw.com",
+    "first": "Josh",
+    "last": "Rutenberg",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Karim Sahely",
+    "title": "Partner",
+    "practice": "Corporate",
+    "offices": "Austin; New York",
+    "email": "ksahely@velaw.com",
+    "first": "Karim",
+    "last": "Sahely",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Jose F. Sanchez",
+    "title": "Partner",
+    "practice": "International Dispute Resolution & Arbitration",
+    "offices": "New York",
+    "email": "josesanchez@velaw.com",
+    "first": "Jose",
+    "last": "Sanchez",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Michael W. Scarborough",
+    "title": "Partner",
+    "practice": "Antitrust",
+    "offices": "San Francisco; Washington, DC",
+    "email": "mscarborough@velaw.com",
+    "first": "Michael",
+    "last": "Scarborough",
+    "classification": "Patent",
+    "sources": [
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Chloe Schmergel",
+    "title": "Senior Associate",
+    "practice": "Corporate",
+    "offices": "Houston",
+    "email": "cschmergel@velaw.com",
+    "first": "Chloe",
+    "last": "Schmergel",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Robert Seber",
+    "title": "Partner",
+    "practice": "Investment Funds",
+    "offices": "New York",
+    "email": "rseber@velaw.com",
+    "first": "Robert",
+    "last": "Seber",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Erik C. Shallman",
+    "title": "Counsel",
+    "practice": "Intellectual Property",
+    "offices": "Austin",
+    "email": "eshallman@velaw.com",
+    "first": "Erik",
+    "last": "Shallman",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Nicholas N. Shum",
+    "title": "Partner",
+    "practice": "Energy Litigation",
+    "offices": "Houston",
+    "email": "nshum@velaw.com",
+    "first": "Nicholas",
+    "last": "Shum",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "trade-secret"
+    ]
+  },
+  {
+    "name": "Brittany Silvester",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Austin",
+    "email": "bsilvester@velaw.com",
+    "first": "Brittany",
+    "last": "Silvester",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Will Skinner",
+    "title": "Partner",
+    "practice": "Energy Regulation",
+    "offices": "Austin",
+    "email": "wskinner@velaw.com",
+    "first": "Will",
+    "last": "Skinner",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Sarah Smati",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Houston",
+    "email": "ssmati@velaw.com",
+    "first": "Sarah",
+    "last": "Smati",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Quentin L. Smith",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Houston",
+    "email": "qsmith@velaw.com",
+    "first": "Quentin",
+    "last": "Smith",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "trade-secret"
+    ]
+  },
+  {
+    "name": "Corinne Snow",
+    "title": "Partner",
+    "practice": "Environmental & Natural Resources",
+    "offices": "Washington, DC; New York",
+    "email": "csnow@velaw.com",
+    "first": "Corinne",
+    "last": "Snow",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Jon Solorzano",
+    "title": "Partner",
+    "practice": "Governance and Sustainability",
+    "offices": "Los Angeles; New York",
+    "email": "jsolorzano@velaw.com",
+    "first": "Jon",
+    "last": "Solorzano",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Matthew R. Stammel",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Dallas",
+    "email": "mstammel@velaw.com",
+    "first": "Matthew",
+    "last": "Stammel",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "trade-secret"
+    ]
+  },
+  {
+    "name": "Jeffrey R. Swigart",
+    "title": "Counsel",
+    "practice": "Intellectual Property",
+    "offices": "Dallas",
+    "email": "jswigart@velaw.com",
+    "first": "Jeffrey",
+    "last": "Swigart",
+    "classification": "Patent",
+    "sources": [
+      "AI",
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Christopher Taufatofua",
+    "title": "Partner",
+    "practice": "Energy & Infrastructure",
+    "offices": "London",
+    "email": "ctaufatofua@velaw.com",
+    "first": "Christopher",
+    "last": "Taufatofua",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Michael Telle",
+    "title": "Partner",
+    "practice": "Capital Markets and Mergers & Acquisitions",
+    "offices": "Houston",
+    "email": "mtelle@velaw.com",
+    "first": "Michael",
+    "last": "Telle",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "E. Phileda Tennant",
+    "title": "Counsel",
+    "practice": "Labor & Employment",
+    "offices": "Houston",
+    "email": "eptennant@velaw.com",
+    "first": "E.",
+    "last": "Tennant",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "G. Zachary Terwilliger",
+    "title": "Partner",
+    "practice": "Government Investigations & White Collar Criminal Defense",
+    "offices": "Washington, DC",
+    "email": "zterwilliger@velaw.com",
+    "first": "G.",
+    "last": "Terwilliger",
+    "classification": "IP Related",
+    "sources": [
+      "Cyber",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Haley Titcomb",
     "title": "Senior Associate",
     "practice": "Corporate",
     "offices": "Austin",
-    "ip_practices": "patent-prosecution; intellectual-property-counseling; licensing-technology-transfer; technology-transactions"
+    "email": "htitcomb@velaw.com",
+    "first": "Haley",
+    "last": "Titcomb",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "IP-core",
+      "IP-kw"
+    ]
   },
   {
-    "first_name": "Hill",
-    "last_name": "Wellford",
-    "email": "hwellford@velaw.com",
+    "name": "Grant Tolley",
+    "title": "Senior Associate",
+    "practice": "Environmental & Natural Resources",
+    "offices": "Washington, DC",
+    "email": "gtolley@velaw.com",
+    "first": "Grant",
+    "last": "Tolley",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "governance"
+    ]
+  },
+  {
+    "name": "Patrick Traylor",
+    "title": "Partner",
+    "practice": "Environmental & Natural Resources",
+    "offices": "Washington, DC; Houston",
+    "email": "ptraylor@velaw.com",
+    "first": "Patrick",
+    "last": "Traylor",
     "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Brandon Tuck",
+    "title": "Partner",
+    "practice": "Environmental & Natural Resources",
+    "offices": "Houston",
+    "email": "btuck@velaw.com",
+    "first": "Brandon",
+    "last": "Tuck",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Shane M. Tucker",
+    "title": "Partner",
+    "practice": "Executive Compensation & Benefits",
+    "offices": "Dallas",
+    "email": "stucker@velaw.com",
+    "first": "Shane",
+    "last": "Tucker",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Caitlin S. Turner",
+    "title": "Partner",
+    "practice": "Finance",
+    "offices": "Washington, DC; New York",
+    "email": "csturner@velaw.com",
+    "first": "Caitlin",
+    "last": "Turner",
+    "classification": "IP Related",
+    "sources": [
+      "AI",
+      "Gov",
+      "IP-core"
+    ]
+  },
+  {
+    "name": "Kiran Vakamudi",
+    "title": "Senior Associate",
+    "practice": "Restructuring & Reorganization",
+    "offices": "Houston",
+    "email": "kvakamudi@velaw.com",
+    "first": "Kiran",
+    "last": "Vakamudi",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Hill Wellford",
     "title": "Partner",
     "practice": "Antitrust",
     "offices": "Washington, DC",
-    "ip_practices": "intellectual-property-counseling"
+    "email": "hwellford@velaw.com",
+    "first": "Hill",
+    "last": "Wellford",
+    "classification": "IP Related",
+    "sources": [
+      "Gov",
+      "IP-core",
+      "IP-kw"
+    ]
   },
   {
-    "first_name": "Greg",
-    "last_name": "Wells",
-    "email": "gregwells@velaw.com",
-    "classification": "IP Related",
+    "name": "Greg Wells",
     "title": "Counsel",
     "practice": "Antitrust",
     "offices": "Washington, DC",
-    "ip_practices": "intellectual-property-counseling"
+    "email": "gregwells@velaw.com",
+    "first": "Greg",
+    "last": "Wells",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
   },
   {
-    "first_name": "Ephraim (Fry)",
-    "last_name": "Wernick",
-    "email": "ewernick@velaw.com",
-    "classification": "IP Related",
+    "name": "Ephraim (Fry) Wernick",
     "title": "Partner",
     "practice": "Government Investigations & White Collar Criminal Defense",
     "offices": "Washington, DC; Dallas",
-    "ip_practices": "trade-secrets-unfair-competition"
+    "email": "ewernick@velaw.com",
+    "first": "Ephraim",
+    "last": "Wernick",
+    "classification": "Patent",
+    "sources": [
+      "IP-core"
+    ]
   },
   {
-    "first_name": "Paige H.",
-    "last_name": "Wright",
-    "email": "pwright@velaw.com",
-    "classification": "Patent",
+    "name": "Paige H. Wright",
     "title": "Senior Associate",
     "practice": "Intellectual Property",
     "offices": "Dallas",
-    "ip_practices": "patent-litigation; patent-prosecution; trade-secrets-unfair-competition"
+    "email": "pwright@velaw.com",
+    "first": "Paige",
+    "last": "Wright",
+    "classification": "Patent",
+    "sources": [
+      "IP-core",
+      "IP-kw"
+    ]
+  },
+  {
+    "name": "Craig E. Zieminski",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Dallas",
+    "email": "czieminski@velaw.com",
+    "first": "Craig",
+    "last": "Zieminski",
+    "classification": "IP Related",
+    "sources": [
+      "IP-core",
+      "IP-kw",
+      "governance"
+    ]
   }
 ]

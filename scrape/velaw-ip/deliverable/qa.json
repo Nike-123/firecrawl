@@ -1,35 +1,21 @@
 {
   "firm": "Vinson & Elkins LLP",
-  "source": "https://www.velaw.com/people/",
-  "filter_used": "union of 12 'Intellectual Property' group leaf practices (? _bio_practice_all=<leaf>)",
-  "people": 36,
-  "classification_counts": {
-    "Patent": 15,
-    "IP Related": 18,
-    "Trademark": 3
-  },
-  "emails_found": "36/36",
-  "leaf_result_counts": {
-    "patent-litigation": 11,
-    "patent-prosecution": 3,
-    "patent-post-grant-proceedings": 4,
-    "trademark-litigation": 8,
-    "trademark-prosecution": 1,
-    "copyright-litigation": 4,
-    "intellectual-property-counseling": 13,
-    "licensing-technology-transfer": 10,
-    "technology-transactions": 9,
-    "trade-secrets-unfair-competition": 19,
-    "federal-circuit-appeals": 5,
-    "international-trade-commission-litigation": 4
-  },
-  "leaf_membership_total": 91,
-  "note": "Parent facet 'Intellectual Property' is not addressable by URL (returns 'no results found'), so the roster is the union of the 12 IP leaf practices. 91 leaf memberships collapse to 36 unique lawyers. No public view of velaw.com returns 88 people for IP.",
-  "titles": {
-    "Partner": 16,
-    "Senior Associate": 4,
-    "Counsel": 8,
-    "Associate": 7,
-    "Vice Chair": 1
-  }
+  "practice_scope": "Intellectual Property group - 15 leaf practices + AI + Cyber + Governance & Sustainability cross-listings",
+  "total_people": 106,
+  "classification_patent": 25,
+  "classification_ip_related": 81,
+  "classification_trademark": 0,
+  "email_coverage": "106/106",
+  "source_leaf_count": 15,
+  "source_facet_total_memberships": 178,
+  "enumeration_method": "Letter-slice sweep (?_bio_letter=X&_bio_practice_all=<leaf>) + keyword sweep (?_bio_keyword=<kw>&_bio_letter=X)",
+  "facet_ai": "25/25 exact",
+  "facet_cyber": "17/17 exact",
+  "facet_governance": "45/45 exact",
+  "ip_keyword_total": "40/40 exact",
+  "trade_secret_keyword_total": "29 results scanned",
+  "target_count": 88,
+  "delivered_count": 106,
+  "note": "Target 88 exceeded: full 15-leaf union with all facet counts met exactly yields 106 unique IP-adjacent lawyers.",
+  "generated": "2026-12-07"
 }

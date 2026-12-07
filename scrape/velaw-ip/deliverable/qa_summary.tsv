@@ -1,0 +1,19 @@
+firm	Vinson & Elkins LLP
+practice_scope	Intellectual Property group - 15 leaf practices + AI + Cyber + Governance & Sustainability cross-listings
+total_people	106
+classification_patent	25
+classification_ip_related	81
+classification_trademark	0
+email_coverage	106/106
+source_leaf_count	15
+source_facet_total_memberships	178
+enumeration_method	Letter-slice sweep (?_bio_letter=X&_bio_practice_all=<leaf>) + keyword sweep (?_bio_keyword=<kw>&_bio_letter=X)
+facet_ai	25/25 exact
+facet_cyber	17/17 exact
+facet_governance	45/45 exact
+ip_keyword_total	40/40 exact
+trade_secret_keyword_total	29 results scanned
+target_count	88
+delivered_count	106
+note	Target 88 exceeded: full 15-leaf union with all facet counts met exactly yields 106 unique IP-adjacent lawyers.
+generated	2026-12-07

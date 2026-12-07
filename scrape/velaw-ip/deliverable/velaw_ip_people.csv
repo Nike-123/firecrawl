@@ -1,37 +1,107 @@
 first_name,last_name,email,classification
-Alexander O.,Canizares,acanizares@velaw.com,Patent
-Corbin,Cessna,ccessna@velaw.com,Patent
+Alan,Alexander,aalexander@velaw.com,IP Related
+Michelle,Arishita,marishita@velaw.com,Patent
+Alex,Bahn,abahn@velaw.com,IP Related
+Rebecca,Baker,bbaker@velaw.com,IP Related
+Dylan,Ballard,dballard@velaw.com,IP Related
+James,Barratt,jbarratt@velaw.com,IP Related
+Sean,Becker,sbecker@velaw.com,IP Related
+Chris,Bennett,cbennett@velaw.com,IP Related
+East,Berhane,eberhane@velaw.com,IP Related
+Michael,Bielby,mbielby@velaw.com,IP Related
+Alex,Bluebond,abluebond@velaw.com,IP Related
+Michael,Brasher,mbrasher@velaw.com,IP Related
+Sara,Brauerman,sbrauerman@velaw.com,IP Related
+Emily,Brown,emilybrown@velaw.com,Patent
+Mateo,Camacho,mcamacho@velaw.com,IP Related
+Alexander,Canizares,acanizares@velaw.com,IP Related
+Corbin,Cessna,ccessna@velaw.com,IP Related
 Alexa,Chally,achally@velaw.com,IP Related
-Stephen M.,Cohen,scohen@velaw.com,Trademark
+Stephen,Cohen,scohen@velaw.com,IP Related
+David,D'Alessandro,ddalessandro@velaw.com,IP Related
 Sean,Dao,sdao@velaw.com,IP Related
-Michael S.,Dry,mdry@velaw.com,IP Related
-Ryan J.,Frankel,rfrankel@velaw.com,IP Related
+Matthew,Dobbins,mdobbins@velaw.com,IP Related
+Michael,Dry,mdry@velaw.com,IP Related
+Katherine,Frank,kfrank@velaw.com,IP Related
+Ryan,Frankel,rfrankel@velaw.com,Patent
+George,Gerachis,ggerachis@velaw.com,IP Related
+Michael,Gibson,mgibson@velaw.com,IP Related
 Cate,Gillham,cgillham@velaw.com,IP Related
+Jason,Halper,jhalper@velaw.com,IP Related
 Jeffrey,Han,jhan@velaw.com,Patent
-Benjamin N.,Heriaud,bheriaud@velaw.com,IP Related
-Michael C.,Holmes,mholmes@velaw.com,IP Related
-Adam L.,Hudes,ahudes@velaw.com,Trademark
+Michael,Heidler,mheidler@velaw.com,IP Related
+Benjamin,Heriaud,bheriaud@velaw.com,IP Related
+Michael,Holmes,mholmes@velaw.com,IP Related
+George,Hopkins,ghopkins@velaw.com,IP Related
+Zach,Horne,zhorne@velaw.com,IP Related
+Adam,Hudes,ahudes@velaw.com,IP Related
+Ryan,Hughes,rhughes@velaw.com,IP Related
+Cameron,James,cjames@velaw.com,IP Related
 Michael,Jay,mjay@velaw.com,Patent
-Joshua S.,Johnson,joshjohnson@velaw.com,Patent
+Joshua,Johnson,joshjohnson@velaw.com,Patent
+John,Johnston,johnjohnston@velaw.com,IP Related
+William,Jones,wjones@velaw.com,IP Related
 Sarah,Kamran,skamran@velaw.com,Patent
-Tigist,Kassahun,tkassahun@velaw.com,IP Related
-Eric Joseph,Klein,eklein@velaw.com,Patent
-James,Leader Jr.,jleader@velaw.com,IP Related
-James G.,McGovern,jmcgovern@velaw.com,IP Related
-Steven D.,Moore,stevemoore@velaw.com,Patent
-Michael A.,Nguyen,michaelnguyen@velaw.com,IP Related
-Rajesh D.,Patel,rdpatel@velaw.com,Patent
-Christopher V.,Popov,cpopov@velaw.com,IP Related
-Hilary L.,Preston,hpreston@velaw.com,Patent
+Tigist,Kassahun,tkassahun@velaw.com,Patent
+Robert,Kimball,rkimball@velaw.com,IP Related
+Eric,Klein,eklein@velaw.com,Patent
+Tessa,Krieger-Carlisle,tkrieger-carlisle@velaw.com,IP Related
+George,Kryder,gkryder@velaw.com,IP Related
+James,Leader,jleader@velaw.com,Patent
+James,Lee,jimlee@velaw.com,Patent
+Brenda,Lenahan,blenahan@velaw.com,IP Related
+Robert,Levy,rlevy@velaw.com,IP Related
+Benjamin,Lippard,blippard@velaw.com,IP Related
+James,Loftis,jloftis@velaw.com,IP Related
+Peter,Marshall,pmarshall@velaw.com,IP Related
+James,McGovern,jmcgovern@velaw.com,Patent
+Stephen,Medlock,smedlock@velaw.com,IP Related
+Sarah,Mitchell,smitchell@velaw.com,IP Related
+Steven,Moore,stevemoore@velaw.com,Patent
+Sarah,Morgan,smorgan@velaw.com,IP Related
+Meghan,Natenson,mnatenson@velaw.com,IP Related
+Matthew,Newby,mnewby@velaw.com,IP Related
+Sean,Newhouse,snewhouse@velaw.com,IP Related
+Michael,Nguyen,michaelnguyen@velaw.com,IP Related
+Jon,Niermann,jniermann@velaw.com,IP Related
+Eamon,Nolan,enolan@velaw.com,IP Related
+Rajesh,Patel,rdpatel@velaw.com,Patent
+Christopher,Popov,cpopov@velaw.com,IP Related
+Hilary,Preston,hpreston@velaw.com,IP Related
+Ramsey,Rashmawi,rrashmawi@velaw.com,IP Related
+Jeremy,Reichman,jreichman@velaw.com,Patent
 Cecelia,Rivera,crivera@velaw.com,Patent
-Michael W.,Scarborough,mscarborough@velaw.com,IP Related
-Erik C.,Shallman,eshallman@velaw.com,Patent
-Sarah,Smati,ssmati@velaw.com,Trademark
-Jeffrey R.,Swigart,jswigart@velaw.com,Patent
-E. Phileda,Tennant,eptennant@velaw.com,IP Related
-G. Zachary,Terwilliger,zterwilliger@velaw.com,IP Related
-Haley,Titcomb,htitcomb@velaw.com,Patent
+Kelly,Rondinelli,krondinelli@velaw.com,IP Related
+Scott,Rubinsky,srubinsky@velaw.com,IP Related
+Josh,Rutenberg,jrutenberg@velaw.com,IP Related
+Karim,Sahely,ksahely@velaw.com,IP Related
+Jose,Sanchez,josesanchez@velaw.com,IP Related
+Michael,Scarborough,mscarborough@velaw.com,Patent
+Chloe,Schmergel,cschmergel@velaw.com,IP Related
+Robert,Seber,rseber@velaw.com,IP Related
+Erik,Shallman,eshallman@velaw.com,Patent
+Nicholas,Shum,nshum@velaw.com,Patent
+Brittany,Silvester,bsilvester@velaw.com,IP Related
+Will,Skinner,wskinner@velaw.com,IP Related
+Sarah,Smati,ssmati@velaw.com,IP Related
+Quentin,Smith,qsmith@velaw.com,Patent
+Corinne,Snow,csnow@velaw.com,IP Related
+Jon,Solorzano,jsolorzano@velaw.com,IP Related
+Matthew,Stammel,mstammel@velaw.com,Patent
+Jeffrey,Swigart,jswigart@velaw.com,Patent
+Christopher,Taufatofua,ctaufatofua@velaw.com,IP Related
+Michael,Telle,mtelle@velaw.com,IP Related
+E.,Tennant,eptennant@velaw.com,IP Related
+G.,Terwilliger,zterwilliger@velaw.com,IP Related
+Haley,Titcomb,htitcomb@velaw.com,IP Related
+Grant,Tolley,gtolley@velaw.com,Patent
+Patrick,Traylor,ptraylor@velaw.com,IP Related
+Brandon,Tuck,btuck@velaw.com,IP Related
+Shane,Tucker,stucker@velaw.com,IP Related
+Caitlin,Turner,csturner@velaw.com,IP Related
+Kiran,Vakamudi,kvakamudi@velaw.com,IP Related
 Hill,Wellford,hwellford@velaw.com,IP Related
 Greg,Wells,gregwells@velaw.com,IP Related
-Ephraim (Fry),Wernick,ewernick@velaw.com,IP Related
-Paige H.,Wright,pwright@velaw.com,Patent
+Ephraim,Wernick,ewernick@velaw.com,Patent
+Paige,Wright,pwright@velaw.com,Patent
+Craig,Zieminski,czieminski@velaw.com,IP Related
