@@ -1,0 +1,75 @@
+{
+  "firm": "Lowenstein Sandler LLP",
+  "deliverable": "Intellectual Property practice directory (practice=intellectual-property)",
+  "source_directory": "https://www.lowenstein.com/people/lawyers-advisors?letter=&practice=intellectual-property&location=&position=&page=1&pageSize=100&lawSchool=&college=&undergraduate=&subTotal=8",
+  "practice_area": "Intellectual Property practice: Patent Counseling & Prosecution; Trademarks, Copyrights, Trade Secrets & Advertising; IP & Tech Transactions; Commercial Contracts",
+  "method": "The filtered directory reports '1 to 45 of 45 results'. `&pageSize=100` server-renders all 45 cards on one page, so that single page was read end-to-end (15 content chunks). Each card appears ~3x in the markup; cards were de-duplicated by profile slug to 45 unique people. Names, titles, practice tags, offices, direct T/M/F phones and mailto emails were copied verbatim from the cards; classification came from the card's practice badges plus the profile bio/Related Areas/Admissions for the ambiguous cases (Kesslen, Savare, Moss, Rippe, Appel, McGee, Mushahwar).",
+  "buckets": "Exactly 3: Patent / Trademark / IP Related",
+  "total_rows": 45,
+  "by_classification": {
+    "Patent": 31,
+    "Trademark": 5,
+    "IP Related": 9
+  },
+  "by_title": {
+    "Partner": 15,
+    "Patent Agent": 1,
+    "Counsel": 14,
+    "Associate": 8,
+    "Patent Engineer": 1,
+    "Senior Counsel": 4,
+    "Law Clerk": 1,
+    "Special Counsel": 1
+  },
+  "by_office": {
+    "Roseland": 15,
+    "Salt Lake City": 9,
+    "Washington, D.C.": 2,
+    "New York / Roseland": 3,
+    "Palo Alto": 10,
+    "New York": 5,
+    "Roseland / New York": 1
+  },
+  "by_badge_practice": {
+    "Intellectual Property": 26,
+    "Corporate": 7,
+    "IP & Tech Transactions": 1,
+    "Patent Counseling & Prosecution": 2,
+    "Trademarks, Copyrights, Trade Secrets & Advertising": 3,
+    "Emerging Companies & Venture Capital": 4,
+    "Data Privacy, Security, Safety & Risk Management": 2
+  },
+  "missing_fields": [],
+  "duplicate_emails": {},
+  "duplicate_names": {},
+  "invalid_emails": [],
+  "email_validity_pct": 100.0,
+  "site_result_count": 45,
+  "rows_emitted": 45,
+  "roster_reconciliation": "45 of 45 site results emitted; no drops, no additions.",
+  "count_audit": {
+    "site_footer": "1 to 45 of 45 results",
+    "unique_slugs_found": 45,
+    "stale_url_param": "subTotal=8 - meaningless; the site returned 45 results with this URL unchanged.",
+    "match": true
+  },
+  "classification_rule": "Patent = patent prosecution/USPTO patent-bar anchored practice (Patent Counseling & Prosecution badge, Patent Agent/Patent Engineer title, or USPTO admission). Trademark = trademark/copyright clearance, prosecution, portfolio, brand enforcement and advertising work with no patent core. IP Related = technology/IP licensing and transactions, commercial contracts, privacy, or general corporate work tagged to IP without prosecution.",
+  "classification_judgement_calls": [
+    "Mark P. Kesslen -> Patent despite the card's lead badge being IP & Tech Transactions: admissions list the USPTO, he holds a Patent Counseling & Prosecution badge, was a board member of the Intellectual Property Owners Association and chaired the Patents Working Group.",
+    "Matt Savare -> IP Related even though he carries a Patent Counseling & Prosecution badge: admissions are New York/New Jersey only, no USPTO, and the practice is venture/tech transactions.",
+    "Diane Moss -> IP Related: bio is explicitly technology transactions and IP licensing plus AI governance; no prosecution.",
+    "Chloe Rippe -> IP Related: badged only to Intellectual Property, but the bio is software licensing/strategic alliances plus data privacy.",
+    "Steven M. Appel -> IP Related: Intellectual Property + Commercial Contracts badges, no patent or trademark badge and no prosecution practice.",
+    "Kathleen A. McGee and Amy S. Mushahwar -> IP Related: their only badges are Data Privacy/Security (McGee also White Collar Defense); they appear because the IP practice filter includes them, not because they do patent or trademark work.",
+    "Lisa Harvey, Nicholas Mehler, Brianne Polito -> IP Related: Emerging Companies/Commercial Contracts/IP & Tech Transactions transactional practices."
+  ],
+  "data_notes": [
+    "Every person on the filtered directory is included, whatever their practice badge - no title filtering was applied. The roster even includes a Patent Agent, a Patent Engineer and a Law Clerk.",
+    "Emails are copied from lowenstein.com only - no pattern guessing; every row's address ends @lowenstein.com (all 45 are unique).",
+    "Phone = the direct office line printed on the card (T:), kept verbatim including the second number where Lowenstein lists two offices (Kesslen, Moss). Mobile numbers, where present, are not emitted.",
+    "Hao Zhang is listed on the directory as 'Hao Zhang Ph.D.'; Ph.D. is a credential, so the name field carries 'Hao Zhang' and the credential is recorded here instead of being passed off as part of the surname.",
+    "The firm's practice badges are recorded separately in badge_practice so the breadth of the IP filter is auditable (Corporate, ECVC, Data Privacy and Life Sciences all appear as lead badges)."
+  ],
+  "scope_note": "The practice filter returns 45 people, but a good part of that 45 does not do patent or trademark work: the filter pulls in venture/ECVC partners, commercial-contract counsel and two data-privacy partners. All 45 are delivered as asked; the 3-bucket label shows the IP core of each person's work.",
+  "ip_related_caveat": "IP Related (9) is genuinely mixed: tech/IP transactions and licensing (Nehler, Harvey, Polito, Moss, Rippe), commercial contracts (Appel) and privacy (McGee, Mushahwar)."
+}
