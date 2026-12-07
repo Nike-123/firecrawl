@@ -1,0 +1,23 @@
+name: Womble search probe
+on:
+  push:
+    branches: [arena/93837e65-firecrawl]
+    paths: [.github/workflows/womble-probe.yml, .github/scripts/womble_probe.py]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python .github/scripts/womble_probe.py
+      - name: Save response
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -f womble_ci/ || true
+          if ! git diff --cached --quiet; then
+            git commit -m 'Save Womble search probe [skip ci]'
+            git push origin HEAD:${GITHUB_REF_NAME}
+          fi
