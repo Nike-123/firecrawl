@@ -1,0 +1,49 @@
+name: es-probe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Fetch listing and profile raw HTML
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+          curl -sS -L --compressed -m 90 -A "$UA" -H "Accept: text/html,application/xhtml+xml" \
+            -D out/listing.headers -o out/people.html \
+            -w "listing HTTP %{http_code} bytes %{size_download}\n" \
+            "https://www.eckertseamans.com/our-people?pid=3255"
+          curl -sS -L --compressed -m 90 -A "$UA" -H "Accept: text/html,application/xhtml+xml" \
+            -D out/profile.headers -o out/profile.html \
+            -w "profile HTTP %{http_code} bytes %{size_download}\n" \
+            "https://www.eckertseamans.com/our-people/evelyn-d-sahr"
+
+      - name: Inspect
+        run: |
+          set -euo pipefail
+          echo "=== listing diagnostics ==="
+          echo "person links: $(grep -oE '/our-people/[a-z0-9_-]+' out/people.html | sort -u | wc -l)"
+          echo "data-cfemail: $(grep -o 'data-cfemail' out/people.html | wc -l)"
+          echo "mailto: $(grep -o 'mailto:' out/people.html | wc -l)"
+          echo "@eckertseamans literals: $(grep -oE '[A-Za-z0-9._%+-]+@eckertseamans\.com' out/people.html | sort -u | wc -l)"
+          echo "pagination markers:"; grep -oE 'class="[^"]*(pag|next|more)[^"]*"' out/people.html | sort -u | head -20 || true
+          echo "=== profile diagnostics ==="
+          echo "size: $(wc -c < out/profile.html)"
+          echo "data-cfemail count: $(grep -o 'data-cfemail' out/profile.html | wc -l)"
+          echo "first cfemail values:"; grep -oE 'data-cfemail="[^"]+"' out/profile.html | head -5 || true
+          echo "literal emails:"; grep -oE '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}' out/profile.html | sort -u | head -10 || true
+          echo "mailto hrefs:"; grep -oE 'mailto:[^"'"'"' >]+' out/profile.html | head -10 || true
+          echo "vcard hints:"; grep -oiE '(vcard|\.vcf)' out/profile.html | sort | uniq -c || true
+          echo "=== response headers ==="
+          grep -iE '^(HTTP/|server:|content-type:|cf-|x-)' out/profile.headers | head -25 || true
+
+      - name: Upload raw HTML
+        uses: actions/upload-artifact@v4
+        with:
+          name: es-probe-html
+          path: out/
+          retention-days: 5
