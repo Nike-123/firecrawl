@@ -1,0 +1,236 @@
+[
+  {
+    "first_name": "Dylan",
+    "last_name": "Ballard",
+    "email": "dballard@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "Antitrust",
+    "offices": "San Francisco"
+  },
+  {
+    "first_name": "Corbin",
+    "last_name": "Cessna",
+    "email": "ccessna@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Senior Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Austin"
+  },
+  {
+    "first_name": "Stephen",
+    "last_name": "Cohen",
+    "email": "scohen@velaw.com",
+    "classification": "Trademark",
+    "title": "Counsel",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Washington, DC"
+  },
+  {
+    "first_name": "Jeffrey",
+    "last_name": "Han",
+    "email": "jhan@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Counsel",
+    "practice": "Intellectual Property",
+    "offices": "Austin"
+  },
+  {
+    "first_name": "Adam",
+    "last_name": "Hudes",
+    "email": "ahudes@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Partner",
+    "practice": "Antitrust",
+    "offices": "Washington, DC"
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "Jay",
+    "email": "mjay@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Partner",
+    "practice": "Intellectual Property",
+    "offices": "Los Angeles"
+  },
+  {
+    "first_name": "Sarah",
+    "last_name": "Kamran",
+    "email": "skamran@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Associate",
+    "practice": "",
+    "offices": "Los Angeles"
+  },
+  {
+    "first_name": "Eric",
+    "last_name": "Klein",
+    "email": "eklein@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Partner",
+    "practice": "Intellectual Property",
+    "offices": "Dallas"
+  },
+  {
+    "first_name": "George",
+    "last_name": "Kryder",
+    "email": "gkryder@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Senior Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Dallas"
+  },
+  {
+    "first_name": "Robert",
+    "last_name": "Levy",
+    "email": "rlevy@velaw.com",
+    "classification": "Patent",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Dallas"
+  },
+  {
+    "first_name": "Sarah",
+    "last_name": "Mitchell",
+    "email": "smitchell@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "Mergers & Acquisitions and Capital Markets",
+    "offices": "Dallas"
+  },
+  {
+    "first_name": "Steven",
+    "last_name": "Moore",
+    "email": "stevemoore@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Partner",
+    "practice": "Intellectual Property",
+    "offices": "San Francisco"
+  },
+  {
+    "first_name": "Michael",
+    "last_name": "Nguyen",
+    "email": "michaelnguyen@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "New York"
+  },
+  {
+    "first_name": "Rajesh",
+    "last_name": "Patel",
+    "email": "rdpatel@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Counsel",
+    "practice": "Technology Transactions & Intellectual Property",
+    "offices": "Houston"
+  },
+  {
+    "first_name": "Christopher",
+    "last_name": "Popov",
+    "email": "cpopov@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Houston"
+  },
+  {
+    "first_name": "Jason",
+    "last_name": "Powers",
+    "email": "jpowers@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Partner",
+    "practice": "Commercial & Business Litigation",
+    "offices": "Houston"
+  },
+  {
+    "first_name": "Hilary",
+    "last_name": "Preston",
+    "email": "hpreston@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Partner",
+    "practice": "",
+    "offices": "New York; Austin"
+  },
+  {
+    "first_name": "Cecelia",
+    "last_name": "Rivera",
+    "email": "crivera@velaw.com",
+    "classification": "Patent",
+    "title": "Associate",
+    "practice": "",
+    "offices": "San Francisco"
+  },
+  {
+    "first_name": "Josh",
+    "last_name": "Rutenberg",
+    "email": "jrutenberg@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Associate",
+    "practice": "Corporate",
+    "offices": "Houston"
+  },
+  {
+    "first_name": "Jose",
+    "last_name": "Sanchez",
+    "email": "josesanchez@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "International Dispute Resolution & Arbitration",
+    "offices": "New York"
+  },
+  {
+    "first_name": "Erik",
+    "last_name": "Shallman",
+    "email": "eshallman@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Counsel",
+    "practice": "Intellectual Property",
+    "offices": "Austin"
+  },
+  {
+    "first_name": "Sarah",
+    "last_name": "Smati",
+    "email": "ssmati@velaw.com",
+    "classification": "Trademark",
+    "title": "Associate",
+    "practice": "Complex Commercial Litigation",
+    "offices": "Houston"
+  },
+  {
+    "first_name": "Jeffrey",
+    "last_name": "Swigart",
+    "email": "jswigart@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Counsel",
+    "practice": "Intellectual Property",
+    "offices": "Dallas"
+  },
+  {
+    "first_name": "Haley",
+    "last_name": "Titcomb",
+    "email": "htitcomb@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Senior Associate",
+    "practice": "Corporate",
+    "offices": "Austin"
+  },
+  {
+    "first_name": "Darren",
+    "last_name": "Tucker",
+    "email": "darrentucker@velaw.com",
+    "classification": "Patent",
+    "title": "Partner",
+    "practice": "Antitrust",
+    "offices": "Washington, DC"
+  },
+  {
+    "first_name": "Paige",
+    "last_name": "Wright",
+    "email": "pwright@velaw.com",
+    "classification": "Trademark & Patent",
+    "title": "Senior Associate",
+    "practice": "Intellectual Property",
+    "offices": "Dallas"
+  }
+]
