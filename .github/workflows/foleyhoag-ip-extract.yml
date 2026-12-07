@@ -1,16 +1,9 @@
 name: Foley Hoag IP extraction
 on:
   push:
-    branches: [arena/0607f745-firecrawl]
-    paths:
-      - '.github/scripts/foleyhoag_ip_extract.mjs'
-      - '.github/workflows/foleyhoag-ip-extract.yml'
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: foleyhoag-ip-extract
-  cancel-in-progress: false
 jobs:
   extract:
     runs-on: ubuntu-latest
