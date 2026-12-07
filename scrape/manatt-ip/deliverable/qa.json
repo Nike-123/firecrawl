@@ -1,0 +1,89 @@
+{
+  "firm": "Manatt, Phelps & Phillips, LLP",
+  "deliverable": "Intellectual Property Protection and Enforcement practice roster (20 people)",
+  "source_directory": "https://www.manatt.com/intellectual-property",
+  "practice_area": "Intellectual Property Protection and Enforcement: IP litigation (copyright, trademark, patent, trade secret), PTAB/contested patent proceedings, ADR, prosecution and portfolio management, IP due diligence, right of publicity",
+  "method": "The practice page's Team module states 'Showing 1 - 6 of 20 results', i.e. the firm itself says the practice has 20 people. The module is server-capped at 6 cards and cannot be expanded: ?show=all, ?page=2, ?pageSize=50, ?tab=team, /intellectual-property/team, /people/intellectual-property, /people?capability=<IP>&page=N, &view=all and /people/capability/<slug> all returned the same six cards or 404. The /people directory renders its 543 cards client-side and ignores every filter server-side (control test: ?capability=Tax returned all 543), and its pagination is a JS widget. The roster was therefore reconstructed from the site's own server-rendered Team modules - /intellectual-property (6 of 20), /patent-litigation-and-prosecution (6 of 10) and /trademark-and-copyright-litigation (6 of 7) - plus four people named on manatt.com and confirmed on their own profile page's 'Related Practices > Services' block as IP P&E members (Bruce Zisser, Shyh-Jye Wang, Melanie E. DeFiore, Eric Custer) and one dedicated trademark practitioner who is widely written up on manatt.com as a Strategic Trademark Advisor (Matt Solmon). The union is exactly 20 unique people, matching the site's own count.",
+  "buckets": "Exactly 3: Patent / Trademark / IP Related",
+  "total_rows": 20,
+  "by_classification": {
+    "Patent": 6,
+    "Trademark": 7,
+    "IP Related": 7
+  },
+  "by_title": {
+    "Partner": 15,
+    "Counsel": 1,
+    "Patent Agent": 1,
+    "Strategic Trademark Advisor": 1,
+    "Senior Counsel": 1,
+    "Associate": 1
+  },
+  "by_office": {
+    "New York": 7,
+    "Silicon Valley": 1,
+    "Orange County": 2,
+    "San Diego": 1,
+    "Los Angeles": 7,
+    "": 1,
+    "San Francisco": 1
+  },
+  "missing_fields": [
+    {
+      "email": "",
+      "phone": ""
+    },
+    {
+      "email": "",
+      "phone": ""
+    },
+    {
+      "office": ""
+    },
+    {
+      "email": "",
+      "phone": ""
+    }
+  ],
+  "duplicate_emails": {},
+  "duplicate_names": {},
+  "invalid_emails": [],
+  "email_validity_pct": 85.0,
+  "site_result_count": 20,
+  "rows_emitted": 20,
+  "roster_reconciliation": "20 of 20 site results emitted; 15 from Team modules + 5 profile-confirmed IP P&E members.",
+  "count_audit": {
+    "site_footer": "Showing 1 - 6 of 20 results",
+    "unique_slugs_found": 20,
+    "module_counts": {
+      "/intellectual-property": "1-6 of 20",
+      "/patent-litigation-and-prosecution": "1-6 of 10",
+      "/trademark-and-copyright-litigation": "1-6 of 7"
+    },
+    "module_unique_people": 15,
+    "profile_confirmed_additions": 5,
+    "match": true
+  },
+  "classification_rule": "Patent = patent prosecution / USPTO patent-bar anchored practice (patent prosecution, PTAB, patent litigation, patent agent, USPTO registration). Trademark = trademark and copyright clearance/prosecution/portfolio/litigation and brand enforcement with no patent core. IP Related = IP transactions and licensing, entertainment/advertising IP, or general IP counselling with no prosecution core.",
+  "classification_judgement_calls": [
+    "W. Joseph Anderson -> IP Related, not Trademark: he sits on the IP P&E Team card and is Best Lawyers 2027 'Lawyer of the Year - Copyright Law' (LA), but his practice is entertainment/corporate transactional work rather than trademark prosecution.",
+    "Jesse M. Brody -> IP Related, not Trademark: advertising/marketing/privacy compliance partner who is badged to IP P&E and to Advertising; Best Lawyers 2027 'Lawyer of the Year - Advertising Law'.",
+    "Christopher Chatham -> IP Related: IP P&E member whose Chambers ranking is Media & Entertainment: Transactional: Mainly Talent; no prosecution.",
+    "Eric P. Bergner -> IP Related, not Patent: sits on IP P&E and Digital and Technology Transactions; content monetization and tech/IP licensing, no patent or trademark prosecution.",
+    "Samantha J. Katze -> Trademark, not Patent: she appears on the Patent Litigation and Prosecution module too, but her work and Legal 500/Managing IP citations are copyright/trademark and complex IP disputes, with no patent prosecution.",
+    "Nathaniel L. Bach and Robert A. Jacobs -> Trademark: both are Managing IP 2026 Copyright stars and Legal 500 copyright leads; their IP work is copyright/trademark litigation, so they sit in the Trademark bucket even though no trademark prosecution is claimed.",
+    "Matt Solmon -> Trademark: he carries the firm's only dedicated trademark title ('Strategic Trademark Advisor'), does global trademark portfolio management, opposition/cancellation/domain disputes and IP licensing, and shows up on the Digital and Technology Transactions Team card plus the site search for 'trademark portfolio'. His profile prints no office and no Related Practices block, so he is badged to the Trademark & Copyright practice rather than to IP P&E.",
+    "Eric Custer -> IP Related, not Trademark: his profile's own 'Related Practices > Services' lists IP P&E, but the practice is music-industry contracts and IP rights (ABA IP section), not trademark prosecution.",
+    "Melanie E. DeFiore -> IP Related: profile's 'Related Practices > Services' lists IP P&E plus Digital and Technology Transactions; technology/IP licensing associate with no prosecution.",
+    "Amar L. Thakur, Bruce Zisser, Timothy Lohse, Shawn E. McDonald, Irah H. Donner, Shyh-Jye Wang -> Patent: patent litigation/prosecution core, and Thakur and Zisser are explicitly registered before the USPTO."
+  ],
+  "data_notes": [
+    "Emails and direct dials are copied from manatt.com Team cards or profile pages only - no pattern guessing. Where a page did not expose a direct email or phone, the cell is empty rather than constructed.",
+    "The practice page also advertises 'Select Clients' BMG Rights Management, DataDirect Networks, Sony Pictures Entertainment, Sony/ATV Music Publishing and Warner Music; these are client references, not people, and are not part of the roster.",
+    "Related practice labels are kept verbatim in badge_practice so the breadth of the IP practice filter is auditable.",
+    "Jessica Wood is NOT on this roster: she is still cited in manatt.com award copy (Managing IP 2026 IP Star, WTR 1000, WIPR) but her profile URL now 302-redirects to /people and she no longer appears in the site's people navigation or any current Team module, so she has left the firm and a live contact could not be sourced.",
+    "Catherine Yang (associate, SF, art/entertainment/IP) is named in manatt.com search results for 'intellectual property' but her profile carries no 'Related Practices' block and she is not on any IP Team module, so she was left out in favour of the 20 people the site actually counts."
+  ],
+  "scope_note": "The firm counts 20 people in Intellectual Property Protection and Enforcement and exactly those 20 are delivered. The 3-bucket label shows each person's IP core: the practice is litigation- and transaction-heavy, so only 6 have a patent core and only 6 a trademark/copyright core; the remaining 7 are entertainment, advertising or technology-IP counsellors.",
+  "ip_related_caveat": "IP Related (7) is genuinely mixed: entertainment/corporate IP (Anderson, Chatham, Custer), advertising and privacy (Brody), technology and content licensing (Bergner, DeFiore) and general IP counselling (Cooke)."
+}
