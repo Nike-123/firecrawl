@@ -1,0 +1,26 @@
+{
+  "firm": "O'Melveny & Myers LLP",
+  "source": "https://omm.com/professionals?page=1&practice=3557&engine=elastic&filter=title",
+  "practice": "Intellectual Property & Technology (omm.com practice id 3557)",
+  "pages_scraped": 7,
+  "total_people": 83,
+  "classification_counts": {
+    "Patent": 59,
+    "IP Related": 23,
+    "Trademark": 1
+  },
+  "title_counts": {
+    "Partner": 28,
+    "Of Counsel": 3,
+    "Senior Counsel": 2,
+    "Special Counsel": 2,
+    "Counsel": 26,
+    "Associate": 21,
+    "Staff Attorney": 1
+  },
+  "emails_present": 83,
+  "emails_missing": [],
+  "method": "Roster, title, office and email read from omm.com's own professionals JSON feed filtered on practice 3557; each person's sub-practice tags (filterPractices) matched against practice ids published on the firm's six IP practice pages (Patent Law 3339, Post-Grant Review 3674, Life Sciences 3015, Copyright & Trademark 3653, ITC 3371/3331, IP & Technology 3557).",
+  "classification_rule": "Patent if tagged Patent Law / Post-Grant Review / Life Sciences; otherwise Trademark if tagged Copyright & Trademark; otherwise IP Related (parent practice only). No title-based guessing.",
+  "notes": "Names split on the site's own first/last fields; middle initials kept with the first name. Trademark bucket is deliberately small: the firm's dedicated copyright/trademark partners (Lens, Kline, Breuder, Barker, Seto, Petrocelli, Lucas) are tagged only to Copyright & Trademark, not to the parent 3557 practice the URL filters on, so they are outside this roster."
+}
