@@ -1,0 +1,27 @@
+name: zz-scrape-probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe
+        run: |
+          set -euo pipefail
+          mkdir -p .scrape
+          curl -sS -m 30 -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36" \
+            -o .scrape/page1.html -w "HTTP %{http_code} SIZE %{size_download}\n" \
+            "https://www.reedsmith.com/our-people/?practices%5B0%5D=Intellectual%20Property"
+          wc -c .scrape/page1.html
+          grep -o -i -E "mailto:[^\"'<> ]+" .scrape/page1.html | head -5 || true
+          grep -o -E "vcard[^\"']{0,60}" .scrape/page1.html | head -5 || true
+          python3 - <<'PY'
+          import re
+          h=open('.scrape/page1.html',encoding='utf-8',errors='replace').read()
+          print("len",len(h))
+          for pat in ['our-people/','.vcf','mailto:','application/ld+json','__NEXT_DATA__','page=2']:
+              print(pat, h.count(pat))
+          PY
