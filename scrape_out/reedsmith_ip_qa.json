@@ -1,0 +1,190 @@
+{
+  "source_url": "https://www.reedsmith.com/our-people/?practices%5B0%5D=Intellectual%20Property",
+  "applied_filters": {
+    "practices[0]": "Intellectual Property",
+    "sort": "site default (alphabetical by surname)",
+    "pagination": "page=1..9 (12 results per page)"
+  },
+  "reported_source_total": 89,
+  "reported_total_evidence": "Filter facet 'Intellectual Property (89)' on the listing page; pagination shows Last page = 9; page 9 renders 'No results found'",
+  "pagination_structure": {
+    "page_size": 12,
+    "pages_with_results": 8,
+    "positions": {
+      "1-7": 12,
+      "8": 5
+    }
+  },
+  "raw_records_retrieved": 89,
+  "unique_people": 89,
+  "count_matches_reported_total": true,
+  "records_with_first_name": 89,
+  "records_with_last_name": 89,
+  "records_with_email": 0,
+  "missing_first_names": [],
+  "missing_last_names": [],
+  "missing_emails_count": 89,
+  "invalid_emails": [],
+  "duplicate_profile_urls": [],
+  "duplicate_full_names": [],
+  "duplicate_first_last_pairs": [],
+  "duplicate_emails": [],
+  "non_target_domains": [],
+  "profile_fetch_successes": 89,
+  "profile_fetch_failures": 0,
+  "vcard_available": false,
+  "vcard_fetch_failures": "n/a - no vCard/download endpoint exposed on profiles (tested /vcard, /vcard/, api vcard paths)",
+  "name_mismatches": [],
+  "email_mismatches": "n/a - no source emails to compare",
+  "email_availability_finding": {
+    "conclusion": "reedsmith.com does not publish attorney email addresses in page HTML, JSON-LD, vCard or any download; the 'Email me' control is a JavaScript-only contact affordance.",
+    "checks_performed": [
+      "Rendered DOM of 89-result listing: zero mailto: links; anchor text is literally 'Email me' linking to the profile URL",
+      "Raw HTML of profile robert-r-riddle: selector a[href^='mailto:'] -> null; [class*=email] -> null; [data-email] -> null",
+      "JSON-LD Person schema on profile: name/image/url/address/telephone/hasOccupation/worksFor only - no email",
+      "Cloudflare obfuscation markers (__cf_email__, data-cfemail) -> absent",
+      "vCard endpoints (/our-people/<slug>/vcard, /vcard/, /api/people/vcard) -> 404",
+      "Contact / save-as-PDF endpoints -> none"
+    ],
+    "policy_note": "No email address was guessed or pattern-generated. Third-party 'email format' lookups conflict with each other (FLast 77-87% vs {first}{last} 43%) and were not used."
+  },
+  "spot_checks": [
+    {
+      "record": "position 1",
+      "full_name": "Jonathan J. Andrews",
+      "profile_url": "https://www.reedsmith.com/our-people/jonathan-j-andrews/",
+      "note": "name/title/office/phone match listing card and profile page"
+    },
+    {
+      "record": "position 45 (middle)",
+      "full_name": "Alex Mackay",
+      "profile_url": "https://www.reedsmith.com/our-people/alex-mackay/",
+      "note": "profile page fetched and matched"
+    },
+    {
+      "record": "position 89 (last)",
+      "full_name": "Di Yin",
+      "profile_url": "https://www.reedsmith.com/our-people/di-yin/"
+    },
+    {
+      "record": "edge case: suffix",
+      "full_name": "John R. Casey, III",
+      "parsed": "first=John last=Casey suffix kept out of last name"
+    },
+    {
+      "record": "edge case: multiword surname",
+      "full_name": "Marjorie Witter Norman",
+      "parsed": "last='Witter Norman' (as displayed)"
+    },
+    {
+      "record": "edge case: multiword surname",
+      "full_name": "Angeles Garcia Cassin",
+      "parsed": "last='Garcia Cassin'"
+    },
+    {
+      "record": "edge case: multiword surname",
+      "full_name": "Matt San Roman",
+      "parsed": "last='San Roman'"
+    },
+    {
+      "record": "edge case: hyphen + accent",
+      "full_name": "Julia A. López",
+      "parsed": "last='López' (UTF-8 preserved)"
+    },
+    {
+      "record": "edge case: hyphen",
+      "full_name": "David W. Long-Daniels",
+      "parsed": "last='Long-Daniels'"
+    },
+    {
+      "record": "edge case: hyphen",
+      "full_name": "Amalia Sax-Bolder",
+      "parsed": "last='Sax-Bolder'"
+    },
+    {
+      "record": "edge case: nickname",
+      "full_name": "Amardeep (Sonny) Grewal",
+      "parsed": "first='Amardeep', nickname dropped from first/last, kept in full_name"
+    },
+    {
+      "record": "edge case: nickname",
+      "full_name": "Oliver (Ollie) Hogg",
+      "parsed": "first='Oliver'"
+    },
+    {
+      "record": "edge case: nickname",
+      "full_name": "Alicja (Ala) Lysik",
+      "parsed": "first='Alicja'"
+    },
+    {
+      "record": "edge case: honorific+suffix in display",
+      "full_name": "Dr. Philipp Süss, LL.M. (King’s College London)",
+      "parsed": "first='Philipp', last='Süss'; honorific/LL.M. excluded"
+    },
+    {
+      "record": "edge case: honorific",
+      "full_name": "Dr. Maria Ottermann",
+      "parsed": "first='Maria', last='Ottermann'"
+    },
+    {
+      "record": "edge case: middle name",
+      "full_name": "Christian Jay Myers",
+      "parsed": "first='Christian', last='Myers' (middle name not placed in last name)"
+    },
+    {
+      "record": "shared surname (not duplicates)",
+      "names": [
+        "Matthew Phillips",
+        "Robert N. Phillips"
+      ],
+      "note": "different people, both retained"
+    },
+    {
+      "record": "shared surname (not duplicates)",
+      "names": [
+        "Joshua Love",
+        "Joshua W. Newman"
+      ],
+      "note": "distinct"
+    }
+  ],
+  "counts_by_title": {
+    "Associate": 29,
+    "Partner": 43,
+    "Counsel": 11,
+    "Patent Agent": 2,
+    "Senior Counsel": 3,
+    "Consultant": 1
+  },
+  "counts_by_office_top": {
+    "London": 15,
+    "Chicago": 13,
+    "San Francisco": 7,
+    "Houston": 7,
+    "Century City": 6,
+    "Washington, D.C.": 5,
+    "Munich": 5,
+    "Denver": 5
+  },
+  "title_facet_crosscheck": {
+    "Partner": 43,
+    "Associate": 29,
+    "Counsel": 14,
+    "Patent Agent": 2,
+    "Consultant": 1
+  },
+  "limitations": [
+    "Email is not obtainable from the specified site; the deliverable email column is intentionally empty rather than fabricated.",
+    "Listing page size is 12; 89 records span pages 1-8 (page 9 empty).",
+    "Order preserved from source (alphabetical by surname, as rendered)."
+  ],
+  "counts_by_title_facet_aligned": {
+    "Associate": 29,
+    "Partner": 43,
+    "Counsel": 14,
+    "Patent Agent": 2,
+    "Consultant": 1
+  },
+  "title_counts_match_facets": true,
+  "title_mapping_note": "Site groups 'Senior Counsel' (3) under the 'Counsel (14)' Title facet; aligned counts reconcile exactly to 43/29/14/2/1 = 89."
+}
