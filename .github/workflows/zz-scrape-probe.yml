@@ -1,6 +1,8 @@
 name: zz-scrape-probe
 on:
-  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/zz-scrape-probe.yml"
 permissions:
   contents: write
 jobs:
@@ -11,17 +13,51 @@ jobs:
       - name: Probe
         run: |
           set -euo pipefail
-          mkdir -p .scrape
-          curl -sS -m 30 -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36" \
-            -o .scrape/page1.html -w "HTTP %{http_code} SIZE %{size_download}\n" \
-            "https://www.reedsmith.com/our-people/?practices%5B0%5D=Intellectual%20Property"
-          wc -c .scrape/page1.html
-          grep -o -i -E "mailto:[^\"'<> ]+" .scrape/page1.html | head -5 || true
-          grep -o -E "vcard[^\"']{0,60}" .scrape/page1.html | head -5 || true
           python3 - <<'PY'
-          import re
-          h=open('.scrape/page1.html',encoding='utf-8',errors='replace').read()
-          print("len",len(h))
-          for pat in ['our-people/','.vcf','mailto:','application/ld+json','__NEXT_DATA__','page=2']:
-              print(pat, h.count(pat))
-          PY
+import re, urllib.request, io, os, json
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36"
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml", "Accept-Language": "en-US,en;q=0.9"})
+    with urllib.request.urlopen(req, timeout=45) as r:
+        return r.status, r.read().decode("utf-8", "replace")
+out = []
+def p(*a): out.append(" ".join(str(x) for x in a))
+
+st, h = get("https://www.reedsmith.com/our-people/?practices%5B0%5D=Intellectual%20Property")
+p("LIST status", st, "len", len(h))
+open("/tmp/list1.html","w").write(h)
+for pat in ["mailto:", "@reedsmith.com", "vcard", "VCard", ".vcf", "Email me", "data-email", "api/", "/graphql", "__NEXT_DATA__", "application/json", "page=2"]:
+    p("count", repr(pat), h.count(pat))
+# find card markers
+m = re.findall(r'<a[^>]*href="(/our-people/[^"]+)"', h)
+p("profile hrefs unique", len(set(m)), len(m))
+seen=[]
+for x in m:
+    if x not in seen: seen.append(x)
+p("first 12 hrefs", seen[:12])
+# email-ish context
+for mm in re.finditer(r'.{200}reedsmith\.com.{200}', h, re.S):
+    p("CTX-EMAIL>>>", mm.group(0).replace("\n"," "))
+    break
+st2, h2 = get("https://www.reedsmith.com/our-people/robert-r-riddle/")
+p("PROFILE status", st2, "len", len(h2))
+open("/tmp/prof.html","w").write(h2)
+for pat in ["mailto:", "@reedsmith.com", "vcard", ".vcf", "Email me", "data-email"]:
+    p("P-count", repr(pat), h2.count(pat))
+for pat in ["mailto:", "vcard", ".vcf", "data-email"]:
+    for mm in re.finditer(re.escape(pat), h2):
+        s=max(0,mm.start()-250); e=mm.end()+250
+        p("P-CTX", pat, ">>>", h2[s:e].replace("\n"," "))
+        break
+os.makedirs(".scrape", exist_ok=True)
+open(".scrape/probe-report.txt","w").write("\n".join(out))
+print("\n".join(out))
+PY
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "rs-bot"
+          git config user.email "rs-bot@users.noreply.github.com"
+          git add -f .scrape/probe-report.txt
+          git commit -m "chore: reed smith scrape probe report" || echo "nothing to commit"
+          git push origin HEAD:arena/daa77c41-firecrawl
