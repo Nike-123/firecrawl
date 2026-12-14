@@ -23,3 +23,4 @@ if __name__=='__main__':
  page=get(url,'index.html');links=list(dict.fromkeys(u.urljoin(url,a['href']) for a in page.select('a[href*="professionals-"]') if a.get_text(strip=True)))
  print(links);assert 0<len(links)<100
  with ThreadPoolExecutor(3) as pool:list(pool.map(person,enumerate(links)))
+
