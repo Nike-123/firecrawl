@@ -2,7 +2,6 @@ name: MN directory
 on:
   push:
     branches: [arena/31aa8cb6-firecrawl]
-    paths: [mn.py]
 permissions: {contents: read}
 jobs:
   collect:

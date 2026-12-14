@@ -20,7 +20,7 @@ def person(pair):
     card=u.urljoin(link,a['href']);print(i,card);get(card,str(i)+'.vcf');break
  except requests.RequestException as e: print(i,e)
 if __name__=='__main__':
- page=get(url,'index.html');links=list(dict.fromkeys(u.urljoin(url,a['href']) for a in page.select('a[href*="professionals-"]') if a.get_text(strip=True)))
+ page=get(url,'index.html');links=list(dict.fromkeys(u.urljoin(url,a['href']) for a in page.select('a[href*="professionals-"]') if 'directory' not in a['href'] and a.get_text(strip=True)))
  print(links);assert 0<len(links)<100
  with ThreadPoolExecutor(3) as pool:list(pool.map(person,enumerate(links)))
 
